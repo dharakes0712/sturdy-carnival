@@ -10,6 +10,96 @@
    "n": 12,
    "rev": 1,
    "hash": "20193593b4d41892"
+  },
+  {
+   "id": "of-g4-2012-gk",
+   "path": "of-g4-2012-gk.json",
+   "kind": "official-paper",
+   "date": "2012",
+   "n": 97,
+   "rev": 2,
+   "hash": "fc86715759a8f656"
+  },
+  {
+   "id": "of-g4-2012-tamil",
+   "path": "of-g4-2012-tamil.json",
+   "kind": "official-paper",
+   "date": "2012",
+   "n": 94,
+   "rev": 2,
+   "hash": "785f92073d674181"
+  },
+  {
+   "id": "of-g4-2016-gs",
+   "path": "of-g4-2016-gs.json",
+   "kind": "official-paper",
+   "date": "2016",
+   "n": 96,
+   "rev": 2,
+   "hash": "5e0b2e99cc0a962e"
+  },
+  {
+   "id": "of-g4-2016-tamil",
+   "path": "of-g4-2016-tamil.json",
+   "kind": "official-paper",
+   "date": "2016",
+   "n": 100,
+   "rev": 2,
+   "hash": "e264eed5d5744b1d"
+  },
+  {
+   "id": "of-g4-2018-gs",
+   "path": "of-g4-2018-gs.json",
+   "kind": "official-paper",
+   "date": "2018",
+   "n": 93,
+   "rev": 2,
+   "hash": "6df290077616089e"
+  },
+  {
+   "id": "of-g4-2018-tamil",
+   "path": "of-g4-2018-tamil.json",
+   "kind": "official-paper",
+   "date": "2018",
+   "n": 100,
+   "rev": 2,
+   "hash": "2c254acb520ac189"
+  },
+  {
+   "id": "of-g4-2019-gs",
+   "path": "of-g4-2019-gs.json",
+   "kind": "official-paper",
+   "date": "2019",
+   "n": 92,
+   "rev": 2,
+   "hash": "dad9e68732d462fb"
+  },
+  {
+   "id": "of-g4-2019-tamil",
+   "path": "of-g4-2019-tamil.json",
+   "kind": "official-paper",
+   "date": "2019",
+   "n": 100,
+   "rev": 2,
+   "hash": "774604152de66a36"
+  },
+  {
+   "id": "of-vao-2016-gs",
+   "path": "of-vao-2016-gs.json",
+   "kind": "official-paper",
+   "date": "2016",
+   "n": 95,
+   "rev": 2,
+   "hash": "5950b1b5242a1ab6"
+  },
+  {
+   "id": "of-vao-2016-tamil",
+   "path": "of-vao-2016-tamil.json",
+   "kind": "official-paper",
+   "date": "2016",
+   "n": 79,
+   "rev": 2,
+   "hash": "1a8c468d5bc86303"
   }
  ]
 }

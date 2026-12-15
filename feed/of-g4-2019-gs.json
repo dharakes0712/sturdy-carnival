@@ -1,0 +1,2578 @@
+{
+"id": "of-g4-2019-gs",
+"kind": "official-paper",
+"date": "2019",
+"questions": [
+{
+"id": "OF-G4-2019-102",
+"s": "G",
+"u": "1",
+"t": "வேதியியல் - சேர்மங்கள்",
+"te": "Chemistry - Compounds",
+"q": "மது அருந்தி வாகனம் ஓட்டுவதை கண்டுபிடிக்கும் சுவாசப் பகுப்பாய்வு சோதனையில் பயன்படும் சேர்மம்",
+"o": [
+"K2Cr2O7",
+"KI",
+"KMnO4",
+"CuSO4"
+],
+"a": 0,
+"x": "அமிலம் கலந்த பொட்டாசியம் டைகுரோமேட் (ஆரஞ்சு நிறம்) சுவாசத்தில் உள்ள ஆல்கஹாலால் பச்சை நிறமாக மாறுவதால் மது அருந்தியது கண்டறியப்படுகிறது.",
+"src": "OF",
+"y": 2019,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "The compound used in breath analysis test for drunken driving is",
+"oe": [
+"K2Cr2O7",
+"KI",
+"KMnO4",
+"CuSO4"
+],
+"xe": "Acidified potassium dichromate (orange) is reduced to green chromium(III) by the alcohol in the breath, which shows the presence of alcohol."
+},
+{
+"id": "OF-G4-2019-103",
+"s": "G",
+"u": "0",
+"t": "சூரிய ஆற்றல் மெட்ரோ",
+"te": "Solar-powered Metro",
+"q": "100% சூரிய ஆற்றலை பயன்படுத்தி, உலகின் முதல் மெட்ரோவாக உருவாக முயற்சி செய்யும் இரயில் நிறுவனம் எது?",
+"o": [
+"ஜெய்ப்பூர் மெட்ரோ இரயில் நிறுவனம்",
+"குஜராத் மெட்ரோ இரயில் நிறுவனம்",
+"டெல்லி மெட்ரோ இரயில் நிறுவனம்",
+"சென்னை மெட்ரோ இரயில் நிறுவனம்"
+],
+"a": 2,
+"x": "",
+"src": "OF",
+"y": 2019,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Which Metro Rail Corporation has started the initiative to become the World's first 100% solar-powered metro?",
+"oe": [
+"Jaipur Metro Rail Corporation Ltd.",
+"Gujarat Metro Rail Corporation Ltd.",
+"Delhi Metro Rail Corporation Ltd.",
+"Chennai Metro Rail Corporation Ltd."
+]
+},
+{
+"id": "OF-G4-2019-104",
+"s": "G",
+"u": "0",
+"t": "இந்தியப் பொருளாதார வளர்ச்சி கணிப்பு",
+"te": "India's Economic Growth Forecast",
+"q": "G-20 கண்காணிப்பு குறிப்பின்படி 2020 ஆம் ஆண்டு இந்தியாவின் பொருளாதார வளர்ச்சி __________ ஆக இருக்கும்.",
+"o": [
+"6.5%",
+"5.5%",
+"7.5%",
+"8.5%"
+],
+"a": 2,
+"x": "",
+"src": "OF",
+"y": 2019,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "As per G-20 surveillance note, India's economy is to grow at __________ in the year 2020.",
+"oe": [
+"6.5%",
+"5.5%",
+"7.5%",
+"8.5%"
+]
+},
+{
+"id": "OF-G4-2019-105",
+"s": "G",
+"u": "5",
+"t": "மக்கள் தொகை வளர்ச்சி",
+"te": "Population Growth",
+"q": "1951 ஆம் ஆண்டு மக்கள் தொகை பெருக்க வீதம் இவ்வாறு அழைக்கப்படுகிறது",
+"o": [
+"பெரும் பிரிவினை ஆண்டு",
+"மக்கள் தொகை வெடிப்பு ஆண்டு",
+"மக்கள் தொகை ஆண்டு",
+"சிறு பிளவு ஆண்டு"
+],
+"a": 3,
+"x": "இந்திய மக்கள் தொகை வளர்ச்சியில் 1951 சிறு பிளவு ஆண்டு என்றும், 1921 பெரும் பிரிவினை ஆண்டு என்றும் அழைக்கப்படுகிறது.",
+"src": "OF",
+"y": 2019,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "In the year 1951, Population growth rate is called",
+"oe": [
+"Year of Great Divide",
+"Year of Population Explosion",
+"Year of Population",
+"Year of Small Divide"
+],
+"xe": "1951 is known as the Year of Small Divide in India's population growth, while 1921 is the Year of Great Divide."
+},
+{
+"id": "OF-G4-2019-106",
+"s": "G",
+"u": "2",
+"t": "பாலைவனங்கள் - நூர் சூரிய மின் வளாகம்",
+"te": "Deserts - Noor Solar Complex",
+"q": "நூர் காம்ப்ளக்ஸ் எந்த பாலைவனத்தில் அமைந்துள்ளது?",
+"o": [
+"சஹாரா பாலைவனம்",
+"தார் பாலைவனம்",
+"கல்ஹாரி பாலைவனம்",
+"கோபி பாலைவனம்"
+],
+"a": 0,
+"x": "நூர் காம்ப்ளக்ஸ் என்பது மொராக்கோவில் சஹாரா பாலைவனத்தில் அமைந்துள்ள பெரிய சூரிய மின் நிலையம் ஆகும்.",
+"src": "OF",
+"y": 2019,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "In which desert is Noor Complex located?",
+"oe": [
+"Sahara Desert",
+"Thar Desert",
+"Kalhari Desert",
+"Gopi Desert"
+],
+"xe": "The Noor Complex is a large concentrated solar power plant in Morocco, located in the Sahara Desert."
+},
+{
+"id": "OF-G4-2019-107",
+"s": "G",
+"u": "0",
+"t": "உலக சுற்றுச்சூழல் தினம் 2019",
+"te": "World Environment Day 2019",
+"q": "பின்வரும் கூற்றுகளில் எவை சரியானது?\n1. 2019 ஆம் ஆண்டின் உலக சுற்றுச்சூழல் தின கொண்டாட்டம் சீனாவில் நடைபெற்றது\n2. அதன் மையக் கருத்து : காற்று மாசு",
+"o": [
+"1, 2 ஆகியவை சரி",
+"1 சரி, 2 தவறு",
+"1, 2 ஆகியவை தவறு",
+"2 சரி, 1 தவறு"
+],
+"a": 1,
+"x": "",
+"src": "OF",
+"y": 2019,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Which of the following statement(s) is/are correct?\n1. In 2019, World Environment Day was Celebrated in China.\n2. The Theme for the World Environment Day is Air Pollution.",
+"oe": [
+"1 and 2 are true",
+"1 is true, 2 is false",
+"1 and 2 are false",
+"2 is true, 1 is false"
+]
+},
+{
+"id": "OF-G4-2019-108",
+"s": "G",
+"u": "5",
+"t": "ஜன்தன் திட்டம்",
+"te": "Jan Dhan Yojana",
+"q": "ஜன்தன் திட்டத்தின் குறிக்கோள்",
+"o": [
+"அனைவரையும் உள்ளடக்கிய பொருளாதார முன்னேற்றம்",
+"பிராந்திய ஏற்றத் தாழ்வுகளை குறைப்பது",
+"சமூக விலக்கல்",
+"மக்கட்தொகை கட்டுப்பாடு"
+],
+"a": 0,
+"x": "பிரதம மந்திரி ஜன்தன் திட்டம் ஒவ்வொரு குடும்பத்திற்கும் வங்கிக் கணக்கு மற்றும் அடிப்படை நிதிச் சேவைகளை வழங்கி அனைவரையும் நிதி அமைப்பில் உள்ளடக்குவதை நோக்கமாகக் கொண்டது.",
+"src": "OF",
+"y": 2019,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "The objective of Jandhan Yojana is",
+"oe": [
+"Financial inclusion",
+"Reducing regional disparities",
+"Social exclusion",
+"Population control"
+],
+"xe": "Pradhan Mantri Jan Dhan Yojana aims at financial inclusion by giving every household access to a bank account and basic financial services."
+},
+{
+"id": "OF-G4-2019-109",
+"s": "G",
+"u": "4",
+"t": "கட்சி முறைகள்",
+"te": "Party Systems",
+"q": "பிரான்சில் உள்ள கட்சி முறை",
+"o": [
+"ஒற்றைக்கட்சி முறை",
+"பல கட்சி முறை",
+"இரட்டை கட்சி முறை",
+"எதுவும் இல்லை"
+],
+"a": 1,
+"x": "இந்தியாவைப் போலவே பிரான்சிலும் இரண்டுக்கு மேற்பட்ட கட்சிகள் போட்டியிடும் பல கட்சி முறை உள்ளது.",
+"src": "OF",
+"y": 2019,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "France has __________ party system.",
+"oe": [
+"Single party",
+"Multi party",
+"Biparty",
+"None"
+],
+"xe": "France, like India, has a multi-party system in which more than two parties compete for power."
+},
+{
+"id": "OF-G4-2019-110",
+"s": "G",
+"u": "0",
+"t": "நீர் பாதுகாப்புப் பரப்புரை",
+"te": "Water Conservation Campaign",
+"q": "மத்திய அரசால் தொடங்கப்பட்டுள்ள நீர் பாதுகாப்புப் பரப்புரை எது?",
+"o": [
+"ஜல் பச்சாவ் அபியான்",
+"ஜல் தரங் அபியான்",
+"ஜல் சுரக்ஷா அபியான்",
+"ஜல் சக்தி அபியான்"
+],
+"a": 3,
+"x": "மத்திய அரசு 2019 ஜூலையில் நீர் பாதுகாப்புக்காக ஜல் சக்தி அபியான் பரப்புரையைத் தொடங்கியது.",
+"src": "OF",
+"y": 2019,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Which water conservation campaign has been recently launched by the Central Government?",
+"oe": [
+"Jal Bachav Abhiyan",
+"Jal Tarang Abhiyan",
+"Jal Suraksha Abhiyan",
+"Jal Shakthi Abhiyan"
+],
+"xe": "The Central Government launched the Jal Shakti Abhiyan in July 2019 as a campaign for water conservation."
+},
+{
+"id": "OF-G4-2019-111",
+"s": "G",
+"u": "2",
+"t": "இந்தியாவின் பெரிய துறைமுகங்கள்",
+"te": "Major Ports of India",
+"q": "மேற்கு கடற்கரையில் அமைந்துள்ள பெரிய துறைமுகம்",
+"o": [
+"கண்ட்லா",
+"சென்னை",
+"பாரதீப்",
+"கொல்கத்தா"
+],
+"a": 0,
+"x": "குஜராத்தில் உள்ள கண்ட்லா மேற்கு கடற்கரையில் உள்ளது; சென்னை, பாரதீப், கொல்கத்தா ஆகியவை கிழக்கு கடற்கரைத் துறைமுகங்கள்.",
+"src": "OF",
+"y": 2019,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "The major port along the West Coast",
+"oe": [
+"Kandla",
+"Chennai",
+"Paradip",
+"Kolkata"
+],
+"xe": "Kandla in Gujarat is on the west coast; Chennai, Paradip and Kolkata are east coast ports."
+},
+{
+"id": "OF-G4-2019-112",
+"s": "G",
+"u": "1",
+"t": "உயிரிகளின் இனப்பெருக்கம்",
+"te": "Reproduction in Organisms",
+"q": "கீழ்நிலை உயிரிகளில் சில சமயங்களில் முதிர்ந்த உயிரிகள் இனச்செல்களை உருவாக்காமல் அவ்வுயிரிகளே இனச் செல்கள் போன்று செயல்பட்டு ஒன்றிணைந்து புதிய உயிரிகளைத் தோற்றுவிக்கும் செயல்",
+"o": [
+"வேறுபட்ட செல் சேர்க்கை",
+"மாறுபட்ட செல் சேர்க்கை",
+"இளம் செல் சேர்க்கை",
+"முழு சேர்க்கை"
+],
+"a": 3,
+"x": "முழு சேர்க்கையில் முதிர்ந்த உயிரிகளே இனச்செல்களாகச் செயல்பட்டு ஒன்றிணைகின்றன.",
+"src": "OF",
+"y": 2019,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "In lower organisms sometimes the entire mature organisms do not form gametes but they themselves behave as gametes and the fusion of such mature individuals is known as",
+"oe": [
+"Anisogamy",
+"Merogamy",
+"Paedogamy",
+"Hologamy"
+],
+"xe": "In hologamy the whole mature individuals act as gametes and fuse with each other."
+},
+{
+"id": "OF-G4-2019-113",
+"s": "G",
+"u": "3",
+"t": "1857 கிளர்ச்சி",
+"te": "Revolt of 1857",
+"q": "பொருத்துக :\nஇடம் - கிளர்ச்சியில் ஈடுபட்ட தலைவர்கள்\n(a) டெல்லி - 1. பேகம் ஹஸ்ரத் மெஹல்\n(b) மத்திய இந்தியா - 2. தாந்தியா தோப்பே\n(c) லக்னோ - 3. இராணி இலட்சுமி பாய்\n(d) கான்பூர் - 4. பகதூர்ஷா - II\n(a) (b) (c) (d)",
+"o": [
+"2 1 3 4",
+"4 3 1 2",
+"1 3 4 2",
+"4 2 1 3"
+],
+"a": 1,
+"x": "1857 கிளர்ச்சியில் டெல்லியில் இரண்டாம் பகதூர்ஷா, மத்திய இந்தியாவில் இராணி இலட்சுமி பாய், லக்னோவில் பேகம் ஹஸ்ரத் மெஹல், கான்பூரில் தாந்தியா தோப்பே தலைமை வகித்தனர்.",
+"src": "OF",
+"y": 2019,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Match the following :\nPlace - Leaders of the revolt\n(a) Delhi - 1. Begum Hazarat Mahal\n(b) Central India - 2. Tantia Tope\n(c) Lucknow - 3. Rani Laxmi Bai\n(d) Kanpur - 4. Bhadur Shah - II\n(a) (b) (c) (d)",
+"oe": [
+"2 1 3 4",
+"4 3 1 2",
+"1 3 4 2",
+"4 2 1 3"
+],
+"xe": "In the 1857 revolt Bahadur Shah II led at Delhi, Rani Laxmi Bai in Central India, Begum Hazrat Mahal at Lucknow and Tantia Tope at Kanpur."
+},
+{
+"id": "OF-G4-2019-114",
+"s": "G",
+"u": "4",
+"t": "நடுவண் விழிப்புணர்வு ஆணையம்",
+"te": "Central Vigilance Commission",
+"q": "முதலாவதாக தேர்ந்தெடுக்கப்பட்ட நடுவண் விழிப்புணர்வு ஆணையத்தின் ஆணையர் யார்?",
+"o": [
+"சரத் குமார்",
+"B.K. ஆச்சார்யா",
+"நீட்டுர் சீனிவாச ராவ்",
+"R.P. கண்ணா"
+],
+"a": 2,
+"x": "1964 இல் நடுவண் விழிப்புணர்வு ஆணையம் அமைக்கப்பட்டபோது நீட்டுர் சீனிவாச ராவ் அதன் முதல் ஆணையராக இருந்தார்.",
+"src": "OF",
+"y": 2019,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Who was selected as the first Chief Vigilance Commissioner of India?",
+"oe": [
+"Sharad Kumar",
+"B.K. Acharya",
+"Nittoor Srinivasa Rau",
+"R.P. Khanna"
+],
+"xe": "Nittoor Srinivasa Rau was the first Chief Vigilance Commissioner when the Central Vigilance Commission was set up in 1964."
+},
+{
+"id": "OF-G4-2019-115",
+"s": "G",
+"u": "4",
+"t": "நுகர்வோர் பாதுகாப்பு சட்டம்",
+"te": "Consumer Protection Act",
+"q": "நுகர்வோர் பாதுகாப்பு சட்டம் __________ என அழைக்கப்படுகிறது.",
+"o": [
+"தமிழ்நாடு நுகர்வோர் பாதுகாப்பு கவசம்",
+"நுகர்வோரின் மகாசாசனம்",
+"உலக நுகர்வோர் கவசம்",
+"மதிப்புள்ள நுகர்வோர் கவசம்"
+],
+"a": 1,
+"x": "1986 ஆம் ஆண்டின் நுகர்வோர் பாதுகாப்பு சட்டம் நுகர்வோர் உரிமைகளைப் பாதுகாப்பதால் நுகர்வோரின் மகாசாசனம் என அழைக்கப்படுகிறது.",
+"src": "OF",
+"y": 2019,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Consumer Protection Act is called as",
+"oe": [
+"Tamil Nadu Nugarvor Kavasam",
+"Consumer's Magna Carta",
+"World Nugarvor Kavasam",
+"Valuable Consumer Kavasam"
+],
+"xe": "The Consumer Protection Act, 1986 is described as the Magna Carta of consumers because it safeguards consumer rights."
+},
+{
+"id": "OF-G4-2019-116",
+"s": "G",
+"u": "4",
+"t": "தேர்தல் முறைகள்",
+"te": "Types of Elections",
+"q": "குடியரசுத் தலைவர் மற்றும் துணை குடியரசுத் தலைவர், நாடாளுமன்ற மேல்சபை உறுப்பினர்கள் __________ முறை மூலம் தேர்ந்தெடுக்கப்படுகின்றனர்.",
+"o": [
+"இடைத் தேர்தல்கள்",
+"நேரடித் தேர்தல் முறை",
+"மறைமுகத் தேர்தல் முறை",
+"இடைப்பருவத் தேர்தல்கள்"
+],
+"a": 2,
+"x": "குடியரசுத் தலைவர், துணை குடியரசுத் தலைவர், மேல்சபை உறுப்பினர்கள் ஆகியோர் மக்களால் நேரடியாக அல்லாமல் தேர்ந்தெடுக்கப்பட்ட பிரதிநிதிகளால் தேர்ந்தெடுக்கப்படுகின்றனர்; இது மறைமுகத் தேர்தல்.",
+"src": "OF",
+"y": 2019,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "In which model of elections, the President and the Vice-President, the members of the Rajya Sabha are elected?",
+"oe": [
+"By-Elections",
+"Direct Election",
+"Indirect Election",
+"Mid-Term polls"
+],
+"xe": "The President, the Vice-President and Rajya Sabha members are chosen by elected representatives and not directly by the people, which is indirect election."
+},
+{
+"id": "OF-G4-2019-117",
+"s": "G",
+"u": "4",
+"t": "ஆளுநர்",
+"te": "Governor",
+"q": "பின்வரும் கூற்றுகளில் எவை சரியானது?\n1. ஆளுநரின் பதவிக்காலம் ஐந்து ஆண்டுகள்.\n2. ஆளுநரின் பதவிக் காலம் முடிவடைந்த போதிலும் கூட பின்னர் வருபவர் பதவியேற்கும் வரை பதவியில் தொடர்கிறார்.",
+"o": [
+"1, 2 ஆகிய இரண்டுமே சரி",
+"1 மட்டும் சரி",
+"2 மட்டும் சரி",
+"1, 2 ஆகிய இரண்டுமே தவறு"
+],
+"a": 0,
+"x": "விதி 156 இன்படி ஆளுநரின் பதவிக்காலம் ஐந்து ஆண்டுகள்; பின்னர் வருபவர் பதவியேற்கும் வரை அவர் பதவியில் தொடர்வார்.",
+"src": "OF",
+"y": 2019,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Which of the following statements is / are correct?\n1. The term of office of the Governor is five years\n2. He can remain in office till his successor enters upon the office of the Governor.",
+"oe": [
+"Both 1, 2 are correct",
+"only 1 is correct",
+"only 2 is correct",
+"Both 1, 2 are incorrect"
+],
+"xe": "Under Article 156 the Governor holds office for five years and continues until his successor enters upon the office."
+},
+{
+"id": "OF-G4-2019-118",
+"s": "G",
+"u": "1",
+"t": "அமிலங்களும் காரங்களும்",
+"te": "Acids and Bases",
+"q": "காரங்கள் பற்றிய கீழ்க்கண்ட கூற்றுகளில் எது/எவை சரி.\nI. காரங்கள் நீரில் கரைந்து ஹைட்ராக்சைடு அயனிகளைத் தரும் சேர்மங்கள் காரங்கள் எனப்படுகின்றன\nII. இவை நீல லிட்மஸ் தாளைச் சிவப்பாக மாற்றுகின்றன\nIII. துத்தநாகம், சோடியம் ஹைட்ராக்சைடுடன் வினைபுரிந்து ஹைட்ரஜன் வாயுவை வெளியீட்டுச் சோடியம் ஜிங்கேட்டைத் தருகிறது\nIV. இவை பினாப்தலினுடன் நிறமற்றதாகவும் மெத்தில் ஆரஞ்சுடன் இளஞ்சிவப்பு நிறத்தையும் தருகின்றன",
+"o": [
+"I மற்றும் III",
+"II மட்டும்",
+"III மற்றும் IV",
+"IV மற்றும் II"
+],
+"a": 0,
+"x": "காரங்கள் நீரில் ஹைட்ராக்சைடு அயனிகளைத் தருகின்றன; துத்தநாகம் NaOH உடன் வினைபுரிந்து சோடியம் ஜிங்கேட்டையும் ஹைட்ரஜனையும் தருகிறது. II, IV ஆகியவை அமிலங்களின் பண்புகள்.",
+"src": "OF",
+"y": 2019,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Which of the following statements about bases is /are true?\nI. Base is a substance which releases hydroxide ions when dissolved in water\nII. They change blue litmus to red\nIII. Zinc reacts with sodium hydroxide to form Sodium Zineate with the liberation of hydrogen gas\nIV. They are colourless with phenolphthalein and pink with methyl orange",
+"oe": [
+"I and III",
+"II only",
+"III and IV",
+"IV and II"
+],
+"xe": "Bases give hydroxide ions in water and zinc reacts with NaOH to give sodium zincate and hydrogen; statements II and IV describe acids, since bases turn red litmus blue and are pink with phenolphthalein."
+},
+{
+"id": "OF-G4-2019-119",
+"s": "G",
+"u": "4",
+"t": "அடிப்படை உரிமைகள்",
+"te": "Fundamental Rights",
+"q": "பட்டியல் I ஐ II உடன் பொருத்துக :\n(a) சமத்துவ உரிமை - 1. விதிகள் 25 முதல் 28 வரை\n(b) சுதந்திர உரிமை - 2. விதிகள் 14 முதல் 18 வரை\n(c) அரசியலமைப்பிற்குட்பட்டு தீர்வு காணும் உரிமை - 3. விதிகள் 19 முதல் 22 வரை\n(d) சமய சுதந்திர உரிமை - 4. விதி 32\n(a) (b) (c) (d)",
+"o": [
+"2 3 4 1",
+"1 4 3 2",
+"3 2 1 4",
+"4 1 2 3"
+],
+"a": 0,
+"x": "சமத்துவ உரிமை விதிகள் 14-18, சுதந்திர உரிமை விதிகள் 19-22, அரசியலமைப்பிற்குட்பட்டு தீர்வு காணும் உரிமை விதி 32, சமய சுதந்திர உரிமை விதிகள் 25-28.",
+"src": "OF",
+"y": 2019,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Match List I with List II :\n(a) Right to equality - 1. Articles 25-28\n(b) Right to Freedom - 2. Articles 14-18\n(c) Right to constitutional remedies - 3. Articles 19-22\n(d) Right to freedom of religion - 4. Article 32\n(a) (b) (c) (d)",
+"oe": [
+"2 3 4 1",
+"1 4 3 2",
+"3 2 1 4",
+"4 1 2 3"
+],
+"xe": "Right to equality is Articles 14-18, right to freedom Articles 19-22, right to constitutional remedies Article 32 and right to freedom of religion Articles 25-28."
+},
+{
+"id": "OF-G4-2019-120",
+"s": "G",
+"u": "3",
+"t": "பிரிட்டிஷ் இந்தியாவில் பெண்கள் வாக்குரிமை",
+"te": "Women's Franchise in British India",
+"q": "பிரிட்டிஷ் இந்தியாவில் பெண்களுக்கு வாக்குரிமை எந்த ஆண்டிலிருந்து வழங்கப்பட்டது?",
+"o": [
+"1920",
+"1921",
+"1922",
+"1923"
+],
+"a": 1,
+"x": "பிரிட்டிஷ் இந்தியாவில் பெண்களுக்கு முதன்முதலில் 1921 இல் சென்னை மாகாணத்தில் வாக்குரிமை வழங்கப்பட்டது.",
+"src": "OF",
+"y": 2019,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "From when Women were granted the right to vote in British India?",
+"oe": [
+"1920",
+"1921",
+"1922",
+"1923"
+],
+"xe": "Women were first granted the right to vote in British India in 1921, in the Madras Presidency."
+},
+{
+"id": "OF-G4-2019-121",
+"s": "G",
+"u": "6",
+"t": "நீதிக்கட்சி - பணியாளர் தேர்வு வாரியம்",
+"te": "Justice Party - Staff Selection Board",
+"q": "பனகல் அமைச்சரவையால் உருவாக்கப்பட்ட பணியாளர் தேர்வு வாரியம் தமிழ்நாட்டில் எந்த ஆண்டு தோற்றுவிக்கப்பட்டது?",
+"o": [
+"1916",
+"1920",
+"1924",
+"1927"
+],
+"a": 2,
+"x": "பனகல் அரசர் தலைமையிலான நீதிக்கட்சி அரசு 1924 இல் பணியாளர் தேர்வு வாரியத்தை அமைத்தது; அது 1929 இல் பொதுப்பணி தேர்வாணையமாக மாறியது.",
+"src": "OF",
+"y": 2019,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "In which year the Staff Selection Board was established in Tamilnadu during the Panagal Ministry?",
+"oe": [
+"1916",
+"1920",
+"1924",
+"1927"
+],
+"xe": "The Justice Party government under the Raja of Panagal set up the Staff Selection Board in 1924; it became the Public Service Commission in 1929."
+},
+{
+"id": "OF-G4-2019-122",
+"s": "G",
+"u": "6",
+"t": "சமய நூல்கள்",
+"te": "Religious Literature",
+"q": "பொருத்துக சமயங்கள் சார்ந்த நூல்கள் :\n(a) தேம்பாவணி - 1. இந்து சமயம்\n(b) சீறாப்புராணம் - 2. கிறிஸ்துவ சமயம்\n(c) பகவத்கீதை - 3. புத்த சமயம்\n(d) திரிபீடகம் - 4. இஸ்லாம் சமயம்\n(a) (b) (c) (d)",
+"o": [
+"4 3 1 2",
+"2 1 3 4",
+"1 3 4 2",
+"2 4 1 3"
+],
+"a": 3,
+"x": "தேம்பாவணி கிறிஸ்துவ காப்பியம், சீறாப்புராணம் இஸ்லாமிய காப்பியம், பகவத்கீதை இந்து சமய நூல், திரிபீடகம் புத்த சமய நூல்.",
+"src": "OF",
+"y": 2019,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Match the following :\n(a) Thembavani - 1. Hindus\n(b) Seerapuranam - 2. Christians\n(c) Bhagvad Gita - 3. Buddhists\n(d) Tripitakas - 4. Muslims\n(a) (b) (c) (d)",
+"oe": [
+"4 3 1 2",
+"2 1 3 4",
+"1 3 4 2",
+"2 4 1 3"
+],
+"xe": "Thembavani is a Christian epic, Seerapuranam an Islamic epic, the Bhagavad Gita a Hindu text and the Tripitakas are Buddhist scriptures."
+},
+{
+"id": "OF-G4-2019-123",
+"s": "G",
+"u": "3",
+"t": "சிந்து சமவெளி நாகரிகம்",
+"te": "Indus Valley Civilization",
+"q": "R.D. பானர்ஜி என்பவரால் 1922 ல் கண்டறியப்பட்ட நகரம்",
+"o": [
+"மொஹஞ்சதாரோ",
+"ஹரப்பா",
+"லோத்தல்",
+"கலிபங்கன்"
+],
+"a": 0,
+"x": "மொஹஞ்சதாரோ 1922 இல் R.D. பானர்ஜியால் அகழ்ந்தெடுக்கப்பட்டது; ஹரப்பா 1921 இல் தயாராம் சஹானியால் அகழ்ந்தெடுக்கப்பட்டது.",
+"src": "OF",
+"y": 2019,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "__________ was discovered in 1922 under the Supervision of R.D. Bannerji.",
+"oe": [
+"Mohenjadaro",
+"Harappa",
+"Lothal",
+"Kalibangan"
+],
+"xe": "Mohenjo-daro was excavated in 1922 by R.D. Banerji, while Harappa was excavated in 1921 by Daya Ram Sahni."
+},
+{
+"id": "OF-G4-2019-124",
+"s": "G",
+"u": "3",
+"t": "ஷெர்ஷா சூர்",
+"te": "Sher Shah Sur",
+"q": "முகலாயர் காலத்தில் 'நவீன நாணய முறையின் தந்தை' என அழைக்கப்பட்டவர் யார்?",
+"o": [
+"பாபர்",
+"அக்பர்",
+"ஷெர்ஷா",
+"ஷாஜஹான்"
+],
+"a": 2,
+"x": "ஷெர்ஷா தரப்படுத்தப்பட்ட வெள்ளி ரூபாய் நாணயத்தை அறிமுகப்படுத்தினார்; அதுவே பிற்கால நாணய முறைக்கு அடிப்படையானதால் அவர் நவீன நாணய முறையின் தந்தை எனப்படுகிறார்.",
+"src": "OF",
+"y": 2019,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Who was called as 'the father of Modern Currency' during the Mughal period?",
+"oe": [
+"Babur",
+"Akbar",
+"Shershah",
+"Shah Jahan"
+],
+"xe": "Sher Shah introduced the standard silver rupee coin, which became the basis of the later currency system, so he is called the father of modern currency."
+},
+{
+"id": "OF-G4-2019-126",
+"s": "G",
+"u": "2",
+"t": "இந்தியாவின் கடற்கரைச் சமவெளிகள்",
+"te": "Coastal Plains of India",
+"q": "உத்கல் சமவெளி __________ மாநிலத்தில் அமைந்துள்ளது.",
+"o": [
+"ஆந்திரபிரதேசம்",
+"மும்பை",
+"ஒடிசா",
+"தமிழ்நாடு"
+],
+"a": 2,
+"x": "உத்கல் சமவெளி என்பது மகாநதி டெல்டாவை உள்ளடக்கிய ஒடிசாவின் கடற்கரைச் சமவெளி ஆகும்.",
+"src": "OF",
+"y": 2019,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "The Utkal plain is found in __________ state.",
+"oe": [
+"Andhrapradesh",
+"Mumbai",
+"Odhisha",
+"Tamil Nadu"
+],
+"xe": "The Utkal plain is the coastal plain of Odisha, which includes the Mahanadi delta."
+},
+{
+"id": "OF-G4-2019-127",
+"s": "G",
+"u": "2",
+"t": "அட்ச, தீர்க்க ரேகைகள்",
+"te": "Latitudes and Longitudes",
+"q": "0° தீர்க்க ரேகையும் 0° அட்ச ரேகையும் காணப்படுவது",
+"o": [
+"மத்திய ஆஸ்திரேலியா",
+"பிரேசில்",
+"தென் அட்லாண்டிக் மற்றும் மேற்கு ஆப்பிரிக்கா",
+"தென் துருவங்களில்"
+],
+"a": 2,
+"x": "நிலநடுக்கோடும் முதன்மை தீர்க்க ரேகையும் மேற்கு ஆப்பிரிக்கக் கடற்கரைக்கு அருகில் அட்லாண்டிக் பெருங்கடலில் கினியா வளைகுடாவில் சந்திக்கின்றன.",
+"src": "OF",
+"y": 2019,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "0° longitude and 0° latitude is located in",
+"oe": [
+"Central Australia",
+"Brazil",
+"Atlantic South and West of Africa",
+"South pole"
+],
+"xe": "The Equator and the Prime Meridian meet in the Atlantic Ocean in the Gulf of Guinea, off the coast of West Africa."
+},
+{
+"id": "OF-G4-2019-128",
+"s": "G",
+"u": "1",
+"t": "வைரஸ் நோய்கள்",
+"te": "Viral Diseases",
+"q": "பன்றி காய்ச்சலை உருவாக்கும் வைரஸ்",
+"o": [
+"ருபல்லா வைரஸ்",
+"ரைனோ வைரஸ்",
+"H1N1 வைரஸ்",
+"ஆல்ஃபா வைரஸ்"
+],
+"a": 2,
+"x": "பன்றி காய்ச்சல் இன்ஃபுளுயன்சா A வகையைச் சேர்ந்த H1N1 வைரஸால் ஏற்படுகிறது.",
+"src": "OF",
+"y": 2019,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Swine Flu is caused by",
+"oe": [
+"Rubella virus",
+"Rhino virus",
+"H1N1 virus",
+"Alpha virus"
+],
+"xe": "Swine flu is caused by the H1N1 strain of the influenza A virus."
+},
+{
+"id": "OF-G4-2019-129",
+"s": "G",
+"u": "1",
+"t": "மனித இனப்பெருக்க மண்டலம்",
+"te": "Human Reproductive System",
+"q": "ஆன்ட்ரோஜன் இணைவு புரதத்தை உற்பத்தி செய்பவை",
+"o": [
+"ஹைபோதலாமஸ்",
+"லீடிக்செல்கள்",
+"டெஸ்டோஸ்டீரோன்",
+"செர்டோலி செல்கள்"
+],
+"a": 3,
+"x": "விந்தக நுண்குழல்களில் உள்ள செர்டோலி செல்கள் ஆன்ட்ரோஜன் இணைவு புரதத்தைச் சுரக்கின்றன; இது விந்தணு உருவாக்கத்திற்கு டெஸ்டோஸ்டீரோனைச் செறிவூட்டுகிறது.",
+"src": "OF",
+"y": 2019,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "The Androgen Binding protein is produced by",
+"oe": [
+"Hypothalamus",
+"Leydig cells",
+"Testosterone",
+"Sertoli cells"
+],
+"xe": "Sertoli cells of the seminiferous tubules secrete androgen binding protein, which concentrates testosterone for spermatogenesis."
+},
+{
+"id": "OF-G4-2019-130",
+"s": "G",
+"u": "1",
+"t": "இரத்த ஓட்டம்",
+"te": "Blood Circulation",
+"q": "கூற்று (A) : இரத்த மாதிரிகள் எடுக்கத் தமனிகளை விடச் சிரைகளே சிறந்தவை\nகாரணம் (R) : சிரைகளில் இரத்த அழுத்தம் குறைவாக இருக்கும்",
+"o": [
+"(A) மற்றும் (R) இரண்டும் சரி மேலும் (R) என்பது (A) விற்கு சரியான விளக்கம்",
+"(A) சரி ஆனால் (R) தவறு",
+"(A) தவறு ஆனால் (R) சரி",
+"(A) மற்றும் (R) இரண்டும் சரி மேலும் (R) என்பது (A) விற்கு சரியான விளக்கமல்ல"
+],
+"a": 0,
+"x": "சிரைகளில் இரத்த அழுத்தம் குறைவாக இருப்பதால் இரத்தத்தைப் பாதுகாப்பாக எடுக்க முடிகிறது; எனவே தமனிகளை விடச் சிரைகளே தேர்ந்தெடுக்கப்படுகின்றன.",
+"src": "OF",
+"y": 2019,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Assertion (A) : Blood samples are usually taken from the veins rather than artery\nReason (R) : Low Pressure in the veins",
+"oe": [
+"Both (A) and (R) are true and (R) is the correct explanation of (A)",
+"(A) is true, (R) is false",
+"(A) is false, (R) is true",
+"Both (A) and (R) are true and (R) is not the correct explanation of (A)"
+],
+"xe": "Blood in veins flows under low pressure, so blood can be drawn safely and the puncture closes easily; hence veins are preferred over arteries."
+},
+{
+"id": "OF-G4-2019-131",
+"s": "G",
+"u": "1",
+"t": "ஒருவித்திலை தாவரங்கள்",
+"te": "Monocot Plants",
+"q": "பின்வரும் ஒருவித்திலை தாவரங்கள் பற்றிய கூற்றுகளில் தவறானது எது?",
+"o": [
+"விதை ஒருவித்திலையை கொண்டது",
+"இலைகளில் இணைப்போக்கு நரம்பமைவு காணப்படுகிறது",
+"சல்லிவேர்த் தொகுப்பு காணப்படுகிறது",
+"ஐந்தங்க மலர் காணப்படுகிறது"
+],
+"a": 3,
+"x": "ஒருவித்திலை தாவரங்களின் மலர்கள் மூவங்க மலர்கள்; ஐந்தங்க மலர்கள் இருவித்திலை தாவரங்களின் பண்பு.",
+"src": "OF",
+"y": 2019,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Which of the following fact is incorrect about monocotyledonous plants?",
+"oe": [
+"Seed has single cotyledon",
+"Leaves have parallel venation",
+"Fibrous root system present",
+"Flowers are pentamerous"
+],
+"xe": "Monocot flowers are trimerous (parts in threes); pentamerous flowers are a feature of dicots."
+},
+{
+"id": "OF-G4-2019-132",
+"s": "G",
+"u": "1",
+"t": "செல் பகுப்பு",
+"te": "Cell Division",
+"q": "மைட்டாசிஸ் பற்றிய பின்வரும் கூற்றுகளில் தவறானது எது?",
+"o": [
+"உடல் செல்களில் மட்டும் நடைபெறுகிறது",
+"மைட்டாசிஸ் இரு பகுப்புகளைக் கொண்டது",
+"'2n' குரோமோசோம்கள் நிலைநிறுத்தப்படுகிறது",
+"இரு இருமயசெல்கள் தோன்றுகின்றன"
+],
+"a": 1,
+"x": "மைட்டாசிஸில் ஒரே ஒரு பகுப்பு மட்டுமே நடைபெறுகிறது; இரு பகுப்புகளைக் கொண்டது மியாசிஸ் ஆகும்.",
+"src": "OF",
+"y": 2019,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Which of the following fact is incorrect about mitosis?",
+"oe": [
+"It occurs only in body cells",
+"Mitosis has two divisions",
+"Maintenance of 2n chromosomes",
+"Two diploid cells are produced"
+],
+"xe": "Mitosis involves only one division; it is meiosis that has two successive divisions."
+},
+{
+"id": "OF-G4-2019-133",
+"s": "G",
+"u": "1",
+"t": "உப்புகளின் பயன்கள்",
+"te": "Uses of Salts",
+"q": "பின்வருவனவற்றுள் தவறானவை எவை?\nI. Na2CO3 கடின நீரை மென்னீராக மாற்றப் பயன்படுகிறது\nII. NaHCO3 பருத்தி, லினன் துணிகளை வெளுக்கப் பயன்படுகிறது\nIII. CaSO4 1/2 H2O முறிந்த எலும்புகளை ஒட்டவைக்கப் பயன்படுகிறது\nIV. CaOCl2 ரொட்டிச்சோடா தயாரிக்கப் பயன்படுகிறது",
+"o": [
+"I மற்றும் IV",
+"II மற்றும் IV",
+"I மற்றும் III",
+"III மற்றும் IV"
+],
+"a": 1,
+"x": "பருத்தி, லினன் துணிகளை வெளுக்கப் பயன்படுவது சலவைத்தூள் (CaOCl2); ரொட்டிச்சோடா தயாரிக்கப் பயன்படுவது NaHCO3. எனவே II, IV தவறு.",
+"src": "OF",
+"y": 2019,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Which of the following are wrong?\nI. Na2CO3 is used in softening hard water\nII. NaHCO3 is used for bleaching cotton and linen in textile industry\nIII. CaSO4 1/2 H2O is used for plastering fractured bones\nIV. CaOCl2 is used in making of baking powder",
+"oe": [
+"I and IV",
+"II and IV",
+"I and III",
+"III and IV"
+],
+"xe": "Bleaching of cotton and linen is done with bleaching powder (CaOCl2), and baking powder is made from NaHCO3, so statements II and IV are wrong."
+},
+{
+"id": "OF-G4-2019-134",
+"s": "G",
+"u": "1",
+"t": "ஒளியியல் - கோளக ஆடிகள்",
+"te": "Optics - Spherical Mirrors",
+"q": "40 செ.மீ வளைவு ஆரம் உடைய குவியாடி ஒன்றின் குவியத் தொலைவு",
+"o": [
+"20 செ.மீ",
+"40 செ.மீ",
+"80 செ.மீ",
+"முடிவிலி"
+],
+"a": 0,
+"x": "குவியத் தொலைவு f = R/2 = 40/2 = 20 செ.மீ.",
+"src": "OF",
+"y": 2019,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Focal length of a convex mirror whose radius of curvature 40 cm is",
+"oe": [
+"20 cm",
+"40 cm",
+"80 cm",
+"infinity"
+],
+"xe": "Focal length f = R/2 = 40/2 = 20 cm."
+},
+{
+"id": "OF-G4-2019-135",
+"s": "G",
+"u": "1",
+"t": "விசையின் திருப்புத்திறன்",
+"te": "Moment of Force",
+"q": "ஒரு நபர் ஒரு கதவை அதன் முனையில் (கைப்பிடியில்) 10 N அளவு விசையை செலுத்தி திறப்பார், எனில் அதே கதவை அதன் மையப் பகுதியில் இருந்து திறக்க தேவைப்படும் விசையின் மதிப்பு என்ன?",
+"o": [
+"10 N",
+"5 N",
+"15 N",
+"20 N"
+],
+"a": 3,
+"x": "அதே திருப்புத்திறன் (விசை × கீலிலிருந்து தொலைவு) தேவை; மையத்தில் தொலைவு பாதியாவதால் விசை இருமடங்காகும்: 10 × d = F × d/2, F = 20 N.",
+"src": "OF",
+"y": 2019,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "A man has to exert a force of 10 N at the edge of a door to push it open. How much force will the man have to exert if he pushes the centre of the door?",
+"oe": [
+"10 N",
+"5 N",
+"15 N",
+"20 N"
+],
+"xe": "The same moment (force × distance from the hinge) is needed; at the centre the distance is halved, so the force doubles: 10 × d = F × d/2, F = 20 N."
+},
+{
+"id": "OF-G4-2019-136",
+"s": "G",
+"u": "1",
+"t": "மின்னியல் - கண்டுபிடிப்புகள்",
+"te": "Electricity - Inventions",
+"q": "முதல் மின்கலத்தை உருவாக்கியவர்",
+"o": [
+"ஜூல்",
+"ஜார்ஜ் சைமன் ஓம்",
+"அலெக்சாண்ட்ரோ வோல்டா",
+"நியூட்டன்"
+],
+"a": 2,
+"x": "அலெக்சாண்ட்ரோ வோல்டா 1800 இல் முதல் மின்கலமான வோல்டா அடுக்கை உருவாக்கினார்.",
+"src": "OF",
+"y": 2019,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "The first battery was made by",
+"oe": [
+"Joule",
+"George Simon ohm",
+"Alessandro Volta",
+"Newton"
+],
+"xe": "Alessandro Volta made the first battery, the voltaic pile, in 1800."
+},
+{
+"id": "OF-G4-2019-137",
+"s": "M",
+"u": "1",
+"t": "சராசரி",
+"te": "Average",
+"q": "ஒரு வகுப்பில் 12 மாணவர்களின் சராசரி உயரம் 152 செ.மீ எனக் கணக்கிடப்பட்டது. சரிபார்க்கும் போது 172 செ.மீ என்பதை 148 செ.மீ என தவறாக எடுத்துக் கொள்ளப்பட்டதாக தெரிய வந்தது எனில் சரியான சராசரி உயரம் யாது?",
+"o": [
+"150 செ.மீ",
+"156 செ.மீ",
+"158 செ.மீ",
+"154 செ.மீ"
+],
+"a": 3,
+"x": "தவறான கூடுதல் = 12 × 152 = 1824; சரியான கூடுதல் = 1824 - 148 + 172 = 1848; சரியான சராசரி = 1848/12 = 154 செ.மீ.",
+"src": "OF",
+"y": 2019,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "The average height of 12 students in a class was calculated as 152 cm. On verification it was found that one reading was wrongly recorded as 148 cm instead of 172 cm. Find the correct mean height",
+"oe": [
+"150 cm",
+"156 cm",
+"158 cm",
+"154 cm"
+],
+"xe": "Wrong total = 12 × 152 = 1824; correct total = 1824 - 148 + 172 = 1848; correct mean = 1848/12 = 154 cm."
+},
+{
+"id": "OF-G4-2019-138",
+"s": "M",
+"u": "1",
+"t": "இருபடிச் சமன்பாடுகள் - எண்கள்",
+"te": "Quadratic Equations - Numbers",
+"q": "இரண்டு மிகை எண்களின் வர்க்கங்களின் வித்தியாசம் 45. சிறிய எண்ணின் வர்க்கம் ஆனது பெரிய எண்ணின் நான்கு மடங்கிற்குச் சமம் எனில் அந்த எண்களைக் காண்க",
+"o": [
+"3 மற்றும் 15",
+"9 மற்றும் 5",
+"3 மற்றும் 16",
+"9 மற்றும் 6"
+],
+"a": 3,
+"x": "பெரிய எண் x, சிறிய எண் y: x^2 - y^2 = 45, y^2 = 4x; எனவே x^2 - 4x - 45 = 0, x = 9, y^2 = 36, y = 6. எண்கள் 9 மற்றும் 6.",
+"src": "OF",
+"y": 2019,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "The difference of the squares of two positive numbers is 45. The square of the smaller number is four times the larger number. Find the numbers",
+"oe": [
+"3 and 15",
+"9 and 5",
+"3 and 16",
+"9 and 6"
+],
+"xe": "Let the larger be x and the smaller y: x^2 - y^2 = 45 and y^2 = 4x, so x^2 - 4x - 45 = 0, x = 9, y^2 = 36, y = 6. The numbers are 9 and 6."
+},
+{
+"id": "OF-G4-2019-139",
+"s": "M",
+"u": "1",
+"t": "அளவியல் - வட்டம்",
+"te": "Mensuration - Circle",
+"q": "மாட்டு வண்டிச் சக்கரத்தின் ஆரம் 35 செ.மீ. அது 154 மீ தொலைவு கடந்தால், அச்சக்கரம் எத்தனை முழுச்சுற்றுகள் சுற்றியிருக்கும்?",
+"o": [
+"70",
+"189",
+"119",
+"86"
+],
+"a": 0,
+"x": "சுற்றளவு = 2 × 22/7 × 35 = 220 செ.மீ = 2.2 மீ; சுற்றுகள் = 154 ÷ 2.2 = 70.",
+"src": "OF",
+"y": 2019,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "The radius of a cart wheel is 35 cm. How many revolution does it make in travelling a distance of 154 m",
+"oe": [
+"70",
+"189",
+"119",
+"86"
+],
+"xe": "Circumference = 2 × 22/7 × 35 = 220 cm = 2.2 m; revolutions = 154 ÷ 2.2 = 70."
+},
+{
+"id": "OF-G4-2019-140",
+"s": "M",
+"u": "1",
+"t": "வயது கணக்குகள்",
+"te": "Problems on Ages",
+"q": "சரண் என்பவரின் வயது தன் மகன் சங்கரின் வயதைப் போல 6 மடங்கு. 4 வருடங்கள் கழித்து அவரின் வயது மகன் வயதைப் போல 4 மடங்கு எனில், அவர்களின் தற்போதைய வயது என்ன?",
+"o": [
+"30, 5",
+"36, 6",
+"48, 8",
+"24, 4"
+],
+"a": 1,
+"x": "மகனின் வயது x எனில் 6x + 4 = 4(x + 4), 2x = 12, x = 6. சரண் வயது 36, சங்கர் வயது 6.",
+"src": "OF",
+"y": 2019,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Saran is 6 times as old as his son Sankar. After 4 years, he will be 4 times as old as his son. What are their present ages?",
+"oe": [
+"30, 5",
+"36, 6",
+"48, 8",
+"24, 4"
+],
+"xe": "Let the son's age be x; 6x + 4 = 4(x + 4), so 2x = 12, x = 6. Saran is 36 and Sankar is 6."
+},
+{
+"id": "OF-G4-2019-141",
+"s": "M",
+"u": "1",
+"t": "சுழல் தசம எண்கள்",
+"te": "Recurring Decimals",
+"q": "0.35 (35 இன் மேல் கோடு, சுழல் தசமம்) என்ற எண்ணை பின்னமாக மாற்றுக",
+"o": [
+"35/99",
+"35/100",
+"3 5/10",
+"35/1000"
+],
+"a": 0,
+"x": "x = 0.3535... எனில் 100x = 35.3535...; 99x = 35, எனவே x = 35/99.",
+"src": "OF",
+"y": 2019,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Express 0.35 (bar over 35, recurring) into fraction",
+"oe": [
+"35/99",
+"35/100",
+"3 5/10",
+"35/1000"
+],
+"xe": "Let x = 0.3535...; 100x = 35.3535...; 99x = 35, so x = 35/99."
+},
+{
+"id": "OF-G4-2019-142",
+"s": "M",
+"u": "1",
+"t": "மீ.சி.ம - வகுபடுதன்மை",
+"te": "LCM - Divisibility",
+"q": "200 க்கும் 300 க்கும் இடையே 6, 8 மற்றும் 9 ஆகிய எண்களால் வகுபடக் கூடிய எண்கள் எத்தனை உள்ளன?",
+"o": [
+"ஒன்று",
+"இரண்டு",
+"மூன்று",
+"நான்கு"
+],
+"a": 1,
+"x": "6, 8, 9 இன் மீ.சி.ம 72; 200 க்கும் 300 க்கும் இடையே உள்ள அதன் மடங்குகள் 216, 288; எனவே இரண்டு எண்கள்.",
+"src": "OF",
+"y": 2019,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "How many numbers are there between 200 and 300 which are exactly divisible by 6, 8 and 9?",
+"oe": [
+"One",
+"Two",
+"Three",
+"Four"
+],
+"xe": "LCM of 6, 8 and 9 is 72; its multiples between 200 and 300 are 216 and 288, so there are two numbers."
+},
+{
+"id": "OF-G4-2019-143",
+"s": "M",
+"u": "1",
+"t": "காலமும் வேலையும்",
+"te": "Time and Work",
+"q": "A என்பவர் ஒரு வேலையை 20 நாட்களிலும், B என்பவர் அதே வேலையை 30 நாட்களிலும் செய்து முடிப்பார்கள். அவ்விருவரும் சேர்ந்து அவ்வேலையைச் செய்து முடிக்க எத்தனை நாட்கள் ஆகும்?",
+"o": [
+"10 நாட்கள்",
+"12 நாட்கள்",
+"11 நாட்கள்",
+"20 நாட்கள்"
+],
+"a": 1,
+"x": "இருவரின் ஒரு நாள் வேலை = 1/20 + 1/30 = 5/60 = 1/12; எனவே 12 நாட்கள் ஆகும்.",
+"src": "OF",
+"y": 2019,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "A can do a piece of work in 20 days and B can do it in 30 days. How long will they take to do the work together?",
+"oe": [
+"10 days",
+"12 days",
+"11 days",
+"20 days"
+],
+"xe": "One day's work together = 1/20 + 1/30 = 5/60 = 1/12, so they take 12 days."
+},
+{
+"id": "OF-G4-2019-144",
+"s": "M",
+"u": "1",
+"t": "கலப்பு மாறல்",
+"te": "Compound Variation",
+"q": "14 அச்சுக் கோர்ப்பவர்கள், 5 மணி நேரத்தில் ஒரு புத்தகத்தின் 70 பக்கங்களை முடிப்பர். 10 மணி நேரத்தில், 100 பக்கங்களை முடிக்க எத்தனை அச்சுக் கோர்ப்பவர்கள் தேவை?",
+"o": [
+"12",
+"10",
+"8",
+"7"
+],
+"a": 1,
+"x": "70 பக்கங்களுக்கு 14 × 5 = 70 மனித மணி நேரம், அதாவது ஒரு பக்கத்திற்கு 1 மனித மணி நேரம்; 100 பக்கங்களுக்கு 100 மனித மணி நேரம், எனவே 100 ÷ 10 = 10 பேர் தேவை.",
+"src": "OF",
+"y": 2019,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "If 14 compositors can compose 70 pages of a book in 5 hours, how many compositors will compose 100 pages of this book in 10 hours?",
+"oe": [
+"12",
+"10",
+"8",
+"7"
+],
+"xe": "14 × 5 = 70 compositor-hours for 70 pages, i.e. 1 compositor-hour per page; 100 pages need 100 compositor-hours, so 100 ÷ 10 = 10 compositors."
+},
+{
+"id": "OF-G4-2019-145",
+"s": "M",
+"u": "1",
+"t": "தனி வட்டி",
+"te": "Simple Interest",
+"q": "₹ 7,500 க்கு 8% வட்டி வீதம் ஒரு வருடம் 6 மாதங்களுக்கான தனி வட்டியைக் காண்க.",
+"o": [
+"₹ 600",
+"₹ 700",
+"₹ 800",
+"₹ 900"
+],
+"a": 3,
+"x": "தனி வட்டி = PNR/100 = 7500 × 3/2 × 8/100 = ₹ 900.",
+"src": "OF",
+"y": 2019,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Find the simple interest on ₹ 7,500 at 8% per annum per 1 year 6 months.",
+"oe": [
+"₹ 600",
+"₹ 700",
+"₹ 800",
+"₹ 900"
+],
+"xe": "SI = PNR/100 = 7500 × 3/2 × 8/100 = ₹ 900."
+},
+{
+"id": "OF-G4-2019-146",
+"s": "M",
+"u": "1",
+"t": "சராசரி",
+"te": "Average",
+"q": "கிரிக்கெட் வீரர் டோனியின் முதல் 30 ஆட்டங்களுக்கான சராசரி ஓட்டம் (runs) 72 எனக் கணக்கிடப்பட்டிருந்தது. 31 வது ஆட்டம் நடைபெற்ற பின் அவருடைய சராசரி ஓட்டம் 73 ஆக உயர்ந்தது எனில் 31 ஆவது ஆட்டத்தில் அவர் எடுத்திருந்த ஓட்டங்கள் (runs) எத்தனை?",
+"o": [
+"100",
+"103",
+"74",
+"108"
+],
+"a": 1,
+"x": "31 ஆட்டங்களின் மொத்தம் = 31 × 73 = 2263; 30 ஆட்டங்களின் மொத்தம் = 30 × 72 = 2160; 31 ஆவது ஆட்டத்தின் ஓட்டங்கள் = 2263 - 2160 = 103.",
+"src": "OF",
+"y": 2019,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Cricket player Dhoni's average in first 30 matches was 72 runs. After 31st match, his average raised as 73 runs. How many runs did he make in 31st match?",
+"oe": [
+"100",
+"103",
+"74",
+"108"
+],
+"xe": "Total after 31 matches = 31 × 73 = 2263; total after 30 matches = 30 × 72 = 2160; runs in the 31st match = 2263 - 2160 = 103."
+},
+{
+"id": "OF-G4-2019-147",
+"s": "M",
+"u": "1",
+"t": "பின்னங்கள் - வரிசைப்படுத்துதல்",
+"te": "Fractions - Ordering",
+"q": "ஏறு வரிசையில் எழுதுக 3/4, 1/2, 5/8",
+"o": [
+"1/2, 5/8, 3/4",
+"1/2, 3/4, 5/8",
+"3/4, 5/8, 1/2",
+"3/4, 1/2, 5/8"
+],
+"a": 0,
+"x": "பகுதி 8 ஆக மாற்ற: 3/4 = 6/8, 1/2 = 4/8, 5/8; எனவே ஏறு வரிசை 1/2, 5/8, 3/4.",
+"src": "OF",
+"y": 2019,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Arrange in ascending order 3/4, 1/2, 5/8",
+"oe": [
+"1/2, 5/8, 3/4",
+"1/2, 3/4, 5/8",
+"3/4, 5/8, 1/2",
+"3/4, 1/2, 5/8"
+],
+"xe": "With denominator 8: 3/4 = 6/8, 1/2 = 4/8, 5/8; so the ascending order is 1/2, 5/8, 3/4."
+},
+{
+"id": "OF-G4-2019-148",
+"s": "M",
+"u": "1",
+"t": "நிகழ்தகவு",
+"te": "Probability",
+"q": "T – 20 மட்டைப்பந்து போட்டியில் ராசு 50 பந்துகளை எதிர் கொண்டு 10 முறை \"ஆறு\" ஓட்டங்களை எடுத்தார். அவர் எதிர்கொண்ட பந்துகளில் ஒரு பந்தை சமவாய்ப்பு முறையில் தேர்ந்தெடுக்கும் போது அதில் அவர் \"ஆறு\" ஓட்டங்கள் எடுக்காமல் இருப்பதற்கான நிகழ்தகவு என்ன?",
+"o": [
+"1/5",
+"4/5",
+"6/5",
+"3/5"
+],
+"a": 1,
+"x": "ஆறு எடுக்காத பந்துகள் = 50 - 10 = 40; நிகழ்தகவு = 40/50 = 4/5.",
+"src": "OF",
+"y": 2019,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "In a T – 20 cricket match, Raju hit a \"six\" 10 times out of 50 balls he played. If a ball was selected at random. Find the probability that he would not have hit a \"six\".",
+"oe": [
+"1/5",
+"4/5",
+"6/5",
+"3/5"
+],
+"xe": "Balls without a six = 50 - 10 = 40; probability = 40/50 = 4/5."
+},
+{
+"id": "OF-G4-2019-149",
+"s": "G",
+"u": "4",
+"t": "அடிப்படை உரிமைகள் - பிரிவு 21",
+"te": "Fundamental Rights - Article 21",
+"q": "'சுத்தமான குடிநீர் பெறுதல்' என்பது நமது அடிப்படை உரிமை. இது இந்திய அரசியலமைப்பில் எந்த பிரிவில் அடங்கியுள்ளது?",
+"o": [
+"பிரிவு 12",
+"பிரிவு 21",
+"பிரிவு 31",
+"பிரிவு 41"
+],
+"a": 1,
+"x": "சுத்தமான குடிநீர் பெறும் உரிமை பிரிவு 21 இன் கீழ் உள்ள வாழ்வுரிமையின் ஒரு பகுதியாகக் கருதப்படுகிறது.",
+"src": "OF",
+"y": 2019,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "'Right to clean water' is a fundamental right, under the Indian Constitution,",
+"oe": [
+"Article 12",
+"Article 21",
+"Article 31",
+"Article 41"
+],
+"xe": "The right to clean water is treated as part of the right to life under Article 21."
+},
+{
+"id": "OF-G4-2019-150",
+"s": "G",
+"u": "5",
+"t": "தமிழ்நாட்டின் தொழிற்சாலைகள்",
+"te": "Industries of Tamil Nadu",
+"q": "'ஆசியாவின் டெட்ராய்ட்' என்றழைக்கப்படும் இடம்",
+"o": [
+"ஹைதராபாத்",
+"சென்னை",
+"மும்பை",
+"சூரத்"
+],
+"a": 1,
+"x": "வாகனத் தொழிற்சாலைகள் அதிக அளவில் அமைந்துள்ளதால் சென்னை ஆசியாவின் டெட்ராய்ட் என அழைக்கப்படுகிறது.",
+"src": "OF",
+"y": 2019,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "\"The Detroit of Asia\" is",
+"oe": [
+"Hyderabad",
+"Chennai",
+"Mumbai",
+"Surat"
+],
+"xe": "Chennai is called the Detroit of Asia because of its large concentration of automobile industries."
+},
+{
+"id": "OF-G4-2019-151",
+"s": "G",
+"u": "5",
+"t": "இந்திய கல்விமுறை",
+"te": "Education System in India",
+"q": "இந்திய கல்விமுறை, அடிப்படையில் __________ நிலைகளைக் கொண்டுள்ளது.",
+"o": [
+"எட்டு",
+"ஆறு",
+"நான்கு",
+"இரண்டு"
+],
+"a": 1,
+"x": "",
+"src": "OF",
+"y": 2019,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "The education system in India consists of primarily __________ levels.",
+"oe": [
+"Eight",
+"Six",
+"Four",
+"Two"
+]
+},
+{
+"id": "OF-G4-2019-152",
+"s": "G",
+"u": "6",
+"t": "காமராஜர்",
+"te": "Kamaraj",
+"q": "தமிழ் நாட்டின் முதலமைச்சராக காமராஜர் பதவி வகித்தது",
+"o": [
+"7 வருடங்கள்",
+"8 வருடங்கள்",
+"9 வருடங்கள்",
+"10 வருடங்கள்"
+],
+"a": 2,
+"x": "காமராஜர் 1954 முதல் 1963 வரை ஒன்பது ஆண்டுகள் முதலமைச்சராக இருந்தார்.",
+"src": "OF",
+"y": 2019,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Kamaraj served as the Chief Minister of Tamil Nadu for",
+"oe": [
+"7 years",
+"8 years",
+"9 years",
+"10 years"
+],
+"xe": "Kamaraj was Chief Minister from 1954 to 1963, that is for nine years."
+},
+{
+"id": "OF-G4-2019-153",
+"s": "G",
+"u": "5",
+"t": "சரக்கு மற்றும் சேவை வரி",
+"te": "Goods and Services Tax",
+"q": "GST இந்தியாவில் நடைமுறைக்கு வந்தது",
+"o": [
+"29 மார்ச் 2017",
+"1 ஜூலை 2017",
+"29 மார்ச் 2016",
+"1 ஜூலை 2016"
+],
+"a": 1,
+"x": "சரக்கு மற்றும் சேவை வரி இந்தியாவில் 2017 ஜூலை 1 அன்று நடைமுறைக்கு வந்தது.",
+"src": "OF",
+"y": 2019,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "GST came into effect on __________ in India.",
+"oe": [
+"29th March 2017",
+"1st July 2017",
+"29th March 2016",
+"1st July 2016"
+],
+"xe": "The Goods and Services Tax came into effect in India on 1st July 2017."
+},
+{
+"id": "OF-G4-2019-154",
+"s": "G",
+"u": "1",
+"t": "சடுதி மாற்றப் பயிர்ப்பெருக்கம்",
+"te": "Mutation Breeding",
+"q": "சடுதி மாற்ற கோதுமை வகை",
+"o": [
+"ஈனோதீரா லாமார்க்கியானா",
+"ஆமணக்கு அருணா",
+"சார்பதி சொனோரா",
+"மிராபிலிஸ் ஜலாபா"
+],
+"a": 2,
+"x": "சார்பதி சொனோரா என்பது சொனோரா-64 இலிருந்து காமா கதிர்வீச்சு மூலம் உருவாக்கப்பட்ட சடுதி மாற்ற கோதுமை வகை.",
+"src": "OF",
+"y": 2019,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Mutant variety of wheat is",
+"oe": [
+"Oenothera Lamarkiana",
+"Castor Aruna",
+"Sharbati Sonora",
+"Mirabilis Jalaba"
+],
+"xe": "Sharbati Sonora is a mutant wheat variety developed from Sonora-64 by gamma ray irradiation."
+},
+{
+"id": "OF-G4-2019-156",
+"s": "G",
+"u": "4",
+"t": "மத்திய மாநில நிதி உறவுகள்",
+"te": "Centre-State Financial Relations",
+"q": "'மத்திய அரசால் விதிக்கப்பட்டும், வசூலிக்கப்பட்டும், மாநிலங்களுக்கு ஒதுக்கக்கூடிய வளங்கள்' பற்றி குறிப்பிடும் இந்திய அரசியலமைப்பு சட்டத்தின் சரத்து எண் யாது?",
+"o": [
+"சரத்து 201",
+"சரத்து 269",
+"சரத்து 272",
+"சரத்து 268"
+],
+"a": 1,
+"x": "சரத்து 269 மத்திய அரசால் விதிக்கப்பட்டு வசூலிக்கப்பட்டு மாநிலங்களுக்கு ஒதுக்கப்படும் வரிகளைப் பற்றிக் கூறுகிறது.",
+"src": "OF",
+"y": 2019,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Which article of the Indian Constitution talks about 'Taxes levied and collected by the Union but assigned to the States'?",
+"oe": [
+"Art. 201",
+"Art. 269",
+"Art. 272",
+"Art. 268"
+],
+"xe": "Article 269 deals with taxes levied and collected by the Union but assigned to the States."
+},
+{
+"id": "OF-G4-2019-157",
+"s": "G",
+"u": "2",
+"t": "காடுகள் பாதுகாப்பு - பாரிபடா",
+"te": "Forest Conservation - Baripada",
+"q": "I. பாரிபடா : காடுகளைப் பாதுகாத்து வளப்படுத்தும் ஒரு குக்கிராமம்.\nII. பாரிபடா : மஹாராஷ்டிரா - குஜராத் எல்லையில் அமைந்துள்ளது",
+"o": [
+"I என்பது சரி, ஆனால் II தவறு",
+"I மற்றும் II சரியானவை",
+"I என்பது தவறு, ஆனால் II என்பது சரி",
+"I மற்றும் II தவறானவை"
+],
+"a": 1,
+"x": "பாரிபடா குஜராத் எல்லைக்கு அருகில் மஹாராஷ்டிராவில் உள்ள பழங்குடியினர் குக்கிராமம்; மக்கள் பங்கேற்புடன் காடுகளைப் பாதுகாப்பதற்காக அறியப்படுகிறது.",
+"src": "OF",
+"y": 2019,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "I. Baripada : A hamlet that Conserves Forest, promotes growth.\nII. Baripada : Located in Maharastra - Gujarat border.",
+"oe": [
+"I is true but II is false",
+"I and II is true",
+"I is false but II is true",
+"I and II are false"
+],
+"xe": "Baripada is a tribal hamlet in Maharashtra near the Gujarat border, known for community-led forest conservation."
+},
+{
+"id": "OF-G4-2019-158",
+"s": "G",
+"u": "0",
+"t": "இந்தியாவில் மெட்ரோ இரயில்",
+"te": "Metro Rail in India",
+"q": "இந்திய அளவில், சென்னை நகரம், மெட்ரோ இரயில் சேவை கொண்ட __________ நகரமாகும்.",
+"o": [
+"முதலாவது",
+"ஐந்தாவது",
+"ஆறாவது",
+"இரண்டாவது"
+],
+"a": 2,
+"x": "",
+"src": "OF",
+"y": 2019,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Chennai becomes the __________ Indian city with metro railway.",
+"oe": [
+"first",
+"fifth",
+"sixth",
+"second"
+]
+},
+{
+"id": "OF-G4-2019-159",
+"s": "G",
+"u": "5",
+"t": "ஸ்வச் பாரத் அபியான்",
+"te": "Swachh Bharat Abhiyan",
+"q": "எப்பொழுது ஸ்வச் பாரத் அபியான் பிரதம மந்திரியால் அறிவிக்கப்பட்டது?",
+"o": [
+"2 அக்டோபர் 2013",
+"15 ஆகஸ்ட் 2014",
+"2 அக்டோபர் 2015",
+"2 அக்டோபர் 2016"
+],
+"a": 1,
+"x": "பிரதம மந்திரி 2014 ஆகஸ்ட் 15 சுதந்திர தின உரையில் ஸ்வச் பாரத் அபியானை அறிவித்தார்; அது 2014 அக்டோபர் 2 அன்று தொடங்கப்பட்டது.",
+"src": "OF",
+"y": 2019,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "When was Swachh Bharat Abhiyan was announced by the Prime Minister?",
+"oe": [
+"2 Oct 2013",
+"15 August 2014",
+"2 Oct 2015",
+"2 Oct 2016"
+],
+"xe": "The Prime Minister announced Swachh Bharat Abhiyan in his Independence Day speech on 15 August 2014; it was launched on 2 October 2014."
+},
+{
+"id": "OF-G4-2019-161",
+"s": "G",
+"u": "2",
+"t": "இந்தியா - அமைவிடம் மற்றும் திட்ட தீர்க்க ரேகை",
+"te": "India - Location and Standard Meridian",
+"q": "இந்தியாவின் மத்திய தீர்க்க ரேகை __________ வழியாக செல்லுகிறது.",
+"o": [
+"அகமதாபாத்",
+"மிர்சாபூர்",
+"கீரின்விச்",
+"குஜராத்"
+],
+"a": 1,
+"x": "இந்தியாவின் மத்திய தீர்க்க ரேகையான 82°30' கிழக்கு, அலகாபாத் அருகிலுள்ள மிர்சாபூர் வழியாகச் செல்கிறது; அதுவே இந்திய திட்ட நேரத்தை நிர்ணயிக்கிறது.",
+"src": "OF",
+"y": 2019,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "India's central meridian passes through",
+"oe": [
+"Ahmedabad",
+"Mirzapur",
+"Greenwich",
+"Gujarat"
+],
+"xe": "India's central meridian, 82°30' E, passes through Mirzapur near Allahabad and fixes Indian Standard Time."
+},
+{
+"id": "OF-G4-2019-162",
+"s": "G",
+"u": "0",
+"t": "பத்ம விருதுகள் 2019",
+"te": "Padma Awards 2019",
+"q": "'பத்மஸ்ரீ' விருது பெற்ற முதல் இந்திய திருநங்கை யார்?",
+"o": [
+"சத்யஸ்ரீ ஷர்மிளா",
+"பிரீத்திகா யாஷினி",
+"நர்த்தகி நட்ராஜ்",
+"தமிழ்ச் செல்வி"
+],
+"a": 2,
+"x": "பரதநாட்டியக் கலைஞர் நர்த்தகி நட்ராஜ் 2019 இல் பத்மஸ்ரீ விருது பெற்றார்; இவ்விருது பெற்ற முதல் திருநங்கை இவரே.",
+"src": "OF",
+"y": 2019,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Who is the first Indian transgender to be honoured with 'Padmashri'?",
+"oe": [
+"Satyasree Sharmila",
+"Prithika Yashini",
+"Narthaki Natraj",
+"Tamilselvi"
+],
+"xe": "Bharatanatyam dancer Narthaki Nataraj received the Padma Shri in 2019, the first transgender person to be so honoured."
+},
+{
+"id": "OF-G4-2019-163",
+"s": "G",
+"u": "3",
+"t": "1857 கிளர்ச்சி - காரணங்கள்",
+"te": "Revolt of 1857 - Causes",
+"q": "1857 ல் குடியானவர்கள் அதிகமாக செலுத்த வேண்டியிருந்த வரி",
+"o": [
+"நில வரி",
+"சுங்க வரி",
+"வருமான வரி",
+"சேவை வரி"
+],
+"a": 0,
+"x": "ஆங்கிலேயர் ஆட்சியில் குடியானவர்கள் அதிக நில வரி செலுத்த வேண்டியிருந்தது; இது 1857 கிளர்ச்சியின் பொருளாதாரக் காரணங்களில் ஒன்று.",
+"src": "OF",
+"y": 2019,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "During 1857, the peasants had to pay heavy taxes in the form of",
+"oe": [
+"Land tax",
+"Customs duty",
+"Revenue tax",
+"Service tax"
+],
+"xe": "Under British rule the peasants were burdened with heavy land tax, which was one of the economic causes of the 1857 revolt."
+},
+{
+"id": "OF-G4-2019-164",
+"s": "G",
+"u": "3",
+"t": "தன்னாட்சி இயக்கம்",
+"te": "Home Rule Movement",
+"q": "பம்பாயில் தன்னாட்சி கழகத்தை தோற்றுவித்தவர்",
+"o": [
+"பாரதியார்",
+"திருமதி. அன்னிபெசன்ட்",
+"நேரு",
+"திலகர்"
+],
+"a": 3,
+"x": "பால கங்காதர திலகர் 1916 இல் பம்பாய் மாகாணத்தில் தன்னாட்சி கழகத்தைத் தொடங்கினார்; அன்னிபெசன்ட் சென்னையில் தொடங்கினார்.",
+"src": "OF",
+"y": 2019,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Home rule league in Bombay was formed by",
+"oe": [
+"Bharathiar",
+"Mrs. Annie Besant",
+"Nehru",
+"Tilak"
+],
+"xe": "Bal Gangadhar Tilak started the Home Rule League in the Bombay Presidency in 1916, while Annie Besant started hers at Madras."
+},
+{
+"id": "OF-G4-2019-165",
+"s": "G",
+"u": "3",
+"t": "சமூக சமய சீர்திருத்த இயக்கங்கள்",
+"te": "Socio-Religious Reform Movements",
+"q": "பொருத்துக :\n(a) நவீன இந்தியாவின் விடி வெள்ளி - 1. அன்னி பெசன்ட்\n(b) இந்து சமயத்தின் மார்ட்டின் லூதர் - 2. இராஜா ராம்மோகன் ராய்\n(c) நியூ இந்தியா - 3. இராமகிருஷ்ணா மடம்\n(d) சூரிய ஒளி மூலம் மின்சாரம் - 4. சுவாமி தயானந்த சரஸ்வதி\n(a) (b) (c) (d)",
+"o": [
+"1 3 2 4",
+"2 4 1 3",
+"4 3 2 1",
+"1 4 3 2"
+],
+"a": 1,
+"x": "இராஜா ராம்மோகன் ராய் நவீன இந்தியாவின் விடிவெள்ளி, சுவாமி தயானந்த சரஸ்வதி இந்து சமயத்தின் மார்ட்டின் லூதர், நியூ இந்தியா அன்னி பெசன்ட்டின் செய்தித்தாள்; எஞ்சியது இராமகிருஷ்ணா மடத்துடன் பொருந்துகிறது.",
+"src": "OF",
+"y": 2019,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Match the following :\n(a) Herald of new age - 1. Annie Besant\n(b) Martin Luther of Hinduism - 2. Raja Rammohan Roy\n(c) New India - 3. Ramakrishna Mission\n(d) Photo Voltaic lighting system - 4. Swami Dyanandha Saraswathi\n(a) (b) (c) (d)",
+"oe": [
+"1 3 2 4",
+"2 4 1 3",
+"4 3 2 1",
+"1 4 3 2"
+],
+"xe": "Raja Rammohan Roy is called the herald of the new age, Swami Dayananda Saraswati the Martin Luther of Hinduism, and New India was Annie Besant's newspaper; the remaining item goes with the Ramakrishna Mission."
+},
+{
+"id": "OF-G4-2019-166",
+"s": "G",
+"u": "4",
+"t": "மத்திய கண்காணிப்பு ஆணையம்",
+"te": "Central Vigilance Commission",
+"q": "__________ குழுவின் பரிந்துரையின் அடிப்படையில் மத்திய கண்காணிப்பு ஆணையம் அமைக்கப்பட்டது.",
+"o": [
+"நிர்வாக சீர்திருத்த ஆணையம்",
+"தேசிய வளர்ச்சிக் குழு",
+"சந்தாணம் ஊழல் தடுப்பு குழு",
+"சட்ட ஆணையம்"
+],
+"a": 2,
+"x": "சந்தானம் ஊழல் தடுப்பு குழுவின் பரிந்துரையின்படி 1964 இல் மத்திய கண்காணிப்பு ஆணையம் அமைக்கப்பட்டது.",
+"src": "OF",
+"y": 2019,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "The Central Vigilance Commission was established on the recommendation of",
+"oe": [
+"Administrative Reforms Commission",
+"National Development Council",
+"Santhanam Committee on Prevention of Corruption",
+"Law Commission"
+],
+"xe": "The Central Vigilance Commission was set up in 1964 on the recommendation of the Santhanam Committee on Prevention of Corruption."
+},
+{
+"id": "OF-G4-2019-167",
+"s": "G",
+"u": "4",
+"t": "உச்ச நீதிமன்றம்",
+"te": "Supreme Court",
+"q": "இந்திய உச்ச நீதிமன்ற தலைமை நீதிபதி மற்றும் பிற நீதிபதிகளை நியமிப்பவர்",
+"o": [
+"குடியரசுத் தலைவர்",
+"தலைமை வழக்குரைஞர்",
+"ஆளுநர்",
+"பிரதம அமைச்சர்"
+],
+"a": 0,
+"x": "விதி 124 இன்படி உச்ச நீதிமன்ற தலைமை நீதிபதியையும் பிற நீதிபதிகளையும் குடியரசுத் தலைவர் நியமிக்கிறார்.",
+"src": "OF",
+"y": 2019,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "The Chief Justice and other Judges of the Indian Supreme Court are appointed by",
+"oe": [
+"The President",
+"The Attorney General",
+"The Governor",
+"The Prime Minister"
+],
+"xe": "Under Article 124 the Chief Justice and other judges of the Supreme Court are appointed by the President."
+},
+{
+"id": "OF-G4-2019-168",
+"s": "G",
+"u": "4",
+"t": "நகர்ப்புற உள்ளாட்சி",
+"te": "Urban Local Government",
+"q": "'நகர் பாலிகா' சட்டம் சார்ந்த சட்ட திருத்தம் __________ ஆகும்.",
+"o": [
+"73வது சட்ட திருத்தம்",
+"75வது சட்ட திருத்தம்",
+"74வது சட்ட திருத்தம்",
+"70வது சட்ட திருத்தம்"
+],
+"a": 2,
+"x": "1992 ஆம் ஆண்டின் 74வது சட்ட திருத்தம் நகர்ப்புற உள்ளாட்சி அமைப்புகளுக்கு அரசியலமைப்பு அங்கீகாரம் அளித்தது; 73வது திருத்தம் பஞ்சாயத்து ராஜ் பற்றியது.",
+"src": "OF",
+"y": 2019,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Which Amendment has made provisions related to 'Nagar Palikas' (Urban Local Governments)?",
+"oe": [
+"73rd Amendment Act",
+"75th Amendment Act",
+"74th Amendment Act",
+"70th Amendment Act"
+],
+"xe": "The 74th Amendment Act, 1992 gave constitutional status to urban local bodies (Nagar Palikas); the 73rd deals with Panchayati Raj."
+},
+{
+"id": "OF-G4-2019-169",
+"s": "G",
+"u": "4",
+"t": "யூனியன் பிரதேசங்கள்",
+"te": "Union Territories",
+"q": "கீழ்க்கண்டவற்றுள் எந்த யூனியன் பிரதேசம் தனக்கென்று மக்களால் தேர்ந்தெடுக்கப்பட்ட சட்டமன்றம் கொண்டது",
+"o": [
+"சண்டிகர்",
+"லட்சத்தீவுகள்",
+"புதுச்சேரி",
+"டாமன் மற்றும் டயூ"
+],
+"a": 2,
+"x": "கொடுக்கப்பட்ட யூனியன் பிரதேசங்களில் புதுச்சேரிக்கு மட்டுமே மக்களால் தேர்ந்தெடுக்கப்பட்ட சட்டமன்றம் உள்ளது.",
+"src": "OF",
+"y": 2019,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Which Union Territory has its own elected Legislative Assembly?",
+"oe": [
+"Chandigarh",
+"Lakshadweep",
+"Puducherry",
+"Daman and Diu"
+],
+"xe": "Among the given Union Territories only Puducherry has an elected Legislative Assembly."
+},
+{
+"id": "OF-G4-2019-170",
+"s": "G",
+"u": "4",
+"t": "மக்களவை",
+"te": "Lok Sabha",
+"q": "மக்களவையில் மக்களால் நேரடியாக தேர்ந்தெடுக்கப்படும் உறுப்பினர்களின் எண்ணிக்கை யாது?",
+"o": [
+"453",
+"354",
+"543",
+"545"
+],
+"a": 2,
+"x": "மக்களவையின் 543 உறுப்பினர்கள் மக்களால் நேரடியாகத் தேர்ந்தெடுக்கப்படுகின்றனர்; அப்போது மேலும் இரு ஆங்கிலோ-இந்திய உறுப்பினர்கள் நியமிக்கப்படலாம் என்பதால் மொத்தம் 545.",
+"src": "OF",
+"y": 2019,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "In Lok Sabha, how many members are elected directly by the people?",
+"oe": [
+"453",
+"354",
+"543",
+"545"
+],
+"xe": "543 members of the Lok Sabha are directly elected by the people; at that time two more Anglo-Indian members could be nominated, making 545."
+},
+{
+"id": "OF-G4-2019-172",
+"s": "G",
+"u": "4",
+"t": "அரசியலமைப்புத் திருத்தங்கள்",
+"te": "Constitutional Amendments",
+"q": "1978ல் 44வது அரசியலமைப்புச் சட்டத் திருத்தத்தின்படி அடிப்படை உரிமையிலிருந்து நீக்கப்பட்ட உரிமை எது?",
+"o": [
+"சமயச் சுதந்திரத்திற்கான உரிமை",
+"சுரண்டலை தடுப்பதற்கான உரிமை",
+"சொத்துரிமை",
+"அரசியலமைப்பு வழி தீர்வுகளுக்கான உரிமை"
+],
+"a": 2,
+"x": "1978 ஆம் ஆண்டின் 44வது திருத்தம் சொத்துரிமையை அடிப்படை உரிமைகளிலிருந்து நீக்கி, விதி 300A இன் கீழ் சட்ட உரிமையாக மாற்றியது.",
+"src": "OF",
+"y": 2019,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Which right has been abolished by the 44th Amendment Act, 1978?",
+"oe": [
+"Right to freedom of religion",
+"Right against Exploitation",
+"Right to Property",
+"Right to Constitutional remedies"
+],
+"xe": "The 44th Amendment Act, 1978 removed the right to property from the fundamental rights and made it a legal right under Article 300A."
+},
+{
+"id": "OF-G4-2019-175",
+"s": "G",
+"u": "0",
+"t": "வடகிழக்கு இந்தியாவில் இரயில்வே",
+"te": "Railways in North-East India",
+"q": "\"மென்டிபதார்\" இரயில் நிலையம் எந்த மாநிலத்தில் அமைந்துள்ளது?",
+"o": [
+"சிக்கிம்",
+"மேகாலயா",
+"திரிபுரா",
+"நாகலாந்து"
+],
+"a": 1,
+"x": "மென்டிபதார் மேகாலயாவில் உள்ள இரயில் நிலையம்; அம்மாநிலத்தின் முதல் இரயில் நிலையம் இதுவே.",
+"src": "OF",
+"y": 2019,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "The Railway Station \"Mendipathar\" is located in",
+"oe": [
+"Sikkim",
+"Meghalaya",
+"Tripura",
+"Nagaland"
+],
+"xe": "Mendipathar is a railway station in Meghalaya, the first in that state."
+},
+{
+"id": "OF-G4-2019-176",
+"s": "G",
+"u": "4",
+"t": "மாநிலங்கள் மறுசீரமைப்பு",
+"te": "Reorganisation of States",
+"q": "முதல் மொழிவாரி மாநிலம் எது?",
+"o": [
+"காஷ்மீர்",
+"தமிழ்நாடு",
+"கர்நாடகா",
+"ஆந்திரா"
+],
+"a": 3,
+"x": "தெலுங்கு பேசும் மக்களுக்காக 1953 இல் ஆந்திரா மாநிலம் உருவாக்கப்பட்டது; இதுவே முதல் மொழிவாரி மாநிலம்.",
+"src": "OF",
+"y": 2019,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "The first state to be created on Linguistic basis was",
+"oe": [
+"Kashmir",
+"Tamilnadu",
+"Karnataka",
+"Andhra"
+],
+"xe": "Andhra State was formed in 1953 for Telugu-speaking people, becoming the first state created on a linguistic basis."
+},
+{
+"id": "OF-G4-2019-177",
+"s": "G",
+"u": "6",
+"t": "பிற்காலச் சோழர்கள்",
+"te": "Imperial Cholas",
+"q": "சிதம்பரம் நடராஜர் ஆலயத்தின் கூரைக்கு பொற்கூரை வேய்ந்தவர் யார்?",
+"o": [
+"முதலாம் ராஜராஜன்",
+"முதலாம் பராந்தகன்",
+"முதலாம் ராஜேந்திரன்",
+"முதலாம் நரசிம்மவர்மன்"
+],
+"a": 1,
+"x": "முதலாம் பராந்தகன் சிதம்பரம் நடராஜர் கோயிலுக்குப் பொற்கூரை வேய்ந்ததால் 'பொன் வேய்ந்த சோழன்' என அழைக்கப்பட்டார்.",
+"src": "OF",
+"y": 2019,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Who provided the Vimana of the famous Nataraja temple at Chidambaram with a golden roof?",
+"oe": [
+"Raja Rajan – I",
+"Parantaka – I",
+"Rajendira – I",
+"Narasimhavarman – I"
+],
+"xe": "Parantaka I covered the roof of the Chidambaram Nataraja temple with gold and was known as 'Pon Veintha Cholan'."
+},
+{
+"id": "OF-G4-2019-178",
+"s": "G",
+"u": "6",
+"t": "பிற்காலச் சோழர்கள்",
+"te": "Imperial Cholas",
+"q": "\"மதுரை கொண்டான்\" என்று புகழப்பட்டவர் யார்?",
+"o": [
+"முதலாம் ஆதித்தியா",
+"முதலாம் இராஜராஜன்",
+"இரண்டாம் இராஜராஜன்",
+"முதலாம் பராந்தகன்"
+],
+"a": 3,
+"x": "முதலாம் பராந்தகன் பாண்டிய மன்னனைத் தோற்கடித்து மதுரையைக் கைப்பற்றியதால் 'மதுரை கொண்டான்' என்ற பட்டம் பெற்றார்.",
+"src": "OF",
+"y": 2019,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Who was called \"Madurai Kondan\"?",
+"oe": [
+"Aditya – I",
+"Rajarajan – I",
+"Raja Raja – II",
+"Parantaka – I"
+],
+"xe": "Parantaka I defeated the Pandya king and captured Madurai, so he took the title 'Madurai Kondan'."
+},
+{
+"id": "OF-G4-2019-179",
+"s": "G",
+"u": "6",
+"t": "பல்லவர்கள்",
+"te": "Pallavas",
+"q": "சிம்மவிஷ்ணுவின் மகன் யார்?",
+"o": [
+"நரசிம்மவர்மன்",
+"முதலாம் மகேந்திரவர்மன்",
+"பரமேஸ்வரவர்மன்",
+"நந்திவர்மன்"
+],
+"a": 1,
+"x": "முதலாம் மகேந்திரவர்மன் பல்லவ மன்னன் சிம்மவிஷ்ணுவின் மகனும் அவருக்குப் பின் ஆட்சிக்கு வந்தவரும் ஆவார்.",
+"src": "OF",
+"y": 2019,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Who was the son of Simhavishnu?",
+"oe": [
+"Narasimha Varman",
+"Mahendra Varman–I",
+"Parameswar Varman",
+"Nandivarman"
+],
+"xe": "Mahendravarman I was the son and successor of the Pallava king Simhavishnu."
+},
+{
+"id": "OF-G4-2019-180",
+"s": "G",
+"u": "2",
+"t": "இரயில்வே மண்டலங்கள்",
+"te": "Railway Zones",
+"q": "மேற்கு மத்திய ரயில்வேயின் தலைமையிடம்",
+"o": [
+"மும்பை",
+"ஹுப்ளி",
+"புது டெல்லி",
+"ஜபல்பூர்"
+],
+"a": 3,
+"x": "மேற்கு மத்திய ரயில்வே மண்டலத்தின் தலைமையிடம் மத்தியப் பிரதேசத்தில் உள்ள ஜபல்பூர் ஆகும்.",
+"src": "OF",
+"y": 2019,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Headquarter of West Central Railway",
+"oe": [
+"Mumbai",
+"Hubli",
+"New Delhi",
+"Jabalpur"
+],
+"xe": "The West Central Railway zone has its headquarters at Jabalpur in Madhya Pradesh."
+},
+{
+"id": "OF-G4-2019-181",
+"s": "G",
+"u": "2",
+"t": "இந்திய ஆறுகள் - தோற்றுவாய்",
+"te": "Rivers of India - Origin",
+"q": "கீழ்க்கண்டவற்றுள் சரியாக பொருத்தப்பட்டுள்ளது எது?\nI. சிந்து – கங்கோத்ரி\nII. பிரம்மபுத்ரா – மானசரோவர் ஏரி\nIII. கோதாவரி – பெட்டூல்\nIV. மகாநதி – அகத்தியர் மலை",
+"o": [
+"I",
+"II",
+"III",
+"IV"
+],
+"a": 1,
+"x": "பிரம்மபுத்ரா திபெத்தில் மானசரோவர் ஏரிக்கு அருகில் உற்பத்தியாகிறது; மற்ற மூன்று இணைகளும் தவறாகப் பொருத்தப்பட்டுள்ளன.",
+"src": "OF",
+"y": 2019,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Which of the following is correctly matched :\nI. Indus – Gangothri\nII. Brahmaputra – Lake Manasarovar\nIII. Godavari – Bettul\nIV. Mahanadi – Agasthiyar Hills",
+"oe": [
+"I",
+"II",
+"III",
+"IV"
+],
+"xe": "The Brahmaputra rises near Lake Manasarovar in Tibet; the other three pairs are wrongly matched."
+},
+{
+"id": "OF-G4-2019-182",
+"s": "G",
+"u": "1",
+"t": "செல் உயிரியல் - புரோகேரியோட்டு செல்கள்",
+"te": "Cell Biology - Prokaryotic Cells",
+"q": "பின்வரும் புரோகேரியோட்டு செல்கள் பற்றிய கூற்றுகளில் சரியானவை எவை?\nI. தெளிவான உட்கரு கிடையாது\nII. நியூக்ளியோலஸ் காணப்படுகிறது\nIII. மைட்டாசிஸ் மற்றும் மியாசிஸ் செல்பிரிதல் நடைபெறுகிறது\nIV. சவ்வினால் சூழப்பட்ட செல் நுண்ணுறுப்புகள் கிடையாது",
+"o": [
+"I மற்றும் II சரி",
+"I மற்றும் IV சரி",
+"II மற்றும் III சரி",
+"III மற்றும் IV சரி"
+],
+"a": 1,
+"x": "புரோகேரியோட்டு செல்களில் தெளிவான உட்கரு, நியூக்ளியோலஸ், சவ்வினால் சூழப்பட்ட நுண்ணுறுப்புகள் இல்லை; மைட்டாசிஸ், மியாசிஸ் பகுப்புகளும் நடைபெறுவதில்லை.",
+"src": "OF",
+"y": 2019,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Which of the following facts are correct about prokaryotic cells\nI. Prominent nucleus is absent\nII. Nucleolus is present\nIII. Mitosis and meiosis cell divisions are takes place\nIV. Enveloped cell organelles are absent",
+"oe": [
+"I and II are correct",
+"I and IV are correct",
+"II and III are correct",
+"III and IV are correct"
+],
+"xe": "Prokaryotic cells have no true nucleus, no nucleolus and no membrane-bound organelles, and they do not divide by mitosis or meiosis."
+},
+{
+"id": "OF-G4-2019-183",
+"s": "G",
+"u": "1",
+"t": "சுவாசம் - சுவாச வீதம்",
+"te": "Respiration - Respiratory Quotient",
+"q": "பின்வருவனவற்றில் சரியானது எது?",
+"o": [
+"சுவாச வீதம் = வெளியிடப்படும் CO2 அளவு / பயன்படுத்தப்படும் O2 அளவு",
+"சுவாச வீதம் = வெளியிடப்படும் O2 அளவு / பயன்படுத்தப்படும் CO2 அளவு",
+"சுவாச வீதம் = பயன்படுத்தப்படும் O2 அளவு / வெளியிடப்படும் CO2 அளவு",
+"சுவாச வீதம் = பயன்படுத்தப்படும் CO2 அளவு / வெளியிடப்படும் O2 அளவு"
+],
+"a": 0,
+"x": "சுவாச வீதம் என்பது சுவாசத்தின் போது வெளியிடப்படும் கார்பன் டை ஆக்சைடின் அளவுக்கும் பயன்படுத்தப்படும் ஆக்சிஜனின் அளவுக்கும் உள்ள விகிதம்.",
+"src": "OF",
+"y": 2019,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Which of the following is correct?",
+"oe": [
+"Respiratory Quotient = Volume of CO2 liberated / Volume of O2 consumed",
+"Respiratory Quotient = Volume of O2 liberated / Volume of CO2 consumed",
+"Respiratory Quotient = Volume of O2 consumed / Volume of CO2 liberated",
+"Respiratory Quotient = Volume of CO2 consumed / Volume of O2 liberated"
+],
+"xe": "Respiratory quotient is the ratio of the volume of carbon dioxide liberated to the volume of oxygen consumed during respiration."
+},
+{
+"id": "OF-G4-2019-184",
+"s": "G",
+"u": "1",
+"t": "மின் வேதியியல்",
+"te": "Electrochemistry",
+"q": "ஒரு மின் வேதிக் கலனில் எதிர்மின்வாயில் நிகழும் வினை",
+"o": [
+"ஆக்ஸிஜனேற்றம்",
+"நடுநிலையாக்கல்",
+"ஆக்ஸிஜன் ஒடுக்கம்",
+"பதிலீட்டு வினை"
+],
+"a": 2,
+"x": "மின் வேதிக் கலனில் எதிர்மின்வாயில் ஒடுக்கமும் (எலக்ட்ரான் ஏற்பு), நேர்மின்வாயில் ஆக்ஸிஜனேற்றமும் நிகழ்கின்றன.",
+"src": "OF",
+"y": 2019,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "The reaction which takes place at cathode of an electrochemical cell is",
+"oe": [
+"oxidation",
+"neutralisation",
+"reduction",
+"substitution reaction"
+],
+"xe": "In an electrochemical cell reduction (gain of electrons) takes place at the cathode and oxidation at the anode."
+},
+{
+"id": "OF-G4-2019-185",
+"s": "G",
+"u": "1",
+"t": "வேளாண் வேதியியல் - பூச்சிக்கொல்லிகள்",
+"te": "Chemistry in Agriculture - Pesticides",
+"q": "பொதுவாகப் பயன்படுத்தப்படும் பூச்சிக் கொல்லிக்கு எடுத்துக்காட்டு",
+"o": [
+"போர்டாக்ஸ் கலவை",
+"2,4 டை குளோரோ பீனாக்ஸி அசிட்டிக் அமிலம்",
+"டைகுளோரோ டைபீனைல் ட்ரைகுளோரோ ஈத்தேன்",
+"ஆர்சனிக்"
+],
+"a": 2,
+"x": "DDT (டைகுளோரோ டைபீனைல் ட்ரைகுளோரோ ஈத்தேன்) ஒரு பூச்சிக்கொல்லி; போர்டாக்ஸ் கலவை பூஞ்சைக்கொல்லி, 2,4-D களைக்கொல்லி.",
+"src": "OF",
+"y": 2019,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "An example of commonly used Insecticide is",
+"oe": [
+"Bordeaux mixture",
+"2, 4-Dichloro phenoxy acetic acid",
+"Dichloro diphenyl trichloro ethane",
+"Arsenic"
+],
+"xe": "DDT (dichloro diphenyl trichloro ethane) is an insecticide; Bordeaux mixture is a fungicide and 2,4-D is a herbicide."
+},
+{
+"id": "OF-G4-2019-186",
+"s": "G",
+"u": "1",
+"t": "தனிமங்கள் - லத்தீன் பெயர்கள்",
+"te": "Elements - Latin Names",
+"q": "கீழே கொடுக்கப்பட்டுள்ள தனிமங்களை அதன் லத்தீன் பெயர்களோடு தொடர்புபடுத்தவும்\n(a) லெட் - 1. ஸ்டிபியம்\n(b) ஆன்டிமணி - 2. பிளம்பம்\n(c) டின் - 3. காலியம்\n(d) பொட்டாசியம் - 4. ஸ்டேனம்\n(a) (b) (c) (d)",
+"o": [
+"1 3 2 4",
+"1 2 3 4",
+"2 1 4 3",
+"4 1 2 3"
+],
+"a": 2,
+"x": "லெட் - பிளம்பம் (Pb), ஆன்டிமணி - ஸ்டிபியம் (Sb), டின் - ஸ்டேனம் (Sn), பொட்டாசியம் - காலியம் (K).",
+"src": "OF",
+"y": 2019,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Match the following elements with its Latin name :\n(a) Lead - 1. Stibium\n(b) Antimony - 2. Plumbum\n(c) Tin - 3. Kalium\n(d) Potassium - 4. Stannum\n(a) (b) (c) (d)",
+"oe": [
+"1 3 2 4",
+"1 2 3 4",
+"2 1 4 3",
+"4 1 2 3"
+],
+"xe": "Lead is Plumbum (Pb), antimony is Stibium (Sb), tin is Stannum (Sn) and potassium is Kalium (K)."
+},
+{
+"id": "OF-G4-2019-187",
+"s": "G",
+"u": "1",
+"t": "ஒளியியல் - லென்சின் திறன்",
+"te": "Optics - Power of Lens",
+"q": "2 மீ குவியத் தொலைவு உடைய குழிலென்சின் திறன்",
+"o": [
+"2 டையாப்டர்",
+"1 டையாப்டர்",
+"0.5 டையாப்டர்",
+"– 0.5 டையாப்டர்"
+],
+"a": 3,
+"x": "திறன் P = 1/f; குழிலென்சின் குவியத் தொலைவு எதிர்க்குறி உடையது, எனவே P = 1/(-2) = -0.5 டையாப்டர்.",
+"src": "OF",
+"y": 2019,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "If the focal length of a concave lens is 2 m, then the power of the lens is",
+"oe": [
+"2 dioptre",
+"1 dioptre",
+"0.5 dioptre",
+"– 0.5 dioptre"
+],
+"xe": "Power P = 1/f; for a concave lens the focal length is negative, so P = 1/(-2) = -0.5 dioptre."
+},
+{
+"id": "OF-G4-2019-189",
+"s": "M",
+"u": "1",
+"t": "புள்ளியியல் - மாறுபாட்டுக்கெழு",
+"te": "Statistics - Coefficient of Variation",
+"q": "ஒரு குழுவில் 100 பேர் உள்ளனர், அவர்களின் உயரங்களின் கூட்டுச்சராசரி 163.8 செ.மீ மற்றும் மாறுபாட்டுக்கெழு 3.2 எனில், அவர்களுடைய உயரங்களின் திட்ட விலக்கத்தைக் காண்க.",
+"o": [
+"3.23",
+"4.91",
+"5.24",
+"6.38"
+],
+"a": 2,
+"x": "மாறுபாட்டுக்கெழு = (σ / சராசரி) × 100; எனவே σ = 3.2 × 163.8 / 100 = 5.2416 ≈ 5.24.",
+"src": "OF",
+"y": 2019,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "A group of 100 candidates have their average height 163.8 cm with coefficient of variation 3.2. What is the standard deviation of their heights?",
+"oe": [
+"3.23",
+"4.91",
+"5.24",
+"6.38"
+],
+"xe": "C.V. = (σ / mean) × 100, so σ = 3.2 × 163.8 / 100 = 5.2416 ≈ 5.24."
+},
+{
+"id": "OF-G4-2019-190",
+"s": "M",
+"u": "1",
+"t": "விகிதம் - வயது",
+"te": "Ratio - Ages",
+"q": "ரீனா மற்றும் உஷாவின் தற்போதைய வயதுகள் முறையே 24 வருடங்கள் மற்றும் 36 வருடங்கள் எனில் 8 ஆண்டுகளுக்கு முன்பு உஷா மற்றும் ரீனாவின் வயதுகளின் விகிதம் என்னவாக இருந்திருக்கும்?",
+"o": [
+"7 : 4",
+"6 : 5",
+"2 : 3",
+"4 : 7"
+],
+"a": 0,
+"x": "8 ஆண்டுகளுக்கு முன் உஷா வயது 36 - 8 = 28, ரீனா வயது 24 - 8 = 16; விகிதம் = 28 : 16 = 7 : 4.",
+"src": "OF",
+"y": 2019,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "The present ages of Reena and Usha are 24 years and 36 years respectively what was the ratio between the ages of Usha and Reena, 8 years ago?",
+"oe": [
+"7 : 4",
+"6 : 5",
+"2 : 3",
+"4 : 7"
+],
+"xe": "Eight years ago Usha was 36 - 8 = 28 and Reena was 24 - 8 = 16; ratio = 28 : 16 = 7 : 4."
+},
+{
+"id": "OF-G4-2019-191",
+"s": "M",
+"u": "1",
+"t": "சுருக்குதல் - அடுக்குகள்",
+"te": "Simplification - Exponents",
+"q": "சுருக்குக : [(3^3)^-2 × (2^2)^-3] / [(2^4)^-2 × 3^-4 × 4^-2]",
+"o": [
+"7 2/9",
+"9 2/7",
+"7 1/9",
+"9 1/7"
+],
+"a": 2,
+"x": "தொகுதி = 3^-6 × 2^-6; பகுதி = 2^-8 × 3^-4 × 2^-4 = 2^-12 × 3^-4; மதிப்பு = 2^6 × 3^-2 = 64/9 = 7 1/9.",
+"src": "OF",
+"y": 2019,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Simplify [(3^3)^-2 × (2^2)^-3] / [(2^4)^-2 × 3^-4 × 4^-2]",
+"oe": [
+"7 2/9",
+"9 2/7",
+"7 1/9",
+"9 1/7"
+],
+"xe": "Numerator = 3^-6 × 2^-6; denominator = 2^-8 × 3^-4 × 2^-4 = 2^-12 × 3^-4; value = 2^6 × 3^-2 = 64/9 = 7 1/9."
+},
+{
+"id": "OF-G4-2019-192",
+"s": "M",
+"u": "1",
+"t": "அளவியல் - கனச் சதுரம்",
+"te": "Mensuration - Cube",
+"q": "ஒரு கனச் சதுரத்தின் மொத்த வளைபரப்பு 384 m^2 எனில் அதன் பக்கம் எவ்வளவு",
+"o": [
+"3 மீ",
+"8 மீ",
+"4 மீ",
+"6 மீ"
+],
+"a": 1,
+"x": "6a^2 = 384, எனவே a^2 = 64, a = 8 மீ.",
+"src": "OF",
+"y": 2019,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "The total surface area of cube is 384 m^2. Find the side of the cube",
+"oe": [
+"3 m",
+"8 m",
+"4 m",
+"6 m"
+],
+"xe": "6a^2 = 384, so a^2 = 64 and a = 8 m."
+},
+{
+"id": "OF-G4-2019-193",
+"s": "M",
+"u": "1",
+"t": "இயற்கணிதம் - மீ.சி.ம",
+"te": "Algebra - LCM",
+"q": "3(a - 1), 2(a - 1)^2, (a^2 - 1)–ன் மீச்சிறு பொது மடங்கு காண்க.",
+"o": [
+"(a + 1)^2 (a + 1)",
+"(a - 1)^2 (a + 1)",
+"6(a - 1)(a + 1)^2",
+"6(a - 1)^2 (a + 1)"
+],
+"a": 3,
+"x": "a^2 - 1 = (a - 1)(a + 1); 3, 2 இன் மீ.சி.ம 6, (a - 1) இன் உயர் அடுக்கு 2, (a + 1) இன் அடுக்கு 1; எனவே மீ.சி.ம = 6(a - 1)^2 (a + 1).",
+"src": "OF",
+"y": 2019,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Find the LCM of 3(a - 1), 2(a - 1)^2, (a^2 - 1)",
+"oe": [
+"(a + 1)^2 (a + 1)",
+"(a - 1)^2 (a + 1)",
+"6(a - 1)(a + 1)^2",
+"6(a - 1)^2 (a + 1)"
+],
+"xe": "a^2 - 1 = (a - 1)(a + 1); LCM of 3 and 2 is 6, highest power of (a - 1) is 2 and of (a + 1) is 1, so LCM = 6(a - 1)^2 (a + 1)."
+},
+{
+"id": "OF-G4-2019-194",
+"s": "M",
+"u": "1",
+"t": "முப்படி மூலம்",
+"te": "Cube Root",
+"q": "1 61/64–ன் முப்படி மூலம் காண்",
+"o": [
+"5/8",
+"3/7",
+"5/4",
+"8/5"
+],
+"a": 2,
+"x": "1 61/64 = 125/64 = (5/4)^3; எனவே முப்படி மூலம் 5/4.",
+"src": "OF",
+"y": 2019,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Find the cube root of 1 61/64",
+"oe": [
+"5/8",
+"3/7",
+"5/4",
+"8/5"
+],
+"xe": "1 61/64 = 125/64 = (5/4)^3, so the cube root is 5/4."
+},
+{
+"id": "OF-G4-2019-195",
+"s": "M",
+"u": "1",
+"t": "அளவியல் - உருளை",
+"te": "Mensuration - Cylinder",
+"q": "இரண்டு உருளைகளின் உயரங்கள் முறையே 1 : 2 மற்றும் அவற்றின் ஆரங்கள் முறையே 2 : 1 ஆகிய விகிதங்களிலிருப்பின், அவற்றின் கன அளவுகளின் விகிதம்",
+"o": [
+"4 : 1",
+"1 : 4",
+"2 : 1",
+"1 : 2"
+],
+"a": 2,
+"x": "கன அளவு = πr^2h; விகிதம் = (2^2 × 1) : (1^2 × 2) = 4 : 2 = 2 : 1.",
+"src": "OF",
+"y": 2019,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "The ratios of the respective heights and the respective radii of two cylinders are 1 : 2 and 2 : 1 respectively. Then their respective volumes are in the ratio.",
+"oe": [
+"4 : 1",
+"1 : 4",
+"2 : 1",
+"1 : 2"
+],
+"xe": "Volume = πr^2h; ratio = (2^2 × 1) : (1^2 × 2) = 4 : 2 = 2 : 1."
+},
+{
+"id": "OF-G4-2019-196",
+"s": "M",
+"u": "1",
+"t": "தனி வட்டி",
+"te": "Simple Interest",
+"q": "ஒரு தொகையானது தனிவட்டி முறையில் 10 வருடத்தில் இரட்டிப்பாக ஆக வட்டி வீதம் என்னவாக இருக்க வேண்டும்",
+"o": [
+"10%",
+"20%",
+"50%",
+"25%"
+],
+"a": 0,
+"x": "இரட்டிப்பாக வட்டி = அசல்: P = P × 10 × R/100, எனவே R = 10%.",
+"src": "OF",
+"y": 2019,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "At what rate of interest a sum of money doubles itself in 10 years in simple interest?",
+"oe": [
+"10%",
+"20%",
+"50%",
+"25%"
+],
+"xe": "To double, interest = principal: P = P × 10 × R/100, so R = 10%."
+},
+{
+"id": "OF-G4-2019-197",
+"s": "M",
+"u": "1",
+"t": "பெருக்குத் தொடர்வரிசை",
+"te": "Geometric Progression",
+"q": "ஒரு பெருக்குத் தொடர்வரிசையில் t2 = 3/5 மற்றும் t3 = 1/5 எனில் பொது விகிதம் காண்க.",
+"o": [
+"1/5",
+"1/3",
+"1",
+"5"
+],
+"a": 1,
+"x": "r = t3/t2 = (1/5) ÷ (3/5) = 1/3.",
+"src": "OF",
+"y": 2019,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "In a Geometric progression t2 = 3/5; t3 = 1/5. Then the common ratio is",
+"oe": [
+"1/5",
+"1/3",
+"1",
+"5"
+],
+"xe": "r = t3/t2 = (1/5) ÷ (3/5) = 1/3."
+},
+{
+"id": "OF-G4-2019-198",
+"s": "M",
+"u": "1",
+"t": "தொடர்வரிசைகள்",
+"te": "Sequences",
+"q": "a1 = -1 மற்றும் an = a(n-1)/(n + 2), n > 1 ∀ n ∈ N எனில் a2, a3 காண்க.",
+"o": [
+"1/4, 1/20",
+"-1/4, 1/20",
+"1/4, -1/20",
+"-1/4, -1/20"
+],
+"a": 3,
+"x": "a2 = a1/(2 + 2) = -1/4; a3 = a2/(3 + 2) = (-1/4)/5 = -1/20.",
+"src": "OF",
+"y": 2019,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "If a1 = -1 then find a2, a3 in an = a(n-1)/(n + 2), n > 1 ∀ n ∈ N.",
+"oe": [
+"1/4, 1/20",
+"-1/4, 1/20",
+"1/4, -1/20",
+"-1/4, -1/20"
+],
+"xe": "a2 = a1/(2 + 2) = -1/4; a3 = a2/(3 + 2) = (-1/4)/5 = -1/20."
+},
+{
+"id": "OF-G4-2019-199",
+"s": "M",
+"u": "1",
+"t": "தொடர்கள் - கனங்களின் கூடுதல்",
+"te": "Series - Sum of Cubes",
+"q": "1 + 2 + 3 + ... + n = K எனில் 1^3 + 2^3 + ... + n^3 என்பது",
+"o": [
+"K^2",
+"K^3",
+"K(K + 1)/2",
+"(K + 1)^3"
+],
+"a": 0,
+"x": "1^3 + 2^3 + ... + n^3 = [n(n + 1)/2]^2 = (1 + 2 + ... + n)^2 = K^2.",
+"src": "OF",
+"y": 2019,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "If 1 + 2 + ... + n = K then 1^3 + 2^3 + ... + n^3 is equal to",
+"oe": [
+"K^2",
+"K^3",
+"K(K + 1)/2",
+"(K + 1)^3"
+],
+"xe": "1^3 + 2^3 + ... + n^3 = [n(n + 1)/2]^2 = (1 + 2 + ... + n)^2 = K^2."
+},
+{
+"id": "OF-G4-2019-200",
+"s": "M",
+"u": "1",
+"t": "பெருக்குத் தொடர்வரிசை",
+"te": "Geometric Progression",
+"q": "a^(m-n), a^m, a^(m+n) என்ற பெருக்குத் தொடர் வரிசையின் பொது விகிதம்",
+"o": [
+"a^m",
+"a^-m",
+"a^n",
+"a^-n"
+],
+"a": 2,
+"x": "பொது விகிதம் = a^m ÷ a^(m-n) = a^n.",
+"src": "OF",
+"y": 2019,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "The common ratio of the G.P. a^(m-n), a^m, a^(m+n) is",
+"oe": [
+"a^m",
+"a^-m",
+"a^n",
+"a^-n"
+],
+"xe": "Common ratio = a^m ÷ a^(m-n) = a^n."
+}
+]
+}

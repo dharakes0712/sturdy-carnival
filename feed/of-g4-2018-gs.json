@@ -1,0 +1,2607 @@
+{
+"id": "of-g4-2018-gs",
+"kind": "official-paper",
+"date": "2018",
+"questions": [
+{
+"id": "OF-G4-2018-101",
+"s": "G",
+"u": "1",
+"t": "இயந்திரங்கள் மற்றும் உயவு",
+"te": "Engines and lubrication",
+"q": "சரியான காரணங்களை தெரிவு செய்க :\nபின்வரும் காரணங்களினால் இரு சக்கர வாகனங்களுக்கு, பெட்ரோலுடன் எண்ணெய் கலக்கப்படுகிறது.\n(1) இயந்திர பாகங்களை உராய்விலிருந்து பாதுகாக்கும்.\n(2) இரு இயந்திரங்களுக்கிடையிலான வெப்பத்தை இது வெளியேற்றும்.\n(3) தீப்பொறிச் செருகில் (plug), இது கரியைப் படிய வைக்கும்.",
+"o": [
+"(1), (2) மற்றும் (3)",
+"(1) மற்றும் (2) மட்டும்",
+"(2) மற்றும் (3) மட்டும்",
+"(1) மற்றும் (3) மட்டும்"
+],
+"a": 1,
+"x": "இரு சக்கர வாகன இயந்திரங்களில் பாகங்களை உயவூட்டவும் வெப்பத்தை வெளியேற்றவும் பெட்ரோலுடன் எண்ணெய் கலக்கப்படுகிறது; செருகில் கரி படிவது விரும்பத்தகாத விளைவு, காரணம் அல்ல.",
+"src": "OF",
+"y": 2018,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Pick out the correct reasons :\nOil mixed with petrol for two wheelers due to the following reason(s) :\n(1) It lubricates the engine parts.\n(2) It remove heat inside two engines.\n(3) It allows for the deposit of carbon on the spark plug.",
+"oe": [
+"(1), (2) and (3)",
+"(1) and (2) only",
+"(2) and (3) only",
+"(1) and (3) only"
+],
+"xe": "In two-stroke engines oil is mixed with petrol to lubricate the moving parts and to carry away heat; carbon deposit on the spark plug is an unwanted effect, not a reason."
+},
+{
+"id": "OF-G4-2018-102",
+"s": "G",
+"u": "1",
+"t": "உலோகங்களின் பண்புகள்",
+"te": "Metals and their properties",
+"q": "சரியாகப் பொருத்துக :\n(a) ஆஸ்மியம் - 1. சிறந்த மின்கடத்தி\n(b) லித்தியம் - 2. மிகக் கனமான உலோகம்\n(c) டங்ஸ்டன் - 3. மிக இலேசான உலோகம்\n(d) சில்வர் - 4. அதிக உருகுநிலை – 3300°C",
+"o": [
+"(a)-1, (b)-2, (c)-3, (d)-4",
+"(a)-2, (b)-1, (c)-4, (d)-3",
+"(a)-2, (b)-3, (c)-4, (d)-1",
+"(a)-3, (b)-4, (c)-1, (d)-2"
+],
+"a": 2,
+"x": "ஆஸ்மியம் மிகக் கனமான உலோகம், லித்தியம் மிக இலேசானது, டங்ஸ்டன் அதிக உருகுநிலை கொண்டது, சில்வர் சிறந்த மின்கடத்தி.",
+"src": "OF",
+"y": 2018,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Match the following :\n(a) Osmium - 1. Best conductor of electricity\n(b) Lithium - 2. Heaviest metal\n(c) Tungsten - 3. Lightest metal\n(d) Silver - 4. Highest melting point – 3300°C",
+"oe": [
+"(a)-1, (b)-2, (c)-3, (d)-4",
+"(a)-2, (b)-1, (c)-4, (d)-3",
+"(a)-2, (b)-3, (c)-4, (d)-1",
+"(a)-3, (b)-4, (c)-1, (d)-2"
+],
+"xe": "Osmium is the heaviest (densest) metal, lithium the lightest, tungsten has the highest melting point and silver is the best conductor of electricity."
+},
+{
+"id": "OF-G4-2018-103",
+"s": "G",
+"u": "1",
+"t": "pH மதிப்பு",
+"te": "pH values",
+"q": "பட்டியல் I-லிருந்து பட்டியல் II-ஐ சரியாகப் பொருத்துக :\nபட்டியல்-I (கரைசல்) - பட்டியல்-II (pH-மதிப்பு)\n(a) குருதி - 1. 6.5\n(b) சிறுநீர் - 2. 7.3 – 7.5\n(c) வினிகர் - 3. 5.5 – 7.5\n(d) பால் - 4. 2.4 – 3.4",
+"o": [
+"(a)-2, (b)-3, (c)-4, (d)-1",
+"(a)-2, (b)-4, (c)-1, (d)-3",
+"(a)-4, (b)-2, (c)-3, (d)-1",
+"(a)-3, (b)-1, (c)-4, (d)-2"
+],
+"a": 0,
+"x": "குருதி சற்று காரத்தன்மை உடையது (7.3 – 7.5), சிறுநீர் 5.5 – 7.5, வினிகர் அமிலத்தன்மை உடையது (2.4 – 3.4), பால் சுமார் 6.5.",
+"src": "OF",
+"y": 2018,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Match List I with List II correctly :\nList-I (Solution) - List-II (pH value)\n(a) Blood - 1. 6.5\n(b) Urine - 2. 7.3 – 7.5\n(c) Vinegar - 3. 5.5 – 7.5\n(d) Milk - 4. 2.4 – 3.4",
+"oe": [
+"(a)-2, (b)-3, (c)-4, (d)-1",
+"(a)-2, (b)-4, (c)-1, (d)-3",
+"(a)-4, (b)-2, (c)-3, (d)-1",
+"(a)-3, (b)-1, (c)-4, (d)-2"
+],
+"xe": "Blood is slightly basic (7.3 – 7.5), urine is 5.5 – 7.5, vinegar is acidic (2.4 – 3.4) and milk is about 6.5."
+},
+{
+"id": "OF-G4-2018-105",
+"s": "G",
+"u": "0",
+"t": "விளையாட்டு - குத்துச்சண்டை",
+"te": "Sports - Boxing",
+"q": "2017-ம் ஆண்டு, குவஹாட்டியில் நடைபெற்ற உலக இளையோர் பெண்கள் குத்துச்சண்டை போட்டியில் கலந்து கொண்டவர்களுள் மிகச் சிறந்த வீரர் என பாராட்டப்பட்டவர்",
+"o": [
+"நபின் சந்திரா",
+"சர்ஜுபாலா தேவி",
+"மினு பாசுமலரி",
+"அங்குசிட்டா போரோ"
+],
+"a": 3,
+"x": "அசாமைச் சேர்ந்த அங்குசிட்டா போரோ 2017 குவஹாட்டி உலக இளையோர் பெண்கள் குத்துச்சண்டைப் போட்டியில் தங்கம் வென்று சிறந்த வீராங்கனையாகத் தேர்வானார்.",
+"src": "OF",
+"y": 2018,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Who among the following women boxers was declared best boxer of the meet during the World Youth Boxing Championship held in Guwahati in 2017?",
+"oe": [
+"Nabin Chandra",
+"Sarjubala Devi",
+"Minu Basumalary",
+"Ankushita Boro"
+],
+"xe": "Ankushita Boro of Assam won gold and was adjudged the best boxer of the 2017 AIBA Women's Youth World Championships at Guwahati."
+},
+{
+"id": "OF-G4-2018-106",
+"s": "G",
+"u": "0",
+"t": "விண்வெளி அமைப்புகள்",
+"te": "Space agencies",
+"q": "'பனி பாலம் நடவடிக்கை' எந்த அமைப்போடு தொடர்புடையது",
+"o": [
+"ISS",
+"ISRO",
+"NASA",
+"ESA"
+],
+"a": 2,
+"x": "பனி பாலம் நடவடிக்கை என்பது துருவப் பனியின் மாற்றங்களைக் கண்காணிக்கும் NASA-வின் வான்வழி ஆய்வுத் திட்டம்.",
+"src": "OF",
+"y": 2018,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "\"Operation Ice Bridge\" is associated with",
+"oe": [
+"ISS",
+"ISRO",
+"NASA",
+"ESA"
+],
+"xe": "Operation IceBridge is NASA's airborne survey mission that monitors changes in polar ice."
+},
+{
+"id": "OF-G4-2018-107",
+"s": "G",
+"u": "0",
+"t": "2017-ல் தொடங்கப்பட்ட நிறுவனங்கள்",
+"te": "Institutions inaugurated in 2017",
+"q": "புது டெல்லியில், 2017-ம் ஆண்டு அக்டோபர் மாதம் இந்திய பிரதமர் அவர்களால் தொடங்கி வைக்கப்பட்ட அமைப்பு",
+"o": [
+"அனைத்திந்திய யுனானி மருத்துவ நிறுவனம்",
+"அனைத்திந்திய சித்த மருத்துவ கழகம்",
+"அனைத்திந்திய ஆயுர்வேத மருத்துவ கழகம்",
+"அனைத்திந்திய இயற்கை மருத்துவ கழகம்"
+],
+"a": 2,
+"x": "புது டெல்லியிலுள்ள அனைத்திந்திய ஆயுர்வேத நிறுவனம் 2017 அக்டோபர் 17 ஆயுர்வேத தினத்தன்று பிரதமரால் நாட்டுக்கு அர்ப்பணிக்கப்பட்டது.",
+"src": "OF",
+"y": 2018,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Identify the organisation inaugurated on October 2017 at New Delhi by Prime Minister of India.",
+"oe": [
+"All India Institute of Unani",
+"All India Institute of Siddha",
+"All India Institute of Ayurveda",
+"All India Institute of Naturopathy"
+],
+"xe": "The All India Institute of Ayurveda, New Delhi, was dedicated to the nation by the Prime Minister on Ayurveda Day, 17 October 2017."
+},
+{
+"id": "OF-G4-2018-108",
+"s": "G",
+"u": "0",
+"t": "விளையாட்டு சாம்பியன்கள் 2017",
+"te": "Sports champions 2017",
+"q": "2017 இதற்கான பட்டம் வென்றவரையும், சாம்பியன் ஷிப் பட்டத்தையும் பொருத்துக :\n(a) செல்வி. சாய்கோம் மீராபாய் சானு - 1. உலக இளநிலை (V 20) சதுரங்க சாம்பியன்ஷிப்\n(b) செல்வி. மேரி காம் - 2. உலக பளு தூக்கும் சாம்பியன்ஷிப்\n(c) திரு. கோபி தொனெக்கல் - 3. ஆசிய மகளிர் குத்துச்சண்டை சாம்பியன்ஷிப்\n(d) செல்வன் அரவிந்த் சிதம்பரம் - 4. ஆசிய மாரத்தான் சாம்பியன்ஷிப்",
+"o": [
+"(a)-3, (b)-4, (c)-2, (d)-1",
+"(a)-2, (b)-3, (c)-4, (d)-1",
+"(a)-2, (b)-3, (c)-1, (d)-4",
+"(a)-3, (b)-2, (c)-1, (d)-4"
+],
+"a": 1,
+"x": "மீராபாய் சானு பளு தூக்கும் வீராங்கனை, மேரி காம் குத்துச்சண்டை வீராங்கனை, கோபி தொனெக்கல் மாரத்தான் வீரர், அரவிந்த் சிதம்பரம் சதுரங்க வீரர்.",
+"src": "OF",
+"y": 2018,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Match the title winners with their championship of 2017 :\n(a) Ms. Saikhom Mirabai Chanu - 1. World Junior (V 20) Chess Championship\n(b) Ms. Mary Kom - 2. World Weightlifting Championship\n(c) Mr. Gopi Thonakal - 3. Asian Women's Boxing Championship\n(d) Master Aravindh Chithambaram - 4. Asian Marathon Championship",
+"oe": [
+"(a)-3, (b)-4, (c)-2, (d)-1",
+"(a)-2, (b)-3, (c)-4, (d)-1",
+"(a)-2, (b)-3, (c)-1, (d)-4",
+"(a)-3, (b)-2, (c)-1, (d)-4"
+],
+"xe": "Mirabai Chanu is a weightlifter, Mary Kom a boxer, Gopi Thonakal a marathon runner and Aravindh Chithambaram a chess player."
+},
+{
+"id": "OF-G4-2018-109",
+"s": "G",
+"u": "0",
+"t": "விருதுகள் - வியாஸ் சம்மான்",
+"te": "Awards - Vyas Samman",
+"q": "2017-ஆம் ஆண்டிற்கான வியாஸ் சம்மான் விருதிற்காக தேர்ந்தெடுக்கப்பட்டுள்ள 'துக்கம் சுக்கம்' என்ற நாவலின் ஆசிரியரான இவர், திரு/திருமதி",
+"o": [
+"சுரிந்தர் வர்மா",
+"சுனிதா ஜெயின்",
+"மம்தா காலியா",
+"கமல் கிஷோர் கோயன்கா"
+],
+"a": 2,
+"x": "இந்தி எழுத்தாளர் மம்தா காலியா 'துக்கம் சுக்கம்' நாவலுக்காக 2017 வியாஸ் சம்மான் விருதுக்குத் தேர்ந்தெடுக்கப்பட்டார்.",
+"src": "OF",
+"y": 2018,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "The writer of the Novel \"Dukkam Sukkham\" who has been chosen for the Vyas Samman 2017 is Mr/Mrs",
+"oe": [
+"Surindar Verma",
+"Sunita Jain",
+"Mamta Kalia",
+"Kamal Kishore Goyenka"
+],
+"xe": "Hindi writer Mamta Kalia was chosen for the Vyas Samman 2017 for her novel 'Dukkham Sukkham'."
+},
+{
+"id": "OF-G4-2018-110",
+"s": "G",
+"u": "0",
+"t": "15-வது நிதிக்குழு",
+"te": "15th Finance Commission",
+"q": "15-வது நிதிக்குழுவின் பரிந்துரைகள் எப்பொழுது நடைமுறைக்கு வரும்?",
+"o": [
+"ஜனவரி 1, 2018",
+"ஏப்ரல் 1, 2018",
+"ஏப்ரல் 1, 2020",
+"ஜனவரி 1, 2020"
+],
+"a": 2,
+"x": "என். கே. சிங் தலைமையிலான 15-வது நிதிக்குழு 2017 நவம்பரில் அமைக்கப்பட்டது; அதன் பரிந்துரைகள் 2020 ஏப்ரல் 1 முதல் ஐந்து ஆண்டுகளுக்கானவை.",
+"src": "OF",
+"y": 2018,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "The recommendations of 15th Finance Commission will be effect from which date?",
+"oe": [
+"January 1, 2018",
+"April 1, 2018",
+"April 1, 2020",
+"January 1, 2020"
+],
+"xe": "The 15th Finance Commission (chaired by N. K. Singh) was constituted in November 2017 to make recommendations for the five years starting 1 April 2020."
+},
+{
+"id": "OF-G4-2018-111",
+"s": "G",
+"u": "0",
+"t": "UNESCO பாரம்பரிய நகரம்",
+"te": "UNESCO World Heritage City",
+"q": "செப்டம்பர் 2017-ல் இந்தியாவின் முதல் UNESCO பாரம்பரிய சான்றிதழ் பெற்ற நகரம் எது?",
+"o": [
+"பூரி",
+"காஞ்சிபுரம்",
+"அவுரங்காபாத்",
+"அகமதாபாத்"
+],
+"a": 3,
+"x": "அகமதாபாத் 2017-ல் இந்தியாவின் முதல் UNESCO உலக பாரம்பரிய நகரமாக அறிவிக்கப்பட்டது.",
+"src": "OF",
+"y": 2018,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Which city received India's first UNESCO Heritage City Certificate in September 2017?",
+"oe": [
+"Puri",
+"Kanchipuram",
+"Aurangabad",
+"Ahmadabad"
+],
+"xe": "Ahmedabad was declared India's first UNESCO World Heritage City in 2017."
+},
+{
+"id": "OF-G4-2018-112",
+"s": "G",
+"u": "0",
+"t": "விளையாட்டு - சதுரங்கம்",
+"te": "Sports - Chess",
+"q": "இந்தியாவின் 46-வது கிராண்ட் மாஸ்டர் செஸ் விளையாட்டு சாம்பியன் 2017 யார்?",
+"o": [
+"ஸ்ரீநாத் நரேன்",
+"ஸ்ரீநாத் நாராயணன்",
+"ஸ்ரீநாத் வேணு",
+"ஸ்ரீநாத் ஸ்ரீநிவாசன்"
+],
+"a": 1,
+"x": "சென்னையைச் சேர்ந்த ஸ்ரீநாத் நாராயணன் 2017-ல் இந்தியாவின் 46-வது செஸ் கிராண்ட் மாஸ்டர் ஆனார்.",
+"src": "OF",
+"y": 2018,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Who has won the India's 46th Grandmaster Chess Champion Tournament-2017?",
+"oe": [
+"Srinath Naren",
+"Srinath Narayanan",
+"Srinath Venu",
+"Srinath Srinivasan"
+],
+"xe": "Srinath Narayanan of Chennai became India's 46th chess Grandmaster in 2017."
+},
+{
+"id": "OF-G4-2018-114",
+"s": "G",
+"u": "1",
+"t": "பசுமை இல்ல வாயுக்கள்",
+"te": "Greenhouse gases and sources",
+"q": "கீழ்க்கண்டவற்றுள் தவறான இணைகள் யாது?\nI. குளோரோபுளோரோ கார்பன் – குளிர்சாதனப் பெட்டி\nII. மீத்தேன் – பண்ணை மண்ணை உழுதல்\nIII. நைட்ரஸ் ஆக்ஸைடு – கால்நடைகளில் செரித்தல்\nIV. கார்பன் டை ஆக்ஸைடு – புதை படிவ எரிபொருட்களை எரித்தல்",
+"o": [
+"I மற்றும் II",
+"II மற்றும் III",
+"III மற்றும் IV",
+"I மற்றும் IV"
+],
+"a": 1,
+"x": "மீத்தேன் கால்நடைகளின் செரித்தலிலிருந்தும், நைட்ரஸ் ஆக்ஸைடு மண்ணை உழுதலிலிருந்தும் வெளிப்படுகின்றன; ஆகவே II, III இணைகள் இடம் மாறியுள்ளன.",
+"src": "OF",
+"y": 2018,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Which of the following pairs are incorrect?\nI. Chloroflurocarbons – Refrigerators\nII. Methane – Ploughing of fields\nIII. Nitrous oxide – Enteric fermentation in cows\nIV. Carbon dioxide – Burning of fossil fuels",
+"oe": [
+"I and II",
+"II and III",
+"III and IV",
+"I and IV"
+],
+"xe": "Methane comes from enteric fermentation in cattle and nitrous oxide from ploughing/fertilised soils, so pairs II and III are interchanged and incorrect."
+},
+{
+"id": "OF-G4-2018-115",
+"s": "G",
+"u": "1",
+"t": "சுவாசம் - சுவாச ஈவு",
+"te": "Respiration - respiratory quotient",
+"q": "காற்றில்லா சுவாசத்தில் குளுக்கோஸின் சுவாச ஈவு ———— ஆகும்.",
+"o": [
+"ஒன்று",
+"நான்கு",
+"முடிவற்றது",
+"ஒன்றுக்கு குறைவானது"
+],
+"a": 2,
+"x": "சுவாச ஈவு = வெளியிடப்படும் CO2 / பயன்படுத்தப்படும் O2; காற்றில்லா சுவாசத்தில் O2 பயன்படுத்தப்படாததால் சுவாச ஈவு முடிவற்றது.",
+"src": "OF",
+"y": 2018,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "The respiratory quotient of glucose in anaerobic respiration is",
+"oe": [
+"One",
+"Four",
+"Infinity",
+"Less than one"
+],
+"xe": "RQ = CO2 released / O2 consumed; in anaerobic respiration CO2 is released but no O2 is used, so RQ is infinity."
+},
+{
+"id": "OF-G4-2018-116",
+"s": "M",
+"u": "1",
+"t": "அடுக்குகள்",
+"te": "Exponents",
+"q": "e^0 -வின் மதிப்பு",
+"o": [
+"e",
+"1",
+"0",
+"∞"
+],
+"a": 1,
+"x": "பூச்சியமற்ற எந்த எண்ணின் அடுக்கு 0 எனில் மதிப்பு 1; எனவே e^0 = 1.",
+"src": "OF",
+"y": 2018,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "The value of e^0 is",
+"oe": [
+"e",
+"1",
+"0",
+"∞"
+],
+"xe": "Any non-zero number raised to the power 0 is 1, so e^0 = 1."
+},
+{
+"id": "OF-G4-2018-117",
+"s": "M",
+"u": "1",
+"t": "ஒருபடிச் சமன்பாடுகள்",
+"te": "Linear equations",
+"q": "ஒரு மாறியில் அமைந்த ஓர் ஒருபடிச் சமன்பாட்டிற்கு எத்தனை தீர்வுகள்?",
+"o": [
+"மூன்று தீர்வுகள்",
+"ஒரு தீர்வு",
+"இரண்டு தீர்வுகள்",
+"தீர்வுகள் இல்லை"
+],
+"a": 1,
+"x": "ax + b = 0 (a ≠ 0) என்ற ஒருபடிச் சமன்பாட்டிற்கு x = -b/a என்ற ஒரே ஒரு தீர்வு உண்டு.",
+"src": "OF",
+"y": 2018,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "How many solutions have a linear equation in one variable?",
+"oe": [
+"Three solutions",
+"Unique solution",
+"Two solutions",
+"No solution"
+],
+"xe": "A linear equation ax + b = 0 (a ≠ 0) has exactly one solution, x = -b/a."
+},
+{
+"id": "OF-G4-2018-118",
+"s": "M",
+"u": "1",
+"t": "பெருக்குத் தொடர்வரிசை",
+"te": "Geometric sequence",
+"q": "0.12, 0.012, 0.0012 ...... என்ற தொடர் வரிசையில் 7-ஆவது உறுப்பு",
+"o": [
+"1.2 × 10^6",
+"1.2 × 10^-6",
+"1.2 × 10^7",
+"1.2 × 10^-7"
+],
+"a": 3,
+"x": "a = 0.12, r = 0.1 கொண்ட பெருக்குத் தொடர்; 7-ஆவது உறுப்பு = 0.12 × (0.1)^6 = 0.00000012 = 1.2 × 10^-7.",
+"src": "OF",
+"y": 2018,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "The 7th term of the sequence 0.12, 0.012, 0.0012 ...... is",
+"oe": [
+"1.2 × 10^6",
+"1.2 × 10^-6",
+"1.2 × 10^7",
+"1.2 × 10^-7"
+],
+"xe": "It is a G.P. with a = 0.12 and r = 0.1; 7th term = 0.12 × (0.1)^6 = 0.00000012 = 1.2 × 10^-7."
+},
+{
+"id": "OF-G4-2018-119",
+"s": "M",
+"u": "1",
+"t": "பின்னங்களைச் சுருக்குதல்",
+"te": "Simplification of fractions",
+"q": "சுருக்குக :\n9/8 ÷ 3/5 -இல் (3/4 + 3/5)",
+"o": [
+"1 11/18",
+"1 5/18",
+"1 13/18",
+"1 7/18"
+],
+"a": 3,
+"x": "3/4 + 3/5 = 27/20; 3/5 -இல் 27/20 = 81/100; 9/8 ÷ 81/100 = 9/8 × 100/81 = 25/18 = 1 7/18.",
+"src": "OF",
+"y": 2018,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Simplify :\n9/8 ÷ 3/5 of (3/4 + 3/5)",
+"oe": [
+"1 11/18",
+"1 5/18",
+"1 13/18",
+"1 7/18"
+],
+"xe": "3/4 + 3/5 = 27/20; 3/5 of 27/20 = 81/100; 9/8 ÷ 81/100 = 9/8 × 100/81 = 25/18 = 1 7/18."
+},
+{
+"id": "OF-G4-2018-120",
+"s": "M",
+"u": "1",
+"t": "தனிவட்டி",
+"te": "Simple interest",
+"q": "ஒரு குறிப்பிட்ட அசலானது ஆண்டுக்கு 8% வட்டி வீதத்தில் மூன்று மடங்காகுவதற்கு பிடிக்கும் காலம்",
+"o": [
+"20 ஆண்டுகள்",
+"22 ஆண்டுகள்",
+"25 ஆண்டுகள்",
+"30 ஆண்டுகள்"
+],
+"a": 2,
+"x": "மூன்று மடங்காக தனிவட்டி = 2P; 2P = P × 8 × T / 100, எனவே T = 200/8 = 25 ஆண்டுகள்.",
+"src": "OF",
+"y": 2018,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "A sum of money triples itself at 8% per annum over a certain time. The time taken is",
+"oe": [
+"20 years",
+"22 years",
+"25 years",
+"30 years"
+],
+"xe": "To triple, simple interest = 2P; 2P = P × 8 × T / 100, so T = 200/8 = 25 years."
+},
+{
+"id": "OF-G4-2018-121",
+"s": "M",
+"u": "1",
+"t": "மீ.பொ.வ மற்றும் மீ.பொ.ம",
+"te": "HCF and LCM",
+"q": "இரு வெவ்வேறு எண்களின் (G.C.D. மற்றும் L.C.M.) சரியான தொடர்பு\nI. மீப்பெரு.பொ.வ. = மீச்சிறு.பொ.ம\nII. மீப்பெரு.பொ.வ. ≤ மீச்சிறு.பொ.ம\nIII. மீச்சிறு.பொ.ம ≤ மீப்பெரு.பொ.வ.\nIV. மீச்சிறு.பொ.ம > மீப்பெரு.பொ.வ.",
+"o": [
+"I",
+"II",
+"III",
+"IV"
+],
+"a": 1,
+"x": "",
+"src": "OF",
+"y": 2018,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Find the correct relationship between G.C.D. and L.C.M.\nI. G.C.D. = L.C.M.\nII. G.C.D. ≤ L.C.M.\nIII. L.C.M. ≤ G.C.D.\nIV. L.C.M. > G.C.D.",
+"oe": [
+"I",
+"II",
+"III",
+"IV"
+]
+},
+{
+"id": "OF-G4-2018-122",
+"s": "M",
+"u": "1",
+"t": "கூட்டுத் தொடர்வரிசை",
+"te": "Arithmetic progression",
+"q": "p, q, r, s, t என்பன கூட்டுத் தொடர் வரிசையில் (A.P) இருப்பின், p – 4q + 6r – 4s + t = ?",
+"o": [
+"1",
+"2",
+"3",
+"0"
+],
+"a": 3,
+"x": "உறுப்புகள் a, a+d, a+2d, a+3d, a+4d எனில்: a(1–4+6–4+1) + d(–4+12–12+4) = 0.",
+"src": "OF",
+"y": 2018,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "If p, q, r, s, t are in A.P, then the value of p – 4q + 6r – 4s + t is",
+"oe": [
+"1",
+"2",
+"3",
+"0"
+],
+"xe": "Let the terms be a, a+d, a+2d, a+3d, a+4d: a(1–4+6–4+1) + d(–4+12–12+4) = 0."
+},
+{
+"id": "OF-G4-2018-123",
+"s": "M",
+"u": "1",
+"t": "மீ.பொ.வ மற்றும் மீ.பொ.ம",
+"te": "HCF and LCM",
+"q": "90, 150, 225 ஆகிய எண்களின் மீ.பொ.வ மற்றும் மீ.பொ.ம.",
+"o": [
+"15, 450",
+"450, 15",
+"90, 225",
+"225, 150"
+],
+"a": 0,
+"x": "90 = 2×3^2×5, 150 = 2×3×5^2, 225 = 3^2×5^2; மீ.பொ.வ = 3×5 = 15, மீ.பொ.ம = 2×3^2×5^2 = 450.",
+"src": "OF",
+"y": 2018,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "The G.C.D. and L.C.M. of 90, 150, 225 is",
+"oe": [
+"15, 450",
+"450, 15",
+"90, 225",
+"225, 150"
+],
+"xe": "90 = 2×3^2×5, 150 = 2×3×5^2, 225 = 3^2×5^2; G.C.D. = 3×5 = 15 and L.C.M. = 2×3^2×5^2 = 450."
+},
+{
+"id": "OF-G4-2018-124",
+"s": "M",
+"u": "1",
+"t": "இயற்கணித முற்றொருமைகள்",
+"te": "Algebraic identities",
+"q": "y – 1/y = 6 எனில் y^3 – 1/y^3 இன் மதிப்பைக் காண்க.",
+"o": [
+"216",
+"222",
+"234",
+"228"
+],
+"a": 2,
+"x": "y^3 – 1/y^3 = (y – 1/y)^3 + 3(y – 1/y) = 216 + 18 = 234.",
+"src": "OF",
+"y": 2018,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "If y – 1/y = 6 find the value of y^3 – 1/y^3",
+"oe": [
+"216",
+"222",
+"234",
+"228"
+],
+"xe": "y^3 – 1/y^3 = (y – 1/y)^3 + 3(y – 1/y) = 216 + 18 = 234."
+},
+{
+"id": "OF-G4-2018-125",
+"s": "M",
+"u": "1",
+"t": "வடிவியல் - இணைகரம்",
+"te": "Geometry - parallelogram",
+"q": "ஓர் இணைகரத்தில் எது தவறான கூற்று?",
+"o": [
+"எதிர்ப் பக்கங்கள் இணையாகும்",
+"எதிரெதிர் கோணங்கள் மற்றும் பக்கங்கள் சமமாகும்",
+"மூலை விட்டங்களின் நீளங்களும் சமமாகும்",
+"மூலை விட்டங்கள் ஒன்றையொன்று இரு சமக் கூறிடும்"
+],
+"a": 2,
+"x": "பொதுவான இணைகரத்தில் மூலைவிட்டங்கள் ஒன்றையொன்று இருசமக் கூறிடும், ஆனால் சமமல்ல; செவ்வகத்தில் மட்டுமே சமம்.",
+"src": "OF",
+"y": 2018,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Which of the following statement is false in a Parallelogram?",
+"oe": [
+"The opposite sides are parallel",
+"The opposite angles and sides are equal",
+"The diagonals are equal",
+"The diagonals bisect each other"
+],
+"xe": "In a general parallelogram the diagonals bisect each other but are not equal; they are equal only in a rectangle."
+},
+{
+"id": "OF-G4-2018-126",
+"s": "M",
+"u": "1",
+"t": "எண்ணியல் - தலைகீழி",
+"te": "Number system - reciprocal",
+"q": "0-வின் தலைகீழி = ————.",
+"o": [
+"0",
+"1",
+"∞",
+"தலைகீழி கிடையாது"
+],
+"a": 3,
+"x": "1/0 வரையறுக்கப்படவில்லை; எனவே 0-க்கு தலைகீழி கிடையாது.",
+"src": "OF",
+"y": 2018,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Reciprocal of 0 is ————.",
+"oe": [
+"0",
+"1",
+"∞",
+"no reciprocal"
+],
+"xe": "1/0 is not defined, so 0 has no reciprocal."
+},
+{
+"id": "OF-G4-2018-127",
+"s": "M",
+"u": "1",
+"t": "மீ.பொ.வ மற்றும் மீ.பொ.ம",
+"te": "HCF and LCM",
+"q": "கீழ்காணும் கூற்றுகளில் எது தவறான கூற்றாகும்?",
+"o": [
+"வெவ்வேறு எண்களின் பொது வகுத்திகளில் மிகப்பெரிய வகுத்தி அவ்வெண்களின் மீப்பெரு பொது வகுத்தி ஆகும்",
+"இரு எண்களின் மீப்பெரு பொ.வ. 1 எனில் அவ்விரு எண்களும் பகா எண்கள் எனப்படும்",
+"வெவ்வேறு எண்களின் பொது மடங்குகளில் மிகச்சிறிய மடங்கு அவ்வெண்களின் மீச்சிறு பொது மடங்கு ஆகும்",
+"இரு எண்களின் பெருக்கற்பலன் அவற்றின் மீப்பெரு பொ.வ. மற்றும் மீச்சிறு பொ.ம. ஆகியவற்றின் பெருக்கற்பலனுக்குச் சமமாகும்"
+],
+"a": 1,
+"x": "மீ.பொ.வ 1 ஆக உள்ள இரு எண்கள் சார்பகா எண்கள் எனப்படும், பகா எண்கள் அல்ல; எ.கா. 8, 9.",
+"src": "OF",
+"y": 2018,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Which one of the following statements is false?",
+"oe": [
+"Among the common divisors of given numbers, the greatest divisor is the G.C.D.",
+"If the G.C.D. of any two numbers is 1 they are said to be prime numbers",
+"Among the common multiples of given numbers, the least is the L.C.M.",
+"The product of any two numbers is equal to the product of their G.C.D. and L.C.M."
+],
+"xe": "Two numbers whose G.C.D. is 1 are called co-prime (relatively prime), not prime numbers; e.g. 8 and 9."
+},
+{
+"id": "OF-G4-2018-128",
+"s": "G",
+"u": "0",
+"t": "மாநில அரசுத் திட்டங்கள்",
+"te": "State government schemes",
+"q": "எந்த மாநில அரசு க்யான்குஞ்ஜ் மின்-வர்க்க திட்டத்தினை செயல்படுத்தியது?",
+"o": [
+"ஆந்திர பிரதேஷ்",
+"டெல்லி",
+"கேரளா",
+"குஜராத்"
+],
+"a": 3,
+"x": "அரசுப் பள்ளிகளில் டிஜிட்டல் வகுப்பறைகளை ஏற்படுத்த குஜராத் அரசு 2017-ல் க்யான்குஞ்ஜ் மின்-வகுப்புத் திட்டத்தைத் தொடங்கியது.",
+"src": "OF",
+"y": 2018,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Which State Government has launched Gyankunj e-class project?",
+"oe": [
+"Andhra Pradesh",
+"Delhi",
+"Kerala",
+"Gujarat"
+],
+"xe": "The Gyankunj e-class project was launched by the Gujarat government in 2017 to bring digital smart classrooms to government schools."
+},
+{
+"id": "OF-G4-2018-129",
+"s": "G",
+"u": "0",
+"t": "சுகாதாரத் திட்டங்கள்",
+"te": "Health initiatives",
+"q": "நலவாழ்வு மற்றும் குடும்ப நலத்துறை ஒன்றிய அமைச்சகம் 2017-நவம்பர்-28 அன்று ICMR உடன் இணைந்து IHMI-யினை துவக்கியுள்ளது. IHMI என்பது எதைக் குறிக்கும்?",
+"o": [
+"இந்திய அதிக இரத்த அழுத்தம் மேலாண்மை தொடக்கம்",
+"இந்திய தேகநிலை மற்றும் நல மேலாண்மை தொடக்கம்",
+"இந்தியனின் இதய மற்றும் மூளை நல அறிவு",
+"இந்திய தேகநிலை ஆரோக்கியம் மற்றும் பராமரித்தல் தொடக்கம்"
+],
+"a": 0,
+"x": "IHMI என்பது இந்திய அதிக இரத்த அழுத்த மேலாண்மைத் தொடக்கம்; உயர் இரத்த அழுத்தக் கட்டுப்பாட்டை மேம்படுத்த இது தொடங்கப்பட்டது.",
+"src": "OF",
+"y": 2018,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "The Union Ministry of health and family welfare and ICMR launched IHMI on November-28-2017. What does IHMI stands for?",
+"oe": [
+"India Hypertension Management Initiative",
+"India Health Management Initiative",
+"Indian Heart and Mind Care Intellect",
+"India Health Maintenance Initiative"
+],
+"xe": "IHMI is the India Hypertension Management Initiative, launched to improve control of high blood pressure."
+},
+{
+"id": "OF-G4-2018-130",
+"s": "G",
+"u": "5",
+"t": "நுகர்வோர் பாதுகாப்பு - உணவுத் தரம்",
+"te": "Consumer protection - food standards",
+"q": "உணவு பொருட்கள் சம்மந்தப்பட்ட உலக தரத்தை அறிந்து கொள்ளும் பொருட்டு அமைக்கப்பட்ட கமிஷன் யாது?",
+"o": [
+"கோடக்ஸ் அலிமென்டேஷன் கமிஷன்",
+"உணவு மற்றும் வேளாண்மைத் துறை கமிஷன்",
+"உலக சுகாதார கமிஷன்",
+"இந்திய தர குழுமம்"
+],
+"a": 0,
+"x": "FAO மற்றும் WHO இணைந்து அமைத்த கோடக்ஸ் அலிமென்டேரியஸ் கமிஷன் பன்னாட்டு உணவுத் தரங்களை வகுக்கிறது.",
+"src": "OF",
+"y": 2018,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Which commission sets up international food standard?",
+"oe": [
+"Codex Alimentations Commission",
+"Food and Agricultural Commission",
+"World Health Commission",
+"I.S.I."
+],
+"xe": "The Codex Alimentarius Commission, set up by FAO and WHO, frames international food standards."
+},
+{
+"id": "OF-G4-2018-131",
+"s": "G",
+"u": "5",
+"t": "பொருளியல் - அளிப்பு",
+"te": "Economics - supply",
+"q": "அளிப்பு நிலையாக இருக்கும் காலம்",
+"o": [
+"குறுகிய காலம்",
+"மிகக் குறுகிய காலம்",
+"நீண்ட காலம்",
+"மிக நீண்ட காலம்"
+],
+"a": 1,
+"x": "மிகக் குறுகிய (அங்காடி) காலத்தில் அளிப்பை மாற்ற இயலாது; எனவே அது நிலையாக இருக்கும்.",
+"src": "OF",
+"y": 2018,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Supply is constant in",
+"oe": [
+"Short period",
+"Very short period",
+"Long period",
+"Very long period"
+],
+"xe": "In the very short (market) period supply cannot be changed at all, so it is fixed."
+},
+{
+"id": "OF-G4-2018-132",
+"s": "G",
+"u": "4",
+"t": "மாநில அரசு - அரசியலமைப்பு விதிகள்",
+"te": "State government - constitutional articles",
+"q": "பொருத்துக :\n(a) ஆளுநர் - 1. விதி 171\n(b) முதலமைச்சர் - 2. விதி 170\n(c) மேலவை - 3. விதி 153\n(d) சட்டசபை - 4. விதி 163",
+"o": [
+"(a)-3, (b)-2, (c)-4, (d)-1",
+"(a)-3, (b)-4, (c)-1, (d)-2",
+"(a)-1, (b)-4, (c)-3, (d)-2",
+"(a)-2, (b)-3, (c)-1, (d)-4"
+],
+"a": 1,
+"x": "விதி 153 ஆளுநர், விதி 163 முதலமைச்சர் தலைமையிலான அமைச்சரவை, விதி 171 மேலவை, விதி 170 சட்டசபை ஆகியவற்றைப் பற்றியது.",
+"src": "OF",
+"y": 2018,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Match the following :\n(a) Governor - 1. Article 171\n(b) Chief Minister - 2. Article 170\n(c) Legislative Council - 3. Article 153\n(d) Legislative Assembly - 4. Article 163",
+"oe": [
+"(a)-3, (b)-2, (c)-4, (d)-1",
+"(a)-3, (b)-4, (c)-1, (d)-2",
+"(a)-1, (b)-4, (c)-3, (d)-2",
+"(a)-2, (b)-3, (c)-1, (d)-4"
+],
+"xe": "Article 153 provides for the Governor, Article 163 for the Council of Ministers headed by the Chief Minister, Article 171 for the Legislative Council and Article 170 for the Legislative Assembly."
+},
+{
+"id": "OF-G4-2018-133",
+"s": "G",
+"u": "2",
+"t": "தலக் காற்றுகள்",
+"te": "Local winds",
+"q": "கீழ்கண்டவற்றை பொருத்தி சரியான விடையை தேர்ந்தெடு :\nதலக் காற்றுகள் - இடங்கள்\n(a) சின்னூக் - 1. மெக்சிகோ வளைகுடா\n(b) ஃபான் - 2. அமெரிக்க ஐக்கிய நாடுகள்\n(c) மிஸ்ட்ரல் - 3. வடக்கு இத்தாலி\n(d) நார்ட் - 4. ஆல்ப்ஸ் மலை",
+"o": [
+"(a)-2, (b)-3, (c)-4, (d)-1",
+"(a)-4, (b)-3, (c)-2, (d)-1",
+"(a)-1, (b)-4, (c)-2, (d)-3",
+"(a)-4, (b)-2, (c)-1, (d)-3"
+],
+"a": 0,
+"x": "சின்னூக் அமெரிக்காவின் ராக்கி மலைச்சரிவில் வீசுகிறது, நார்ட் மெக்சிகோ வளைகுடாவில் வீசுகிறது; ஃபான், மிஸ்ட்ரல் ஆகியவை ஐரோப்பாவின் ஆல்ப்ஸ் பகுதிக் காற்றுகள்.",
+"src": "OF",
+"y": 2018,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Match the following and choose the correct answer :\nLocal winds - Location\n(a) Chinook - 1. Gulf of Mexico\n(b) Fohn - 2. USA\n(c) Mistral - 3. Northern Italy\n(d) Norte - 4. Alps region",
+"oe": [
+"(a)-2, (b)-3, (c)-4, (d)-1",
+"(a)-4, (b)-3, (c)-2, (d)-1",
+"(a)-1, (b)-4, (c)-2, (d)-3",
+"(a)-4, (b)-2, (c)-1, (d)-3"
+],
+"xe": "Chinook blows down the Rockies in the USA and Norte blows over the Gulf of Mexico; Fohn and Mistral are winds of the Alpine region of Europe."
+},
+{
+"id": "OF-G4-2018-134",
+"s": "G",
+"u": "2",
+"t": "பேரிடர் - வெள்ளம்",
+"te": "Disasters - floods",
+"q": "வரிசை I உடன் வரிசை II-னை பொருத்துக :\nமுக்கிய வெள்ளச் சீர்குலைவு\nவரிசை I - வரிசை II\n(a) சைனா - 1. செயின்ட் பிரான்ஸிஸ்\n(b) பென்சில்வேனியா - 2. அஸ்ஸாம்\n(c) லாஸ் ஏஞ்சல்ஸ் - 3. ஹாவாங் ஹோ\n(d) இந்தியா - 4. ஜோன்ஸ்டான்",
+"o": [
+"(a)-4, (b)-1, (c)-2, (d)-3",
+"(a)-3, (b)-4, (c)-1, (d)-2",
+"(a)-2, (b)-1, (c)-3, (d)-4",
+"(a)-3, (b)-1, (c)-2, (d)-4"
+],
+"a": 1,
+"x": "ஹாவாங் ஹோ வெள்ளம் சீனாவிலும், ஜோன்ஸ்டான் வெள்ளம் பென்சில்வேனியாவிலும், செயின்ட் பிரான்ஸிஸ் அணை வெள்ளம் லாஸ் ஏஞ்சல்ஸ் அருகிலும், அஸ்ஸாம் வெள்ளம் இந்தியாவிலும் நிகழ்ந்தன.",
+"src": "OF",
+"y": 2018,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Match List I with List II :\nMajor Flood Disasters\nList I - List II\n(a) China - 1. St. Francis\n(b) Pennsylvania - 2. Assam\n(c) Los Angeles - 3. Hwang Ho\n(d) India - 4. Johnstown",
+"oe": [
+"(a)-4, (b)-1, (c)-2, (d)-3",
+"(a)-3, (b)-4, (c)-1, (d)-2",
+"(a)-2, (b)-1, (c)-3, (d)-4",
+"(a)-3, (b)-1, (c)-2, (d)-4"
+],
+"xe": "Hwang Ho floods occurred in China, the Johnstown flood in Pennsylvania, the St. Francis dam flood near Los Angeles and Assam floods in India."
+},
+{
+"id": "OF-G4-2018-135",
+"s": "G",
+"u": "3",
+"t": "பண்டைய இந்திய நூல்கள்",
+"te": "Ancient Indian literature",
+"q": "வாக்பதர் எழுதிய நூல்",
+"o": [
+"பஞ்ச சித்தாந்திகா",
+"அஷ்டாங்க சம்கிருகம்",
+"கிருதார்ச்சுனியம்",
+"அமரகோஷம்"
+],
+"a": 1,
+"x": "குப்தர் கால மருத்துவரான வாக்பதர் 'அஷ்டாங்க சம்கிருகம்' என்ற மருத்துவ நூலை எழுதினார்.",
+"src": "OF",
+"y": 2018,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Vak Pathar wrote",
+"oe": [
+"Pancha Sidhanthiga",
+"Astangasamgraham",
+"Girudharshuniam",
+"Amarakosam"
+],
+"xe": "Vagbhata, the physician of the Gupta age, wrote the medical work Ashtanga Samgraha."
+},
+{
+"id": "OF-G4-2018-136",
+"s": "G",
+"u": "3",
+"t": "மராத்தியர் - கொரில்லா போர் முறை",
+"te": "Marathas - guerilla warfare",
+"q": "கொரில்லா போர் முறை என்றால்",
+"o": [
+"முறையான போர் முறை",
+"பயிற்சி பெற்ற போர் முறை",
+"முறைசாரா போர் முறை",
+"கலப்பு போர் முறை"
+],
+"a": 2,
+"x": "கொரில்லா போர் முறை என்பது நேரடிப் போரின்றி சிறு குழுக்களாக திடீர்த் தாக்குதல் நடத்தும் முறைசாரா போர் முறை.",
+"src": "OF",
+"y": 2018,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Guerilla warfare means",
+"oe": [
+"Regular warfare",
+"Practised warfare",
+"Irregular warfare",
+"Mixed warfare"
+],
+"xe": "Guerilla warfare is irregular warfare using surprise hit-and-run attacks by small groups instead of open battle."
+},
+{
+"id": "OF-G4-2018-137",
+"s": "G",
+"u": "5",
+"t": "தமிழ்நாடு மின்சார வாரியம்",
+"te": "Tamil Nadu Electricity Board",
+"q": "1948-ம் ஆண்டு மின்பகிர்மான சட்டத்தின்படி தமிழகத்தில் எந்த ஆண்டு மின்சார வாரியம் (TNEB) அமைக்கப்பட்டது?",
+"o": [
+"1957 ஜூலை 1",
+"1957 ஆகஸ்ட் 1",
+"1957 செப்டம்பர் 1",
+"1957 அக்டோபர் 1"
+],
+"a": 0,
+"x": "1948 மின்சார (வழங்கல்) சட்டத்தின் கீழ் தமிழ்நாடு மின்சார வாரியம் 1957 ஜூலை 1 அன்று அமைக்கப்பட்டது.",
+"src": "OF",
+"y": 2018,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "In Tamil Nadu which year TNEB was established on the basis of EB Act of 1948?",
+"oe": [
+"1957 July 1",
+"1957 August 1",
+"1957 September 1",
+"1957 October 1"
+],
+"xe": "The Tamil Nadu Electricity Board was formed on 1 July 1957 under the Electricity (Supply) Act, 1948."
+},
+{
+"id": "OF-G4-2018-139",
+"s": "G",
+"u": "3",
+"t": "வேத காலம்",
+"te": "Vedic period",
+"q": "ரிக்வேத காலத்தில் அரச குமாரர்களுக்கு கற்பிக்கப்பட்ட போர்க்கலை இவ்வாறு அழைக்கப்பட்டது",
+"o": [
+"சாம வேதம்",
+"தனுர் வேதம்",
+"அதர்வ வேதம்",
+"வருண வேதம்"
+],
+"a": 1,
+"x": "தனுர் வேதம் என்பது அரச குமாரர்களுக்குக் கற்பிக்கப்பட்ட வில்வித்தை மற்றும் போர்க்கலை.",
+"src": "OF",
+"y": 2018,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "In Rigvedic period warrior art taught to the Princes of olden days are known as",
+"oe": [
+"Sama Vedam",
+"Danur Vedam",
+"Adharva Vedam",
+"Varuna Vedam"
+],
+"xe": "Dhanur Veda is the science of archery and warfare that was taught to princes."
+},
+{
+"id": "OF-G4-2018-141",
+"s": "G",
+"u": "3",
+"t": "முகலாயர் - பாபரின் போர்கள்",
+"te": "Mughals - Babur's battles",
+"q": "கீழ்வருபனவற்றை பொருத்தி சரியான விடையை தேர்வு செய்க :\n(a) பானிபட் - 1. கி.பி. 1527\n(b) காக்ரா - 2. கி.பி. 1528\n(c) கான்வா - 3. கி.பி. 1529\n(d) சந்தேரி - 4. கி.பி. 1526",
+"o": [
+"(a)-1, (b)-2, (c)-4, (d)-3",
+"(a)-4, (b)-3, (c)-1, (d)-2",
+"(a)-3, (b)-4, (c)-2, (d)-1",
+"(a)-2, (b)-1, (c)-3, (d)-4"
+],
+"a": 1,
+"x": "பாபர் 1526-ல் முதல் பானிபட் போர், 1527-ல் கான்வா, 1528-ல் சந்தேரி, 1529-ல் காக்ரா போர்களை நடத்தினார்.",
+"src": "OF",
+"y": 2018,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Match the following and choose the correct one :\n(a) Panipet - 1. A.D. 1527\n(b) Gaghra - 2. A.D. 1528\n(c) Khanwa - 3. A.D. 1529\n(d) Chandari - 4. A.D. 1526",
+"oe": [
+"(a)-1, (b)-2, (c)-4, (d)-3",
+"(a)-4, (b)-3, (c)-1, (d)-2",
+"(a)-3, (b)-4, (c)-2, (d)-1",
+"(a)-2, (b)-1, (c)-3, (d)-4"
+],
+"xe": "Babur fought the first battle of Panipat in 1526, Khanwa in 1527, Chanderi in 1528 and Gaghra in 1529."
+},
+{
+"id": "OF-G4-2018-142",
+"s": "G",
+"u": "5",
+"t": "வேளாண்மை உற்பத்தித்திறன்",
+"te": "Agricultural productivity",
+"q": "வேளாண்மை உற்பத்தியை அளவிடும் முறை",
+"o": [
+"உரத்தின் நுகர்வளவு மற்றும் உழைப்பு உற்பத்தி திறன்",
+"நீர்ப்பாசன வசதி",
+"நிலம் மற்றும் உழைப்பின் உற்பத்தித்திறன்",
+"எந்திரமயமாதல்"
+],
+"a": 2,
+"x": "வேளாண் உற்பத்தித்திறன் ஓர் அலகு நிலத்திற்கான உற்பத்தி மற்றும் ஒரு தொழிலாளிக்கான உற்பத்தி ஆகியவற்றால் அளவிடப்படுகிறது.",
+"src": "OF",
+"y": 2018,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Agricultural productivity can be measured in terms of",
+"oe": [
+"Consumption of fertilizers and labour productivity",
+"Irrigational facilities",
+"Land and labour productivity",
+"Mechanization"
+],
+"xe": "Agricultural productivity is measured as output per unit of land (land productivity) and output per worker (labour productivity)."
+},
+{
+"id": "OF-G4-2018-143",
+"s": "G",
+"u": "5",
+"t": "பொருளியல் சிந்தனை",
+"te": "Economic thought",
+"q": "பழமைப் பொருளியல் அறிஞர்கள் ———— கொள்கையில் நம்பிக்கை கொண்டிருந்தனர்.",
+"o": [
+"தடையில்லா வாணிபம்",
+"தொழில்துறை",
+"ஏற்றுமதி மற்றும் இறக்குமதி",
+"வாணிகம்"
+],
+"a": 0,
+"x": "ஆடம் ஸ்மித், ரிக்கார்டோ போன்ற பழமைப் பொருளியல் அறிஞர்கள் அரசுத் தடையற்ற வாணிபத்தை ஆதரித்தனர்.",
+"src": "OF",
+"y": 2018,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "The classical economists believed in ———— policy.",
+"oe": [
+"Free trade",
+"Industrial",
+"Export and Import",
+"Commerce"
+],
+"xe": "Classical economists such as Adam Smith and Ricardo supported free trade without government restrictions."
+},
+{
+"id": "OF-G4-2018-144",
+"s": "G",
+"u": "3",
+"t": "சமூகச் சட்டங்களும் திட்டங்களும்",
+"te": "Social legislation and schemes",
+"q": "பொருத்துக :\n(a) சாரதா திட்டம் - 1. 1992\n(b) சம ஊதிய திட்டம் - 2. 1976\n(c) கரும்பலகை திட்டம் - 3. திருமதி. இந்திராகாந்தி\n(d) 20 அம்ச திட்டம் - 4. 1929",
+"o": [
+"(a)-4, (b)-2, (c)-1, (d)-3",
+"(a)-3, (b)-1, (c)-2, (d)-4",
+"(a)-2, (b)-1, (c)-3, (d)-4",
+"(a)-3, (b)-4, (c)-2, (d)-1"
+],
+"a": 0,
+"x": "சாரதா சட்டம் 1929-ல், சம ஊதியச் சட்டம் 1976-ல் இயற்றப்பட்டன; 20 அம்ச திட்டத்தை இந்திராகாந்தி அறிவித்தார்; கரும்பலகை திட்டம் 1992 உடன் பொருந்தும்.",
+"src": "OF",
+"y": 2018,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Match the correct answer :\n(a) Saradha Act - 1. 1992\n(b) Equal Pay Act - 2. 1976\n(c) Block Board Act - 3. Tmt. Indira Gandhi\n(d) 20 Point Programme - 4. 1929",
+"oe": [
+"(a)-4, (b)-2, (c)-1, (d)-3",
+"(a)-3, (b)-1, (c)-2, (d)-4",
+"(a)-2, (b)-1, (c)-3, (d)-4",
+"(a)-3, (b)-4, (c)-2, (d)-1"
+],
+"xe": "The Sarda Act (child marriage restraint) was passed in 1929, the Equal Remuneration Act in 1976, and the 20 Point Programme was announced by Indira Gandhi; the Blackboard scheme is matched with 1992."
+},
+{
+"id": "OF-G4-2018-145",
+"s": "G",
+"u": "1",
+"t": "மின்னணுவியல் - ஒளியியல் கருவிகள்",
+"te": "Electronics - optical devices",
+"q": "பின்வரும் உபகரணங்களில், ஒளி சைகைகளை மின்னியல் (அ) மின்னணு சைகைகளாக மாற்றுபவை\n(1) இலக்க ஒளிப்படக் கருவி\n(2) தொலை நகலி\n(3) ஒளியியல் பரப்பி",
+"o": [
+"(1) மற்றும் (2) மட்டும்",
+"(2) மற்றும் (3) மட்டும்",
+"(1) மற்றும் (3) மட்டும்",
+"(1), (2) மற்றும் (3)"
+],
+"a": 0,
+"x": "இலக்க ஒளிப்படக் கருவியும் தொலை நகலியும் ஒளியை மின் சைகைகளாக மாற்றுகின்றன; ஒளியியல் பரப்பி மின் சைகைகளை ஒளியாக மாற்றுகிறது.",
+"src": "OF",
+"y": 2018,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Which of the following devices converts light signals into electrical (or) electronic signals?\n(1) Digital camera\n(2) Fax machine\n(3) Optical transmitter",
+"oe": [
+"(1) and (2) only",
+"(2) and (3) only",
+"(1) and (3) only",
+"(1), (2) and (3)"
+],
+"xe": "A digital camera and a fax machine use light sensors to turn light into electrical signals; an optical transmitter does the reverse, turning electrical signals into light."
+},
+{
+"id": "OF-G4-2018-146",
+"s": "G",
+"u": "1",
+"t": "சுழற்சி இயக்கம் - கோண உந்தம்",
+"te": "Rotational motion - angular momentum",
+"q": "கைகள் நீட்டப்பட்ட நிலையில், சுழலும் நாற்காலியின் மீது அமர்ந்திருக்கும் ஒருவர், திடீரென கைகளை மடக்கும் போது, கோணத் திசைவேகம்",
+"o": [
+"குறையும்",
+"அதிகமாகும்",
+"சுழியாகும்",
+"மாறாமலிருக்கும்"
+],
+"a": 1,
+"x": "கோண உந்தம் (Iω) மாறாது; கைகளை மடக்கும்போது நிலைமத் திருப்புத்திறன் I குறைவதால் கோணத் திசைவேகம் ω அதிகமாகும்.",
+"src": "OF",
+"y": 2018,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "A man sitting in the revolving chair with stretched hands, suddenly bend his hands, the angular velocity",
+"oe": [
+"decreases",
+"increases",
+"zero",
+"constant"
+],
+"xe": "Angular momentum (Iω) is conserved; folding the hands reduces the moment of inertia I, so the angular velocity ω increases."
+},
+{
+"id": "OF-G4-2018-147",
+"s": "G",
+"u": "1",
+"t": "அளவீட்டு அலகுகள் - வானியல்",
+"te": "Units of measurement - astronomy",
+"q": "கீழ்க்கண்ட கூற்றுக்களில் எது/எவை தவறானது ஆகும்?\n(1) ஒளி ஆண்டு என்பது காலத்தின் ஓர் அலகாகும்.\n(2) வானியல் அலகு (AU) என்பது தொலைவின் ஓர் அலகாகும்.\n(3) பார்செக் என்பது நிறையின் ஓர் அலகாகும்.",
+"o": [
+"(2) மற்றும் (3)",
+"(1) மற்றும் (3)",
+"(3) மட்டும்",
+"(1) மட்டும்"
+],
+"a": 1,
+"x": "",
+"src": "OF",
+"y": 2018,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Which of the following statements is/are wrong?\n(1) Light year is a unit of time.\n(2) Astronomical unit (AU) is a unit of distance.\n(3) Parsec is a unit of mass.",
+"oe": [
+"(2) and (3)",
+"(1) and (3)",
+"(3) only",
+"(1) only"
+]
+},
+{
+"id": "OF-G4-2018-148",
+"s": "G",
+"u": "1",
+"t": "வேதிச் சேர்மங்கள் - பொதுப் பெயர்கள்",
+"te": "Chemical compounds - common names",
+"q": "தவறான ஜோடியை கண்டறிக :\nI. சலவை சோடா – Na2CO3\nII. சலவைத் தூள் – CaO\nIII. பாரீஸ் சாந்து – CaSO4 · 1/2 H2O\nIV. சமையல் சோடா – NaHCO3",
+"o": [
+"I",
+"II",
+"III",
+"IV"
+],
+"a": 1,
+"x": "சலவைத் தூள் CaOCl2 ஆகும்; CaO என்பது சுட்ட சுண்ணாம்பு, எனவே II தவறான ஜோடி.",
+"src": "OF",
+"y": 2018,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Identify the incorrect pair :\nI. Washing soda – Na2CO3\nII. Bleaching powder – CaO\nIII. Plaster of paris – CaSO4 · 1/2 H2O\nIV. Baking soda – NaHCO3",
+"oe": [
+"I",
+"II",
+"III",
+"IV"
+],
+"xe": "Bleaching powder is CaOCl2; CaO is quicklime, so pair II is incorrect."
+},
+{
+"id": "OF-G4-2018-150",
+"s": "G",
+"u": "0",
+"t": "விளையாட்டு வீரர்கள்",
+"te": "Sports personalities",
+"q": "கீழே கொடுக்கப்பட்டுள்ளவர்களில் பொருந்தாத நபரை தேர்ந்தெடு.",
+"o": [
+"திரிஷா தேப்",
+"நிட்டல் பால்",
+"லில்லி சானு பூனம்",
+"ஜோதி சுரேகா வென்னம்"
+],
+"a": 1,
+"x": "திரிஷா தேப், லில்லி சானு, ஜோதி சுரேகா வென்னம் ஆகியோர் இந்திய வில்வித்தை வீராங்கனைகள்; குறிக்கப்பட்டவர் அக்குழுவைச் சேராதவர்.",
+"src": "OF",
+"y": 2018,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Identify the odd person out of the following.",
+"oe": [
+"Trisha Deb",
+"Nital Paul",
+"Lily Chanu Poonam",
+"Jyothi Surekha Vennam"
+],
+"xe": "Trisha Deb, Lily Chanu and Jyothi Surekha Vennam are Indian women compound archers; the ticked name is the one that does not belong to that group."
+},
+{
+"id": "OF-G4-2018-151",
+"s": "G",
+"u": "0",
+"t": "இந்திய-இஸ்ரேல் வேளாண் திட்டம்",
+"te": "Indo-Israel agriculture project",
+"q": "சமீபத்தில் இந்திய–இஸ்ரேல் கூட்டு வேளாண்மை திட்டத்தின் கீழ் மலர் வளர்ப்பு மையம் எங்கு தொடங்கப்பட்டது?",
+"o": [
+"தோவாளை, கன்னியாகுமரி மாவட்டம்",
+"தளி, கிருஷ்ணகிரி மாவட்டம்",
+"அண்ணாநகர், சென்னை",
+"குன்னூர், நீலகிரி மாவட்டம்"
+],
+"a": 1,
+"x": "இந்திய-இஸ்ரேல் வேளாண் திட்டத்தின் கீழ் கொய்மலர்களுக்கான மகத்துவ மையம் கிருஷ்ணகிரி மாவட்டம் தளியில் அமைக்கப்பட்டது.",
+"src": "OF",
+"y": 2018,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Mention the floriculture centre started recently under the Indo Israel joint agreement on agricultural project.",
+"oe": [
+"Thovalai, Kanyakumari District",
+"Thally, Krishnagiri District",
+"Anna Nagar, Chennai",
+"Connoor, Nilagiri District"
+],
+"xe": "The Centre of Excellence for cut flowers under the Indo-Israel Agriculture Project was set up at Thally in Krishnagiri district."
+},
+{
+"id": "OF-G4-2018-152",
+"s": "G",
+"u": "5",
+"t": "நிதி ஆயோக்",
+"te": "NITI Aayog",
+"q": "இந்தியாவின் திட்டக் கமிஷன் தற்போது எவ்வாறு அழைக்கப்படுகிறது?",
+"o": [
+"திட்டக் குழு",
+"நிதி ஆயோக் (NITI Aayog)",
+"நிதி சஞ்ஜோக் (NITI Sanjog)",
+"பாரதிய ஆயோக் மண்டல்"
+],
+"a": 1,
+"x": "திட்டக் கமிஷனுக்குப் பதிலாக 2015 ஜனவரி 1 அன்று நிதி ஆயோக் அமைக்கப்பட்டது.",
+"src": "OF",
+"y": 2018,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "The Planning Commission in India is now known as",
+"oe": [
+"Planning Council",
+"NITI Aayog",
+"NITI Sanjog",
+"Bharatiya Aayog Mandal"
+],
+"xe": "The Planning Commission was replaced by NITI Aayog on 1 January 2015."
+},
+{
+"id": "OF-G4-2018-153",
+"s": "G",
+"u": "0",
+"t": "நியமனங்கள் - உலக சுகாதார நிறுவனம்",
+"te": "Appointments - WHO",
+"q": "உலக சுகாதார நிறுவனத்தின் புதிய துணைப் பொது இயக்குநராக (திட்டம்) (Deputy Director General) நியமிக்கப்பட்டவர்",
+"o": [
+"நிஷா தேஷாய் பிஸ்வால்",
+"தினேஷ்வர் சர்மா",
+"சௌமியா சுவாமிநாதன்",
+"கௌதம் பியூபவாலா"
+],
+"a": 2,
+"x": "அப்போது ICMR தலைமை இயக்குநராக இருந்த டாக்டர் சௌமியா சுவாமிநாதன் 2017 அக்டோபரில் WHO துணைப் பொது இயக்குநராக (திட்டங்கள்) நியமிக்கப்பட்டார்.",
+"src": "OF",
+"y": 2018,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Who among the following has been appointed as the Deputy Director General for programmes of the World Health Organisation?",
+"oe": [
+"Nisha Desai Biswal",
+"Dineshwar Sharma",
+"Soumya Swaminathan",
+"Gautam Bewbawala"
+],
+"xe": "Dr. Soumya Swaminathan, then Director General of ICMR, was appointed WHO Deputy Director General for Programmes in October 2017."
+},
+{
+"id": "OF-G4-2018-154",
+"s": "G",
+"u": "0",
+"t": "மத்திய அரசுத் திட்டங்கள் - ஜவுளி",
+"te": "Central schemes - textiles",
+"q": "2017-ஆம் ஆண்டு இந்திய விசைத்தறி மற்றும் ஜவுளித் துறை, விசைத்தறி மற்றும் சிறுதொழில் நிறுவனங்கள் ஆகியவை மென்மேலும் வளர ஊக்கப்படுத்தப்பட்ட திட்டம்",
+"o": [
+"SAMPRADA",
+"DOST",
+"AARAKSHAN",
+"SAATHI"
+],
+"a": 3,
+"x": "விசைத்தறி அலகுகளுக்கு ஆற்றல் சிக்கன தொழில்நுட்பங்களை வழங்க மின்சாரம் மற்றும் ஜவுளி அமைச்சகங்கள் 2017-ல் SAATHI திட்டத்தைத் தொடங்கின.",
+"src": "OF",
+"y": 2018,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "In order to encourage the powerloom sector and help small industrious, and joint venture launched by the ministry of powerloom and textiles in 2017 is called",
+"oe": [
+"SAMPRADA",
+"DOST",
+"AARAKSHAN",
+"SAATHI"
+],
+"xe": "SAATHI (Sustainable and Accelerated Adoption of efficient Textile technologies to Help small Industries) was launched in 2017 by the Ministries of Power and Textiles for powerloom units."
+},
+{
+"id": "OF-G4-2018-156",
+"s": "G",
+"u": "1",
+"t": "தொலைத்தொடர்பு - 5G பாக்ஹவுல்",
+"te": "Telecommunication - 5G backhaul",
+"q": "செப்டம்பர் 2017-க்குள் இந்தியா, 5G-க்கு, நிலைமாற்றம் ஏற்படுத்திக் கொள்ளும் அளவிலான வலுவான 'பாக்ஹவுலை' (Backhaul) பெற்றிருக்கவில்லை. பாக்ஹவுல் என்பது இதற்கானதொரு இணைய வலை வகை",
+"o": [
+"தரவு பகுப்பாய்விற்குண்டான வாயில்",
+"மைய மாற்று நிலையத்தோடு கைப்பேசியின் தங்கு நிலையினை இணைக்கும் வலை",
+"கம்பியில்லா தரவு செலுத்துகைக்கான பிணைப்பி",
+"கைப்பேசி நுகர்வோருக்கான நெடுக்கங்காட்டி"
+],
+"a": 1,
+"x": "பாக்ஹவுல் என்பது கைப்பேசி கோபுரங்களை மைய மாற்று நிலையத்துடன் இணைக்கும் வலையமைப்பு.",
+"src": "OF",
+"y": 2018,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "India lacks a strong backhaul to get a transition to 5G with in September 2017. Backhaul is a network",
+"oe": [
+"Portal for data discrimination",
+"Connecting cell sites to central exchange",
+"Coupler for wireless data transmission",
+"Range finder for cellular consumers"
+],
+"xe": "Backhaul is the network that links mobile cell sites (towers) to the central exchange or core network."
+},
+{
+"id": "OF-G4-2018-157",
+"s": "G",
+"u": "0",
+"t": "தமிழ்நாடு - தேசிய நெடுஞ்சாலைகள்",
+"te": "Tamil Nadu - national highways",
+"q": "பட்டியலில் இருக்கும் தமிழ்நாட்டின் எந்த மாநில நெடுஞ்சாலை நவம்பர் 2017-ல் தேசிய நெடுஞ்சாலையாக மேம்படுத்தப்படவில்லை?",
+"o": [
+"திருப்பூர் – ஒட்டன்சத்திரம் மாநில நெடுஞ்சாலை",
+"சேலம் – திருப்பத்தூர் – வாணியம்பாடி மாநில நெடுஞ்சாலை",
+"கோடைகாட் – கொடைக்கானல் மாநில நெடுஞ்சாலை",
+"சென்னை – எண்ணூர் மாநில நெடுஞ்சாலை"
+],
+"a": 3,
+"x": "",
+"src": "OF",
+"y": 2018,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Which Tamil Nadu State Highway among these was not upgraded as National Highway in November 2017?",
+"oe": [
+"Tirupur – Odanchatram State Highway",
+"Salem – Tirupathur – Vaniyambadi State Highway",
+"Kodaighat – Kodaikanal State Highway",
+"Chennai – Ennore State Highway"
+]
+},
+{
+"id": "OF-G4-2018-158",
+"s": "G",
+"u": "0",
+"t": "உலகத் தமிழர் பொருளாதார மாநாடு",
+"te": "World Tamil Economic Conference",
+"q": "நான்காவது \"உலகத் தமிழர் பொருளாதார மாநாடு\" எங்கு நடைபெற்றது?",
+"o": [
+"கோவை",
+"கோலாலம்பூர்",
+"சிங்கப்பூர்",
+"டர்பன்"
+],
+"a": 3,
+"x": "நான்காவது உலகத் தமிழர் பொருளாதார மாநாடு 2017 நவம்பரில் தென்னாப்பிரிக்காவின் டர்பன் நகரில் நடைபெற்றது.",
+"src": "OF",
+"y": 2018,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Where was the Fourth World Tamil's Economic Conference held?",
+"oe": [
+"Coimbatore",
+"Kualalumpur",
+"Singapure",
+"Durban"
+],
+"xe": "The fourth World Tamils Economic Conference was held at Durban, South Africa, in November 2017."
+},
+{
+"id": "OF-G4-2018-159",
+"s": "G",
+"u": "0",
+"t": "பாதுகாப்பு - இந்திய விமானப்படை",
+"te": "Defence - Indian Air Force",
+"q": "இந்திய விமானப் படையால் 2017-ம் ஆண்டு டிசம்பர் 17-ம் நாள் அலுவல் ரீதியாக கைவிடப்பட்ட பாதுகாப்பு ஊர்தி",
+"o": [
+"P-8 ILR Maritime Reconnaissance Anti Submarine Warfare Aircraft",
+"Mi-8 Attack and Utility Helicopter",
+"P-3 Orion Anti Submarine Warfare Aircraft",
+"Mi-V5 Medium Lift Reconnaissance Aircraft"
+],
+"a": 1,
+"x": "சுமார் 45 ஆண்டு சேவைக்குப் பின் இந்திய விமானப்படை 2017 டிசம்பரில் Mi-8 ஹெலிகாப்டர்களை பணியிலிருந்து விடுவித்தது.",
+"src": "OF",
+"y": 2018,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Identify the defence equipment which was officially decommissioned on December 17, 2017 by the Indian Air Force",
+"oe": [
+"P-8 ILR Maritime Reconnaissance Anti Submarine Warfare Aircraft",
+"Mi-8 Attack and Utility Helicopter",
+"P-3 Orion Anti Submarine Warfare Aircraft",
+"Mi-V5 Medium Lift Reconnaissance Aircraft"
+],
+"xe": "The Indian Air Force phased out its Mi-8 helicopters in December 2017 after about 45 years of service."
+},
+{
+"id": "OF-G4-2018-160",
+"s": "G",
+"u": "0",
+"t": "நூல்களும் ஆசிரியர்களும்",
+"te": "Books and authors",
+"q": "2017-ம் ஆண்டு அக்டோபரில் வெளியிடப்பட்ட \"Dark horse and other plays\" என்ற நாடகத்தை வெளியிட்டவர்",
+"o": [
+"கௌரி ராம்நாராயண்",
+"கௌரி லங்கேஷ்",
+"அருண் கொலாத்கர்",
+"மகேஷ் தத்தானி"
+],
+"a": 0,
+"x": "'Dark Horse and Other Plays' என்பது சென்னை நாடகாசிரியரும் பத்திரிகையாளருமான கௌரி ராம்நாராயண் எழுதிய நாடகத் தொகுப்பு.",
+"src": "OF",
+"y": 2018,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Identify the Playwright who published the work \"Dark horse and other plays\" in October 2017?",
+"oe": [
+"Gowri Ramnarayan",
+"Gowri Lankesh",
+"Arun Kolatkar",
+"Mahesh Dattani"
+],
+"xe": "'Dark Horse and Other Plays' is a collection of plays by Chennai playwright and journalist Gowri Ramnarayan."
+},
+{
+"id": "OF-G4-2018-161",
+"s": "G",
+"u": "1",
+"t": "கருவியல் - கருச்சூழ் படலங்கள்",
+"te": "Embryology - extra-embryonic membranes",
+"q": "1. ஆம்னியான் நீர்ம ஊடகத்தைக் கருவிற்கு கொடுக்கிறது.\n2. கோரியான் அலண்டாய்ஸ் இணைந்து தாய் சேய் இணைப்பாக மாறுகிறது.\n3. யோக்சாக் நீர்ம ஊடகத்தைக் கருவிற்கு கொடுக்கிறது.\nஎது சரி?",
+"o": [
+"1, 2 தவறு",
+"1, 2 சரி",
+"2, 3 சரி",
+"1, 3 சரி"
+],
+"a": 1,
+"x": "ஆம்னியான் கருவைச் சூழ்ந்த நீர்மத்தைத் தருகிறது; கோரியானும் அலண்டாய்ஸும் இணைந்து தாய் சேய் இணைப்பாக மாறுகின்றன; யோக்சாக் நீர்ம ஊடகத்தைத் தருவதில்லை.",
+"src": "OF",
+"y": 2018,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "1. Amnion provides a fluid medium for the embryo\n2. The Chorion and Allantois fuse to form placenta\n3. Yolk sac provides a fluid medium for embryo\nChoose the correct :",
+"oe": [
+"1 and 2 are wrong",
+"1 and 2 are right",
+"2 and 3 are right",
+"1 and 3 are right"
+],
+"xe": "The amnion encloses amniotic fluid that surrounds the embryo, and the chorion and allantois fuse to form the placenta; the yolk sac does not provide the fluid medium."
+},
+{
+"id": "OF-G4-2018-162",
+"s": "G",
+"u": "1",
+"t": "தாவர உலகம்",
+"te": "Plant kingdom",
+"q": "தாவர உலகில் மிகக் குறைந்த எண்ணிக்கையில் சிற்றினங்கள் கொண்ட தாவர தொகுதி எது?",
+"o": [
+"பூஞ்சைகள்",
+"டெரிடோபைட்டா",
+"பிரையோஃபைட்டுகள்",
+"ஜிம்னோஸ்பெர்ம்கள்"
+],
+"a": 3,
+"x": "ஜிம்னோஸ்பெர்ம்களில் சுமார் ஆயிரம் சிற்றினங்கள் மட்டுமே உள்ளன; இது பூஞ்சைகள், பிரையோஃபைட்டுகள், டெரிடோபைட்டுகளை விட மிகக் குறைவு.",
+"src": "OF",
+"y": 2018,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Which group of plants species are lower in number in the plant kingdom?",
+"oe": [
+"Fungi",
+"Pteridophyta",
+"Bryophytes",
+"Gymnosperms"
+],
+"xe": "Gymnosperms have only about a thousand species, far fewer than fungi, bryophytes or pteridophytes."
+},
+{
+"id": "OF-G4-2018-163",
+"s": "G",
+"u": "1",
+"t": "ஆல்காக்கள் - பொருளாதார முக்கியத்துவம்",
+"te": "Algae - economic importance",
+"q": "எந்த வகுப்பு ஆல்காக்கள் டைனமைட்டு உற்பத்தி செய்வதில் பயன்படுகின்றன?",
+"o": [
+"குளோரோபைசி",
+"கிரைசோபைசி",
+"கிரிப்டோபைசி",
+"ஃபேயோபைசி"
+],
+"a": 1,
+"x": "டயாட்டம்கள் (கிரைசோபைசி) உருவாக்கும் டயாட்டமைட் மண் டைனமைட்டு தயாரிப்பில் உறிஞ்சு பொருளாகப் பயன்படுகிறது.",
+"src": "OF",
+"y": 2018,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Which class of algae is used in the manufacture of dynamite?",
+"oe": [
+"Chlorophyceae",
+"Chrysophyceae",
+"Cryptophyceae",
+"Pheophyceae"
+],
+"xe": "Diatoms (Chrysophyceae) form diatomaceous earth (kieselguhr), which is used as the absorbent in making dynamite."
+},
+{
+"id": "OF-G4-2018-164",
+"s": "G",
+"u": "1",
+"t": "ஊட்ட முறைகள்",
+"te": "Modes of nutrition",
+"q": "வேதி பிற சார்பு உயிரிக்கு எடுத்துக்காட்டு எது?",
+"o": [
+"மனிதன்",
+"விஸ்கம்",
+"நைட்ரசோமோனாஸ்",
+"பெக்யாடோவா"
+],
+"a": 0,
+"x": "மனிதன் பிற உயிரிகள் உருவாக்கிய கரிமப் பொருட்களிலிருந்து ஆற்றலைப் பெறுவதால் வேதி பிற சார்பு உயிரி; நைட்ரசோமோனாஸ், பெக்யாடோவா வேதி தற்சார்பு உயிரிகள்.",
+"src": "OF",
+"y": 2018,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Which is an example for chemosynthetic heterotroph?",
+"oe": [
+"Man",
+"Viscum",
+"Nitrosomonas",
+"Beggiatoa"
+],
+"xe": "Man gets energy from chemical (organic) substances made by other organisms, so he is a chemo-heterotroph; Nitrosomonas and Beggiatoa are chemosynthetic autotrophs."
+},
+{
+"id": "OF-G4-2018-165",
+"s": "M",
+"u": "1",
+"t": "பெருக்குத் தொடர்வரிசை",
+"te": "Geometric progression",
+"q": "ஒரு பெருக்குத் தொடர் வரிசையின் அடுத்தடுத்த நான்கு உறுப்புகளின் பெருக்குத் தொகை 625 எனில் முதல் உறுப்பைக் காண்க.",
+"o": [
+"15",
+"25",
+"5",
+"35"
+],
+"a": 2,
+"x": "நான்கு உறுப்புகளை a/r^3, a/r, ar, ar^3 எனக் கொள்க; பெருக்கற்பலன் a^4 = 625, எனவே a = 5.",
+"src": "OF",
+"y": 2018,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "If the product of four consecutive terms in G.P is 625. Find the first term.",
+"oe": [
+"15",
+"25",
+"5",
+"35"
+],
+"xe": "Take the four terms as a/r^3, a/r, ar, ar^3; their product is a^4 = 625, so a = 5."
+},
+{
+"id": "OF-G4-2018-166",
+"s": "M",
+"u": "1",
+"t": "இலாபம் மற்றும் நட்டம்",
+"te": "Profit and loss",
+"q": "இலாப அல்லது நட்ட சதவீதம் எப்பொழுதும் எதன் மேல் கணக்கிடப்படுகிறது?",
+"o": [
+"அடக்க விலை",
+"விற்பனை விலை",
+"இலாபம்",
+"நட்டம்"
+],
+"a": 0,
+"x": "இலாப % = (இலாபம் / அடக்க விலை) × 100; நட்ட % = (நட்டம் / அடக்க விலை) × 100.",
+"src": "OF",
+"y": 2018,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Gain or loss percent is always calculated on",
+"oe": [
+"cost price",
+"selling price",
+"gain",
+"loss"
+],
+"xe": "Gain % = (gain / cost price) × 100 and loss % = (loss / cost price) × 100."
+},
+{
+"id": "OF-G4-2018-167",
+"s": "M",
+"u": "1",
+"t": "காலம் மற்றும் தூரம்",
+"te": "Time and distance",
+"q": "ஒரு மாணவன் அவனுடைய பள்ளிக்கு செல்லும் போது மணிக்கு 3 கி.மீ வேகத்திலும் பள்ளியிலிருந்து வீடு திரும்பும் போது மணிக்கு 2 கி.மீ வேகத்திலும் செல்கிறார். மேலும் அவர் பள்ளிக்கு சென்று வர 5 மணிநேரம் எடுத்துக் கொண்டால் பள்ளிக்கும் வீட்டிற்கும் உள்ள தூரம்",
+"o": [
+"5 கி.மீ",
+"5.5 கி.மீ",
+"6 கி.மீ",
+"6.5 கி.மீ"
+],
+"a": 2,
+"x": "d/3 + d/2 = 5, எனவே 5d/6 = 5; d = 6 கி.மீ.",
+"src": "OF",
+"y": 2018,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "A student goes to his school from his house at a speed 3 km/hr and returns at a speed of 2 km/hr. If he takes 5 hours in going and coming the distance between his house and school is",
+"oe": [
+"5 km",
+"5.5 km",
+"6 km",
+"6.5 km"
+],
+"xe": "d/3 + d/2 = 5, so 5d/6 = 5 and d = 6 km."
+},
+{
+"id": "OF-G4-2018-168",
+"s": "M",
+"u": "1",
+"t": "பெருக்குத் தொடர்வரிசை",
+"te": "Geometric progression",
+"q": "x, 2x + 2, 3x + 3 என்பன ஒரு பெருக்குத் தொடர் வரிசையிலிருப்பின் 11x, 22x + 22, 33x + 33 என்ற தொடர் வரிசையானது",
+"o": [
+"ஒரு கூட்டுத் தொடர் வரிசை",
+"ஒரு பெருக்குத் தொடர் வரிசை",
+"ஒரு மாறிலித் தொடர் வரிசை",
+"ஒரு கூட்டுத் தொடர் வரிசையும் அல்ல பெருக்குத் தொடர் வரிசையும் அல்ல"
+],
+"a": 1,
+"x": "இரண்டாம் வரிசையின் ஒவ்வொரு உறுப்பும் முதல் வரிசை உறுப்பின் 11 மடங்கு; பெருக்குத் தொடரின் உறுப்புகளை ஒரு மாறிலியால் பெருக்கினாலும் அது பெருக்குத் தொடரே.",
+"src": "OF",
+"y": 2018,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "If x, 2x + 2, 3x + 3 are in G.P, then 11x, 22x + 22, 33x + 33 form",
+"oe": [
+"an A.P.",
+"a G.P.",
+"a constant sequence",
+"Neither A.P. nor a G.P."
+],
+"xe": "Each term of the second sequence is 11 times the matching term of the first; multiplying every term of a G.P. by a constant gives a G.P."
+},
+{
+"id": "OF-G4-2018-169",
+"s": "M",
+"u": "1",
+"t": "எண் கணக்குகள்",
+"te": "Number problems",
+"q": "மூன்று எண்களின் கூடுதல் 264 முதல் எண் இரண்டாவது எண் போல் இரு மடங்கு, மூன்றாவது எண் முதல் எண்ணில் மூன்றில் ஒரு பங்கு எனில் இரண்டாவது எண் யாது?",
+"o": [
+"48",
+"72",
+"54",
+"64"
+],
+"a": 1,
+"x": "இரண்டாவது எண் x எனில்: முதல் எண் = 2x, மூன்றாவது = 2x/3; 2x + x + 2x/3 = 11x/3 = 264, எனவே x = 72.",
+"src": "OF",
+"y": 2018,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "The sum of three numbers is 264 if the first number be twice the second and third number be one-third of the first, then the second number is",
+"oe": [
+"48",
+"72",
+"54",
+"64"
+],
+"xe": "Let the second number be x: first = 2x, third = 2x/3; 2x + x + 2x/3 = 11x/3 = 264, so x = 72."
+},
+{
+"id": "OF-G4-2018-170",
+"s": "M",
+"u": "1",
+"t": "தொடர்கள் - வர்க்கங்களின் கூடுதல்",
+"te": "Series - sum of squares",
+"q": "1^2 + 2^2 + 3^2 + ..... + 10^2 = 385 எனில் 2^2 + 4^2 + 6^2 + .... + 20^2 -ன் மதிப்பு",
+"o": [
+"770",
+"1150",
+"1540",
+"385 × 385"
+],
+"a": 2,
+"x": "2^2 + 4^2 + ... + 20^2 = 2^2 (1^2 + 2^2 + ... + 10^2) = 4 × 385 = 1540.",
+"src": "OF",
+"y": 2018,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "If 1^2 + 2^2 + 3^2 + ..... + 10^2 = 385 then 2^2 + 4^2 + 6^2 + .... + 20^2 is",
+"oe": [
+"770",
+"1150",
+"1540",
+"385 × 385"
+],
+"xe": "2^2 + 4^2 + ... + 20^2 = 2^2 (1^2 + 2^2 + ... + 10^2) = 4 × 385 = 1540."
+},
+{
+"id": "OF-G4-2018-171",
+"s": "M",
+"u": "1",
+"t": "சதவீதம் மற்றும் விகிதம்",
+"te": "Percentage and ratio",
+"q": "y-ன் x %-க்கும் x-ன் y% இடையே, விகித பின்னத்தின் மதிப்பு",
+"o": [
+"1/xy",
+"xy",
+"x/y",
+"1"
+],
+"a": 3,
+"x": "y-ன் x% = xy/100, x-ன் y% = xy/100; எனவே விகிதம் 1.",
+"src": "OF",
+"y": 2018,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "In the ratio x % of y to y % of x, its fraction value is equals to",
+"oe": [
+"1/xy",
+"xy",
+"x/y",
+"1"
+],
+"xe": "x% of y = xy/100 and y% of x = xy/100, so the ratio is 1."
+},
+{
+"id": "OF-G4-2018-172",
+"s": "M",
+"u": "1",
+"t": "வயது கணக்குகள்",
+"te": "Problems on ages",
+"q": "அருணின் தற்போதைய வயது அவருடைய தந்தையின் வயதில் பாதியாகும். பன்னிரண்டு ஆண்டுகட்கு முன்பு தந்தையின் வயதானது அருணின் வயதைப் போல மும்மடங்காக இருந்தது. தற்போது தந்தையின் வயது",
+"o": [
+"24 ஆண்டுகள்",
+"36 ஆண்டுகள்",
+"48 ஆண்டுகள்",
+"50 ஆண்டுகள்"
+],
+"a": 2,
+"x": "அருண் = x, தந்தை = 2x; 2x – 12 = 3(x – 12) எனில் x = 24; தந்தையின் வயது 48 ஆண்டுகள்.",
+"src": "OF",
+"y": 2018,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Arun is now half as old as his father. Twelve years ago the father's age was three times as old as Arun. Now the present age of his father's age is",
+"oe": [
+"24 years",
+"36 years",
+"48 years",
+"50 years"
+],
+"xe": "Let Arun = x and father = 2x; 2x – 12 = 3(x – 12) gives x = 24, so the father is 48 years."
+},
+{
+"id": "OF-G4-2018-173",
+"s": "M",
+"u": "1",
+"t": "கூட்டு மற்றும் பெருக்குத் தொடர்வரிசைகள்",
+"te": "Arithmetic and geometric progressions",
+"q": "a, b, c என்பன ஒரு கூட்டுத் தொடர்வரிசையில் உள்ளன எனில் 3^a, 3^b, 3^c ஆகியவை ———— என்ற தொடர்வரிசையில் உள்ளது.",
+"o": [
+"A.P.",
+"G.P.",
+"A.P. மற்றும் G.P.",
+"ஏதும் இல்லை"
+],
+"a": 1,
+"x": "b – a = c – b = d; எனவே 3^b/3^a = 3^c/3^b = 3^d என்ற மாறா விகிதம்; ஆகவே G.P.",
+"src": "OF",
+"y": 2018,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "If a, b, c are in A.P., then 3^a, 3^b, 3^c are in",
+"oe": [
+"A.P.",
+"G.P.",
+"A.P. and G.P.",
+"None of these"
+],
+"xe": "b – a = c – b = d, so 3^b/3^a = 3^c/3^b = 3^d, a constant ratio; hence a G.P."
+},
+{
+"id": "OF-G4-2018-174",
+"s": "M",
+"u": "1",
+"t": "பெருக்குத் தொடர் - முடிவிலி வரை கூடுதல்",
+"te": "Geometric series - sum to infinity",
+"q": "–1 < r < 1 எனில் முடிவிலி வரை பெருக்குத் தொடரின் கூடுதல்",
+"o": [
+"a(r^n – 1)/(r – 1)",
+"a(1 – r^n)/(1 – r)",
+"a/(1 – r)",
+"na"
+],
+"a": 2,
+"x": "|r| < 1 எனில் n அதிகரிக்கும்போது r^n பூச்சியத்தை நெருங்கும்; எனவே a(1 – r^n)/(1 – r) என்பது a/(1 – r) ஆகும்.",
+"src": "OF",
+"y": 2018,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "If –1 < r < 1, then the sum of infinite number of a geometric series is",
+"oe": [
+"a(r^n – 1)/(r – 1)",
+"a(1 – r^n)/(1 – r)",
+"a/(1 – r)",
+"na"
+],
+"xe": "When |r| < 1, r^n tends to 0 as n grows, so a(1 – r^n)/(1 – r) becomes a/(1 – r)."
+},
+{
+"id": "OF-G4-2018-175",
+"s": "M",
+"u": "1",
+"t": "வடிவியல் - வட்டம்",
+"te": "Geometry - circles",
+"q": "அரைவட்டத்தில் அமையும் கோணம் ————.",
+"o": [
+"குறுங்கோணம்",
+"விரிகோணம்",
+"நேர் கோணம்",
+"செங்கோணம்"
+],
+"a": 3,
+"x": "விட்டம் வட்டத்தின் மீதுள்ள எந்தப் புள்ளியிலும் தாங்கும் கோணம் 90°.",
+"src": "OF",
+"y": 2018,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "The angle in a semi circle is a ————.",
+"oe": [
+"acute angle",
+"obtuse angle",
+"straight angle",
+"right angle"
+],
+"xe": "The angle subtended by a diameter at any point on the circle is 90°."
+},
+{
+"id": "OF-G4-2018-176",
+"s": "M",
+"u": "1",
+"t": "விகிதம் மற்றும் விகிதசமம்",
+"te": "Ratio and proportion",
+"q": "a/3 = b/4 = c/7 எனில் (a + b + c)/c என்பது",
+"o": [
+"7",
+"2",
+"1/2",
+"1/7"
+],
+"a": 1,
+"x": "a = 3k, b = 4k, c = 7k எனில் (3k + 4k + 7k)/7k = 14/7 = 2.",
+"src": "OF",
+"y": 2018,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "If a/3 = b/4 = c/7 then (a + b + c)/c is",
+"oe": [
+"7",
+"2",
+"1/2",
+"1/7"
+],
+"xe": "Let a = 3k, b = 4k, c = 7k; (3k + 4k + 7k)/7k = 14/7 = 2."
+},
+{
+"id": "OF-G4-2018-177",
+"s": "M",
+"u": "1",
+"t": "விகிதங்களை ஒப்பிடுதல்",
+"te": "Comparison of ratios",
+"q": "2:3, 3:5, 4:7, 5:8 இவற்றில் பெரியது எது?",
+"o": [
+"3:5",
+"4:7",
+"5:8",
+"2:3"
+],
+"a": 3,
+"x": "2/3 = 0.667, 3/5 = 0.6, 4/7 = 0.571, 5/8 = 0.625; பெரியது 2:3.",
+"src": "OF",
+"y": 2018,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Which is biggest ratio?\n2:3, 3:5, 4:7, 5:8",
+"oe": [
+"3:5",
+"4:7",
+"5:8",
+"2:3"
+],
+"xe": "2/3 = 0.667, 3/5 = 0.6, 4/7 = 0.571, 5/8 = 0.625; the biggest is 2:3."
+},
+{
+"id": "OF-G4-2018-178",
+"s": "G",
+"u": "0",
+"t": "இந்திய நகரங்கள் - முதன்மைகள்",
+"te": "Indian cities - firsts",
+"q": "இந்தியாவில் தனக்கென்று சின்னத்தை பெற்ற முதல் நகரம் எது?",
+"o": [
+"பூனா",
+"பெங்களூரு",
+"சென்னை",
+"டெல்லி"
+],
+"a": 1,
+"x": "2017 டிசம்பரில் தனக்கென சின்னத்தை வெளியிட்ட முதல் இந்திய நகரம் பெங்களூரு.",
+"src": "OF",
+"y": 2018,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "———— is the first Indian city to get its own logo.",
+"oe": [
+"Pune",
+"Bengaluru",
+"Chennai",
+"Delhi"
+],
+"xe": "Bengaluru became the first Indian city to have its own logo, unveiled in December 2017."
+},
+{
+"id": "OF-G4-2018-179",
+"s": "G",
+"u": "4",
+"t": "இந்திய தலைமை வழக்குரைஞர்",
+"te": "Attorney General of India",
+"q": "சட்ட அலுவலர்கள் மற்றும் மத்திய அரசு தலைமை வழக்குரைஞர்களை எந்த விதியின் கீழ் இந்திய குடியரசு தலைவர் நியமிக்கின்றார்?",
+"o": [
+"விதி 66",
+"விதி 67",
+"விதி 76",
+"விதி 96"
+],
+"a": 2,
+"x": "விதி 76-ன் கீழ் இந்திய தலைமை வழக்குரைஞரை குடியரசுத் தலைவர் நியமிக்கிறார்.",
+"src": "OF",
+"y": 2018,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "In which Article make provision for the appointment of a law officer, the Attorney General by President of India?",
+"oe": [
+"Article 66",
+"Article 67",
+"Article 76",
+"Article 96"
+],
+"xe": "Article 76 provides for the Attorney General for India, appointed by the President."
+},
+{
+"id": "OF-G4-2018-180",
+"s": "G",
+"u": "4",
+"t": "கல்வி உரிமைச் சட்டம்",
+"te": "Right to Education",
+"q": "இந்திய அரசு கல்வி உரிமைச் சட்டத்தை நடைமுறைப்படுத்திய நாள்",
+"o": [
+"15 ஆகஸ்ட் 1947",
+"26 ஜனவரி 1950",
+"1 ஏப்ரல் 2010",
+"2 அக்டோபர் 2012"
+],
+"a": 2,
+"x": "குழந்தைகளுக்கான இலவச மற்றும் கட்டாயக் கல்வி உரிமைச் சட்டம், 2009, 2010 ஏப்ரல் 1 முதல் நடைமுறைக்கு வந்தது.",
+"src": "OF",
+"y": 2018,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "The Government of India introduced the Rights to Education on",
+"oe": [
+"15th August 1947",
+"26th January 1950",
+"1st April 2010",
+"2nd October 2012"
+],
+"xe": "The Right of Children to Free and Compulsory Education Act, 2009 came into force on 1 April 2010."
+},
+{
+"id": "OF-G4-2018-181",
+"s": "G",
+"u": "4",
+"t": "லோக் அதாலத் - சட்டப் பணிகள் ஆணையச் சட்டம்",
+"te": "Lok Adalat - Legal Services Authorities Act",
+"q": "உரிமை பணிச் சட்டம் (லோக் அதலத்) எந்த ஆண்டு நிறைவேற்றப்பட்டது?",
+"o": [
+"1985",
+"1987",
+"1986",
+"1988"
+],
+"a": 1,
+"x": "லோக் அதாலத்துகளுக்கு சட்டபூர்வ அங்கீகாரம் அளித்த சட்டப் பணிகள் ஆணையச் சட்டம் 1987-ல் நிறைவேற்றப்பட்டது.",
+"src": "OF",
+"y": 2018,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "When was the Legal Services Authority Act (Lok Adalat) passed?",
+"oe": [
+"1985",
+"1987",
+"1986",
+"1988"
+],
+"xe": "The Legal Services Authorities Act, which gave statutory status to Lok Adalats, was passed in 1987."
+},
+{
+"id": "OF-G4-2018-182",
+"s": "G",
+"u": "4",
+"t": "தேசியக் கொடி விதிகள்",
+"te": "National flag code",
+"q": "தேசிய கொடி பற்றிய தவறான விதியை கண்டுபிடிக்க",
+"o": [
+"தேசியக் கொடியை ஏற்றும் போதும் இறக்கும் போதும் கவனமாகச் செயல்பட வேண்டும்",
+"சூரியன் மறையும் முன் தேசியக் கொடியை இறக்கி விட வேண்டும்",
+"வேறு எந்த ஒரு கொடியையும் நமது தேசியக் கொடியின் இடது புறமோ அல்லது கொடியை விட உயரமாகவோ பறக்கவிடக் கூடாது",
+"கொடியை கம்பத்தில் ஏற்றும் போது நாம் நேராக நிற்க வேண்டும்"
+],
+"a": 2,
+"x": "வேறு எந்தக் கொடியையும் தேசியக் கொடியை விட உயரமாகவோ அதன் வலது புறமோ பறக்கவிடக் கூடாது என்பதே விதி; 'இடது புறம்' என்பது தவறு.",
+"src": "OF",
+"y": 2018,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Find out the wrong rules of the national flag.",
+"oe": [
+"The national flag should be raised and lowered carefully",
+"We must lower it before sun set",
+"No other flag should be placed higher than it nor should any flag be placed to its left",
+"We must stand in attention when the flag is hoisted"
+],
+"xe": "The rule is that no other flag should be placed higher than the national flag or to its right; so the statement saying 'to its left' is wrong."
+},
+{
+"id": "OF-G4-2018-183",
+"s": "G",
+"u": "4",
+"t": "அரசு நெறிமுறைக் கோட்பாடுகள்",
+"te": "Directive Principles of State Policy",
+"q": "இந்திய அரசியல் சட்ட விதி 41 கூறுவது",
+"o": [
+"வேலைக்கு உரிமை",
+"சொத்துக்கு உரிமை",
+"வாழ்வுக்கு உரிமை",
+"சுரண்டலுக்கு எதிரான உரிமை"
+],
+"a": 0,
+"x": "விதி 41 (அரசு நெறிமுறைக் கோட்பாடு) வேலை, கல்வி மற்றும் சில சூழல்களில் பொது உதவி பெறும் உரிமை பற்றிக் கூறுகிறது.",
+"src": "OF",
+"y": 2018,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Article 41 of the Constitution of India guarantees",
+"oe": [
+"Right to work",
+"Right to property",
+"Right to live",
+"Right Against Exploitation"
+],
+"xe": "Article 41 (a Directive Principle) deals with the right to work, to education and to public assistance in certain cases."
+},
+{
+"id": "OF-G4-2018-184",
+"s": "G",
+"u": "4",
+"t": "குடியரசுத் துணைத் தலைவர்",
+"te": "Vice President of India",
+"q": "குடியரசுத் துணைத் தலைவர் பதவி பற்றி எந்த அரசியலமைப்பு சட்டப்பிரிவு கூறுகிறது?",
+"o": [
+"53",
+"356",
+"360",
+"63"
+],
+"a": 3,
+"x": "விதி 63 'இந்தியாவிற்கு ஒரு குடியரசுத் துணைத் தலைவர் இருப்பார்' எனக் கூறுகிறது.",
+"src": "OF",
+"y": 2018,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "The article of the Constitution provides for a Vice President",
+"oe": [
+"Article 53",
+"Article 356",
+"Article 360",
+"Article 63"
+],
+"xe": "Article 63 states that there shall be a Vice-President of India."
+},
+{
+"id": "OF-G4-2018-185",
+"s": "G",
+"u": "2",
+"t": "புவியின் இயக்கங்கள்",
+"te": "Earth's movements",
+"q": "கீழ்காணும் வாக்கியங்களை அடிப்படையாக கொண்டு சரியான விடையை கொடுக்கப்பட்டுள்ள குறியீடுகளில் இருந்து தேர்வு செய்க.\nகூற்று (A) : பூமி தன்னைத்தானே சுற்றிக்கொள்வதை தற்சுழற்சி என்கிறோம்.\nகாரணம் (R) : தற்சுழற்சி இயக்கம் காரணமாகத்தான் பருவகாலம் உருவாகிறது.",
+"o": [
+"(A) மட்டும் சரி (R) தவறு",
+"(A) மற்றும் (R) இரண்டும் சரி மேலும் (R), (A) உடைய சரியான விளக்கமாகும்",
+"(A) மற்றும் (R) இரண்டும் தவறு",
+"(A) மற்றும் (R) இரண்டும் சரி ஆனால் (R), (A) உடைய சரியான விளக்கமல்ல"
+],
+"a": 0,
+"x": "தற்சுழற்சி இரவு பகலை உண்டாக்குகிறது; பருவகாலங்கள் சாய்ந்த அச்சுடன் பூமி சூரியனைச் சுற்றி வருவதால் (சுற்றுகை) உருவாகின்றன.",
+"src": "OF",
+"y": 2018,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Consider the following statement, choose the correct answer from the codes given below.\nAssertion (A) : The motion of the Earth rotate on its axis called rotation.\nReasons (R) : Rotation movement causes seasons",
+"oe": [
+"(A) alone is correct (R) is incorrect",
+"(A) and (R) are correct and (R) is the correct explanation of (A)",
+"(A) and (R) are incorrect",
+"(A) and (R) are correct but (R) is not the correct explanation of (A)"
+],
+"xe": "Rotation is the Earth spinning on its axis and it causes day and night; seasons are caused by revolution around the Sun with a tilted axis."
+},
+{
+"id": "OF-G4-2018-186",
+"s": "G",
+"u": "2",
+"t": "முக்கிய தினங்கள் - சுற்றுச்சூழல்",
+"te": "Important days - environment",
+"q": "உலக காடுகள் தினம் கொண்டாடப்படும் நாள் எது?",
+"o": [
+"மார்ச் 8",
+"மார்ச் 21",
+"மார்ச் 22",
+"மார்ச் 23"
+],
+"a": 1,
+"x": "உலக காடுகள் தினம் மார்ச் 21 அன்று கொண்டாடப்படுகிறது; மார்ச் 22 உலக நீர் தினம்.",
+"src": "OF",
+"y": 2018,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "World Forest Day is celebrated on",
+"oe": [
+"March 8",
+"March 21",
+"March 22",
+"March 23"
+],
+"xe": "World Forest Day is observed on 21 March; 22 March is World Water Day."
+},
+{
+"id": "OF-G4-2018-187",
+"s": "G",
+"u": "5",
+"t": "பெண் தொழில் முனைவோர் மேம்பாடு",
+"te": "Women entrepreneurship development",
+"q": "தொழில் முனைவு முன்னேற்றத்துக்கான திட்டம் (EDP) தொடர்புடையது",
+"o": [
+"எழுத்தறிவின்மையை ஒழிப்பதற்கான திட்டம்",
+"பெண்களின் ஆற்றலை நிரூபணம் செய்ய உதவும் திட்டம்",
+"பெண்களின் தனித்திறமைகளை வெளிக்கொணர்தல்",
+"வறுமையை ஒழிப்பதற்கான திட்டம்"
+],
+"a": 2,
+"x": "",
+"src": "OF",
+"y": 2018,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Entrepreneurship Development Programme (EDP) is associated with",
+"oe": [
+"Eradication of illiteracy",
+"To make and prove womens potential",
+"To bring out the talents of women",
+"Eradication of poverty"
+]
+},
+{
+"id": "OF-G4-2018-189",
+"s": "G",
+"u": "6",
+"t": "சங்க இலக்கியம்",
+"te": "Sangam literature",
+"q": "எந்த ஒன்று சங்கத் தமிழின் சமுதாய நிலையை விளக்குகிறது?",
+"o": [
+"எட்டுத்தொகை",
+"பத்துப்பாட்டு",
+"தொல்காப்பியத்தில் உள்ள பொருளதிகாரம்",
+"சிலப்பதிகாரம்"
+],
+"a": 2,
+"x": "தொல்காப்பியத்தின் பொருளதிகாரம் மக்களின் அக, புற வாழ்வை விளக்குவதால் சங்கத் தமிழரின் சமுதாய நிலையைக் காட்டுகிறது.",
+"src": "OF",
+"y": 2018,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "In which one describes the social conditions of the Sangam Tamils?",
+"oe": [
+"Ettuthogai",
+"Pathupattu",
+"Porulathikaram in Tolkappiam",
+"Silapadhikaram"
+],
+"xe": "The Porulathikaram section of Tolkappiyam deals with the life of the people (akam and puram), and so describes the social conditions of the Sangam Tamils."
+},
+{
+"id": "OF-G4-2018-190",
+"s": "G",
+"u": "3",
+"t": "விஜயநகர், பாமினி - இலக்கியமும் கட்டடங்களும்",
+"te": "Vijayanagar and Bahmani - literature and monuments",
+"q": "வரிசை I உடன் வரிசை IIயினைப் பொருத்தி வரிசைகளுக்கு கீழ் கொடுக்கப்பட்டுள்ள தொகுப்பிலிருந்து சரியான விடையினை தேர்வு செய்க :\nவரிசை I - வரிசை II\n(a) ஆமுக்தமாலியதா - 1. குல்பர்க்கா\n(b) ஜூம்மா மசூதி - 2. பீஜப்பூர்\n(c) கோல்கும்பா - 3. சமஸ்கிருதம்\n(d) ஜாம்பவதி கல்யாணம் - 4. தெலுங்கு",
+"o": [
+"(a)-1, (b)-3, (c)-2, (d)-4",
+"(a)-3, (b)-2, (c)-4, (d)-1",
+"(a)-4, (b)-1, (c)-2, (d)-3",
+"(a)-2, (b)-4, (c)-3, (d)-1"
+],
+"a": 2,
+"x": "கிருஷ்ணதேவராயர் ஆமுக்தமாலியதாவை தெலுங்கிலும், ஜாம்பவதி கல்யாணத்தை சமஸ்கிருதத்திலும் எழுதினார்; ஜூம்மா மசூதி குல்பர்க்காவிலும், கோல்கும்பா பீஜப்பூரிலும் உள்ளன.",
+"src": "OF",
+"y": 2018,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Match List I with List II and select the correct answer using the code given below the list :\nList I - List II\n(a) Amuktamalyada - 1. Gulbarga\n(b) Juma masjid - 2. Bijapur\n(c) Golgumbaz - 3. Sanskrit\n(d) Jambavathi kalyanam - 4. Telugu",
+"oe": [
+"(a)-1, (b)-3, (c)-2, (d)-4",
+"(a)-3, (b)-2, (c)-4, (d)-1",
+"(a)-4, (b)-1, (c)-2, (d)-3",
+"(a)-2, (b)-4, (c)-3, (d)-1"
+],
+"xe": "Krishnadevaraya wrote Amuktamalyada in Telugu and Jambavati Kalyanam in Sanskrit; the Juma Masjid is at Gulbarga and the Gol Gumbaz at Bijapur."
+},
+{
+"id": "OF-G4-2018-191",
+"s": "G",
+"u": "3",
+"t": "வரலாற்றுச் சின்னங்கள் - சாஞ்சி",
+"te": "Monuments - Sanchi",
+"q": "போபால் அரசியார்களான ஷாஜஹான் பேகமும், சுல்தானா ஜெஹான் பேகமும் இந்த வரலாற்று சின்னத்தை செப்பனிட ஏராளமான பணத்தை வாரி வழங்கினர்",
+"o": [
+"சாரநாத் கல்தூண்",
+"சாஞ்சி ஸ்தூபி",
+"உமாயூன் கல்லறை",
+"ஷெர்ஷாவின் நினைவிடம்"
+],
+"a": 1,
+"x": "சாஞ்சி முன்னாள் போபால் அரசில் அமைந்துள்ளது; அதன் அரசியர்களான ஷாஜஹான் பேகமும் சுல்தான் ஜெஹான் பேகமும் சாஞ்சி ஸ்தூபியைப் பாதுகாக்க நிதி வழங்கினர்.",
+"src": "OF",
+"y": 2018,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "The rulers of Bhopal Shajehan Begum and Sultana Jehan Begum provided monetary support for the preservation of the ancient site",
+"oe": [
+"Saranath pillar",
+"Sanchi stupi",
+"Humayun tomb",
+"Shersha's tomb"
+],
+"xe": "Sanchi lies in the former Bhopal state; its rulers Shahjehan Begum and Sultan Jehan Begum gave money for the preservation of the Sanchi stupa."
+},
+{
+"id": "OF-G4-2018-192",
+"s": "G",
+"u": "3",
+"t": "சூர் வம்சம் - ஷெர்ஷா",
+"te": "Sur dynasty - Sher Shah",
+"q": "பரீத்தின் உண்மையான பெயர்",
+"o": [
+"ஷெர்ஷா",
+"இப்ராஹிம் லோடி",
+"சிக்கந்தர் லோடி",
+"அலாவுதீன்"
+],
+"a": 0,
+"x": "ஷெர்ஷா சூரின் இயற்பெயர் பரீத்.",
+"src": "OF",
+"y": 2018,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Farid was the original name of",
+"oe": [
+"Shershah",
+"Ibrahim Lodi",
+"Sikandar Lodi",
+"Ala-ud-din"
+],
+"xe": "Sher Shah Sur's original name was Farid."
+},
+{
+"id": "OF-G4-2018-193",
+"s": "G",
+"u": "3",
+"t": "இந்தியாவில் ஐரோப்பியர் - பிரெஞ்சுக்காரர்",
+"te": "Europeans in India - French",
+"q": "புதுச்சேரியை பிரெஞ்சுக்காரர்களுக்கு வழங்கியவர் யார்?",
+"o": [
+"பஹலூல் கான் லோடி",
+"இப்ராகிம் லோடி",
+"ஷேர்கான் லோடி",
+"இல்துமிஷ்"
+],
+"a": 2,
+"x": "பிரான்சுவா மார்ட்டின் 1674-ல் பீஜப்பூர் சுல்தானின் ஆளுநரான ஷேர்கான் லோடியிடமிருந்து புதுச்சேரியைப் பெற்றார்.",
+"src": "OF",
+"y": 2018,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Find the name of the ruler who gave Pondicherry to French",
+"oe": [
+"Fahlul Khan Lodi",
+"Ibrahim Lodi",
+"Sherkhan Lodi",
+"Iltutmish"
+],
+"xe": "Francois Martin obtained Pondicherry in 1674 from Sher Khan Lodi, the governor of the Bijapur Sultan."
+},
+{
+"id": "OF-G4-2018-194",
+"s": "G",
+"u": "3",
+"t": "மராத்தியர் - சிவாஜி",
+"te": "Marathas - Shivaji",
+"q": "சிவாஜியின் முடிசூட்டு விழா நடைபெற்ற கோட்டை",
+"o": [
+"தோர்னா",
+"ரெய்கார்",
+"கல்யாண்",
+"புரந்தர்"
+],
+"a": 1,
+"x": "சிவாஜி 1674-ல் ரெய்கார் கோட்டையில் சத்ரபதியாக முடிசூட்டிக் கொண்டார்.",
+"src": "OF",
+"y": 2018,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Shivaji got himself coronated at",
+"oe": [
+"Torna",
+"Raigarh",
+"Kalyan",
+"Purandhar"
+],
+"xe": "Shivaji was crowned Chhatrapati at Raigarh fort in 1674."
+},
+{
+"id": "OF-G4-2018-195",
+"s": "G",
+"u": "3",
+"t": "டெல்லி சுல்தானியம் - குதுப்மினார்",
+"te": "Delhi Sultanate - Qutb Minar",
+"q": "குதுப்மினார் என்னும் கோபுர கட்டுமானப் பணிகளைத் தொடக்கி வைத்தவர்",
+"o": [
+"இல்துமிஷ்",
+"ஆரம் ஷா",
+"குத்புதீன் ஐபெக்",
+"பிரோஸ் ஷா"
+],
+"a": 2,
+"x": "குதுப்மினார் கட்டுமானத்தை குத்புதீன் ஐபெக் தொடங்கினார்; இல்துமிஷ் நிறைவு செய்தார்.",
+"src": "OF",
+"y": 2018,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "The construction of Qutb Minar was started by",
+"oe": [
+"Iltutmish",
+"Aram Shah",
+"Qutb-ud-din-Aibak",
+"Firoz Shah"
+],
+"xe": "Qutb-ud-din Aibak began the Qutb Minar and Iltutmish completed it."
+},
+{
+"id": "OF-G4-2018-196",
+"s": "G",
+"u": "5",
+"t": "வேளாண் விலைக் கொள்கை",
+"te": "Agricultural price policy",
+"q": "புதிய வேளாண் விலைக் கொள்கை வெளியிடப்பட்ட ஆண்டு",
+"o": [
+"1984",
+"1976",
+"1996",
+"1986"
+],
+"a": 3,
+"x": "இந்திய அரசு புதிய வேளாண் விலைக் கொள்கையை 1986-ல் அறிவித்தது.",
+"src": "OF",
+"y": 2018,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "New Agricultural Price Policy was announced in the year",
+"oe": [
+"1984",
+"1976",
+"1996",
+"1986"
+],
+"xe": "The Government of India announced the new (long-term) Agricultural Price Policy in 1986."
+},
+{
+"id": "OF-G4-2018-197",
+"s": "G",
+"u": "5",
+"t": "கல்விப் பொருளியல்",
+"te": "Economics of education",
+"q": "கல்வி பற்றிய பொருளியலை உருவாக்கியவர்",
+"o": [
+"மார்ஷல்",
+"காரல் மார்க்ஸ்",
+"ஸ்கல்ட்ஸ்",
+"கீன்சு"
+],
+"a": 2,
+"x": "தியோடர் W. ஸ்கல்ட்ஸ் 1960-ல் 'மனித மூலதனத்தில் முதலீடு' என்ற உரையின் மூலம் கல்விப் பொருளியலைத் தோற்றுவித்தார்.",
+"src": "OF",
+"y": 2018,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "The birth of economics of education was announced by",
+"oe": [
+"Marshall",
+"Karl Marx",
+"Schultz",
+"Keynes"
+],
+"xe": "Theodore W. Schultz, in his 1960 address 'Investment in Human Capital', is credited with founding the economics of education."
+},
+{
+"id": "OF-G4-2018-198",
+"s": "G",
+"u": "4",
+"t": "முக்கிய தேசிய தினங்கள்",
+"te": "Important national days",
+"q": "தேசிய ஒருமைப்பாடு தினம் கொண்டாடும் நாள் எது?",
+"o": [
+"நவம்பர்-19",
+"அக்டோபர்-20",
+"ஜூன்-10",
+"ஆகஸ்டு-12"
+],
+"a": 0,
+"x": "இந்திரா காந்தியின் பிறந்த நாளான நவம்பர் 19 தேசிய ஒருமைப்பாடு தினமாகக் கொண்டாடப்படுகிறது.",
+"src": "OF",
+"y": 2018,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "National Integration Day celebrated in",
+"oe": [
+"November-19",
+"October-20",
+"June-10",
+"August-12"
+],
+"xe": "National Integration Day is observed on 19 November, the birth anniversary of Indira Gandhi."
+},
+{
+"id": "OF-G4-2018-199",
+"s": "G",
+"u": "5",
+"t": "ஊரக வளர்ச்சி மற்றும் நலத் திட்டங்கள்",
+"te": "Rural development and welfare schemes",
+"q": "பொருத்துக :\n(a) ஜவஹர் கிராம் வேலைவாய்ப்புத் திட்டம் - 1. 1993\n(b) நாட்டு சமூக உதவித் திட்டம் - 2. 1977\n(c) வேலைவாய்ப்பு உறுதித் திட்டம் - 3. 1995\n(d) கிராம ஒருங்கிணைந்த வளர்ச்சித் திட்டம் - 4. 1999",
+"o": [
+"(a)-3, (b)-2, (c)-1, (d)-4",
+"(a)-4, (b)-3, (c)-1, (d)-2",
+"(a)-4, (b)-2, (c)-1, (d)-3",
+"(a)-3, (b)-1, (c)-2, (d)-4"
+],
+"a": 1,
+"x": "ஜவஹர் கிராம் சம்ரிதி யோஜனா 1999-லும், நாட்டு சமூக உதவித் திட்டம் 1995-லும், வேலைவாய்ப்பு உறுதித் திட்டம் 1993-லும் தொடங்கப்பட்டன; IRDP 1977 உடன் பொருந்தும்.",
+"src": "OF",
+"y": 2018,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Match the following :\n(a) Jawahar Gram Samridhi Yojana - 1. 1993\n(b) National Social Assistance Programme - 2. 1977\n(c) Employment Assurance Scheme - 3. 1995\n(d) Integrated Rural Development Programme - 4. 1999",
+"oe": [
+"(a)-3, (b)-2, (c)-1, (d)-4",
+"(a)-4, (b)-3, (c)-1, (d)-2",
+"(a)-4, (b)-2, (c)-1, (d)-3",
+"(a)-3, (b)-1, (c)-2, (d)-4"
+],
+"xe": "Jawahar Gram Samridhi Yojana began in 1999, the National Social Assistance Programme in 1995 and the Employment Assurance Scheme in 1993; IRDP is matched with 1977."
+},
+{
+"id": "OF-G4-2018-200",
+"s": "G",
+"u": "5",
+"t": "பொருளியல் சிந்தனை - சமதர்மம்",
+"te": "Economic thought - socialism",
+"q": "அறிவியல் சமதர்மத்தை தோற்றுவித்தவர்",
+"o": [
+"ஆல்பிரட் மார்ஷல்",
+"கார்ல் மார்க்ஸ்",
+"J.A. சும்பீட்டர்",
+"J.M. கீன்சு"
+],
+"a": 1,
+"x": "கார்ல் மார்க்ஸ் அறிவியல் சமதர்மத்தின் தந்தையாகக் கருதப்படுகிறார்.",
+"src": "OF",
+"y": 2018,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "The founder of scientific socialism",
+"oe": [
+"Alfred Marshall",
+"Karl Marx",
+"J.A. Schumpeter",
+"J.M. Keynes"
+],
+"xe": "Karl Marx is regarded as the founder of scientific socialism."
+}
+]
+}

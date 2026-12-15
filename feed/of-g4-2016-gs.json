@@ -1,0 +1,2692 @@
+{
+"id": "of-g4-2016-gs",
+"kind": "official-paper",
+"date": "2016",
+"questions": [
+{
+"id": "OF-G4-2016-101",
+"s": "G",
+"u": "1",
+"t": "மின்னியல்",
+"te": "Electricity",
+"q": "1 கூலூம் மின்னூட்டத்தில் உள்ள எலக்ட்ரான்களின் எண்ணிக்கை எத்தனை?",
+"o": [
+"1.6×10^-19 எலக்ட்ரான்கள்",
+"6.25×10^18 எலக்ட்ரான்கள்",
+"6.25×10^-18 எலக்ட்ரான்கள்",
+"1.6×10^19 எலக்ட்ரான்கள்"
+],
+"a": 1,
+"x": "ஒரு எலக்ட்ரானின் மின்னூட்டம் 1.6×10^-19 கூலூம்; எனவே 1 கூலூம் = 1/(1.6×10^-19) = 6.25×10^18 எலக்ட்ரான்கள்.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "How many electrons are there in one coulomb charge?",
+"oe": [
+"1.6×10^-19 electrons",
+"6.25×10^18 electrons",
+"6.25×10^-18 electrons",
+"1.6×10^19 electrons"
+],
+"xe": "One electron carries 1.6×10^-19 C, so 1 C = 1/(1.6×10^-19) = 6.25×10^18 electrons."
+},
+{
+"id": "OF-G4-2016-102",
+"s": "G",
+"u": "1",
+"t": "உந்தம்",
+"te": "Momentum",
+"q": "15 கிராம் நிறையுள்ள துப்பாக்கி குண்டு 100 மீவி^-1 வேகத்தில் கிடைமட்டமாக சுடப்படுகிறது. துப்பாக்கியின் நிறை 2 கிகி எனில் சுடுவதற்கு முன் துப்பாக்கி மற்றும் குண்டு ஆகியவற்றின் மொத்த உந்தம் என்ன?",
+"o": [
+"சுழி",
+"201.5 கிகி மீவி^-1",
+"215 கிகி மீவி^-1",
+"200 கிகி மீவி^-1"
+],
+"a": 0,
+"x": "சுடுவதற்கு முன் துப்பாக்கியும் குண்டும் ஓய்வு நிலையில் உள்ளதால் மொத்த உந்தம் சுழி.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "A bullet of mass 15 g is horizontally fired with velocity 100 ms^-1 from a pistol of mass 2 kg. Total momentum of the pistol and bullet before firing is equal to",
+"oe": [
+"zero",
+"201.5 kg ms^-1",
+"215 kg ms^-1",
+"200 kg ms^-1"
+],
+"xe": "Before firing both the pistol and the bullet are at rest, so the total momentum is zero."
+},
+{
+"id": "OF-G4-2016-103",
+"s": "G",
+"u": "1",
+"t": "வேதியியல் - பூச்சிக்கொல்லிகள்",
+"te": "Chemistry - pesticides",
+"q": "DDT-யின் வேதிப்பெயர் என்ன?",
+"o": [
+"டைகுளோரோ டைபீனைல் டிரைகுளோரோ ஈத்தேன்",
+"டைகுளோரோ டைபீனைல் டிரைபுரோமோ ஈத்தேன்",
+"டைபீனைல் டைகுளோரோ டிரைகுளோரோ ஈத்தேன்",
+"டைபீனைல் டைபுரோமோ டிரைகுளோரோ ஈத்தேன்"
+],
+"a": 0,
+"x": "DDT என்பது டைகுளோரோ டைபீனைல் டிரைகுளோரோ ஈத்தேன் என்பதன் சுருக்கம்.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "What is the chemical name of DDT?",
+"oe": [
+"Dichloro diphenyl trichloro ethane",
+"Dichloro diphenyl tribromo ethane",
+"Diphenyl dichloro trichloro ethane",
+"Diphenyl dibromo trichloro ethane"
+],
+"xe": "DDT stands for Dichloro Diphenyl Trichloroethane."
+},
+{
+"id": "OF-G4-2016-104",
+"s": "G",
+"u": "1",
+"t": "மனித நோய்கள்",
+"te": "Human diseases",
+"q": "மைக்ரோஸ்போரம், எபிடெர்மோப்பைட்டான் யாவை?",
+"o": [
+"மனிதனில் நோய் ஏற்படுத்தும் பாக்டீரியாக்கள்",
+"மனிதனில் நோய் ஏற்படுத்தும் பூஞ்சைகள்",
+"மனிதனில் நோய் ஏற்படுத்தும் வைரஸ்கள்",
+"மனிதனில் நோய் ஏற்படுத்தும் புரோட்டோசோவாக்கள்"
+],
+"a": 1,
+"x": "மைக்ரோஸ்போரம், எபிடெர்மோப்பைட்டான் ஆகியவை மனிதனில் படர்தாமரை போன்ற தோல் நோய்களை ஏற்படுத்தும் பூஞ்சைகள்.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "What are Microsporum, Epidermophyton?",
+"oe": [
+"Disease causing bacteria in man",
+"Disease causing fungi in man",
+"Disease causing virus in man",
+"Disease causing protozoans in man"
+],
+"xe": "Microsporum and Epidermophyton are fungi that cause ringworm (skin infections) in humans."
+},
+{
+"id": "OF-G4-2016-105",
+"s": "G",
+"u": "1",
+"t": "ஹார்மோன்கள்",
+"te": "Hormones",
+"q": "அண்டம் விடுபடுதலைத் தூண்டும் ஹார்மோன்",
+"o": [
+"LH",
+"LTH",
+"ரெனின்",
+"அட்ரீனலின்"
+],
+"a": 0,
+"x": "பிட்யூட்டரி சுரக்கும் லூட்டினைசிங் ஹார்மோன் (LH) அண்டம் விடுபடுதலைத் தூண்டுகிறது.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Ovulation is stimulated by",
+"oe": [
+"LH",
+"LTH",
+"Renin",
+"Adrenalin"
+],
+"xe": "Luteinizing hormone (LH) from the pituitary triggers the release of the ovum from the ovary."
+},
+{
+"id": "OF-G4-2016-106",
+"s": "G",
+"u": "1",
+"t": "ஜிம்னோஸ்பெர்ம்கள்",
+"te": "Gymnosperms",
+"q": "முடக்கு வாதத்தை சரி செய்யப் பயன்படும் ஜிம்னோஸ்பெர்ம் தாவரம் எது?",
+"o": [
+"அரக்கேரியா",
+"எபிட்ரா",
+"நீட்டம்",
+"பைனஸ்"
+],
+"a": 2,
+"x": "",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Which gymnospermic plant cures rheumatism?",
+"oe": [
+"Araucaria",
+"Ephedra",
+"Gnetum",
+"Pinus"
+]
+},
+{
+"id": "OF-G4-2016-107",
+"s": "G",
+"u": "1",
+"t": "ஒட்டுண்ணித் தாவரங்கள்",
+"te": "Parasitic plants",
+"q": "கஸ்க்யூட்டா, விஸ்கம் போன்ற தாவரங்களில் காணப்படும் சிறப்பான வேர்கள் இவ்வாறு அழைக்கப்படுகின்றன.",
+"o": [
+"வேரிகள்",
+"ஹாஸ்டோரியாக்கள்",
+"ஹைப்பாக்கள்",
+"ஸ்டோலன்"
+],
+"a": 1,
+"x": "கஸ்க்யூட்டா, விஸ்கம் போன்ற ஒட்டுண்ணித் தாவரங்கள் ஹாஸ்டோரியாக்கள் எனப்படும் உறிஞ்சு வேர்கள் மூலம் ஓம்புயிரியிலிருந்து உணவைப் பெறுகின்றன.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "A special root-like structure in cuscuta and viscum is called",
+"oe": [
+"Rhizoids",
+"Haustoria",
+"Hyphae",
+"Stolens"
+],
+"xe": "Parasitic plants like Cuscuta and Viscum absorb food from the host through sucking roots called haustoria."
+},
+{
+"id": "OF-G4-2016-109",
+"s": "G",
+"u": "0",
+"t": "எரிசக்தி கண்டுபிடிப்புகள் 2016",
+"te": "Energy discoveries 2016",
+"q": "எண்ணெய் மற்றும் இயற்கை வாயு நிறுவனம் கீழ்கண்டவற்றுள் எந்தக் கனிமத்தை இந்தியப் பெருங்கடலில் ஜூலை 26/2016-ல் கண்டுபிடித்தது?",
+"o": [
+"நீரேற்றம் பெற்ற மீத்தேன்",
+"நீரேற்றம் பெற்ற பென்சீன்",
+"நீரேற்றம் பெற்ற ஈதர்கள்",
+"நீரேற்றம் பெற்ற ஆக்டேன்"
+],
+"a": 0,
+"x": "2016 ஜூலையில் ONGC இந்தியப் பெருங்கடல் பகுதியில் மீத்தேன் ஹைட்ரேட் (நீரேற்றம் பெற்ற மீத்தேன்) படிவுகளைக் கண்டுபிடித்ததாக அறிவித்தது.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Which of the following was discovered by ONGC in the Indian Ocean on 26th July 2016?",
+"oe": [
+"Hydrated Methane",
+"Hydrated Benzene",
+"Hydrated Ether",
+"Hydrated Octane"
+],
+"xe": "In July 2016 ONGC announced the discovery of large natural gas hydrate (methane hydrate) deposits in the Bay of Bengal region of the Indian Ocean."
+},
+{
+"id": "OF-G4-2016-110",
+"s": "G",
+"u": "0",
+"t": "சரக்கு மற்றும் சேவை வரி மசோதா 2016",
+"te": "GST Bill 2016",
+"q": "எந்த மசோதா இந்திய பாராளுமன்றத்தில் 2016ல் நாடு முழுவதும் ஒரே வரி விதிப்புக்காக நிறைவேற்றப்பட்டது?",
+"o": [
+"பொருட்கள் மற்றும் விற்பனை வரி",
+"சரக்கு மற்றும் சேவை வரி",
+"நேர்முக வரி",
+"மறைமுக வரி"
+],
+"a": 1,
+"x": "நாடு முழுவதும் ஒரே மறைமுக வரியைக் கொண்டுவர சரக்கு மற்றும் சேவை வரி (GST) அரசியலமைப்புத் திருத்த மசோதா 2016 ஆகஸ்டில் பாராளுமன்றத்தில் நிறைவேற்றப்பட்டது.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Which Bill was passed in the Parliament of India in 2016 to adopt Uniform Tax of States?",
+"oe": [
+"Goods and Sales Tax",
+"Goods and Service Tax",
+"Direct Tax",
+"Indirect Tax"
+],
+"xe": "The Goods and Services Tax (GST) Constitution Amendment Bill was passed by Parliament in August 2016 to bring a uniform indirect tax across the country."
+},
+{
+"id": "OF-G4-2016-111",
+"s": "G",
+"u": "0",
+"t": "நியமனங்கள் 2016",
+"te": "Appointments 2016",
+"q": "எந்த மாநிலத்தின் ஆளுநர் தமிழ்நாடு மாநிலத்தின் கூடுதல் பொறுப்பு ஆளுநராக செப்டம்பர் 2016-ல் பதவி ஏற்றார்?",
+"o": [
+"கேரளா",
+"கர்நாடகா",
+"மகாராஷ்டிரா",
+"மத்திய பிரதேசம்"
+],
+"a": 2,
+"x": "மகாராஷ்டிரா ஆளுநர் சி. வித்யாசாகர் ராவ் 2016 செப்டம்பரில் தமிழ்நாட்டின் கூடுதல் பொறுப்பு ஆளுநராகப் பதவியேற்றார்.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Which State Governor was appointed as Tamilnadu Governor additional-charge in September, 2016?",
+"oe": [
+"Kerala",
+"Karnataka",
+"Maharashtra",
+"Madhya Pradesh"
+],
+"xe": "Maharashtra Governor C. Vidyasagar Rao took additional charge as Governor of Tamil Nadu in September 2016."
+},
+{
+"id": "OF-G4-2016-112",
+"s": "G",
+"u": "0",
+"t": "கௌரவங்கள் 2016",
+"te": "Honours 2016",
+"q": "ஆகஸ்ட் மாதம், 2016-ல், ஐக்கிய நாடுகள் சபையில் எந்த இசைக் கலைஞர் கௌரவிக்கப்பட்டார்?",
+"o": [
+"M.S. சுப்புலட்சுமி",
+"ஆஷா போஸ்லே",
+"லதா மங்கேஷ்கர்",
+"M.S. இராஜலட்சுமி"
+],
+"a": 0,
+"x": "2016 ஆகஸ்டில் எம்.எஸ். சுப்புலட்சுமியின் நூற்றாண்டையொட்டி ஐக்கிய நாடுகள் சபை நினைவு அஞ்சல் தலை வெளியிட்டு அவரைக் கௌரவித்தது.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Which Musician was honoured in August 2016, by United Nations Organization for her contribution to music?",
+"oe": [
+"M.S. Subbulakshmi",
+"Asha Bhosle",
+"Lata Mangeshkar",
+"M.S. Rajalakshmi"
+],
+"xe": "In August 2016 the United Nations honoured M.S. Subbulakshmi in her birth centenary year, releasing a commemorative stamp."
+},
+{
+"id": "OF-G4-2016-113",
+"s": "G",
+"u": "0",
+"t": "விளையாட்டு விருதுகள் 2016",
+"te": "Sports awards 2016",
+"q": "2016-ஆம் ஆண்டின் 'துரோணாசார்யா' விருது பெற்றவர் இவற்றில் யார்?",
+"o": [
+"பிஸ்வேஷ்வர் நந்தி",
+"லலிதா பாபர்",
+"இராணி ராம்பால்",
+"பி.வி. சிந்து"
+],
+"a": 0,
+"x": "ஜிம்னாஸ்டிக் வீராங்கனை தீபா கர்மாகரின் பயிற்சியாளர் பிஸ்வேஷ்வர் நந்தி 2016-ல் துரோணாசார்யா விருது பெற்றார்.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Identify the 2016 Dhronacharya Awardee",
+"oe": [
+"Bishweshwar Nandi",
+"Lalitha Babar",
+"Rani Rampal",
+"P.V. Sindhu"
+],
+"xe": "Bishweshwar Nandi, coach of gymnast Dipa Karmakar, received the Dronacharya Award in 2016."
+},
+{
+"id": "OF-G4-2016-114",
+"s": "G",
+"u": "0",
+"t": "விளையாட்டு நிகழ்வுகள் 2016",
+"te": "Sports events 2016",
+"q": "ஆசிய ஜூனியர் செஸ் சாம்பியன்ஷிப் போட்டி, மே, 2016-ல் எங்கு நடைப்பெற்றது?",
+"o": [
+"சென்னை",
+"மும்பை",
+"கொல்கட்டா",
+"புது டெல்லி"
+],
+"a": 3,
+"x": "2016 மே மாத ஆசிய ஜூனியர் செஸ் சாம்பியன்ஷிப் போட்டி புது டெல்லியில் நடைபெற்றது.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "The Asian Junior Chess Championships, May 2016 was held at",
+"oe": [
+"Chennai",
+"Mumbai",
+"Kolkatta",
+"New Delhi"
+],
+"xe": "The Asian Junior Chess Championships of May 2016 were held in New Delhi."
+},
+{
+"id": "OF-G4-2016-115",
+"s": "G",
+"u": "0",
+"t": "ரியோ ஒலிம்பிக் 2016",
+"te": "Rio Olympics 2016",
+"q": "2016 ரியோ ஒலிம்பிக் போட்டியில், அரையிறுதிப் போட்டியின் போது P.V. சிந்து எந்த நாட்டு பாட்மிண்டன் வீராங்கனையைத் தோற்கடித்தார்?",
+"o": [
+"ஸ்பெயின்",
+"அமெரிக்கா",
+"ஆப்பிரிக்கா",
+"ஜப்பான்"
+],
+"a": 3,
+"x": "ரியோ 2016 ஒலிம்பிக் அரையிறுதியில் பி.வி. சிந்து ஜப்பானின் நொசோமி ஒகுஹாராவைத் தோற்கடித்தார்.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Which country's Badminton player was defeated by P.V. Sindhu in the semi-finals at the Rio 2016 Olympic games?",
+"oe": [
+"Spain",
+"America",
+"Africa",
+"Japan"
+],
+"xe": "P.V. Sindhu beat Nozomi Okuhara of Japan in the semi-final of the Rio 2016 Olympics."
+},
+{
+"id": "OF-G4-2016-116",
+"s": "G",
+"u": "0",
+"t": "உலகத் தலைவர்கள் 2016",
+"te": "World leaders 2016",
+"q": "ஜூலை 2016-ல் தெரஸா மேய் என்பவர் பிரிட்டனுடைய ___________ பெண் பிரதமராக நியமிக்கப்பட்டார்.",
+"o": [
+"முதல்",
+"இரண்டாம்",
+"பத்தாவது",
+"ஆறாவது"
+],
+"a": 1,
+"x": "மார்கரெட் தாட்சருக்குப் பிறகு தெரசா மே பிரிட்டனின் இரண்டாவது பெண் பிரதமர் ஆனார்.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "In July 2016, Theresa May was appointed as the ___________ Woman Prime Minister of UK (Britain).",
+"oe": [
+"first",
+"second",
+"tenth",
+"sixth"
+],
+"xe": "Theresa May became Britain's second woman Prime Minister, after Margaret Thatcher."
+},
+{
+"id": "OF-G4-2016-117",
+"s": "G",
+"u": "0",
+"t": "மாநாடுகள் 2016",
+"te": "Conferences 2016",
+"q": "2016-ல் புலிப் பாதுகாப்புத் திட்டம் குறித்து மூன்றாவது ஆசிய அமைச்சரவை கூட்டம் எங்கே எப்போது நடைபெற்றது?",
+"o": [
+"2016 ஒரிசாவில், ஏப்ரல் 9 முதல் 12 முடிய",
+"2016 கொல்கத்தாவில், ஏப்ரல் 14 முதல் 17 முடிய",
+"2016 புதுதில்லியில், ஏப்ரல் 11 முதல் 14 முடிய",
+"2016 மும்பையில், ஏப்ரல் 6 முதல் 9 முடிய"
+],
+"a": 2,
+"x": "புலிப் பாதுகாப்பு குறித்த மூன்றாவது ஆசிய அமைச்சர்கள் மாநாடு 2016 ஏப்ரலில் புதுதில்லியில் நடைபெற்றது.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "The Third Asian Ministerial Conference on Tiger Conservation 2016 was held",
+"oe": [
+"From April 9th to 12th 2016 at Orissa",
+"From April 14th to 17th 2016 at Calcutta",
+"From April 11th to 14th 2016 at New-Delhi",
+"From April 6th to 9th 2016 at Mumbai"
+],
+"xe": "The Third Asia Ministerial Conference on Tiger Conservation was held in New Delhi in April 2016."
+},
+{
+"id": "OF-G4-2016-118",
+"s": "G",
+"u": "4",
+"t": "அரசியலமைப்பு உருவாக்கம்",
+"te": "Making of the Constitution",
+"q": "இந்திய அரசியலமைப்பு வரைவுக் குழுவின் தலைவர்",
+"o": [
+"டாக்டர். இராஜேந்திர பிரசாத்",
+"ஜவஹர்லால் நேரு",
+"டாக்டர் பி.ஆர். அம்பேத்கார்",
+"காந்தி"
+],
+"a": 2,
+"x": "அரசியல் நிர்ணய சபையின் வரைவுக் குழுவின் தலைவர் டாக்டர் பி.ஆர். அம்பேத்கர் ஆவார்.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Indian Constitution Drafting Committee's Chairman",
+"oe": [
+"Dr. Rajendra Prasad",
+"Jawaharlal Nehru",
+"Dr. B.R. Ambedkar",
+"Gandhi"
+],
+"xe": "Dr. B.R. Ambedkar was the Chairman of the Drafting Committee of the Constituent Assembly."
+},
+{
+"id": "OF-G4-2016-119",
+"s": "G",
+"u": "4",
+"t": "அரசியலமைப்புத் திருத்தங்கள்",
+"te": "Constitutional amendments",
+"q": "எந்த வருடம் இந்திய அரசியல் அமைப்பு சட்டம் (61வது திருத்தச் சட்டம்) படி வாக்குரிமை வயது 21 வயதிலிருந்து 18 ஆக குறைக்கப்பட்டது?",
+"o": [
+"1988",
+"1987",
+"1986",
+"1985"
+],
+"a": 0,
+"x": "61வது அரசியலமைப்புத் திருத்தச் சட்டம், 1988 வாக்குரிமை வயதை 21-லிருந்து 18 ஆகக் குறைத்தது.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Which year the Constitution of India (61st Amendment Act) lowered the voting age from 21 years to 18 years?",
+"oe": [
+"1988",
+"1987",
+"1986",
+"1985"
+],
+"xe": "The 61st Constitutional Amendment Act, 1988 reduced the voting age from 21 to 18 years."
+},
+{
+"id": "OF-G4-2016-120",
+"s": "G",
+"u": "4",
+"t": "மத்திய நிர்வாகம்",
+"te": "Union executive",
+"q": "இந்திய அரசியல் அமைப்பின் சரத்து 63 குறிப்பிடுவது",
+"o": [
+"துணை குடியரசுத் தலைவர்",
+"குடியரசு தலைவர்",
+"பிரதம மந்திரி",
+"ஆளுநர்"
+],
+"a": 0,
+"x": "சரத்து 63 இந்தியாவிற்கு ஒரு துணைக் குடியரசுத் தலைவர் இருப்பார் எனக் கூறுகிறது.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Article 63 of the Indian Constitution refers to",
+"oe": [
+"Vice-President",
+"President",
+"Prime Minister",
+"Governor"
+],
+"xe": "Article 63 states that there shall be a Vice-President of India."
+},
+{
+"id": "OF-G4-2016-121",
+"s": "G",
+"u": "4",
+"t": "நிதி ஆயோக்",
+"te": "NITI Aayog",
+"q": "நித்தி அயோக்-இன் தலைவர் யார்?",
+"o": [
+"குடியரசு தலைவர்",
+"பிரதம மந்திரி",
+"துணை குடியரசு தலைவர்",
+"உச்ச நீதிமன்ற நீதிபதி"
+],
+"a": 1,
+"x": "இந்தியப் பிரதமரே நிதி ஆயோக்கின் பதவிவழித் தலைவர் ஆவார்.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Who is the chairperson of Niti Aayog?",
+"oe": [
+"President",
+"Prime Minister",
+"Vice-President",
+"Supreme Court Judge"
+],
+"xe": "The Prime Minister of India is the ex-officio Chairperson of NITI Aayog."
+},
+{
+"id": "OF-G4-2016-122",
+"s": "G",
+"u": "4",
+"t": "நீதிப் பேராணைகள்",
+"te": "Writs",
+"q": "ஆட்கொணர் நீதி பேராணை என்பது",
+"o": [
+"சட்டத்திற்கு புறம்பாக கைது செய்வதிலிருந்து மக்களை பாதுகாத்தல்",
+"விண்ணப்பதாரர்களுக்கு சட்ட உதவி அளித்து பொது சொத்தை பாதுகாத்தல்",
+"துணை நீதி மன்றங்கள் வரம்பு மீறி செயல்படுவதை தடை செய்தல்",
+"பொது அலுவலகங்களை ஆக்கிரமிப்பு செய்வதை தடை செய்தல்"
+],
+"a": 0,
+"x": "ஆட்கொணர் நீதிப் பேராணை, காவலில் வைக்கப்பட்டவரை நீதிமன்றத்தின் முன் கொண்டுவர ஆணையிட்டு, சட்டத்திற்குப் புறம்பான கைதிலிருந்து மக்களைப் பாதுகாக்கிறது.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "The writ of Habeas Corpus is",
+"oe": [
+"To safeguard people from illegal arrest",
+"The Petitioner who requires legal help to get his work done by respective Public Authorities",
+"It probability a subordinate court from acting beyond its jurisdiction",
+"It prevents usurpation of a public office"
+],
+"xe": "Habeas Corpus orders that a detained person be produced before the court, protecting people from illegal arrest and detention."
+},
+{
+"id": "OF-G4-2016-123",
+"s": "G",
+"u": "6",
+"t": "தமிழ்நாட்டில் சமூக சீர்திருத்தம்",
+"te": "Social reform in Tamil Nadu",
+"q": "சரியாக பொருத்துக :\n(a) சமூக ஏற்ற தாழ்வுகளை நீக்குவதே - 1. காலங்காலமாக பதிந்த எண்ணம்\n(b) பெண் ஆடவரை சார்ந்தே வாழ்பவர் - 2. Dr. முத்துலட்சுமியின் புகழை பரப்புகிறது\n(c) குழந்தை திருமணத்தை தடுத்து நிறுத்துவது - 3. சமூக நீதி\n(d) அடையாறு புற்றுநோய் மருத்துவமனை கொண்டு வந்தார் - 4. தடை சட்டம்",
+"o": [
+"(a)-3, (b)-1, (c)-4, (d)-2",
+"(a)-2, (b)-3, (c)-1, (d)-4",
+"(a)-1, (b)-4, (c)-2, (d)-3",
+"(a)-4, (b)-2, (c)-3, (d)-1"
+],
+"a": 0,
+"x": "சமூக ஏற்றத்தாழ்வை நீக்குவது சமூக நீதி; பெண் ஆடவரைச் சார்ந்தவர் என்பது காலங்காலமாகப் பதிந்த எண்ணம்; குழந்தைத் திருமணம் தடைச் சட்டத்தால் தடுக்கப்பட்டது; அடையாறு புற்றுநோய் மருத்துவமனையை நிறுவியவர் டாக்டர் முத்துலட்சுமி ரெட்டி.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Match the following :\n(a) To eradicate the inequality in the society - 1. Beliefs passed through the generation\n(b) Women depend on male companions - 2. It proclaims the fame of Dr. Muthu Lakshmi\n(c) To stop the customs of child marriage - 3. Social justice\n(d) Cancer institute at Adyar - 4. Prohibition",
+"oe": [
+"(a)-3, (b)-1, (c)-4, (d)-2",
+"(a)-2, (b)-3, (c)-1, (d)-4",
+"(a)-1, (b)-4, (c)-2, (d)-3",
+"(a)-4, (b)-2, (c)-3, (d)-1"
+],
+"xe": "Removing social inequality is social justice; dependence of women on men is a belief passed down through generations; child marriage was stopped by a prohibition law; the Adyar Cancer Institute was founded by Dr. Muthulakshmi Reddy."
+},
+{
+"id": "OF-G4-2016-124",
+"s": "G",
+"u": "3",
+"t": "இடைக்காலக் கட்டடக்கலை",
+"te": "Medieval architecture",
+"q": "\"முணுமுணுக்கும் அரங்கம்\"– என்று அழைக்கப்படுவது எது?",
+"o": [
+"கோல்கொண்டா",
+"கோல்கும்பாஸ்",
+"குல்பர்கா",
+"ஜூம்மா மசூதி"
+],
+"a": 1,
+"x": "பீஜப்பூரில் உள்ள கோல்கும்பாஸ், மெல்லிய ஒலியும் பலமுறை எதிரொலிக்கும் முணுமுணுக்கும் அரங்கத்திற்குப் புகழ்பெற்றது.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Which is known as the \"Murmering Auditorium\"?",
+"oe": [
+"Golkonda",
+"Golkumbas",
+"Gulberga",
+"Jumma Masjid"
+],
+"xe": "The Gol Gumbaz at Bijapur is famous for its whispering gallery, where even a faint sound echoes many times."
+},
+{
+"id": "OF-G4-2016-125",
+"s": "G",
+"u": "3",
+"t": "முகலாயப் பேரரசு",
+"te": "Mughal Empire",
+"q": "சீக்கிய குரு தேஜ் பகதூரை கொலை செய்த முகலாய மன்னன் யார்?",
+"o": [
+"அக்பர்",
+"ஔரங்கசீப்",
+"ஷாஜகான்",
+"ஜஹாங்கீர்"
+],
+"a": 1,
+"x": "ஒன்பதாவது சீக்கிய குருவான தேஜ் பகதூர் 1675-ல் ஔரங்கசீப்பின் ஆணைப்படி டெல்லியில் கொல்லப்பட்டார்.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Which Mughal King killed the Sikh Guru Tegh Bahadur?",
+"oe": [
+"Akbar",
+"Aurangazeb",
+"Shahjahan",
+"Jahangir"
+],
+"xe": "Guru Tegh Bahadur, the ninth Sikh Guru, was executed in Delhi in 1675 on the orders of Aurangzeb."
+},
+{
+"id": "OF-G4-2016-126",
+"s": "G",
+"u": "6",
+"t": "பல்லவர்கள்",
+"te": "Pallavas",
+"q": "புகழ்பெற்ற இசைக் கலைஞர் உருத்திராசாரியார் பற்றி பல்லவர்களது ___________ கல்வெட்டு குறிப்பிடுகின்றது.",
+"o": [
+"குடுமியான் மலை",
+"மாமண்டூர்",
+"உத்திரமேரூர்",
+"மகேந்திரவாடி"
+],
+"a": 0,
+"x": "பல்லவர் காலக் குடுமியான்மலை இசைக் கல்வெட்டு இசைக் கலைஞர் உருத்திராசாரியாரைக் குறிப்பிடுகிறது.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "The Pallava inscription at ___________ refers to a great musician Rudracharya.",
+"oe": [
+"Kudumiyan Malai",
+"Mamandur",
+"Uthiramerur",
+"Mahendravadi"
+],
+"xe": "The Kudumiyanmalai music inscription of the Pallava period mentions the musician Rudracharya."
+},
+{
+"id": "OF-G4-2016-127",
+"s": "G",
+"u": "6",
+"t": "களப்பிரர்கள்",
+"te": "Kalabhras",
+"q": "களப்பிரர் காலத்தில் மதுரையில் திராவிட சங்கத்தை ஏற்படுத்திய சமணத் துறவி",
+"o": [
+"வஜ்ஜிரநந்தி",
+"பார்சவ முனிவர்",
+"மகாவீரர்",
+"மகா கசபர்"
+],
+"a": 0,
+"x": "களப்பிரர் காலத்தில் சமணத் துறவி வஜ்ஜிரநந்தி மதுரையில் திராவிட சங்கத்தை நிறுவினார்.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "During the age of Kalabhras, a Jain monk who established Dravida Sangha at Madurai was",
+"oe": [
+"Vajranandhi",
+"Parsava Munivar",
+"Mahavir",
+"Maha Kasabar"
+],
+"xe": "The Jain monk Vajranandi founded the Dravida Sangha at Madurai (c. 470 CE) during the Kalabhra period."
+},
+{
+"id": "OF-G4-2016-128",
+"s": "G",
+"u": "2",
+"t": "வேளாண்மை - இழைப் பயிர்கள்",
+"te": "Agriculture - fibre crops",
+"q": "உலகில் சணல் உற்பத்தியில் முன்னணியில் உள்ள நாடுகள்",
+"o": [
+"இந்தியா மற்றும் வங்காளதேசம்",
+"இலங்கை மற்றும் பாகிஸ்தான்",
+"சீனா மற்றும் ஜப்பான்",
+"சிங்கப்பூர் மற்றும் மலேசியா"
+],
+"a": 0,
+"x": "கங்கை-பிரம்மபுத்திரா டெல்டா பகுதியில் சணல் அதிகம் விளைவதால் இந்தியாவும் வங்காளதேசமும் உலக சணல் உற்பத்தியில் முன்னணியில் உள்ளன.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "The leading producers of jute in the world is",
+"oe": [
+"India and Bangladesh",
+"Srilanka and Pakistan",
+"China and Japan",
+"Singapore and Malaysia"
+],
+"xe": "India and Bangladesh together produce most of the world's jute, grown mainly in the Ganga-Brahmaputra delta."
+},
+{
+"id": "OF-G4-2016-129",
+"s": "G",
+"u": "2",
+"t": "சூரியக் குடும்பம்",
+"te": "Solar system",
+"q": "குறுங்கோள்கள் இவைகளுக்கிடையே அமைந்துள்ளது",
+"o": [
+"செவ்வாய்க்கும் வியாழனுக்கும்",
+"பூமிக்கும் செவ்வாய்க்கும்",
+"வியாழனுக்கும் சனிக்கும்",
+"புதனுக்கும் வெள்ளிக்கும்"
+],
+"a": 0,
+"x": "குறுங்கோள் பட்டை செவ்வாய் மற்றும் வியாழன் கோள்களின் சுற்றுப்பாதைகளுக்கு இடையே அமைந்துள்ளது.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Asteroids are found between",
+"oe": [
+"Mars and Jupiter",
+"Earth and Mars",
+"Jupiter and Saturn",
+"Mercury and Venus"
+],
+"xe": "The asteroid belt lies between the orbits of Mars and Jupiter."
+},
+{
+"id": "OF-G4-2016-130",
+"s": "G",
+"u": "2",
+"t": "இந்தியாவின் முக்கிய துறைமுகங்கள்",
+"te": "Major ports of India",
+"q": "பொருத்துக :\n(a) கண்ட்லா - 1. மகாராஷ்டிரம்\n(b) ஜவஹர்லால் நேரு - 2. குஜராத்\n(c) பாரதீப் - 3. மேற்கு வங்காளம்\n(d) ஹால்தியா - 4. ஒரிசா",
+"o": [
+"(a)-3, (b)-2, (c)-4, (d)-1",
+"(a)-4, (b)-1, (c)-3, (d)-2",
+"(a)-2, (b)-3, (c)-1, (d)-4",
+"(a)-2, (b)-1, (c)-4, (d)-3"
+],
+"a": 3,
+"x": "கண்ட்லா துறைமுகம் குஜராத்திலும், ஜவஹர்லால் நேரு துறைமுகம் மகாராஷ்டிரத்திலும், பாரதீப் ஒரிசாவிலும், ஹால்தியா மேற்கு வங்காளத்திலும் உள்ளன.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Match the following :\n(a) Kandla - 1. Maharashtra\n(b) Jawaharlal Nehru - 2. Gujarat\n(c) Paradip - 3. West Bengal\n(d) Haldia - 4. Orissa",
+"oe": [
+"(a)-3, (b)-2, (c)-4, (d)-1",
+"(a)-4, (b)-1, (c)-3, (d)-2",
+"(a)-2, (b)-3, (c)-1, (d)-4",
+"(a)-2, (b)-1, (c)-4, (d)-3"
+],
+"xe": "Kandla port is in Gujarat, Jawaharlal Nehru port in Maharashtra, Paradip in Orissa and Haldia in West Bengal."
+},
+{
+"id": "OF-G4-2016-131",
+"s": "G",
+"u": "3",
+"t": "சமூக சமய சீர்திருத்த இயக்கங்கள்",
+"te": "Socio-religious reform movements",
+"q": "பொருத்துக :\n(a) சத்ய சோதக் சமாஜம் - 1. இராமலிங்க அடிகள்\n(b) ஜீவ காருண்யம் - 2. ஜோதிபா பூலே\n(c) தர்ம பரிபாலனம் - 3. சுவாமி விவேகானந்தா\n(d) ஜீவாவே சிவா - 4. ஸ்ரீ நாராயண குரு",
+"o": [
+"(a)-2, (b)-1, (c)-4, (d)-3",
+"(a)-2, (b)-4, (c)-3, (d)-1",
+"(a)-4, (b)-1, (c)-2, (d)-3",
+"(a)-1, (b)-3, (c)-2, (d)-4"
+],
+"a": 0,
+"x": "ஜோதிபா பூலே சத்ய சோதக் சமாஜத்தை நிறுவினார்; இராமலிங்க அடிகள் ஜீவகாருண்யத்தைப் போதித்தார்; ஸ்ரீ நாராயண குரு தர்ம பரிபாலன யோகத்தை நிறுவினார்; 'ஜீவனே சிவன்' என்பது சுவாமி விவேகானந்தரின் கருத்து.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Match :\n(a) Sathya Sodhak Samaj - 1. Ramalinga Adigal\n(b) Jeeva Karunyam - 2. Jyotiba Phule\n(c) Dharma Paribalanam - 3. Swami Vivekanandha\n(d) Jeeva is Siva - 4. Sri Narayana Guru",
+"oe": [
+"(a)-2, (b)-1, (c)-4, (d)-3",
+"(a)-2, (b)-4, (c)-3, (d)-1",
+"(a)-4, (b)-1, (c)-2, (d)-3",
+"(a)-1, (b)-3, (c)-2, (d)-4"
+],
+"xe": "Jyotiba Phule founded the Satya Shodhak Samaj, Ramalinga Adigal preached Jeeva Karunyam, Sri Narayana Guru founded the Sri Narayana Dharma Paripalana Yogam, and Swami Vivekananda taught that Jiva is Siva."
+},
+{
+"id": "OF-G4-2016-132",
+"s": "G",
+"u": "5",
+"t": "பொருளாதார சீர்திருத்தங்கள்",
+"te": "Economic reforms",
+"q": "இந்திய பொருளாதாரத்தை பொறுத்தவரையில் எந்த ஆண்டு பொருளாதார சீர்திருத்தத்திற்கு முக்கியத்துவம் வாய்ந்த ஒன்றாகும்?",
+"o": [
+"1952",
+"1981",
+"1991",
+"2001"
+],
+"a": 2,
+"x": "தாராளமயம், தனியார்மயம், உலகமயம் ஆகியவற்றை உள்ளடக்கிய புதிய பொருளாதாரக் கொள்கை 1991-ல் அறிமுகப்படுத்தப்பட்டது.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Which year has a special significance in Indian Economy as far as Economic Reforms are concerned?",
+"oe": [
+"1952",
+"1981",
+"1991",
+"2001"
+],
+"xe": "The New Economic Policy of liberalisation, privatisation and globalisation was introduced in 1991."
+},
+{
+"id": "OF-G4-2016-133",
+"s": "G",
+"u": "2",
+"t": "இந்தியத் தொழில்கள்",
+"te": "Industries of India",
+"q": "இந்தியாவில் வைரம் அறுக்கும் தொழிற்சாலை எங்கே அமைந்துள்ளது?",
+"o": [
+"லக்னோ",
+"சூரத்",
+"லூதியானா",
+"சண்டிஹார்"
+],
+"a": 1,
+"x": "குஜராத்தின் சூரத் நகரம் இந்தியாவின் வைரம் அறுக்கும் மற்றும் பட்டை தீட்டும் தொழிலின் முக்கிய மையம்.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Where is the diamond cutting industry located in India?",
+"oe": [
+"Lucknow",
+"Surat",
+"Ludiyana",
+"Chandigar"
+],
+"xe": "Surat in Gujarat is the main centre of the diamond cutting and polishing industry in India."
+},
+{
+"id": "OF-G4-2016-134",
+"s": "G",
+"u": "5",
+"t": "நாட்டு வருமானம்",
+"te": "National income",
+"q": "நிகர நாட்டு உற்பத்தி என்பது",
+"o": [
+"மொத்த உள்நாட்டு உற்பத்தி – தேய்மானம்",
+"மொத்த நாட்டு உற்பத்தி – தேய்மானம்",
+"நிகர நாட்டு உற்பத்தி – தேய்மானம்",
+"நிகர உள்நாட்டு உற்பத்தி – தேய்மானம்"
+],
+"a": 1,
+"x": "நிகர நாட்டு உற்பத்தி = மொத்த நாட்டு உற்பத்தி − தேய்மானம்.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Net National Product is",
+"oe": [
+"Gross Domestic Product – Depreciation",
+"Gross National Product – Depreciation",
+"Net National Product – Depreciation",
+"Net Domestic Product – Depreciation"
+],
+"xe": "NNP = GNP − Depreciation."
+},
+{
+"id": "OF-G4-2016-135",
+"s": "G",
+"u": "5",
+"t": "வறுமை",
+"te": "Poverty",
+"q": "வாழ்வதற்கு வேண்டிய குறைந்தபட்ச வசதிகளுக்குக் கீழே ஒருவர் வாழும் வறுமை நிலையை இவ்வாறு கூறலாம்",
+"o": [
+"முழுமையான வறுமை",
+"ஒப்பீட்டு வறுமை",
+"சுருக்க வறுமை",
+"உண்மை வறுமை"
+],
+"a": 0,
+"x": "வாழ்வதற்குத் தேவையான குறைந்தபட்ச தேவைகளைக் கூட நிறைவு செய்ய இயலாத நிலையே முழுமையான வறுமை.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "When a person lives below the minimum subsistence level he is said to live in",
+"oe": [
+"Absolute poverty",
+"Relative poverty",
+"Abstract poverty",
+"True poverty"
+],
+"xe": "Absolute poverty is the condition in which a person cannot meet even the minimum needs for subsistence."
+},
+{
+"id": "OF-G4-2016-136",
+"s": "M",
+"u": "1",
+"t": "சுருக்குதல் - பின்னங்கள்",
+"te": "Simplification - fractions",
+"q": "(-1 2/7) + (-3 5/7) + (6 4/7) ன் மதிப்பு ___________.",
+"o": [
+"3/7",
+"5/7",
+"11/7",
+"19/7"
+],
+"a": 2,
+"x": "-9/7 - 26/7 + 46/7 = (46 - 35)/7 = 11/7.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "(-1 2/7) + (-3 5/7) + (6 4/7) is ___________.",
+"oe": [
+"3/7",
+"5/7",
+"11/7",
+"19/7"
+],
+"xe": "-9/7 - 26/7 + 46/7 = (46 - 35)/7 = 11/7."
+},
+{
+"id": "OF-G4-2016-137",
+"s": "M",
+"u": "1",
+"t": "சதவீதம் - மக்கள் தொகை வளர்ச்சி",
+"te": "Percentage - population growth",
+"q": "ஒரு நகரத்தின் மக்கள் தொகை 2014-ல் 1,80,000. அது ஒவ்வொரு ஆண்டும் 20% பெருகுமானால் 2016-ஆம் ஆண்டு மக்கள் தொகை என்ன?",
+"o": [
+"2,40,000",
+"2,59,200",
+"2,55,000",
+"2,54,300"
+],
+"a": 1,
+"x": "2 ஆண்டுகளுக்குப் பின் மக்கள் தொகை = 1,80,000 × (1.2)^2 = 1,80,000 × 1.44 = 2,59,200.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "The population of a city in the year 2014 is 1,80,000 and increases at a rate of 20% per year. Find the population of the city in the year 2016?",
+"oe": [
+"2,40,000",
+"2,59,200",
+"2,55,000",
+"2,54,300"
+],
+"xe": "Population after 2 years = 1,80,000 × (1.2)^2 = 1,80,000 × 1.44 = 2,59,200."
+},
+{
+"id": "OF-G4-2016-138",
+"s": "M",
+"u": "1",
+"t": "முழு வர்க்கங்கள்",
+"te": "Perfect squares",
+"q": "3 – 25 என்ற எண்ணில் – குறியிட்ட இடத்தில் எந்த எண் போடப்பட்டால் அது முழு வர்க்கம் ஆகும்?",
+"o": [
+"1",
+"0",
+"4",
+"6"
+],
+"a": 1,
+"x": "3025 = 55 × 55; எனவே விடுபட்ட எண் 0.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "3 – 25 here, which of the following number is suitable in –, so that the number will be a perfect square?",
+"oe": [
+"1",
+"0",
+"4",
+"6"
+],
+"xe": "3025 = 55 × 55, so the missing digit is 0."
+},
+{
+"id": "OF-G4-2016-139",
+"s": "M",
+"u": "1",
+"t": "சராசரி",
+"te": "Average",
+"q": "10 குழந்தைகளின் சராசரி மதிப்பெண் 80 எனில் அவர்களின் மொத்த மதிப்பெண்",
+"o": [
+"200",
+"300",
+"800",
+"400"
+],
+"a": 2,
+"x": "மொத்தம் = சராசரி × எண்ணிக்கை = 80 × 10 = 800.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "The average mark of 10 children is 80 then their total mark is",
+"oe": [
+"200",
+"300",
+"800",
+"400"
+],
+"xe": "Total = average × number = 80 × 10 = 800."
+},
+{
+"id": "OF-G4-2016-140",
+"s": "M",
+"u": "1",
+"t": "காலமும் வேலையும்",
+"te": "Time and work",
+"q": "ஒரு ஆண் மற்றும் ஒரு பெண் இருவரும் சேர்ந்து ஒரு வேலையை செய்கிறார்கள். ஆண் ஒரு வேலையை 4 நாட்களில் செய்து முடிப்பார். ஒரு பெண் அதே வேலையை 12 நாட்களில் செய்து முடிப்பார். அவ்வேலையை இருவரும் சேர்ந்து எத்தனை நாட்களில் முடிப்பார்கள்?",
+"o": [
+"6 நாட்கள்",
+"5 நாட்கள்",
+"4 நாட்கள்",
+"3 நாட்கள்"
+],
+"a": 3,
+"x": "இருவரும் ஒரு நாளில் செய்யும் வேலை = 1/4 + 1/12 = 4/12 = 1/3; எனவே 3 நாட்களில் முடிப்பார்கள்.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "A man and woman are engaged in a work. A man can do a piece of work in 4 days and the woman can do in 12 days. Find how many days will they take to finish it together?",
+"oe": [
+"6 days",
+"5 days",
+"4 days",
+"3 days"
+],
+"xe": "One day's work together = 1/4 + 1/12 = 4/12 = 1/3, so they finish in 3 days."
+},
+{
+"id": "OF-G4-2016-141",
+"s": "M",
+"u": "1",
+"t": "பிதாகரஸ் தேற்றம்",
+"te": "Pythagoras theorem",
+"q": "கீழே கொடுக்கப்பட்ட அளவுகளில் எவை செங்கோண முக்கோணத்தை அமைக்கும்?",
+"o": [
+"6, 9, 12",
+"5, 8, 10",
+"5, 5, 5√2",
+"3, 4, 4√2"
+],
+"a": 2,
+"x": "5^2 + 5^2 = 50 = (5√2)^2; எனவே 5, 5, 5√2 பிதாகரஸ் தேற்றத்தை நிறைவு செய்கின்றன.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Which of the following set of measurements will form a right angle triangle?",
+"oe": [
+"6, 9, 12",
+"5, 8, 10",
+"5, 5, 5√2",
+"3, 4, 4√2"
+],
+"xe": "5^2 + 5^2 = 50 = (5√2)^2, so 5, 5, 5√2 satisfy the Pythagoras theorem."
+},
+{
+"id": "OF-G4-2016-142",
+"s": "M",
+"u": "1",
+"t": "வர்க்கமூலம்",
+"te": "Square roots",
+"q": "√(609 + √(248 + √(60 + √(7 + √81)))) ன் மதிப்பு",
+"o": [
+"20",
+"25",
+"16",
+"9"
+],
+"a": 1,
+"x": "√81 = 9; √(7+9) = 4; √(60+4) = 8; √(248+8) = 16; √(609+16) = √625 = 25.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "The value of √(609 + √(248 + √(60 + √(7 + √81))))",
+"oe": [
+"20",
+"25",
+"16",
+"9"
+],
+"xe": "√81 = 9; √(7+9) = 4; √(60+4) = 8; √(248+8) = 16; √(609+16) = √625 = 25."
+},
+{
+"id": "OF-G4-2016-143",
+"s": "M",
+"u": "1",
+"t": "சதவீதம்",
+"te": "Percentage",
+"q": "ஒரு வீட்டின் விலை 15 இலட்சம் ரூபாயிலிருந்து 12 இலட்சம் ரூபாயாகக் குறைந்தது எனில் குறைந்த சதவீதம்",
+"o": [
+"10%",
+"20%",
+"30%",
+"40%"
+],
+"a": 1,
+"x": "குறைவு = 15 − 12 = 3 இலட்சம்; சதவீதம் = (3/15) × 100 = 20%.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "The price of a house is decreased from rupees fifteen lakhs to rupees twelve lakhs. The percentage of decrease is",
+"oe": [
+"10%",
+"20%",
+"30%",
+"40%"
+],
+"xe": "Decrease = 15 − 12 = 3 lakhs; percentage = (3/15) × 100 = 20%."
+},
+{
+"id": "OF-G4-2016-144",
+"s": "M",
+"u": "1",
+"t": "ஒருபடிச் சமன்பாடுகள்",
+"te": "Linear equations",
+"q": "3(t − 3) = 5(2t + 1) எனில் t = ?",
+"o": [
+"−2",
+"2",
+"−3",
+"3"
+],
+"a": 0,
+"x": "3t − 9 = 10t + 5; −7t = 14; t = −2.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "If 3(t − 3) = 5(2t + 1) then t = ?",
+"oe": [
+"−2",
+"2",
+"−3",
+"3"
+],
+"xe": "3t − 9 = 10t + 5, so −7t = 14 and t = −2."
+},
+{
+"id": "OF-G4-2016-145",
+"s": "M",
+"u": "1",
+"t": "சுருக்குதல் - முற்றொருமைகள்",
+"te": "Simplification - identities",
+"q": "(1.75×1.75 + 2×1.75×0.75 + 0.75×0.75) / (1.75×1.75 − 0.75×0.75) ன் மதிப்பு",
+"o": [
+"3.5",
+"6.25",
+"1",
+"2.5"
+],
+"a": 3,
+"x": "(a+b)^2 / (a^2 − b^2) = (a+b)/(a−b) = (1.75+0.75)/(1.75−0.75) = 2.5/1 = 2.5.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "The value of (1.75×1.75 + 2×1.75×0.75 + 0.75×0.75) / (1.75×1.75 − 0.75×0.75)",
+"oe": [
+"3.5",
+"6.25",
+"1",
+"2.5"
+],
+"xe": "(a+b)^2 / (a^2 − b^2) = (a+b)/(a−b) = (1.75+0.75)/(1.75−0.75) = 2.5/1 = 2.5."
+},
+{
+"id": "OF-G4-2016-146",
+"s": "M",
+"u": "1",
+"t": "சுருக்குதல் - கனங்கள்",
+"te": "Simplification - cubes",
+"q": "16^3 + 7^3 − 23^3 ன் மதிப்பு",
+"o": [
+"−7728",
+"7028",
+"7728",
+"−7718"
+],
+"a": 0,
+"x": "16 + 7 − 23 = 0 என்பதால் a^3 + b^3 + c^3 = 3abc = 3 × 16 × 7 × (−23) = −7728.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "The value of 16^3 + 7^3 − 23^3 is",
+"oe": [
+"−7728",
+"7028",
+"7728",
+"−7718"
+],
+"xe": "Since 16 + 7 − 23 = 0, a^3 + b^3 + c^3 = 3abc = 3 × 16 × 7 × (−23) = −7728."
+},
+{
+"id": "OF-G4-2016-147",
+"s": "M",
+"u": "2",
+"t": "எண் தொடர்",
+"te": "Number series",
+"q": "1, 1, 2, 8, 3, 27, 4, ... என்ற தொடரின் 4-ற்கு அடுத்த உறுப்பு?",
+"o": [
+"31",
+"29",
+"16",
+"64"
+],
+"a": 3,
+"x": "ஒவ்வொரு எண்ணையும் அதன் கனம் தொடர்கிறது: 1, 1^3; 2, 2^3; 3, 3^3; எனவே 4-க்கு அடுத்து 4^3 = 64.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Find the next term of 4 in the series is 1, 1, 2, 8, 3, 27, 4, ...",
+"oe": [
+"31",
+"29",
+"16",
+"64"
+],
+"xe": "Each number is followed by its cube: 1, 1^3; 2, 2^3; 3, 3^3; so after 4 comes 4^3 = 64."
+},
+{
+"id": "OF-G4-2016-148",
+"s": "M",
+"u": "1",
+"t": "முக்கோணத்தின் கோணங்கள்",
+"te": "Angles of a triangle",
+"q": "ஒரு முக்கோணத்தின் மூன்று கோணங்கள் x − 30°, x − 45°, x + 15° எனில் x-ன் மதிப்பு",
+"o": [
+"60°",
+"40°",
+"80°",
+"100°"
+],
+"a": 2,
+"x": "கோணங்களின் கூடுதல் = 180°: 3x − 60° = 180°; x = 80°.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Three angles of a triangle are x − 30°, x − 45°, x + 15°, find the value of x.",
+"oe": [
+"60°",
+"40°",
+"80°",
+"100°"
+],
+"xe": "Sum of angles = 180°: 3x − 60° = 180°, so x = 80°."
+},
+{
+"id": "OF-G4-2016-149",
+"s": "M",
+"u": "1",
+"t": "தனிவட்டி மற்றும் கூட்டுவட்டி",
+"te": "Simple and compound interest",
+"q": "ரூ. 12,000-க்கு 10% வட்டி வீதம் எனில் இரண்டு ஆண்டுகளில் கிடைக்கும் கூட்டு வட்டிக்கும் தனிவட்டிக்கும் உள்ள வித்தியாசம்",
+"o": [
+"ரூ. 80",
+"ரூ. 90",
+"ரூ. 120",
+"ரூ. 100"
+],
+"a": 2,
+"x": "2 ஆண்டுகளுக்கு, கூட்டுவட்டி − தனிவட்டி = P(r/100)^2 = 12000 × (10/100)^2 = ரூ. 120.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "The difference between simple interest and compound interest for a sum of Rs. 12,000 lent at 10% per annum in 2 years, is",
+"oe": [
+"Rs. 80",
+"Rs. 90",
+"Rs. 120",
+"Rs. 100"
+],
+"xe": "For 2 years, CI − SI = P(r/100)^2 = 12000 × (10/100)^2 = Rs. 120."
+},
+{
+"id": "OF-G4-2016-150",
+"s": "G",
+"u": "1",
+"t": "ஒளியியல் - சமதள ஆடிகள்",
+"te": "Optics - plane mirrors",
+"q": "ஒரு செவ்வக அறையில் சமதள ஆடிகள் பொருத்தப்பட்ட இரண்டு அடுத்தடுத்த சுவர்களுக்கு இடையே நீ நிற்கிறாய் எனில், உனது மொத்த பிம்பங்களின் எண்ணிக்கை எத்தனை?",
+"o": [
+"முடிவிலி",
+"1",
+"3",
+"0"
+],
+"a": 2,
+"x": "அடுத்தடுத்த சுவர்களுக்கு இடையேயான கோணம் 90°; பிம்பங்களின் எண்ணிக்கை = (360°/90°) − 1 = 3.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "If you stand in a rectangular room, where two adjacent walls are covered with plane mirrors, the total number of your images will be",
+"oe": [
+"infinity",
+"1",
+"3",
+"0"
+],
+"xe": "Adjacent walls are at 90°, and the number of images = (360°/90°) − 1 = 3."
+},
+{
+"id": "OF-G4-2016-151",
+"s": "G",
+"u": "1",
+"t": "ஒலியியல்",
+"te": "Sound",
+"q": "முயலின் செவியுணர் நெடுக்கம்",
+"o": [
+"100 – 32,000 Hz",
+"1,000 – 1,50,000 Hz",
+"1,000 – 1,00,000 Hz",
+"900 – 2,00,000 Hz"
+],
+"a": 2,
+"x": "",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Audible range of rabbit is",
+"oe": [
+"100 – 32,000 Hz",
+"1,000 – 1,50,000 Hz",
+"1,000 – 1,00,000 Hz",
+"900 – 2,00,000 Hz"
+]
+},
+{
+"id": "OF-G4-2016-152",
+"s": "G",
+"u": "1",
+"t": "அன்றாட வாழ்வில் வேதியியல்",
+"te": "Chemistry in everyday life",
+"q": "காய்கறிகள் மற்றும் பழங்களை வெட்டி வைக்கும் போது பழுப்பு நிறமாக மாறுவதேன்?",
+"o": [
+"காற்றிலுள்ள ஆக்ஸிஜன் மற்றும் பீனாலிக் சேர்மம் வினைபுரிவதால்",
+"கனிம வேதிப்பொருள்கள் உருவாவதால்",
+"உப்புக்கள் உருவாவதால்",
+"காரங்கள் உருவாவதால்"
+],
+"a": 0,
+"x": "வெட்டப்பட்ட பகுதியிலுள்ள பீனாலிக் சேர்மங்கள் காற்றிலுள்ள ஆக்ஸிஜனுடன் வினைபுரிந்து பழுப்பு நிற நிறமியை உருவாக்குகின்றன.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Why vegetables and fruits turn brown on cutting?",
+"oe": [
+"Due to the reaction between phenolic compound and oxygen in air",
+"Due to the formation of inorganic compound",
+"Due to the formation of salts",
+"Due to the formation of bases"
+],
+"xe": "Phenolic compounds in the cut surface react with oxygen in the air (enzymatic browning) to form brown pigments."
+},
+{
+"id": "OF-G4-2016-153",
+"s": "G",
+"u": "1",
+"t": "உயிரி உரங்கள்",
+"te": "Biofertilizers",
+"q": "பின்வருவனவற்றில் எது உயிரி-உரம் அல்ல?",
+"o": [
+"அனபீனா",
+"நாஸ்டாக்",
+"லின்டேன்",
+"ரைசோபியம்"
+],
+"a": 2,
+"x": "லின்டேன் ஒரு வேதிப் பூச்சிக்கொல்லி; அனபீனா, நாஸ்டாக், ரைசோபியம் ஆகியவை நைட்ரஜனை நிலைநிறுத்தும் உயிரி உரங்கள்.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Among the following which one is not a biofertilizer?",
+"oe": [
+"Anabaena",
+"Nostoc",
+"Lindane",
+"Rhizobium"
+],
+"xe": "Lindane is a chemical insecticide, whereas Anabaena, Nostoc and Rhizobium are nitrogen-fixing biofertilizers."
+},
+{
+"id": "OF-G4-2016-154",
+"s": "G",
+"u": "1",
+"t": "வைட்டமின் குறைபாட்டு நோய்கள்",
+"te": "Vitamin deficiency diseases",
+"q": "கீழ்கண்ட கூற்றுகளை கவனி :\n(a) இனப்பெருக்கச் செயல் குறைபாடு (மலட்டுத் தன்மை) வைட்டமின் K குறைவினால் ஏற்படுகிறது.\n(b) மாலைக்கண் நோய் வைட்டமின் D குறைவினால் ஏற்படுகிறது.",
+"o": [
+"(a) மற்றும் (b) தவறானவை",
+"(a) தவறு மற்றும் (b) சரி",
+"(a) சரி மற்றும் (b) தவறு",
+"(a) மற்றும் (b) சரியானவை"
+],
+"a": 0,
+"x": "மலட்டுத் தன்மை வைட்டமின் E குறைவினாலும், மாலைக்கண் நோய் வைட்டமின் A குறைவினாலும் ஏற்படுகின்றன; எனவே இரு கூற்றுகளும் தவறு.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Consider the statements :\n(a) Sterility is caused by the deficiency of Vitamin K.\n(b) Night blindness is caused by the deficiency of Vitamin D.",
+"oe": [
+"Both (a) and (b) are false",
+"(a) is false and (b) is true",
+"(a) is true and (b) is false",
+"Both (a) and (b) are true"
+],
+"xe": "Sterility is caused by deficiency of Vitamin E and night blindness by deficiency of Vitamin A, so both statements are false."
+},
+{
+"id": "OF-G4-2016-155",
+"s": "G",
+"u": "1",
+"t": "மனித இதயம்",
+"te": "Human heart",
+"q": "வலது வெண்ட்ரிக்களிலிருந்து (இதயக் கீழறை) நுரையீரல் தமனிக்கு இரத்தம் செல்வதை ஒழுங்குபடுத்தும் வால்வின் (அடைப்பான்) பெயர்",
+"o": [
+"பிறைசந்திர வால்வு",
+"ஆரிக்குலோ வெண்ட்ரிக்குலார் வால்வு",
+"ஈரிதழ் வால்வு",
+"மூவிதழ் வால்வு"
+],
+"a": 0,
+"x": "நுரையீரல் தமனியின் அடிப்பகுதியில் உள்ள பிறைச்சந்திர வால்வு, இரத்தம் வலது வெண்ட்ரிக்கிளுக்குத் திரும்புவதைத் தடுக்கிறது.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "The valve which regulates the blood flow from right ventricle to the pulmonary artery",
+"oe": [
+"Semi-lunar valve",
+"Auriculo-ventricular valve",
+"Bi Cuspid valve",
+"Tri Cuspid valve"
+],
+"xe": "The pulmonary semi-lunar valve at the base of the pulmonary artery prevents back-flow of blood into the right ventricle."
+},
+{
+"id": "OF-G4-2016-156",
+"s": "G",
+"u": "1",
+"t": "சுவாசம்",
+"te": "Respiration",
+"q": "வரிசை I உடன் வரிசை IIயை பொருத்துக :\nவரிசை I - வரிசை II\n(a) கிளைக்காலிஸிஸ் - 1. ஆக்ஸிஜன் பயன்படுத்தப்படுவதில்லை\n(b) கிரெப் சுழற்சி - 2. ATP-க்கள் உருவாகிறது\n(c) எலக்ட்ரான் கடத்தல் சங்கிலி - 3. பைருவிக் அமில ஆக்ஸிஜனேற்றம்\n(d) நொதித்தல் - 4. சைட்டோபிளாசத்தில் நடைபெறுகிறது",
+"o": [
+"(a)-3, (b)-4, (c)-2, (d)-1",
+"(a)-4, (b)-3, (c)-2, (d)-1",
+"(a)-1, (b)-3, (c)-4, (d)-2",
+"(a)-2, (b)-4, (c)-1, (d)-3"
+],
+"a": 1,
+"x": "கிளைக்காலிஸிஸ் சைட்டோபிளாசத்தில் நடைபெறுகிறது; கிரெப் சுழற்சியில் பைருவிக் அமிலம் ஆக்ஸிஜனேற்றம் அடைகிறது; எலக்ட்ரான் கடத்தல் சங்கிலியில் ATP உருவாகிறது; நொதித்தலில் ஆக்ஸிஜன் பயன்படுத்தப்படுவதில்லை.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Match List I and List II :\nList I - List II\n(a) Glycolysis - 1. O2 is not utilised\n(b) Kreb's cycle - 2. ATP are produced\n(c) Electron transport chain - 3. Oxidation of pyruvic acid\n(d) Fermentation - 4. Occurs in cytoplasm",
+"oe": [
+"(a)-3, (b)-4, (c)-2, (d)-1",
+"(a)-4, (b)-3, (c)-2, (d)-1",
+"(a)-1, (b)-3, (c)-4, (d)-2",
+"(a)-2, (b)-4, (c)-1, (d)-3"
+],
+"xe": "Glycolysis occurs in the cytoplasm, Krebs cycle oxidises pyruvic acid, the electron transport chain produces ATP and fermentation does not use oxygen."
+},
+{
+"id": "OF-G4-2016-157",
+"s": "G",
+"u": "0",
+"t": "விருதுகள் 2016",
+"te": "Awards 2016",
+"q": "அமெரிக்காவின் கவுரவமிக்க விருதான லெமல்சன்-எம்ஐடி (Lemelson-MIT) 5,00,000 டாலர் பரிசு பெற்ற இந்திய வம்சாவழி அமெரிக்க விஞ்ஞானி யார்?",
+"o": [
+"அஜித் தோவல்",
+"முகமது நஷீத்",
+"ரமேஷ் ரஷ்கர்",
+"ஜக்தீஷ் டைட்லர்"
+],
+"a": 2,
+"x": "MIT மீடியா லேப்பைச் சேர்ந்த ரமேஷ் ரஸ்கர் 2016-ல் 5,00,000 டாலர் மதிப்புள்ள லெமல்சன்-எம்ஐடி பரிசைப் பெற்றார்.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Who among the Indian-born American scientist bagged the prestigious award Lemelson-MIT prize worth 5,00,000 dollars?",
+"oe": [
+"Ajit Doval",
+"Mohamed Nasheed",
+"Ramesh Raskar",
+"Jagdish Tytler"
+],
+"xe": "Ramesh Raskar of the MIT Media Lab won the 500,000-dollar Lemelson-MIT Prize in 2016."
+},
+{
+"id": "OF-G4-2016-159",
+"s": "G",
+"u": "0",
+"t": "நியமனங்கள் 2016",
+"te": "Appointments 2016",
+"q": "இந்திய தலைமை தகவல் ஆணையர் ஆக செப்டம்பர், 2016ல் இருந்தவர் யார்?",
+"o": [
+"பி.கே. சின்ஹா",
+"ஆர்.கே. நாராயணன்",
+"ஆர்.கே. மாத்தூர்",
+"ஆர்.கே. கௌல்"
+],
+"a": 2,
+"x": "ஆர்.கே. மாத்தூர் 2016 ஜனவரி முதல் இந்தியத் தலைமைத் தகவல் ஆணையராக இருந்தார்.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Who is the Chief Information Commissioner of India in September 2016?",
+"oe": [
+"P.K. Sinha",
+"R.K. Narayanan",
+"R.K. Mathoor",
+"R.K. Koul"
+],
+"xe": "R.K. Mathur was the Chief Information Commissioner of India from January 2016."
+},
+{
+"id": "OF-G4-2016-160",
+"s": "G",
+"u": "0",
+"t": "பாதுகாப்பு நடவடிக்கைகள் 2016",
+"te": "Security operations 2016",
+"q": "\"ஆப்ரேஷன் காம் டவுன்\" என்பது எந்த மாநிலத்துடன் தொடர்பு உடையது?",
+"o": [
+"தமிழ் நாடு",
+"ஆந்திர பிரதேசம்",
+"ஜம்மு காஷ்மீர்",
+"பீகார்"
+],
+"a": 2,
+"x": "காஷ்மீர் பள்ளத்தாக்கில் இயல்பு நிலையை மீட்க இந்திய ராணுவம் 2016-ல் 'ஆப்ரேஷன் காம் டவுன்' நடவடிக்கையைத் தொடங்கியது.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "\"Operation calm down\" is associated with which state?",
+"oe": [
+"Tamilnadu",
+"Andhra Pradesh",
+"Jammu Kashmir",
+"Bihar"
+],
+"xe": "Operation Calm Down was launched by the Indian Army in 2016 to restore normalcy in the Kashmir valley."
+},
+{
+"id": "OF-G4-2016-161",
+"s": "G",
+"u": "0",
+"t": "அறிவியல் தொழில்நுட்பச் செய்திகள்",
+"te": "Science and technology news",
+"q": "எந்த மின்கலம் வெப்பம் உயரும் போது இணைப்பு துண்டிக்கப்பட்டு, குளிர்ந்த நிலையில் மீண்டும் இயங்கத் தொடங்கும்?",
+"o": [
+"சோடியம் அயனி",
+"லித்தியம் அயனி",
+"கார்பன் அயனி",
+"பொட்டாசியம் அயனி"
+],
+"a": 1,
+"x": "2016-ல் ஸ்டான்ஃபோர்டு ஆய்வாளர்கள் அதிக வெப்பமடையும் போது நின்று, குளிர்ந்ததும் மீண்டும் இயங்கும் லித்தியம் அயனி மின்கலத்தை உருவாக்கினர்.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Name the Battery that shuts down on over heating and restarts when the temperature becomes cool",
+"oe": [
+"Sodium ion",
+"Lithium ion",
+"Carbon ion",
+"Potassium ion"
+],
+"xe": "In 2016 Stanford researchers developed a lithium-ion battery that shuts down when it overheats and restarts once it cools."
+},
+{
+"id": "OF-G4-2016-162",
+"s": "G",
+"u": "0",
+"t": "நியமனங்கள் 2016",
+"te": "Appointments 2016",
+"q": "2016 ஆம் ஆண்டில் ஐக்கிய நாடுகளின் அமைப்பில், பெண்களின் சம உரிமை மற்றும் அவர்களின் முன்னேற்றத்திற்காக, இந்தியாவின் சார்பாக நியமிக்கப்பட்ட தூதர் யார்?",
+"o": [
+"ஐஸ்வர்யா இராய்",
+"பிரியங்கா சோப்ரா",
+"ஐஸ்வர்யா தனுஷ்",
+"சானியா மிர்ஸா"
+],
+"a": 2,
+"x": "ஐஸ்வர்யா தனுஷ் 2016-ல் பாலின சமத்துவம் மற்றும் பெண்கள் முன்னேற்றத்திற்கான ஐ.நா. பெண்கள் அமைப்பின் இந்தியத் தூதராக நியமிக்கப்பட்டார்.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Name the person who was appointed as the ambassador on behalf of India to work for the cause of gender equality and progress of women in UNO for the year 2016",
+"oe": [
+"Aishwarya Rai",
+"Priyanka Chopra",
+"Aishwarya Dhanush",
+"Sania Mirza"
+],
+"xe": "Aishwarya Dhanush was appointed UN Women's Advocate for Gender Equality and Women's Empowerment in India in 2016."
+},
+{
+"id": "OF-G4-2016-163",
+"s": "G",
+"u": "5",
+"t": "அரசுத் திட்டங்கள்",
+"te": "Government schemes",
+"q": "கங்கை நதியை தூய்மைப்படுத்தும் திட்டத்தின் பெயர் என்ன?",
+"o": [
+"நமாமி கங்கா திட்டம்",
+"பூர்வா கங்கா திட்டம்",
+"அபூர்வா கங்கா திட்டம்",
+"கங்கா யமுனா திட்டம்"
+],
+"a": 0,
+"x": "கங்கை நதியைத் தூய்மைப்படுத்திப் பாதுகாக்க மத்திய அரசு செயல்படுத்தும் ஒருங்கிணைந்த திட்டம் நமாமி கங்கா ஆகும்.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "What is the name of Ganga river cleaning scheme?",
+"oe": [
+"Namami Ganga scheme",
+"Poorva Ganga scheme",
+"Apoorva Ganga scheme",
+"Ganga Yamuna scheme"
+],
+"xe": "Namami Gange is the Union Government's integrated programme for cleaning and conserving the river Ganga."
+},
+{
+"id": "OF-G4-2016-164",
+"s": "G",
+"u": "0",
+"t": "விண்வெளி - இஸ்ரோ ஏவுதல்கள் 2016",
+"te": "Space - ISRO launches 2016",
+"q": "எந்த ராக்கெட் மூலம், விண்வெளி ஆராய்ச்சிக்காக INSAT-3DR-யை, கடந்த 8, செப்டம்பர், 2016 அன்று விண்வெளிக்கு அனுப்பப்பட்டது?",
+"o": [
+"GSLV-F05",
+"PSLV-4",
+"அரியான்",
+"GSLV-3"
+],
+"a": 0,
+"x": "இஸ்ரோ 2016 செப்டம்பர் 8 அன்று ஸ்ரீஹரிகோட்டாவிலிருந்து GSLV-F05 ராக்கெட் மூலம் வானிலை செயற்கைக்கோள் INSAT-3DR-ஐ ஏவியது.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "The INSAT-3DR was launched through rocket for Metereological Research on 8th September, 2016 by which rocket?",
+"oe": [
+"GSLV-F05",
+"PSLV-4",
+"Arianne",
+"GSLV-3"
+],
+"xe": "ISRO launched the weather satellite INSAT-3DR on 8 September 2016 using the GSLV-F05 rocket from Sriharikota."
+},
+{
+"id": "OF-G4-2016-165",
+"s": "G",
+"u": "0",
+"t": "விளையாட்டு விருதுகள் 2016",
+"te": "Sports awards 2016",
+"q": "பாட்மிண்டன் விளையாட்டிற்காக 2016 ஆம் ஆண்டின் ராஜீவ் காந்தி கேல் ரத்னா விருதை பெற்றவர்?",
+"o": [
+"சாக்ஷி மாலிக்",
+"மேரி கோம்",
+"பிரதீப் குமார்",
+"பி.வி. சிந்து"
+],
+"a": 3,
+"x": "ரியோ ஒலிம்பிக் பாட்மிண்டனில் வெள்ளிப் பதக்கம் வென்ற பி.வி. சிந்து 2016-ல் ராஜீவ் காந்தி கேல் ரத்னா விருது பெற்றார்.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Who won the Rajiv Gandhi Khel Rathna Award for Badminton in the year 2016?",
+"oe": [
+"Sakshi Malik",
+"Mary Kom",
+"Pradeep Kumar",
+"P.V. Sindhu"
+],
+"xe": "P.V. Sindhu, silver medallist in badminton at the Rio Olympics, received the Rajiv Gandhi Khel Ratna in 2016."
+},
+{
+"id": "OF-G4-2016-166",
+"s": "G",
+"u": "0",
+"t": "சர்வதேச ஆண்டுகள்",
+"te": "International years",
+"q": "எந்த வருடத்தை சர்வதேச பருப்பு வருடமாக ஐ.நா. அமைப்பு அறிவித்தது?",
+"o": [
+"2012",
+"2013",
+"2016",
+"2015"
+],
+"a": 2,
+"x": "ஐக்கிய நாடுகள் சபை 2016-ஆம் ஆண்டை சர்வதேச பருப்பு வகைகள் ஆண்டாக அறிவித்தது.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Which year has been declared by UNO as the \"International Year of Pulses\"?",
+"oe": [
+"2012",
+"2013",
+"2016",
+"2015"
+],
+"xe": "The United Nations declared 2016 as the International Year of Pulses."
+},
+{
+"id": "OF-G4-2016-167",
+"s": "G",
+"u": "4",
+"t": "நிர்வாகம் - மத்திய மற்றும் மாநிலம்",
+"te": "Executive - Union and State",
+"q": "பொருத்துக :\nபகுதி-I - பகுதி-II\n(a) ராஜ்பவன் - 1. ஜனாதிபதி\n(b) ராஷ்டிரபதி பவன் - 2. ஆளுநர்\n(c) இராஜதுரோக விசாரணை - 3. யூனியன் பிரதேசங்கள்\n(d) துணைநிலை ஆளுநர் - 4. அரசியலமைப்பு மீறல்",
+"o": [
+"(a)-1, (b)-4, (c)-3, (d)-2",
+"(a)-2, (b)-3, (c)-4, (d)-1",
+"(a)-4, (b)-2, (c)-3, (d)-1",
+"(a)-2, (b)-1, (c)-4, (d)-3"
+],
+"a": 3,
+"x": "ராஜ்பவன் ஆளுநரின் இல்லம்; ராஷ்டிரபதி பவன் குடியரசுத் தலைவரின் இல்லம்; அரசியலமைப்பு மீறலுக்காகப் பதவி நீக்க விசாரணை நடைபெறும்; துணைநிலை ஆளுநர்கள் யூனியன் பிரதேசங்களை நிர்வகிக்கின்றனர்.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Match the following :\nPart-I - Part-II\n(a) Raj Bhavan - 1. President\n(b) Rastrapathy Bhavan - 2. Governor\n(c) Impeachment - 3. Union Territories\n(d) Lt. Governor - 4. Violation of the Constitution",
+"oe": [
+"(a)-1, (b)-4, (c)-3, (d)-2",
+"(a)-2, (b)-3, (c)-4, (d)-1",
+"(a)-4, (b)-2, (c)-3, (d)-1",
+"(a)-2, (b)-1, (c)-4, (d)-3"
+],
+"xe": "Raj Bhavan is the Governor's residence, Rashtrapati Bhavan the President's; impeachment is for violation of the Constitution; Lt. Governors administer Union Territories."
+},
+{
+"id": "OF-G4-2016-168",
+"s": "G",
+"u": "4",
+"t": "தேர்தல்கள்",
+"te": "Elections",
+"q": "மாநில அளவில் தேர்தல் நடைமுறையை மேற்பார்வையிடுபவர்",
+"o": [
+"தலைமை தேர்தல் ஆணையர்",
+"உச்சநீதிமன்ற நீதிபதி",
+"தலைமை தேர்தல் அதிகாரி",
+"உயர்நீதிமன்ற நீதிபதி"
+],
+"a": 2,
+"x": "ஒவ்வொரு மாநிலத்திலும் இந்தியத் தேர்தல் ஆணையத்தின் கீழ் தலைமைத் தேர்தல் அதிகாரி தேர்தல் பணிகளை மேற்பார்வையிடுகிறார்.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "The election process at the state level is supervised by",
+"oe": [
+"Chief Election Commissioner",
+"Supreme Court Judge",
+"Chief Electoral Officer",
+"High Court Judge"
+],
+"xe": "In each state the Chief Electoral Officer supervises the election work under the Election Commission of India."
+},
+{
+"id": "OF-G4-2016-169",
+"s": "G",
+"u": "4",
+"t": "அரசியலமைப்பின் சிறப்பியல்புகள்",
+"te": "Features of the Constitution",
+"q": "சரியான வாக்கியத்தை கண்டுபிடி.\nஇந்திய அரசியலமைப்பு ___________ கொண்டுள்ளது.",
+"o": [
+"XXII பாகங்கள், 449 சரத்துகள் மற்றும் 12 அட்டவணைகள்",
+"XXI பாகங்கள், 438 சரத்துகள் மற்றும் 8 அட்டவணைகள்",
+"XXIII பாகங்கள், 469 சரத்துகள் மற்றும் 21 அட்டவணைகள்",
+"XX பாகங்கள், 428 சரத்துகள் மற்றும் 18 அட்டவணைகள்"
+],
+"a": 0,
+"x": "தமிழ்நாடு பாடநூலின்படி இந்திய அரசியலமைப்பு XXII பாகங்கள், 449 சரத்துகள் மற்றும் 12 அட்டவணைகளைக் கொண்டுள்ளது.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Find out the correct statement.\nThe Indian Constitution contains",
+"oe": [
+"XXII parts, 449 Articles and 12 Schedules",
+"XXI parts, 438 Articles and 8 Schedules",
+"XXIII parts, 469 Articles and 21 Schedules",
+"XX parts, 428 Articles and 18 Schedules"
+],
+"xe": "As given in the Tamil Nadu school textbook, the Constitution of India has XXII parts, 449 Articles and 12 Schedules."
+},
+{
+"id": "OF-G4-2016-170",
+"s": "G",
+"u": "3",
+"t": "நவீன இந்தியாவின் முக்கிய நாட்கள்",
+"te": "Important dates of modern India",
+"q": "பின்வருவனவற்றுள் பொருந்தாதது எது?",
+"o": [
+"காந்தியடிகள் படுகொலை – ஜனவரி 30, 1948",
+"குடியரசு தினம் – ஜனவரி 26, 1950",
+"சுதந்திர தினம் – ஆகஸ்டு 15, 1947",
+"தேசிய கீதத்தை அரசியல் நிர்ணய சபை ஏற்றுக்கொள்ளுதல் – ஜனவரி 23, 1950"
+],
+"a": 3,
+"x": "அரசியல் நிர்ணய சபை தேசிய கீதத்தை ஏற்றுக்கொண்டது ஜனவரி 24, 1950 அன்று; ஜனவரி 23 அல்ல.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Which of the following is incorrectly matched?",
+"oe": [
+"Assassination of Gandhiji – January 30, 1948",
+"Republic Day – January 26, 1950",
+"Independence day – August 15, 1947",
+"Constituent Assembly adopted National Anthem – January 23, 1950"
+],
+"xe": "The Constituent Assembly adopted the National Anthem on January 24, 1950, not January 23."
+},
+{
+"id": "OF-G4-2016-171",
+"s": "G",
+"u": "4",
+"t": "மாநில நிர்வாகம்",
+"te": "State executive",
+"q": "பின்வருவனவற்றுள் எது சரியாக பொருந்தியுள்ளது?",
+"o": [
+"குடியரசுத் தலைவர் – அரசியலமைப்பின் பாதுகாவலர்",
+"முதலமைச்சர் – ஆளுநரால் நியமிக்கப்படுகிறார்",
+"உச்சநீதிமன்றம் – சிறப்பான அடையாளங்கள்",
+"தேசிய கீதம் – பக்கிம் சந்திர சட்டர்ஜி"
+],
+"a": 1,
+"x": "முதலமைச்சரை ஆளுநர் நியமிக்கிறார்; அரசியலமைப்பின் பாதுகாவலர் உச்சநீதிமன்றம்; தேசிய கீதத்தை இயற்றியவர் இரவீந்திரநாத் தாகூர்.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Which of the following is correctly matched?",
+"oe": [
+"The President – Guardian of our Constitution",
+"The Chief Minister – Appointed by the Governor",
+"Supreme Court – Unique Identification",
+"National Anthem – Bankim Chandra Chatterjee"
+],
+"xe": "The Chief Minister is appointed by the Governor; the Supreme Court is the guardian of the Constitution and the National Anthem was written by Rabindranath Tagore."
+},
+{
+"id": "OF-G4-2016-172",
+"s": "G",
+"u": "4",
+"t": "நுகர்வோர் பாதுகாப்பு",
+"te": "Consumer protection",
+"q": "நுகர்வோர் நீதிமன்றங்கள் ___________ அடுக்குகளாக அமைக்கப்பட்டுள்ளன.",
+"o": [
+"2",
+"3",
+"4",
+"5"
+],
+"a": 1,
+"x": "நுகர்வோர் நீதிமன்றங்கள் மாவட்ட மன்றம், மாநில ஆணையம், தேசிய ஆணையம் என மூன்று அடுக்குகளாகச் செயல்படுகின்றன.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Consumer Courts are set up in ___________ tier system.",
+"oe": [
+"Two",
+"Three",
+"Four",
+"Five"
+],
+"xe": "Consumer courts work in a three-tier system: District Forum, State Commission and National Commission."
+},
+{
+"id": "OF-G4-2016-173",
+"s": "G",
+"u": "6",
+"t": "தஞ்சை நாயக்கர்கள்",
+"te": "Nayaks of Tanjore",
+"q": "தலைக்கோட்டைப் போரில் விஜயநகர மன்னனுக்கு உதவி செய்த தஞ்சை மன்னன்",
+"o": [
+"சேவப்ப நாயக்கர்",
+"அச்சுதப்ப நாயக்கர்",
+"இரகுநாத நாயக்கர்",
+"சரபோஜி மன்னர்"
+],
+"a": 1,
+"x": "",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "The Tanjore king who helped Vijayanagar king in the battle of Thalaikottai was",
+"oe": [
+"Sevappa Nayak",
+"Achutappa Nayak",
+"Ragunatha Nayak",
+"King Sarfoji"
+]
+},
+{
+"id": "OF-G4-2016-174",
+"s": "G",
+"u": "3",
+"t": "குப்தப் பேரரசு",
+"te": "Gupta Empire",
+"q": "சமுத்திரகுப்தர் படையெடுப்பு, வெற்றிகளைப் பற்றி எந்த கல்வெட்டு விரிவாகக் குறிப்பிடுகிறது?",
+"o": [
+"உத்திரமேரூர் கல்வெட்டு",
+"அலகாபாத் தூண் கல்வெட்டு",
+"ஐஹோலே கல்வெட்டு",
+"அசோகரின் கல்வெட்டு"
+],
+"a": 1,
+"x": "ஹரிசேனர் இயற்றிய அலகாபாத் தூண் கல்வெட்டு சமுத்திரகுப்தரின் படையெடுப்புகளையும் வெற்றிகளையும் விவரிக்கிறது.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Which of these describes the conquest and victories of Samudra Gupta?",
+"oe": [
+"Uthiramerur inscription",
+"Allahabad Pillar inscription",
+"Ihola inscription",
+"Ashokas inscription"
+],
+"xe": "The Allahabad Pillar inscription composed by Harisena describes the conquests of Samudragupta."
+},
+{
+"id": "OF-G4-2016-175",
+"s": "G",
+"u": "3",
+"t": "டெல்லி சுல்தானியம்",
+"te": "Delhi Sultanate",
+"q": "டெல்லி சுல்தானியத்தின் கடைசி அரசர் யார்?",
+"o": [
+"இப்ராஹிம் லோடி",
+"சிக்கந்தர் லோடி",
+"இப்ராஹிம் அலி",
+"தௌலத் கான் லோடி"
+],
+"a": 0,
+"x": "1526-ல் முதல் பானிபட் போரில் பாபரால் தோற்கடிக்கப்பட்ட இப்ராஹிம் லோடியே டெல்லியின் கடைசி சுல்தான்.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Who was the last Sultan of Delhi Sulthanate?",
+"oe": [
+"Ibrahim Lodi",
+"Sikkandar Lodi",
+"Ibrahim Ali",
+"Dowlath Khan Lodi"
+],
+"xe": "Ibrahim Lodi, defeated by Babur in the First Battle of Panipat in 1526, was the last Sultan of Delhi."
+},
+{
+"id": "OF-G4-2016-176",
+"s": "G",
+"u": "3",
+"t": "குப்தப் பேரரசு",
+"te": "Gupta Empire",
+"q": "நாளந்தாப் பல்கலைக் கழகத்தை நிறுவியவர் யார்?",
+"o": [
+"குமார குப்தர்",
+"ஸ்ரீ குப்தர்",
+"சந்திர குப்தர்",
+"சமுத்திர குப்தர்"
+],
+"a": 0,
+"x": "நாளந்தாப் பல்கலைக்கழகத்தை குப்த மன்னர் முதலாம் குமாரகுப்தர் நிறுவினார்.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Who built the Nalanda university?",
+"oe": [
+"Kumara Gupta",
+"Shri Gupta",
+"Chandra Gupta",
+"Samudra Gupta"
+],
+"xe": "Nalanda University was founded by the Gupta ruler Kumaragupta I."
+},
+{
+"id": "OF-G4-2016-177",
+"s": "G",
+"u": "2",
+"t": "ஆற்றின் நிலத்தோற்றங்கள்",
+"te": "River landforms",
+"q": "குதிரை குளம்பு ஏரி உருவாகும் பகுதி",
+"o": [
+"பள்ளதாக்கு பகுதி",
+"மலைப் பகுதி",
+"சமவெளிப் பகுதி",
+"டெல்டா பகுதி"
+],
+"a": 2,
+"x": "ஆற்றின் சமவெளிப் பகுதியில் ஆற்று வளைவு முதன்மை ஓட்டத்திலிருந்து துண்டிக்கப்படும் போது குதிரைக் குளம்பு ஏரி உருவாகிறது.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Ox-bow lakes are formed in the",
+"oe": [
+"Valley region",
+"Mountain region",
+"Plain region",
+"Delta region"
+],
+"xe": "Ox-bow lakes form in the plain course of a river when a meander loop is cut off from the main channel."
+},
+{
+"id": "OF-G4-2016-178",
+"s": "G",
+"u": "2",
+"t": "போக்குவரத்து - தேசிய நெடுஞ்சாலைகள்",
+"te": "Transport - National Highways",
+"q": "மிகக்குறைந்த நீளமுடைய தேசிய நெடுஞ்சாலை",
+"o": [
+"NH 48",
+"NH 9",
+"NH 45 A",
+"NH 47 A"
+],
+"a": 3,
+"x": "கேரளாவில் உள்ள NH 47A (சுமார் 6 கி.மீ.) மிகக் குறைந்த நீளமுடைய தேசிய நெடுஞ்சாலை ஆகும்.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "The shortest National Highway is",
+"oe": [
+"NH 48",
+"NH 9",
+"NH 45 A",
+"NH 47 A"
+],
+"xe": "NH 47A in Kerala (Kundannoor to Willingdon Island, about 6 km) was the shortest National Highway."
+},
+{
+"id": "OF-G4-2016-180",
+"s": "G",
+"u": "6",
+"t": "திராவிட இயக்கம் - அண்ணாதுரை",
+"te": "Dravidian movement - Annadurai",
+"q": "'சத்யமேவ ஜெயதே' என்ற அரசுக் குறிக்கோளை தமிழில் வாய்மையே வெல்லும் என்று மாற்றியவர்",
+"o": [
+"அரவிந்த் கோஷ்",
+"பெரியார்",
+"காமராசர்",
+"அண்ணாதுரை"
+],
+"a": 3,
+"x": "முதலமைச்சராக இருந்த சி.என். அண்ணாதுரை 'சத்யமேவ ஜெயதே' என்பதை தமிழில் 'வாய்மையே வெல்லும்' என மாற்றினார்.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "National motto \"Satyameva Jayate\" hence forth appears as \"Vaimaye Vellum\" in Tamil was announced by",
+"oe": [
+"Arabind Ghosh",
+"Periyar",
+"Kamaraj",
+"Annadurai"
+],
+"xe": "As Chief Minister, C.N. Annadurai changed the state motto 'Satyameva Jayate' to 'Vaimaye Vellum' in Tamil."
+},
+{
+"id": "OF-G4-2016-181",
+"s": "G",
+"u": "3",
+"t": "தேசியத் தலைவர்கள் - அம்பேத்கர்",
+"te": "National leaders - Ambedkar",
+"q": "Dr. B.R. அம்பேத்கார் எந்த ஊரில் பிறந்தார்?",
+"o": [
+"மகவு",
+"மக்காவு",
+"சரயு",
+"லக்னோ"
+],
+"a": 0,
+"x": "டாக்டர் பி.ஆர். அம்பேத்கர் 1891 ஏப்ரல் 14 அன்று தற்போதைய மத்தியப் பிரதேசத்திலுள்ள மகவு என்ற ஊரில் பிறந்தார்.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Where was Dr. B.R. Ambedkar born?",
+"oe": [
+"Mhow",
+"Makkavu",
+"Sarayu",
+"Lucknow"
+],
+"xe": "Dr. B.R. Ambedkar was born on 14 April 1891 at Mhow in present-day Madhya Pradesh."
+},
+{
+"id": "OF-G4-2016-182",
+"s": "G",
+"u": "6",
+"t": "தமிழ்நாட்டில் விடுதலைப் போராட்டம் - வ.உ.சி.",
+"te": "Freedom struggle in Tamil Nadu - V.O.C.",
+"q": "வ.உ.சி. சிறைத் தண்டனை எத்தனை ஆண்டுகள் பெற்றார்?",
+"o": [
+"30",
+"35",
+"40",
+"34"
+],
+"a": 2,
+"x": "1908-ல் வ.உ. சிதம்பரம் பிள்ளைக்கு இரட்டை ஆயுள் தண்டனையாக மொத்தம் 40 ஆண்டுகள் சிறைத் தண்டனை விதிக்கப்பட்டது.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "How many years V.O.C. was sentenced to imprisonment?",
+"oe": [
+"30",
+"35",
+"40",
+"34"
+],
+"xe": "In 1908 V.O. Chidambaram Pillai was sentenced to two life terms, amounting to 40 years of imprisonment."
+},
+{
+"id": "OF-G4-2016-183",
+"s": "G",
+"u": "3",
+"t": "தேசிய இயக்கம் - காந்தியின் மறைவு",
+"te": "National movement - Gandhi's death",
+"q": "\"நம் வாழ்வில் ஒளி மறைந்து எங்கும் இருள் சூழ்ந்து விட்டது\" எனக் கூறியவர் யார்?",
+"o": [
+"வல்லபாய் படேல்",
+"Dr. ராஜேந்திர பிரசாத்",
+"மவுண்ட் பேட்டன்",
+"ஜவஹர்லால் நேரு"
+],
+"a": 3,
+"x": "1948 ஜனவரி 30 அன்று காந்தியடிகள் படுகொலை செய்யப்பட்டபோது நாட்டு மக்களுக்கு ஆற்றிய வானொலி உரையில் ஜவஹர்லால் நேரு இவ்வாறு கூறினார்.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Who remarked \"The light has gone out of our lives and there is darkness everywhere\"?",
+"oe": [
+"Vallabai Patel",
+"Dr. Rajendra Prasad",
+"Mount Batten",
+"Jawaharlal Nehru"
+],
+"xe": "Jawaharlal Nehru said these words in his radio address to the nation on the assassination of Gandhiji on 30 January 1948."
+},
+{
+"id": "OF-G4-2016-184",
+"s": "G",
+"u": "3",
+"t": "இந்திய தேசிய காங்கிரஸ்",
+"te": "Indian National Congress",
+"q": "மும்பையில் நடைபெற்ற இந்திய தேசிய காங்கிரசின் முதல் கூட்டத்திற்கு தலைமை வகித்தவர் யார்?",
+"o": [
+"மதன் மோகன் மாளவியா",
+"W.C. பானர்ஜி",
+"பெரோஷ்ஷா மேத்தா",
+"சுரேந்திரநாத் பானர்ஜி"
+],
+"a": 1,
+"x": "1885-ல் மும்பையில் நடைபெற்ற இந்திய தேசிய காங்கிரசின் முதல் கூட்டத்திற்கு W.C. பானர்ஜி தலைமை வகித்தார்.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Who chaired the first session of the Indian National Congress held at Bombay?",
+"oe": [
+"Madan Mohan Malavya",
+"W.C. Banerjee",
+"Pherozeshah Mehta",
+"Surendranath Banerjee"
+],
+"xe": "W.C. Bonnerjee presided over the first session of the Indian National Congress held at Bombay in 1885."
+},
+{
+"id": "OF-G4-2016-185",
+"s": "G",
+"u": "5",
+"t": "வேளாண்மை மற்றும் உணவுப் பாதுகாப்பு",
+"te": "Agriculture and food security",
+"q": "இந்தியா உணவு உற்பத்தியில் தன்னிறைவு அடைவதற்கு காரணமான நிறுவனம்",
+"o": [
+"இந்திய அறிவியல் மற்றும் தொழில்நுட்ப ஆராய்ச்சி நிறுவனம் (CSIR)",
+"இந்திய வேளாண் ஆராய்ச்சி நிறுவனம் (ICAR)",
+"இந்திய விண்வெளி ஆராய்ச்சி நிறுவனம் (ISRO)",
+"இந்திய மருத்துவ ஆராய்ச்சி நிறுவனம் (ICMR)"
+],
+"a": 1,
+"x": "இந்திய வேளாண் ஆராய்ச்சி நிறுவனம் (ICAR) பசுமைப் புரட்சிக்கான ஆராய்ச்சிகளை முன்னெடுத்து இந்தியா உணவு உற்பத்தியில் தன்னிறைவு அடைய உதவியது.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "In India the organisation which was responsible for self-sufficiency in food production was",
+"oe": [
+"CSIR",
+"ICAR",
+"ISRO",
+"ICMR"
+],
+"xe": "The Indian Council of Agricultural Research (ICAR) led the research behind the Green Revolution that made India self-sufficient in food grains."
+},
+{
+"id": "OF-G4-2016-186",
+"s": "G",
+"u": "5",
+"t": "மக்கள் தொகைக் கோட்பாடு",
+"te": "Population theory",
+"q": "மக்கள் தொகை இவ்விகிதத்தில் அதிகரிக்கிறது என்று ராபர்ட் மால்தஸ் கூறியது",
+"o": [
+"விகிதாச்சார விகிதத்தில்",
+"பெருக்கல் விகிதத்தில்",
+"கூட்டு விகிதத்தில்",
+"சிறு விகிதத்தில்"
+],
+"a": 1,
+"x": "மால்தஸ் கோட்பாட்டின்படி மக்கள் தொகை பெருக்கல் விகிதத்திலும் (1, 2, 4, 8...), உணவு உற்பத்தி கூட்டு விகிதத்திலும் அதிகரிக்கின்றன.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "As explained by Robert Malthus, Population increases in the",
+"oe": [
+"Proportionate ratio",
+"Geometric ratio",
+"Arithmetic ratio",
+"Smaller ratio"
+],
+"xe": "According to Malthus, population grows in geometric ratio (1, 2, 4, 8...) while food supply grows in arithmetic ratio."
+},
+{
+"id": "OF-G4-2016-187",
+"s": "G",
+"u": "5",
+"t": "ஐந்தாண்டுத் திட்டங்கள்",
+"te": "Five Year Plans",
+"q": "1966 – 69 ஆண்டுகளுக்கு (ஆண்டு திட்டங்கள்) பின் நடைமுறைப்படுத்தப்பட்ட ஐந்தாண்டு திட்டம் எது?",
+"o": [
+"இரண்டாம் ஐந்தாண்டு திட்டம்",
+"ஐந்தாம் ஐந்தாண்டு திட்டம்",
+"மூன்றாம் ஐந்தாண்டு திட்டம்",
+"நான்காம் ஐந்தாண்டு திட்டம்"
+],
+"a": 3,
+"x": "1966-69 ஆண்டுத் திட்டங்களுக்கு (திட்ட விடுமுறை) பின் நான்காம் ஐந்தாண்டுத் திட்டம் (1969-74) நடைமுறைப்படுத்தப்பட்டது.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Which plan was implemented after the Annual Plans of 1966 – 69?",
+"oe": [
+"Second Five Year Plan",
+"Fifth Five Year Plan",
+"Third Five Year Plan",
+"Fourth Five Year Plan"
+],
+"xe": "After the three Annual Plans (Plan Holiday) of 1966-69, the Fourth Five Year Plan (1969-74) was implemented."
+},
+{
+"id": "OF-G4-2016-188",
+"s": "G",
+"u": "5",
+"t": "சமூகப் பிரச்சினைகள் - குழந்தைத் தொழிலாளர்",
+"te": "Social issues - child labour",
+"q": "\"பாச்பான் பச்சோவ் அந்தோலன்\" என்ற அமைப்பு கீழ்கண்டவற்றுள் எதற்காக செயல்படுகிறது?",
+"o": [
+"குழந்தை தொழிலாளி",
+"கொத்தடிமை",
+"பாலிய விவாகம்",
+"வறுமை ஒழிப்பு"
+],
+"a": 0,
+"x": "1980-ல் கைலாஷ் சத்யார்த்தி நிறுவிய பச்பன் பச்சாவ் அந்தோலன் குழந்தைத் தொழிலாளர் முறைக்கு எதிராகச் செயல்படுகிறது.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "\"Bachpan Bachao Andolan\" is an organisation that fights against",
+"oe": [
+"Child labour",
+"Bonded labour",
+"Child marriage",
+"Poverty"
+],
+"xe": "Bachpan Bachao Andolan, founded by Kailash Satyarthi in 1980, works against child labour."
+},
+{
+"id": "OF-G4-2016-189",
+"s": "M",
+"u": "1",
+"t": "முக்கோணத்தின் பரப்பளவு",
+"te": "Area of a triangle",
+"q": "ஒரு முக்கோணத்தின் அடிப்பக்கம், உயரத்தின் 4 மடங்குக்கு சமம் மற்றும் அதன் பரப்பளவு 50 மீ^2 எனில் அதன் அடிப்பக்க அளவு",
+"o": [
+"10 மீ",
+"15 மீ",
+"20 மீ",
+"25 மீ"
+],
+"a": 2,
+"x": "உயரம் = h, அடிப்பக்கம் = 4h. பரப்பளவு = (1/2) × 4h × h = 2h^2 = 50; h = 5 மீ, அடிப்பக்கம் = 20 மீ.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "The base of a triangle is four times its height and its area is 50 m^2. The length of the base is",
+"oe": [
+"10 m",
+"15 m",
+"20 m",
+"25 m"
+],
+"xe": "Let height = h, base = 4h. Area = (1/2) × 4h × h = 2h^2 = 50, so h = 5 m and base = 20 m."
+},
+{
+"id": "OF-G4-2016-190",
+"s": "M",
+"u": "1",
+"t": "காலமும் வேலையும் - கூலி",
+"te": "Time and work - wages",
+"q": "A ஒரு வேலையை 20 நாட்களிலும், B அதை 25 நாட்களிலும் செய்து முடிப்பர். இருவரும் சேர்ந்து அவ்வேலையைச் செய்து ரூ. 3,600-ஐ ஈட்டினால் அத்தொகையில் A-ன் பங்கு",
+"o": [
+"ரூ. 1,600",
+"ரூ. 2,000",
+"ரூ. 3,000",
+"ரூ. 3,100"
+],
+"a": 1,
+"x": "வேலை விகிதம் A : B = 1/20 : 1/25 = 5 : 4. A-ன் பங்கு = 3600 × 5/9 = ரூ. 2,000.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "A can do a piece of work in 20 days and B can do it in 25 days. Both of them finished the work and earned Rs. 3,600. Then A's share is",
+"oe": [
+"Rs. 1,600",
+"Rs. 2,000",
+"Rs. 3,000",
+"Rs. 3,100"
+],
+"xe": "Ratio of work A : B = 1/20 : 1/25 = 5 : 4. A's share = 3600 × 5/9 = Rs. 2,000."
+},
+{
+"id": "OF-G4-2016-191",
+"s": "M",
+"u": "1",
+"t": "அடுக்குகள்",
+"te": "Exponents",
+"q": "(7/12)^-4 × (7/12)^3x = (7/12)^5 எனில் x-ன் மதிப்பு",
+"o": [
+"-1",
+"1",
+"2",
+"3"
+],
+"a": 3,
+"x": "அடுக்குகளைக் கூட்ட: -4 + 3x = 5; 3x = 9; x = 3.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "If (7/12)^-4 × (7/12)^3x = (7/12)^5 ; then the value of x is",
+"oe": [
+"-1",
+"1",
+"2",
+"3"
+],
+"xe": "Adding the powers: -4 + 3x = 5, so 3x = 9 and x = 3."
+},
+{
+"id": "OF-G4-2016-192",
+"s": "M",
+"u": "1",
+"t": "ஆட்களும் வேலையும் - மாறல்",
+"te": "Men and work - variation",
+"q": "22 ஆட்கள் 10 நாட்களில் 110 மீ நீளமுள்ள சுவரை கட்டி முடித்தால், 30 ஆட்கள் 6 நாட்களில் கட்டி முடிக்கும் சுவரின் நீளம்",
+"o": [
+"100 மீ",
+"90 மீ",
+"80 மீ",
+"70 மீ"
+],
+"a": 1,
+"x": "ஒரு ஆள் ஒரு நாளில் 110/(22 × 10) = 0.5 மீ கட்டுவார்; 30 ஆட்கள் 6 நாட்களில் 30 × 6 × 0.5 = 90 மீ.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "If 22 men can build a wall of 110 meters in 10 days. The length of a similar wall built by 30 men in 6 days is",
+"oe": [
+"100 mts",
+"90 mts",
+"80 mts",
+"70 mts"
+],
+"xe": "One man builds 110/(22 × 10) = 0.5 m per day; 30 men in 6 days build 30 × 6 × 0.5 = 90 m."
+},
+{
+"id": "OF-G4-2016-193",
+"s": "M",
+"u": "1",
+"t": "விகிதம் மற்றும் விகிதசமம்",
+"te": "Ratio and proportion",
+"q": "ஒரு செவ்வகத்தின் நீள அகலங்களின் விகிதம் 4 : 7 ஆகும். அகலம் 77 செ.மீ எனில் அதன் நீளத்தைக் காண்க",
+"o": [
+"22 செ.மீ",
+"33 செ.மீ",
+"44 செ.மீ",
+"55 செ.மீ"
+],
+"a": 2,
+"x": "7 பங்கு = 77 செ.மீ; 1 பங்கு = 11 செ.மீ; நீளம் = 4 × 11 = 44 செ.மீ.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "If the ratio of length and breadth of a rectangle is 4 : 7. Find the length while its breadth is 77 cm.",
+"oe": [
+"22 cm",
+"33 cm",
+"44 cm",
+"55 cm"
+],
+"xe": "7 parts = 77 cm, so 1 part = 11 cm and length = 4 × 11 = 44 cm."
+},
+{
+"id": "OF-G4-2016-194",
+"s": "M",
+"u": "1",
+"t": "செவ்வகத்தின் பரப்பளவு",
+"te": "Area of a rectangle",
+"q": "ஒரு அறையானது 5 மீ 40 செ.மீ நீளமும் மற்றும் 4 மீ 50 செ.மீ அகலமும் கொண்டுள்ளவை எனில் அதன் பரப்பளவு",
+"o": [
+"23.4 மீ^2",
+"24.3 மீ^2",
+"25 மீ^2",
+"98.01 மீ^2"
+],
+"a": 1,
+"x": "பரப்பளவு = 5.4 மீ × 4.5 மீ = 24.3 மீ^2.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "A room is 5 m 40 cm long and 4 m 50 cm broad. Its Area is",
+"oe": [
+"23.4 m^2",
+"24.3 m^2",
+"25 m^2",
+"98.01 m^2"
+],
+"xe": "Area = 5.4 m × 4.5 m = 24.3 m^2."
+},
+{
+"id": "OF-G4-2016-196",
+"s": "M",
+"u": "1",
+"t": "தனிவட்டி",
+"te": "Simple interest",
+"q": "ஓர் அசலானது 2 வருடத்தில் 9/4 மடங்காக ஆகுமெனில், அதன் வட்டி விகிதம் எவ்வளவு?",
+"o": [
+"69 1/2%",
+"67 1/2%",
+"62 1/2%",
+"61 1/2%"
+],
+"a": 2,
+"x": "தனிவட்டி = 9P/4 − P = 5P/4 (2 ஆண்டுகளில்); வட்டி விகிதம் = (5/4 × 100)/2 = 62 1/2%.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Find the rate of interest at which, a sum of money becomes 9/4 times in 2 years.",
+"oe": [
+"69 1/2%",
+"67 1/2%",
+"62 1/2%",
+"61 1/2%"
+],
+"xe": "Simple interest = 9P/4 − P = 5P/4 in 2 years; rate = (5/4 × 100)/2 = 62 1/2%."
+},
+{
+"id": "OF-G4-2016-197",
+"s": "M",
+"u": "1",
+"t": "கனச்செவ்வகத்தின் கனஅளவு",
+"te": "Volume of a cuboid",
+"q": "ஒரு கன செவ்வகத்தின் அகலம், உயரம், கனஅளவு முறையே 10 செ.மீ., 11 செ.மீ. மற்றும் 3080 செ.மீ^3 எனில் அதன் நீளத்தை கண்டறிக.",
+"o": [
+"21 செ.மீ.",
+"28 செ.மீ.",
+"24 செ.மீ.",
+"30 செ.மீ."
+],
+"a": 1,
+"x": "நீளம் = கனஅளவு ÷ (அகலம் × உயரம்) = 3080 ÷ (10 × 11) = 28 செ.மீ.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "The breadth, height and volume of a cuboid are 10 cm, 11 cm and 3080 cm^3 respectively. Find the length of the cuboid.",
+"oe": [
+"21 cm",
+"28 cm",
+"24 cm",
+"30 cm"
+],
+"xe": "Length = volume ÷ (breadth × height) = 3080 ÷ (10 × 11) = 28 cm."
+},
+{
+"id": "OF-G4-2016-198",
+"s": "G",
+"u": "1",
+"t": "நுண்ணுயிர் எதிர்ப்பொருள்கள்",
+"te": "Antibiotics",
+"q": "\"மருந்துகளின் இராணி\" என அழைக்கப்படும் மருந்து பொருள் எது?",
+"o": [
+"அட்ரோபின்",
+"பாலிமிக்சின்",
+"ஸ்ட்ரெப்டோமைசின்",
+"பெனிசிலின்"
+],
+"a": 3,
+"x": "அலெக்சாண்டர் பிளெமிங் கண்டுபிடித்த முதல் நுண்ணுயிர் எதிர்ப்பொருளான பெனிசிலின் 'மருந்துகளின் இராணி' என அழைக்கப்படுகிறது.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Which medicine is known as \"THE QUEEN OF DRUGS\"?",
+"oe": [
+"ATROPIN",
+"POLYMIXIN",
+"STREPTOMYCIN",
+"PENICILLIN"
+],
+"xe": "Penicillin, the first antibiotic, discovered by Alexander Fleming, is called the 'Queen of Drugs'."
+},
+{
+"id": "OF-G4-2016-199",
+"s": "M",
+"u": "1",
+"t": "இலாபம் மற்றும் நட்டம்",
+"te": "Profit and loss",
+"q": "ஒருவர் ரூ. 1,500-க்கு ஒரு பழைய மிதிவண்டியை வாங்கி அதில் ரூ. 500-க்கு பழுதுகளை நீக்குகிறார். முடிவில் அவர் அந்த மிதிவண்டியை ரூ. 1,800-க்கு விற்கிறார் எனில் அவர் அடையும் நஷ்ட சதவிகிதத்தைக் காண்.",
+"o": [
+"10%",
+"15%",
+"20%",
+"5%"
+],
+"a": 0,
+"x": "மொத்த அடக்க விலை = 1500 + 500 = ரூ. 2,000; நட்டம் = 2000 − 1800 = ரூ. 200; நட்ட சதவீதம் = (200/2000) × 100 = 10%.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "A man bought an old bicycle for Rs. 1,500. He spends Rs. 500 on its repair and sells it for Rs. 1,800. Find the percentage of his loss.",
+"oe": [
+"10%",
+"15%",
+"20%",
+"5%"
+],
+"xe": "Total cost = 1500 + 500 = Rs. 2,000; loss = 2000 − 1800 = Rs. 200; loss % = (200/2000) × 100 = 10%."
+},
+{
+"id": "OF-G4-2016-200",
+"s": "M",
+"u": "1",
+"t": "இயற்கணித உறுப்புகளின் மீ.பொ.ம.",
+"te": "LCM of algebraic terms",
+"q": "a^3 b^4, a b^5, a^2 b^7 ன் மீ. பொ.ம. காண்க.",
+"o": [
+"a^7 b^3",
+"a^3 b^7",
+"a^2 b^5",
+"a b^5"
+],
+"a": 1,
+"x": "மீ.பொ.ம.-வில் ஒவ்வொரு மாறியின் மிக உயர்ந்த அடுக்கு எடுக்கப்படும்: a^3 மற்றும் b^7; எனவே a^3 b^7.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC Group 4",
+"ok": 1,
+"qe": "Find the LCM of a^3 b^4, a b^5 and a^2 b^7",
+"oe": [
+"a^7 b^3",
+"a^3 b^7",
+"a^2 b^5",
+"a b^5"
+],
+"xe": "LCM takes the highest power of each variable: a^3 and b^7, giving a^3 b^7."
+}
+]
+}

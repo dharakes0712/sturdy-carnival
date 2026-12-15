@@ -1,0 +1,2666 @@
+{
+"id": "of-vao-2016-gs",
+"kind": "official-paper",
+"date": "2016",
+"questions": [
+{
+"id": "OF-VAO-2016-081",
+"s": "G",
+"u": "1",
+"t": "ஒலி - எதிரொலி",
+"te": "Sound - Echo",
+"q": "எதிரொலியைக் கேட்க, எதிரொலிக்கும் பரப்பு இருக்க வேண்டிய குறைந்தபட்ச தொலைவு (காற்றில், ஒலியினது திசைவேக மதிப்பு 340 மீட்டர்/வினாடி என்க)",
+"o": [
+"34 மீ",
+"17 மீ",
+"51 மீ",
+"10 மீ"
+],
+"a": 1,
+"x": "எதிரொலியைத் தெளிவாகக் கேட்க குறைந்தது 0.1 வினாடி இடைவெளி தேவை; 0.1 வினாடியில் ஒலி 340 × 0.1 = 34 மீ செல்கிறது, எனவே எதிரொலிக்கும் பரப்பு குறைந்தது 34/2 = 17 மீ தொலைவில் இருக்க வேண்டும்.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC VAO",
+"ok": 0,
+"qe": "To hear a distant echo, the surface reflecting the sound should atleast be at a distance (Take velocity of sound in air = 340 m/s)",
+"oe": [
+"34 m",
+"17 m",
+"51 m",
+"10 m"
+],
+"xe": "An echo is heard distinctly only if it returns at least 0.1 s after the original sound; in 0.1 s sound travels 340 × 0.1 = 34 m, so the reflecting surface must be at least 34/2 = 17 m away."
+},
+{
+"id": "OF-VAO-2016-082",
+"s": "G",
+"u": "1",
+"t": "வேதியியல் - இரும்பின் வினைகள்",
+"te": "Chemistry - Reactions of iron",
+"q": "நீராவியை செஞ்சூடேற்றப்பட்ட இரும்பின் மீது செலுத்தும் போது உருவாகும் விளைபொருட்கள்",
+"o": [
+"FeO மற்றும் H2",
+"Fe2O3 மற்றும் H2",
+"Fe3O4 மற்றும் H2",
+"Fe மற்றும் H2O"
+],
+"a": 2,
+"x": "செஞ்சூடேற்றப்பட்ட இரும்பு நீராவியுடன் வினைபுரிந்து இரும்பின் காந்த ஆக்சைடையும் ஹைட்ரஜனையும் தருகிறது: 3Fe + 4H2O → Fe3O4 + 4H2.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC VAO",
+"ok": 0,
+"qe": "When steam is passed over red hot iron, the products formed are",
+"oe": [
+"FeO and H2",
+"Fe2O3 and H2",
+"Fe3O4 and H2",
+"Fe and H2O"
+],
+"xe": "Red hot iron reacts with steam to give magnetic oxide of iron and hydrogen: 3Fe + 4H2O → Fe3O4 + 4H2."
+},
+{
+"id": "OF-VAO-2016-083",
+"s": "G",
+"u": "1",
+"t": "உரங்கள்",
+"te": "Fertilizers",
+"q": "கீழ்கண்டவற்றுள் எது நைட்ரஜன் உரம் அல்ல?",
+"o": [
+"அம்மோனியம் சல்பேட்",
+"CAN (சி.ஏ.என்)",
+"யூரியா",
+"ஜிப்சம்"
+],
+"a": 3,
+"x": "ஜிப்சம் என்பது கால்சியம் சல்பேட் (CaSO4·2H2O); இதில் நைட்ரஜன் இல்லை. அம்மோனியம் சல்பேட், CAN (கால்சியம் அம்மோனியம் நைட்ரேட்), யூரியா ஆகியவை நைட்ரஜன் உரங்கள்.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC VAO",
+"ok": 0,
+"qe": "Which one is not nitrogen fertilizer?",
+"oe": [
+"Ammonium sulphate",
+"CAN",
+"Urea",
+"Gypsum"
+],
+"xe": "Gypsum is calcium sulphate (CaSO4·2H2O) and contains no nitrogen, whereas ammonium sulphate, CAN (calcium ammonium nitrate) and urea are nitrogenous fertilizers."
+},
+{
+"id": "OF-VAO-2016-084",
+"s": "G",
+"u": "1",
+"t": "தாவரவியல் - வேர் மாற்றுருக்கள்",
+"te": "Botany - Root modifications",
+"q": "சதுப்பு நிலத் தாவரங்களில் சாதாரண வேர்களில் இருந்து செங்குத்தான வேர்கள் கிளம்பி தரைக்கு மேல் வளருகின்றன. இவைகள் ---------- வேர்கள் என அழைக்கப்படும்.",
+"o": [
+"சுவாசிக்கும் வேர்கள்",
+"தூண் வேர்கள்",
+"ஒட்டுண்ணி வேர்கள்",
+"தொற்று வேர்கள்"
+],
+"a": 0,
+"x": "அவிசீனியா போன்ற சதுப்புநிலத் தாவரங்கள் தரைக்கு மேல் வளரும் செங்குத்தான வேர்களை (நிமட்டோஃபோர்கள்) உருவாக்கி காற்றைப் பெறுகின்றன; இவை சுவாசிக்கும் வேர்கள் எனப்படும்.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC VAO",
+"ok": 0,
+"qe": "Plants which grow in saline swamps develop numerous upright aerial roots from normal roots that are called",
+"oe": [
+"Respiratory roots",
+"Prop roots",
+"Parasitic roots",
+"Epiphytic roots"
+],
+"xe": "Mangrove plants such as Avicennia produce upright roots (pneumatophores) that come above the ground and take in air; these are called respiratory roots."
+},
+{
+"id": "OF-VAO-2016-085",
+"s": "G",
+"u": "1",
+"t": "சுவாசித்தல்",
+"te": "Respiration",
+"q": "வரிசை I உடன் வரிசை IIனைப் பொருத்தி வரிசைகளுக்கு கீழ் கொடுக்கப்பட்டுள்ள தொகுப்பிலிருந்து சரியான விடைகளைத் தெரிவு செய்க.\nவரிசை I - வரிசை II\n(a) கிளைகாலிசிஸ் - 1. ஆக்சிஜன் பயன்படுத்தப்படுவதில்லை\n(b) கிரெப் சுழற்சி - 2. ATP கள் உருவாகின்றன\n(c) எலக்ட்ரான் கடத்துச் சங்கிலி - 3. பைருவிக் அமில ஆக்சிஜனேற்றம்\n(d) நொதித்தல் - 4. சைட்டோபிளாசத்தில் நடைபெறுகிறது",
+"o": [
+"(a)-3, (b)-4, (c)-2, (d)-1",
+"(a)-4, (b)-3, (c)-2, (d)-1",
+"(a)-1, (b)-3, (c)-4, (d)-2",
+"(a)-2, (b)-4, (c)-1, (d)-3"
+],
+"a": 1,
+"x": "கிளைகாலிசிஸ் சைட்டோபிளாசத்தில் நடைபெறுகிறது, கிரெப் சுழற்சியில் பைருவிக் அமிலம் ஆக்சிஜனேற்றம் அடைகிறது, எலக்ட்ரான் கடத்துச் சங்கிலியில் ATP உருவாகிறது, நொதித்தலில் ஆக்சிஜன் பயன்படுத்தப்படுவதில்லை.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC VAO",
+"ok": 0,
+"qe": "Match List I with List II and select correct answer using the codes below the lists.\nList I - List II\n(a) Glycolysis - 1. O2 is not utilized\n(b) Kreb's cycle - 2. ATP are produced\n(c) Electron transport chain - 3. Oxidation of pyruvic acid\n(d) Fermentation - 4. Occurs in cytoplasm",
+"oe": [
+"(a)-3, (b)-4, (c)-2, (d)-1",
+"(a)-4, (b)-3, (c)-2, (d)-1",
+"(a)-1, (b)-3, (c)-4, (d)-2",
+"(a)-2, (b)-4, (c)-1, (d)-3"
+],
+"xe": "Glycolysis occurs in the cytoplasm, Kreb's cycle oxidises pyruvic acid, the electron transport chain produces ATP, and fermentation takes place without using oxygen."
+},
+{
+"id": "OF-VAO-2016-086",
+"s": "G",
+"u": "1",
+"t": "வைரஸ் நோய்கள்",
+"te": "Viral diseases",
+"q": "மேலண்ணச் சுரப்பி ---------- ஆல் பாதிக்கப்படுகிறது.",
+"o": [
+"A(H1N1) வைரஸ்",
+"ஹெபாட்டிட்டிஸ் B-வைரஸ்",
+"இளம்பிள்ளை வாத வைரஸ்",
+"பொன்னுக்கு வீங்கி என்ற வைரஸ்"
+],
+"a": 3,
+"x": "பொன்னுக்கு வீங்கி என்பது மேலண்ண (உமிழ்நீர்) சுரப்பிகளில் வீக்கத்தை ஏற்படுத்தும் வைரஸ் நோய்.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC VAO",
+"ok": 0,
+"qe": "Parotid gland is affected by",
+"oe": [
+"A(H1N1) virus",
+"Hepatitis B-virus",
+"Polio virus",
+"Mumps virus"
+],
+"xe": "Mumps is a viral infection that causes painful swelling of the parotid (salivary) glands."
+},
+{
+"id": "OF-VAO-2016-087",
+"s": "G",
+"u": "3",
+"t": "குப்தர் காலம்",
+"te": "Gupta period",
+"q": "நாளந்தா பல்கலைக்கழகத்தை தோற்றுவித்தவர்",
+"o": [
+"முதலாம் சந்திரகுப்தர்",
+"குமாரகுப்தர்",
+"ஸ்கந்தகுப்தர்",
+"சமுத்திரகுப்தர்"
+],
+"a": 1,
+"x": "நாளந்தா பல்கலைக்கழகம் கி.பி. 5-ஆம் நூற்றாண்டில் குப்த மன்னர் முதலாம் குமாரகுப்தரால் தோற்றுவிக்கப்பட்டது.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC VAO",
+"ok": 0,
+"qe": "The founder of Nalanda University",
+"oe": [
+"Chandra Gupta I",
+"Kumara Gupta",
+"Skanda Gupta",
+"Samudra Gupta"
+],
+"xe": "Nalanda University was founded by the Gupta ruler Kumara Gupta I in the 5th century AD."
+},
+{
+"id": "OF-VAO-2016-088",
+"s": "G",
+"u": "6",
+"t": "நீதிக்கட்சி - மதிய உணவுத் திட்டம்",
+"te": "Justice Party - Noon meal scheme",
+"q": "எந்த கட்சியின் ஆட்சியில் முதன் முதலாக தமிழ்நாட்டில் \"இலவச மதிய உணவுத் திட்டம்\" அறிமுகப்படுத்தப்பட்டது?",
+"o": [
+"காங்கிரசு",
+"நீதிக்கட்சி",
+"சுயராஜ்ய கட்சி",
+"திராவிட கட்சி"
+],
+"a": 1,
+"x": "இலவச மதிய உணவுத் திட்டம் முதன் முதலாக நீதிக்கட்சி ஆட்சியில் 1920-ல் சென்னை மாநகராட்சியின் ஆயிரம் விளக்கு பள்ளியில் அறிமுகப்படுத்தப்பட்டது.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC VAO",
+"ok": 0,
+"qe": "Which party in Tamil Nadu first introduced \"Free Noon-Meal\" scheme?",
+"oe": [
+"Congress",
+"Justice party",
+"Swarajya party",
+"Dravidian party"
+],
+"xe": "The free noon-meal scheme was first introduced during Justice Party rule, in a Madras Corporation school at Thousand Lights in 1920."
+},
+{
+"id": "OF-VAO-2016-089",
+"s": "G",
+"u": "3",
+"t": "விஜயநகரப் பேரரசு - இலக்கியம்",
+"te": "Vijayanagar Empire - Literature",
+"q": "கிருஷ்ணதேவராயர் ஆமுக்தமால்யதா நூலை இம்மொழியில் எழுதினார்",
+"o": [
+"தமிழ்",
+"கன்னடம்",
+"உருது",
+"தெலுங்கு"
+],
+"a": 3,
+"x": "ஆமுக்தமால்யதா விஜயநகரப் பேரரசர் கிருஷ்ணதேவராயர் தெலுங்கு மொழியில் எழுதிய நூல்.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC VAO",
+"ok": 0,
+"qe": "Krishnadevaraya wrote Amuktamalyada in the language of",
+"oe": [
+"Tamil",
+"Kannada",
+"Urdu",
+"Telugu"
+],
+"xe": "Amuktamalyada is a Telugu work written by the Vijayanagar emperor Krishnadevaraya."
+},
+{
+"id": "OF-VAO-2016-090",
+"s": "G",
+"u": "6",
+"t": "தமிழக ஆளுமைகள்",
+"te": "Tamil Nadu personalities",
+"q": "டாக்டர் எஸ். தர்மாம்பாள் என்பவரால் 'ஏழிசை மன்னர்' என்ற பட்டத்தை பெற்றவர்?",
+"o": [
+"டி.கே. பகவதி",
+"எம்.கே. ராதா",
+"எம்.கே. தியாகராஜ பாகவதர்",
+"என்.எஸ். கிருஷ்ணன்"
+],
+"a": 2,
+"x": "டாக்டர் எஸ். தர்மாம்பாள் எம்.கே. தியாகராஜ பாகவதருக்கு 'ஏழிசை மன்னர்' என்ற பட்டத்தை வழங்கினார்.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC VAO",
+"ok": 0,
+"qe": "Who has received the award of 'Ezhisai Mannar' through Dr. S. Dharmambal?",
+"oe": [
+"T.K. Bagavathy",
+"M.K. Radha",
+"M.K. Thiyagaraja Bagavathar",
+"N.S. Krishnan"
+],
+"xe": "Dr. S. Dharmambal conferred the title 'Ezhisai Mannar' on M.K. Thiyagaraja Bagavathar."
+},
+{
+"id": "OF-VAO-2016-091",
+"s": "G",
+"u": "3",
+"t": "இந்தியக் கட்டடக்கலை",
+"te": "Indian architecture",
+"q": "\"முணு முணுக்கும் அரங்கம்\", என்ற சிறப்பினைப் பெற்றது?",
+"o": [
+"கோல்கும்பாஸ்",
+"ஜூம்மா மசூதி",
+"கோல்கொண்டா",
+"மதரஸா"
+],
+"a": 0,
+"x": "பீஜப்பூரில் உள்ள முகமது அடில் ஷாவின் கல்லறையான கோல்கும்பாஸின் குவிமாட அரங்கில் மெல்லிய ஒலியும் எதிரொலிப்பதால் அது முணுமுணுக்கும் அரங்கம் எனப்படுகிறது.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC VAO",
+"ok": 0,
+"qe": "Which is known as \"Whispering gallery\"?",
+"oe": [
+"Golgumbaz",
+"Jumma Mosque",
+"Golconda",
+"Madarasa"
+],
+"xe": "The Gol Gumbaz at Bijapur, the tomb of Muhammad Adil Shah, has a dome gallery where even a whisper echoes, so it is called the Whispering Gallery."
+},
+{
+"id": "OF-VAO-2016-092",
+"s": "G",
+"u": "3",
+"t": "இந்திய தேசிய இயக்கம் - காலவரிசை",
+"te": "Indian National Movement - Chronology",
+"q": "கீழ்கண்டவற்றை பொருத்தி, சரியான விடையை குறியீடுகளிலிருந்து தேர்ந்தெடு :\n(a) தன்னாட்சி இயக்கம் - 1. 1920\n(b) ஒத்துழையாமை இயக்கம் - 2. 1942\n(c) உப்புச் சத்தியாகிரகம் - 3. 1916\n(d) வெள்ளையனே வெளியேறு இயக்கம் - 4. 1930",
+"o": [
+"(a)-3, (b)-1, (c)-4, (d)-2",
+"(a)-4, (b)-2, (c)-3, (d)-1",
+"(a)-3, (b)-4, (c)-1, (d)-2",
+"(a)-4, (b)-1, (c)-2, (d)-3"
+],
+"a": 0,
+"x": "தன்னாட்சி இயக்கம் 1916, ஒத்துழையாமை இயக்கம் 1920, உப்புச் சத்தியாகிரகம் 1930, வெள்ளையனே வெளியேறு இயக்கம் 1942.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC VAO",
+"ok": 0,
+"qe": "Match the following and choose the correct answer from the codes given below :\n(a) Home Rule Movement - 1. 1920\n(b) Non-Co-operation Movement - 2. 1942\n(c) Salt Satyagraha - 3. 1916\n(d) Quit India Movement - 4. 1930",
+"oe": [
+"(a)-3, (b)-1, (c)-4, (d)-2",
+"(a)-4, (b)-2, (c)-3, (d)-1",
+"(a)-3, (b)-4, (c)-1, (d)-2",
+"(a)-4, (b)-1, (c)-2, (d)-3"
+],
+"xe": "Home Rule Movement began in 1916, Non-Co-operation Movement in 1920, Salt Satyagraha in 1930 and Quit India Movement in 1942."
+},
+{
+"id": "OF-VAO-2016-093",
+"s": "G",
+"u": "3",
+"t": "மராத்தியர்கள் - சிவாஜி",
+"te": "Marathas - Shivaji",
+"q": "புரந்தர் உடன்படிக்கை கையெழுத்திடப்பட்ட ஆண்டு",
+"o": [
+"கிபி 1656",
+"கிபி 1665",
+"கிபி 1660",
+"கிபி 1670"
+],
+"a": 1,
+"x": "புரந்தர் உடன்படிக்கை 1665-ல் சிவாஜிக்கும் ஔரங்கசீப்பின் முகலாயத் தளபதி ராஜா ஜெய்சிங்கிற்கும் இடையே கையெழுத்தானது.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC VAO",
+"ok": 0,
+"qe": "The Treaty of Purandhar was signed in the year",
+"oe": [
+"1656 AD",
+"1665 AD",
+"1660 AD",
+"1670 AD"
+],
+"xe": "The Treaty of Purandhar was signed in 1665 between Shivaji and Raja Jai Singh, the Mughal general of Aurangzeb."
+},
+{
+"id": "OF-VAO-2016-094",
+"s": "G",
+"u": "3",
+"t": "வங்கப்பிரிவினை மற்றும் சுதேசி இயக்கம்",
+"te": "Partition of Bengal and Swadeshi Movement",
+"q": "கீழ்காணும் வாக்கியங்களை அடிப்படையாகக் கொண்டு சரியான விடையை கொடுக்கப்பட்டுள்ள குறியீடுகளில் இருந்து தேர்வு செய்க\nகூற்று (A) : வங்கப்பிரிவினை அக்டோபர் 16, 1905 –ல் நடைமுறைக்கு வந்தது.\nகாரணம் (R) : இது வங்காளத்தில் சுதேசி இயக்கம் வளரக் காரணமாயிற்று.",
+"o": [
+"(A) சரி ஆனால் (R) தவறு.",
+"(A) மற்றும் (R) இரண்டும் சரி ஆனால் (R) (A) க்கு சரியான விளக்கமல்ல.",
+"(A) மற்றும் (R) இரண்டும் சரி. (R) (A) க்கு சரியான விளக்கமாகும்.",
+"(A) தவறு ஆனால் (R) சரி."
+],
+"a": 2,
+"x": "வங்கப்பிரிவினை 1905 அக்டோபர் 16-ல் நடைமுறைக்கு வந்தது; அதற்கு எதிரான போராட்டமே சுதேசி இயக்கமாக வளர்ந்தது.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC VAO",
+"ok": 0,
+"qe": "Consider the statement and choose the correct answer from the codes given below :\nAssertion (A) : The partition of Bengal came into effect on 16th October 1905.\nReason (R) : It resulted in Swadeshi Movement in Bengal.",
+"oe": [
+"(A) is true but (R) is false.",
+"Both (A) and (R) true (R) is not the correct explanation of (A).",
+"Both (A) and (R) true. (R) is the correct explanation of (A).",
+"(A) is false but (R) is true."
+],
+"xe": "The partition of Bengal took effect on 16 October 1905, and the protest against it grew into the Swadeshi Movement."
+},
+{
+"id": "OF-VAO-2016-095",
+"s": "G",
+"u": "2",
+"t": "இந்தியாவின் இயற்கைத் தாவரங்கள்",
+"te": "Natural vegetation of India",
+"q": "பெரும்பான்மையான மேங்குரோவ் (சுந்தரி) வகை மரங்கள் காணப்படும் டெல்டா",
+"o": [
+"நர்மதை",
+"மகாநதி",
+"ஹூக்ளி",
+"காவேரி"
+],
+"a": 2,
+"x": "சுந்தரி மரங்கள் மேற்கு வங்காளத்தின் கங்கை (ஹூக்ளி) டெல்டாவில் உள்ள சுந்தரவன சதுப்புநிலக் காடுகளில் அதிகம் காணப்படுகின்றன.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC VAO",
+"ok": 0,
+"qe": "Most of the Mangrove (Sundari) trees are found in the deltas of",
+"oe": [
+"Narmadha",
+"Mahanadhi",
+"Hoogly",
+"Cauvery"
+],
+"xe": "Sundari trees are characteristic of the Sundarbans mangrove forest in the Ganga (Hooghly) delta of West Bengal."
+},
+{
+"id": "OF-VAO-2016-096",
+"s": "G",
+"u": "2",
+"t": "ஆற்றல் வளங்கள் - காற்று ஆற்றல்",
+"te": "Energy resources - Wind energy",
+"q": "உலகில் காற்று ஆற்றலை அதிகமாகப் பயன்படுத்தும் இடம் ---------- ஆகும்.",
+"o": [
+"ஆசியா",
+"ஐரோப்பா",
+"தென் அமெரிக்கா",
+"வட அமெரிக்கா"
+],
+"a": 1,
+"x": "",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC VAO",
+"ok": 0,
+"qe": "A major user of wind energy in the world is",
+"oe": [
+"Asia",
+"Europe",
+"South America",
+"North America"
+]
+},
+{
+"id": "OF-VAO-2016-097",
+"s": "G",
+"u": "2",
+"t": "வேளாண்மை - நெல் உற்பத்தி",
+"te": "Agriculture - Paddy production",
+"q": "ஆசியாவில் நெல் உற்பத்தியில் முதல் நான்கு இடங்களை பெறும் நாடுகளை வரிசைப்படுத்துக",
+"o": [
+"இந்தியா, சீனா, இந்தோனேஷியா, வங்காளதேசம்",
+"இந்தோனேஷியா, வங்காளதேசம், இந்தியா, சீனா",
+"வங்காளதேசம், இந்தியா, இந்தோனேஷியா, சீனா",
+"சீனா, இந்தியா, இந்தோனேஷியா, வங்காளதேசம்"
+],
+"a": 3,
+"x": "நெல் உற்பத்தியில் சீனா முதலிடம்; அதைத் தொடர்ந்து இந்தியா, இந்தோனேஷியா, வங்காளதேசம்.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC VAO",
+"ok": 0,
+"qe": "Rank the First Four largest paddy producing countries in Asia",
+"oe": [
+"India, China, Indonesia, Bangladesh",
+"Indonesia, Bangladesh, India, China",
+"Bangladesh, India, Indonesia, China",
+"China, India, Indonesia, Bangladesh"
+],
+"xe": "China is the largest paddy producer, followed by India, Indonesia and Bangladesh."
+},
+{
+"id": "OF-VAO-2016-098",
+"s": "G",
+"u": "5",
+"t": "திட்டக் குழு",
+"te": "Planning Commission",
+"q": "இந்திய திட்ட குழுவின் தலைவர் யார்?",
+"o": [
+"இந்திய குடியரசு தலைவர்",
+"இந்திய பிரதம மந்திரி",
+"இந்திய நிதி அமைச்சர்",
+"இந்திய துணை குடியரசு தலைவர்"
+],
+"a": 1,
+"x": "இந்திய பிரதமரே திட்டக் குழுவின் பதவி வழித் தலைவராக இருந்தார்.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC VAO",
+"ok": 0,
+"qe": "Who is the Chairman of Indian Planning Commission?",
+"oe": [
+"President of India",
+"Prime Minister of India",
+"Finance Minister of India",
+"Vice President of India"
+],
+"xe": "The Prime Minister of India was the ex-officio Chairman of the Planning Commission."
+},
+{
+"id": "OF-VAO-2016-099",
+"s": "G",
+"u": "5",
+"t": "பொருளாதாரத் துறைகள்",
+"te": "Sectors of the economy",
+"q": "முதன்மைத் துறை இதை உள்ளடக்கியது",
+"o": [
+"வணிகம்",
+"கட்டுமானம்",
+"தொலை தொடர்பு",
+"விவசாயம்"
+],
+"a": 3,
+"x": "முதன்மைத் துறை என்பது விவசாயம், மீன்பிடித்தல், வனவியல், சுரங்கம் போன்ற இயற்கை வளங்களை நேரடியாகப் பயன்படுத்தும் தொழில்களை உள்ளடக்கியது.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC VAO",
+"ok": 0,
+"qe": "Primary Sector consists of",
+"oe": [
+"Trade",
+"Construction",
+"Tele Communication",
+"Agriculture"
+],
+"xe": "The primary sector covers activities that use natural resources directly, such as agriculture, fishing, forestry and mining."
+},
+{
+"id": "OF-VAO-2016-100",
+"s": "G",
+"u": "5",
+"t": "மக்கள் தொகைக் கோட்பாடு",
+"te": "Population theory",
+"q": "முதல் மக்கள் தொகை ஆராய்ச்சியாளர் யார்?",
+"o": [
+"T.R. மால்தஸ்",
+"ஆதம் ஸ்மித்",
+"J.S. மில்",
+"கார்ல் மார்க்ஸ்"
+],
+"a": 0,
+"x": "1798-ல் மக்கள் தொகைக் கோட்பாட்டை வெளியிட்ட T.R. மால்தஸ் முதல் மக்கள் தொகை ஆராய்ச்சியாளராகக் கருதப்படுகிறார்.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC VAO",
+"ok": 0,
+"qe": "The first demographer was",
+"oe": [
+"T.R. Malthus",
+"Adam Smith",
+"J.S. Mill",
+"Karl Marx"
+],
+"xe": "T.R. Malthus, who put forward the theory of population in 1798, is regarded as the first demographer."
+},
+{
+"id": "OF-VAO-2016-101",
+"s": "G",
+"u": "4",
+"t": "உள்ளாட்சி - மாநகராட்சி",
+"te": "Local government - Corporation",
+"q": "மாநகராட்சியின் அரசியல் ரீதியான தலைவர்",
+"o": [
+"சேர்மேன்",
+"ஆணையர்",
+"கவுன்சிலர்",
+"மேயர்"
+],
+"a": 3,
+"x": "மாநகராட்சியின் அரசியல் ரீதியான தலைவர் மேயர்; ஆணையர் அதன் நிர்வாகத் தலைவர்.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC VAO",
+"ok": 0,
+"qe": "Who is the political head of the Corporation?",
+"oe": [
+"Chairman",
+"Commissioner",
+"Councilor",
+"Mayor"
+],
+"xe": "The Mayor is the political head of a Municipal Corporation, while the Commissioner is its administrative head."
+},
+{
+"id": "OF-VAO-2016-102",
+"s": "G",
+"u": "4",
+"t": "தேர்தல் ஆணையம்",
+"te": "Election Commission",
+"q": "இந்திய தேர்தல் ஆணையம் ஒரு",
+"o": [
+"சுதந்திரமான அமைப்பு",
+"சட்டபூர்வ அமைப்பு",
+"தனியார் அமைப்பு",
+"பொது நிறுவனம்"
+],
+"a": 0,
+"x": "இந்திய தேர்தல் ஆணையம் அரசியலமைப்பின் 324-வது உறுப்பின் கீழ் அமைக்கப்பட்ட சுதந்திரமான அரசியலமைப்பு அமைப்பு.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC VAO",
+"ok": 0,
+"qe": "The Election Commission of India is a / an",
+"oe": [
+"Independent body",
+"Statutory body",
+"Private body",
+"Public corporation"
+],
+"xe": "The Election Commission of India is an independent constitutional body set up under Article 324 of the Constitution."
+},
+{
+"id": "OF-VAO-2016-103",
+"s": "G",
+"u": "4",
+"t": "மாநில சட்டமன்றம் - ஜம்மு காஷ்மீர்",
+"te": "State Legislature - Jammu and Kashmir",
+"q": "ஜம்மு – காஷ்மீர் சட்டமன்றத்தின் பதவி காலம்",
+"o": [
+"4 ஆண்டுகள்",
+"5 ஆண்டுகள்",
+"6 ஆண்டுகள்",
+"7 ஆண்டுகள்"
+],
+"a": 2,
+"x": "இத்தேர்வு நடந்த காலத்தில் (2016) ஜம்மு – காஷ்மீர் சட்டமன்றத்தின் பதவிக்காலம் அம்மாநிலத்தின் தனி அரசியலமைப்பின்படி 6 ஆண்டுகள்.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC VAO",
+"ok": 0,
+"qe": "The term of Jammu and Kashmir Legislative Assembly is",
+"oe": [
+"4 years",
+"5 years",
+"6 years",
+"7 years"
+],
+"xe": "At the time of this exam (2016), the Jammu and Kashmir Legislative Assembly had a term of 6 years under the State's own Constitution."
+},
+{
+"id": "OF-VAO-2016-104",
+"s": "G",
+"u": "4",
+"t": "கல்வி உரிமை",
+"te": "Right to Education",
+"q": "இந்திய அரசு கல்வி உரிமைச் சட்டத்தை நடைமுறைபடுத்திய நாள்",
+"o": [
+"15 ஆகஸ்ட் 1947",
+"26 ஜனவரி 1950",
+"1 ஏப்ரல் 2010",
+"10 டிசம்பர் 1789"
+],
+"a": 2,
+"x": "குழந்தைகளுக்கான இலவச மற்றும் கட்டாயக் கல்வி உரிமைச் சட்டம், 2009, 2010 ஏப்ரல் 1 முதல் நடைமுறைக்கு வந்தது.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC VAO",
+"ok": 0,
+"qe": "The Government of India introduced the Right to Education on",
+"oe": [
+"15th August 1947",
+"26th January 1950",
+"1st April 2010",
+"10th December 1789"
+],
+"xe": "The Right of Children to Free and Compulsory Education Act, 2009 came into force on 1 April 2010."
+},
+{
+"id": "OF-VAO-2016-105",
+"s": "G",
+"u": "5",
+"t": "ஐந்தாண்டுத் திட்டங்கள்",
+"te": "Five Year Plans",
+"q": "கீழ்கண்ட கூற்றை கவனி\nதுணிபு (A) : பத்தாவது ஐந்தாண்டு திட்டத்தின் காலம் 2002 – 2007\nகாரணம் (R) : வறுமை மற்றும் மக்கள் தொகை வளர்ச்சியை குறைத்தலுக்கு முன்னுரிமை",
+"o": [
+"(A) சரி ஆனால் (R) என்பது தவறு",
+"(A) தவறு ஆனால் (R) என்பது சரி",
+"(A) மற்றும் (R) இரண்டும் சரி (R) என்பது (A) விற்கு சரியான விளக்கம்",
+"(A) மற்றும் (R) இரண்டும் தவறு மற்றும் (R) என்பது (A) விற்கு சரியான விளக்கம் அல்ல"
+],
+"a": 2,
+"x": "பத்தாவது ஐந்தாண்டுத் திட்டம் 2002 முதல் 2007 வரை நடைமுறையில் இருந்தது; வறுமை விகிதத்தையும் மக்கள் தொகை வளர்ச்சி வீதத்தையும் குறைப்பது அதன் இலக்குகளில் அடங்கும்.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC VAO",
+"ok": 0,
+"qe": "Consider the following statements :\nAssertion (A) : Tenth Five Year Plan period was 2002 – 2007\nReason (R) : Priority was given to reduction of poverty and population growth",
+"oe": [
+"(A) true but (R) is false",
+"(A) false but (R) is true",
+"(A) and (R) both are true (R) is correct explanation of (A)",
+"(A) and (R) both are false (R) is not correct explanation of (A)"
+],
+"xe": "The Tenth Five Year Plan ran from 2002 to 2007 and its targets included reducing the poverty ratio and the rate of population growth."
+},
+{
+"id": "OF-VAO-2016-106",
+"s": "G",
+"u": "4",
+"t": "அரசியல் கருத்துகள் - சுதந்திரம்",
+"te": "Political concepts - Liberty",
+"q": "கீழே உள்ளவற்றைக் கொண்டு சரியான விடையளி.\nகூற்று (A) : கட்டுப்பாடில்லாமையே சுதந்திரம் என்று பேராசிரியர் சீலி கூறுகிறார்.\nகாரணம் (R) : சுதந்திரம் என்பது உரிமைகளின் வழி வந்தது. நல்ல ஒழுக்கமுள்ள சமுதாயத்தில் கட்டுபாடின்றி செய்வதற்கு ஏதுவாக இருப்பதே சுதந்திரம்.",
+"o": [
+"(A) மற்றும் (R) இரண்டும் உண்மை",
+"(A) உண்மை (R) தவறானது",
+"(A) தவறானது (R) உண்மையானது",
+"(A) மற்றும் (R) இரண்டும் தவறானவை"
+],
+"a": 0,
+"x": "இரண்டும் சுதந்திரத்திற்கான ஏற்கப்பட்ட வரையறைகள்: சீலி அதைக் கட்டுப்பாடில்லாமை என்றார்; மனிதர்கள் தங்கள் சிறந்த நிலையை அடைய வாய்ப்பளிக்கும் சூழலைப் பேணுவதே சுதந்திரம் என்றார் லாஸ்கி.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC VAO",
+"ok": 0,
+"qe": "Consider the following statement, choose the correct answer :\nAssertion (A) : \"Liberty means the absence of restraints\" — Prof. Seely.\nReason (R) : Liberty is the eager maintenance of that atmosphere in which men have the opportunity to be their best selves.",
+"oe": [
+"Both (A) and (R) are True",
+"(A) is True (R) is False",
+"(A) is False (R) is True",
+"(A) and (R) both False"
+],
+"xe": "Both are accepted definitions of liberty: Seeley described it as the absence of restraint, and Laski as the eager maintenance of the atmosphere in which men can be their best selves."
+},
+{
+"id": "OF-VAO-2016-107",
+"s": "G",
+"u": "4",
+"t": "நீதித்துறை - லோக் அதாலத்",
+"te": "Judiciary - Lok Adalat",
+"q": "லோக் அதாலத் தோற்றுவிக்கப்பட்ட ஆண்டு",
+"o": [
+"1950",
+"1987",
+"1984",
+"2000"
+],
+"a": 1,
+"x": "சட்டப் பணிகள் ஆணையச் சட்டம், 1987 மூலம் லோக் அதாலத்துகளுக்கு சட்டபூர்வ அங்கீகாரம் வழங்கப்பட்டது.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC VAO",
+"ok": 0,
+"qe": "Lok Adalat was introduced in",
+"oe": [
+"1950",
+"1987",
+"1984",
+"2000"
+],
+"xe": "Lok Adalats were given statutory status by the Legal Services Authorities Act, 1987."
+},
+{
+"id": "OF-VAO-2016-108",
+"s": "G",
+"u": "4",
+"t": "அடிப்படை உரிமைகள்",
+"te": "Fundamental Rights",
+"q": "இந்திய அரசியலமைப்பில் அடிப்படை உரிமைகள் உள்ளடங்கியுள்ள பகுதி",
+"o": [
+"பகுதி IV",
+"பகுதி III",
+"பகுதி II",
+"பகுதி I"
+],
+"a": 1,
+"x": "அடிப்படை உரிமைகள் இந்திய அரசியலமைப்பின் பகுதி III-ல் (உறுப்புகள் 12 முதல் 35 வரை) இடம்பெற்றுள்ளன.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC VAO",
+"ok": 0,
+"qe": "The Indian Constitution consists of fundamental rights under Part",
+"oe": [
+"Part IV",
+"Part III",
+"Part II",
+"Part I"
+],
+"xe": "Fundamental Rights are contained in Part III (Articles 12 to 35) of the Indian Constitution."
+},
+{
+"id": "OF-VAO-2016-109",
+"s": "M",
+"u": "2",
+"t": "குறியீடு மற்றும் குறிவிலக்கம்",
+"te": "Coding and decoding",
+"q": "TNPC = 5791 மற்றும் CUP = 169 எனில் CPU = ?",
+"o": [
+"159",
+"196",
+"791",
+"971"
+],
+"a": 1,
+"x": "TNPC = 5791 என்பதிலிருந்து T=5, N=7, P=9, C=1; CUP = 169 என்பதிலிருந்து U=6. எனவே CPU = 1, 9, 6 = 196.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC VAO",
+"ok": 0,
+"qe": "If TNPC = 5791 and CUP = 169. Then CPU = ?",
+"oe": [
+"159",
+"196",
+"791",
+"971"
+],
+"xe": "From TNPC = 5791: T=5, N=7, P=9, C=1; from CUP = 169: U=6. So CPU = 1, 9, 6 = 196."
+},
+{
+"id": "OF-VAO-2016-110",
+"s": "M",
+"u": "1",
+"t": "பல்லுறுப்புக் கோவைகளின் மீ.பொ.வ",
+"te": "HCF of polynomials",
+"q": "x^3 + 1 மற்றும் x^4 − 1 ஆகியனவற்றின் மீ.பொ.வ.",
+"o": [
+"x^3 − 1",
+"x^3 + 1",
+"x + 1",
+"x − 1"
+],
+"a": 2,
+"x": "x^3 + 1 = (x + 1)(x^2 − x + 1), x^4 − 1 = (x + 1)(x − 1)(x^2 + 1); பொதுக் காரணி x + 1 மட்டுமே.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC VAO",
+"ok": 0,
+"qe": "The H.C.F. of x^3 + 1 and x^4 − 1 is",
+"oe": [
+"x^3 − 1",
+"x^3 + 1",
+"x + 1",
+"x − 1"
+],
+"xe": "x^3 + 1 = (x + 1)(x^2 − x + 1) and x^4 − 1 = (x + 1)(x − 1)(x^2 + 1); the only common factor is x + 1."
+},
+{
+"id": "OF-VAO-2016-111",
+"s": "M",
+"u": "1",
+"t": "காலமும் வேலையும்",
+"te": "Time and work",
+"q": "Aயும் Bயும் சேர்ந்து ஒரு வேலையை 20 நாட்களில் செய்து முடிப்பர். A மட்டும் அந்த வேலையை 24 நாட்களில் முடித்தால் B மட்டும் அந்த வேலையை முடிக்கத் தேவைப்படுவது",
+"o": [
+"14 நாட்கள்",
+"44 நாட்கள்",
+"120 நாட்கள்",
+"48 நாட்கள்"
+],
+"a": 2,
+"x": "B-யின் ஒரு நாள் வேலை = 1/20 − 1/24 = (6 − 5)/120 = 1/120; எனவே B மட்டும் 120 நாட்களில் முடிப்பார்.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC VAO",
+"ok": 0,
+"qe": "If A and B together complete a work in 20 days. If A alone completes the work in 24 days, then B alone completes the work in",
+"oe": [
+"14 days",
+"44 days",
+"120 days",
+"48 days"
+],
+"xe": "B's one day work = 1/20 − 1/24 = (6 − 5)/120 = 1/120, so B alone takes 120 days."
+},
+{
+"id": "OF-VAO-2016-112",
+"s": "M",
+"u": "1",
+"t": "சதவீதம் மற்றும் விகிதம்",
+"te": "Percentage and ratio",
+"q": "இரண்டு எண்கள் மூன்றாம் எண்ணிலிருந்து முறையே 10% மற்றும் 15% குறைவாக உள்ளது எனில் அந்த இரு எண்களின் விகிதம் என்ன?",
+"o": [
+"9 : 16",
+"9 : 14",
+"13 : 16",
+"18 : 17"
+],
+"a": 3,
+"x": "மூன்றாம் எண் 100 என்க; இரு எண்கள் 90 மற்றும் 85. விகிதம் 90 : 85 = 18 : 17.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC VAO",
+"ok": 0,
+"qe": "Two numbers are 10% and 15% less than a third number. Find the ratio of the two numbers",
+"oe": [
+"9 : 16",
+"9 : 14",
+"13 : 16",
+"18 : 17"
+],
+"xe": "Let the third number be 100; the two numbers are 90 and 85, so the ratio is 90 : 85 = 18 : 17."
+},
+{
+"id": "OF-VAO-2016-113",
+"s": "M",
+"u": "1",
+"t": "இலாபம் மற்றும் நட்டம்",
+"te": "Profit and loss",
+"q": "இராமன் துணி துவைக்கும் இயந்திரத்தை ரூ. 13,500 க்கு வாங்குகின்றார். இதனை 12% நட்டத்திற்கு விற்றார் எனில் துணி துவைக்கும் இயந்திரத்தின் விற்பனை விலை என்ன?",
+"o": [
+"11,880",
+"11,800",
+"13,500",
+"11,870"
+],
+"a": 0,
+"x": "நட்டம் = 13,500-ல் 12% = 1,620; விற்பனை விலை = 13,500 − 1,620 = 11,880.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC VAO",
+"ok": 0,
+"qe": "Raman buys a washing machine for Rs. 13,500 and sells it at a loss of 12%. What is the selling price of the washing machine?",
+"oe": [
+"11,880",
+"11,800",
+"13,500",
+"11,870"
+],
+"xe": "Loss = 12% of 13,500 = 1,620; selling price = 13,500 − 1,620 = 11,880."
+},
+{
+"id": "OF-VAO-2016-114",
+"s": "M",
+"u": "1",
+"t": "அளவியல் - கனசதுரம்",
+"te": "Mensuration - Cube",
+"q": "ஒரு கன சதுரத்தின் மொத்த புறபரப்பு 384 செ.மீ^2 எனில் அதன் கன அளவு",
+"o": [
+"521 செ.மீ^3",
+"512 செ.மீ^3",
+"412 செ.மீ^3",
+"421 செ.மீ^3"
+],
+"a": 1,
+"x": "6a^2 = 384 எனில் a^2 = 64, a = 8 செ.மீ; கன அளவு = a^3 = 8^3 = 512 செ.மீ^3.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC VAO",
+"ok": 0,
+"qe": "The total surface area of a cube is 384 cm^2, then its volume is",
+"oe": [
+"521 cm^3",
+"512 cm^3",
+"412 cm^3",
+"421 cm^3"
+],
+"xe": "6a^2 = 384 gives a^2 = 64, a = 8 cm; volume = a^3 = 8^3 = 512 cm^3."
+},
+{
+"id": "OF-VAO-2016-115",
+"s": "M",
+"u": "1",
+"t": "மீ.சி.ம மற்றும் மீ.பொ.வ",
+"te": "LCM and HCF",
+"q": "இரு எண்களின் மீ.சி.ம மற்றும் மீ.பொ.வ முறையே 45, 3 மற்றும் அவற்றின் கூடுதல் 24 எனில் அவ்விரு எண்களின் வித்தியாசத்தை காண்க.",
+"o": [
+"2",
+"4",
+"6",
+"8"
+],
+"a": 2,
+"x": "எண்களின் பெருக்கல் = மீ.சி.ம × மீ.பொ.வ = 45 × 3 = 135; (வித்தியாசம்)^2 = 24^2 − 4 × 135 = 576 − 540 = 36, எனவே வித்தியாசம் 6 (எண்கள் 15 மற்றும் 9).",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC VAO",
+"ok": 0,
+"qe": "The LCM and HCF of two numbers are 45 and 3 respectively, their sum is 24, what is their difference?",
+"oe": [
+"2",
+"4",
+"6",
+"8"
+],
+"xe": "Product of the numbers = LCM × HCF = 45 × 3 = 135; (difference)^2 = 24^2 − 4 × 135 = 576 − 540 = 36, so the difference is 6 (the numbers are 15 and 9)."
+},
+{
+"id": "OF-VAO-2016-116",
+"s": "M",
+"u": "1",
+"t": "தொடர் - வர்க்கங்களின் கூடுதல்",
+"te": "Series - Sum of squares",
+"q": "1^2 − 2^2 + 3^2 − 4^2 + .... என்ற தொடரின் முதல் 40 உறுப்புகளின் கூட்டற் பலனைக் காண்க.",
+"o": [
+"820",
+"− 820",
+"870",
+"− 870"
+],
+"a": 1,
+"x": "உறுப்புகளை இணைகளாக்கினால்: (1^2 − 2^2) + (3^2 − 4^2) + ... + (39^2 − 40^2) = −(3 + 7 + ... + 79) = −(20/2)(3 + 79) = −820.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC VAO",
+"ok": 0,
+"qe": "Find the sum of the first 40 terms of the series 1^2 − 2^2 + 3^2 − 4^2 + ....",
+"oe": [
+"820",
+"− 820",
+"870",
+"− 870"
+],
+"xe": "Pairing terms: (1^2 − 2^2) + (3^2 − 4^2) + ... + (39^2 − 40^2) = −(3 + 7 + ... + 79) = −(20/2)(3 + 79) = −820."
+},
+{
+"id": "OF-VAO-2016-117",
+"s": "M",
+"u": "1",
+"t": "எளிய சமன்பாடுகள்",
+"te": "Simple equations",
+"q": "ஒரு குறிப்பிட்ட தொகையை 18 மாணவர்களுக்கு பிரித்து கொடுப்பதை போல் அதே தொகையை 14 மாணவர்களுக்கு பிரித்து கொடுத்தால் ஒரு மாணவனுக்கு ரூ. 80 அதிகமாக கிடைக்கிறது எனில் அந்த தொகையை காண்க",
+"o": [
+"ரூ. 5040",
+"ரூ. 3150",
+"ரூ. 2520",
+"ரூ. 4200"
+],
+"a": 0,
+"x": "x/14 − x/18 = 80 எனில் x(9 − 7)/126 = 80, எனவே x = 80 × 63 = ரூ. 5040.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC VAO",
+"ok": 0,
+"qe": "If a particular amount distributed to each of 14 students is Rs. 80 more than the amount distributed to each of 18 students, find the amount",
+"oe": [
+"Rs. 5040",
+"Rs. 3150",
+"Rs. 2520",
+"Rs. 4200"
+],
+"xe": "x/14 − x/18 = 80 gives x(9 − 7)/126 = 80, so x = 80 × 63 = Rs. 5040."
+},
+{
+"id": "OF-VAO-2016-118",
+"s": "M",
+"u": "1",
+"t": "தொடர் - வர்க்கங்களின் கூடுதல்",
+"te": "Series - Sum of squares",
+"q": "2^2 + 3^2 + .... + 20^2 என்ற தொடர்களின் கூடுதலைக் காண்க",
+"o": [
+"2867",
+"2868",
+"2869",
+"2870"
+],
+"a": 2,
+"x": "1^2 + 2^2 + ... + 20^2 = 20 × 21 × 41 / 6 = 2870; இதிலிருந்து 1^2-ஐ நீக்கினால் 2870 − 1 = 2869.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC VAO",
+"ok": 0,
+"qe": "Find the sum of the following series 2^2 + 3^2 + .... + 20^2",
+"oe": [
+"2867",
+"2868",
+"2869",
+"2870"
+],
+"xe": "1^2 + 2^2 + ... + 20^2 = 20 × 21 × 41 / 6 = 2870; removing 1^2 gives 2870 − 1 = 2869."
+},
+{
+"id": "OF-VAO-2016-119",
+"s": "G",
+"u": "0",
+"t": "நடப்பு நிகழ்வுகள் - உலகம்",
+"te": "Current affairs - World",
+"q": "காசு இல்லா பரிவர்தனையை உலகத்தில் செயல்படுத்தவிற்கும் முதல் நாடு எது?",
+"o": [
+"சுவீடன்",
+"நெதர்லேண்ட்ஸ்",
+"ஜப்பான்",
+"சீனா"
+],
+"a": 0,
+"x": "பணப் பயன்பாடு மிகக் குறைந்துவிட்ட சுவீடன், உலகின் முதல் காசில்லா நாடாக மாறும் நிலையில் இருப்பதாக 2015-16-ல் தெரிவிக்கப்பட்டது.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC VAO",
+"ok": 0,
+"qe": "Which country is set to become the firstever cashless country in the world?",
+"oe": [
+"Sweden",
+"Netherlands",
+"Japan",
+"China"
+],
+"xe": "Sweden, where the use of cash had fallen to a very small share of payments, was reported in 2015-16 to be on course to become the world's first cashless country."
+},
+{
+"id": "OF-VAO-2016-120",
+"s": "G",
+"u": "0",
+"t": "நடப்பு நிகழ்வுகள் - விளையாட்டு",
+"te": "Current affairs - Sports",
+"q": "ரஞ்சிக் கோப்பை போட்டிகளில் 10,000 ரன் இலக்கை கடந்த முதல் இந்தியக் கிரிக்கெட் வீரர் யார்?",
+"o": [
+"அபிஷேக் நாயர்",
+"பார்த்தீவ் படேல்",
+"வாசிம் ஜாபர்",
+"பாபா அபராஜித்"
+],
+"a": 2,
+"x": "வாசிம் ஜாபர் 2015 நவம்பரில் ரஞ்சிக் கோப்பையில் 10,000 ரன்களைக் கடந்த முதல் வீரர் ஆனார்.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC VAO",
+"ok": 0,
+"qe": "Which Indian cricketer has become the first batsman to cross the 10,000 run mark in Ranji Trophy Tournaments?",
+"oe": [
+"Abishek Nayar",
+"Parthiv Patel",
+"Wasim Jaffer",
+"Baba Aparajith"
+],
+"xe": "Wasim Jaffer became the first batsman to score 10,000 runs in the Ranji Trophy, in November 2015."
+},
+{
+"id": "OF-VAO-2016-121",
+"s": "G",
+"u": "6",
+"t": "தமிழ் இலக்கியம் - பாரதியார்",
+"te": "Tamil literature - Bharathiyar",
+"q": "10,000 பக்கங்களுக்கும் மிகுதியான 16 தொகுதிகளுடன் கவிஞர் பாரதியாரின் படைப்புகளைத் தொகுத்து வழங்கியவர்",
+"o": [
+"சீனி விஸ்வநாதன்",
+"ஸ்ரீ கிருஷ்ணா",
+"ரெங்கநாதன்",
+"சத்தியமூர்த்தி"
+],
+"a": 0,
+"x": "பாரதி ஆய்வாளர் சீனி விஸ்வநாதன் பாரதியாரின் முழுப் படைப்புகளையும் கால வரிசையில் தொகுத்து வெளியிட்டார்.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC VAO",
+"ok": 0,
+"qe": "Poet Bharathi's works in 16 volumes, consisting over 10,000 pages is compiled by",
+"oe": [
+"Seeni Viswanathan",
+"Sri Krishna",
+"Renganathan",
+"Sathyamoorthy"
+],
+"xe": "Bharathi scholar Seeni Viswanathan compiled Bharathiyar's complete works in chronological order."
+},
+{
+"id": "OF-VAO-2016-122",
+"s": "G",
+"u": "5",
+"t": "பொருளியல் - அளவியல் பொருளாதாரம்",
+"te": "Economics - Econometrics",
+"q": "'அளவியல் பொருளாதாரம்' என்னும் புதிய அறிவியல் கீழ்க்கண்டவற்றுள் எவற்றை உள்ளடக்கியது?",
+"o": [
+"பொருளியல், வரலாறு, இயற்பியல்",
+"பொருளியல், கணிதம், புள்ளியியல்",
+"பொருளியல், கணிதம், கணினி அறிவியல்",
+"பொருளியல், வரலாறு, அறஇயல்"
+],
+"a": 1,
+"x": "அளவியல் பொருளாதாரம் என்பது பொருளியல் கோட்பாடுகளை அளவிட கணிதத்தையும் புள்ளியியலையும் பயன்படுத்தும் துறை.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC VAO",
+"ok": 0,
+"qe": "The New Science 'ECONOMETRICS' is a combination of",
+"oe": [
+"Economics, History, Physics",
+"Economics, Maths, Statistics",
+"Economics, Maths, Computer Science",
+"Economics, History, Ethics"
+],
+"xe": "Econometrics applies mathematics and statistics to economic theory in order to measure economic relationships."
+},
+{
+"id": "OF-VAO-2016-123",
+"s": "G",
+"u": "0",
+"t": "நடப்பு நிகழ்வுகள் - அரசுத் திட்டங்கள்",
+"te": "Current affairs - Government schemes",
+"q": "மத்திய அரசின் இந்திரதனுஷ் திட்டம் இதனுடன் தொடர்புடையது",
+"o": [
+"நதிகள் இணைப்பு திட்டம்",
+"தடுப்பூசித் திட்டம்",
+"நதிகள் தூய்மைத் திட்டம்",
+"தூய்மை இந்தியா திட்டம்"
+],
+"a": 1,
+"x": "2014 டிசம்பரில் தொடங்கப்பட்ட இந்திரதனுஷ் திட்டம் குழந்தைகளுக்கும் கர்ப்பிணிப் பெண்களுக்கும் முழுமையான தடுப்பூசி வழங்குவதை நோக்கமாகக் கொண்டது.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC VAO",
+"ok": 0,
+"qe": "Central Government's Indradhanush Programme is related to",
+"oe": [
+"Rivers Link Programme",
+"Immunization Programme",
+"Rivers Cleaning Project",
+"Clean India Project"
+],
+"xe": "Mission Indradhanush, launched in December 2014, aims at full immunization of children and pregnant women against vaccine-preventable diseases."
+},
+{
+"id": "OF-VAO-2016-124",
+"s": "G",
+"u": "0",
+"t": "நடப்பு நிகழ்வுகள் - உலகம்",
+"te": "Current affairs - World",
+"q": "அக்டோபர், 2015ல் 'பாட்ரிசியா சூறாவளியால்' பாதிக்கப்பட்ட நாடு",
+"o": [
+"பிலிப்பைன்ஸ்",
+"ஜப்பான்",
+"மெக்ஸிகோ",
+"இலங்கை"
+],
+"a": 2,
+"x": "பதிவான மிக வலிமையான சூறாவளிகளில் ஒன்றான பாட்ரிசியா 2015 அக்டோபரில் மெக்ஸிகோவின் பசிபிக் கடற்கரையைத் தாக்கியது.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC VAO",
+"ok": 0,
+"qe": "The country that was affected by 'Hurricane Patricia' in October, 2015",
+"oe": [
+"Philippines",
+"Japan",
+"Mexico",
+"Sri Lanka"
+],
+"xe": "Hurricane Patricia, one of the strongest hurricanes on record, made landfall on the Pacific coast of Mexico in October 2015."
+},
+{
+"id": "OF-VAO-2016-125",
+"s": "G",
+"u": "0",
+"t": "நடப்பு நிகழ்வுகள் - விருதுகள்",
+"te": "Current affairs - Awards",
+"q": "51வது ஞானபீட விருதிற்காக, டிசம்பர் 2015இல் திரு. ரகுவீர் சவுத்ரி பரிந்துரைக்கப்பட்டுள்ளார். இவர் நிபுணத்துவம் பெற்றுள்ள மொழி",
+"o": [
+"மராத்தி ஆகும்",
+"குஜராத்தி ஆகும்",
+"ஸிந்தி ஆகும்",
+"கொங்கனி ஆகும்"
+],
+"a": 1,
+"x": "ரகுவீர் சவுத்ரி குஜராத்தி மொழி நாவலாசிரியர் மற்றும் கவிஞர்; இவர் 51வது ஞானபீட விருதுக்கு (2015) தேர்வு செய்யப்பட்டார்.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC VAO",
+"ok": 0,
+"qe": "Mr. Raghuveer Chaudhary has been nominated for the 51st Jnanpith Award in December 2015. His language of expertise is",
+"oe": [
+"Marathi",
+"Gujarathi",
+"Sindhi",
+"Konkani"
+],
+"xe": "Raghuveer Chaudhary is a Gujarati novelist and poet who was chosen for the 51st Jnanpith Award (2015)."
+},
+{
+"id": "OF-VAO-2016-126",
+"s": "G",
+"u": "0",
+"t": "நடப்பு நிகழ்வுகள் - சுகாதாரம்",
+"te": "Current affairs - Health",
+"q": "டெங்கு காய்ச்சலுக்கான நோய் தடுப்பு மருந்திற்கு ஒப்புதல் அளித்துள்ள முதல் நாடு",
+"o": [
+"ஆஸ்திரேலியா",
+"மெக்ஸிகோ",
+"கனடா",
+"சீனா"
+],
+"a": 1,
+"x": "2015 டிசம்பரில் உலகின் முதல் டெங்கு தடுப்பு மருந்தான டெங்வாக்ஸியாவுக்கு ஒப்புதல் அளித்த முதல் நாடு மெக்ஸிகோ.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC VAO",
+"ok": 0,
+"qe": "Name the country that has approved World's First Dengue Vaccine",
+"oe": [
+"Australia",
+"Mexico",
+"Canada",
+"China"
+],
+"xe": "In December 2015 Mexico became the first country to approve Dengvaxia, the world's first dengue vaccine."
+},
+{
+"id": "OF-VAO-2016-127",
+"s": "G",
+"u": "0",
+"t": "நடப்பு நிகழ்வுகள் - சுற்றுச்சூழல்",
+"te": "Current affairs - Environment",
+"q": "இந்தியாவின் முதல் டால்ஃபின் இன குழுமம் எங்கு ஏற்படுத்தப்பட்டது?",
+"o": [
+"கேரளா",
+"மஹாராஷ்டிரா",
+"தமிழ்நாடு",
+"மேற்கு வங்கம்"
+],
+"a": 3,
+"x": "2015-ல் மேற்கு வங்கம் ஹூக்ளி ஆற்றில் கங்கை டால்ஃபின்களுக்காக இந்தியாவின் முதல் சமுதாயக் காப்பகத்தை அறிவித்தது.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC VAO",
+"ok": 0,
+"qe": "India's First Dolphin Reserve Community is established in",
+"oe": [
+"Kerala",
+"Maharastra",
+"Tamil Nadu",
+"West Bengal"
+],
+"xe": "In 2015 West Bengal announced India's first community reserve for the Gangetic dolphin, in the Hooghly river."
+},
+{
+"id": "OF-VAO-2016-128",
+"s": "G",
+"u": "0",
+"t": "நடப்பு நிகழ்வுகள் - இரயில்வே",
+"te": "Current affairs - Railways",
+"q": "இந்தியாவின் எந்த முதல் ரயில் நிலையம் பார்வையற்றவர்கள் எளிமையாக பயன்படுத்தும் விதத்தில் அமைந்துள்ளது?",
+"o": [
+"மைசூரு இரயில் நிலையம்",
+"பெங்களூரு இரயில் நிலையம்",
+"டெல்லி இரயில் நிலையம்",
+"பூனா இரயில் நிலையம்"
+],
+"a": 0,
+"x": "பிரெய்லி வரைபடங்கள் மற்றும் அறிவிப்புப் பலகைகளுடன் மைசூரு இரயில் நிலையம் 2015-ல் இந்தியாவின் முதல் பார்வையற்றோருக்கு உகந்த இரயில் நிலையம் ஆனது.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC VAO",
+"ok": 0,
+"qe": "Which railway station has become the first visually challenged friendly station in India?",
+"oe": [
+"Mysuru railway station",
+"Bengaluru railway station",
+"Delhi railway station",
+"Pune railway station"
+],
+"xe": "Mysuru railway station became India's first visually challenged friendly station in 2015, with Braille maps and signage."
+},
+{
+"id": "OF-VAO-2016-142",
+"s": "G",
+"u": "1",
+"t": "வெப்பம் - நிலை மாற்றம்",
+"te": "Heat - Change of state",
+"q": "கொடுக்கப்பட்டவற்றில் எந்த நிகழ்வு (அ) நிகழ்வுகளில், வெப்பம் உட்கவரப்படுகிறது?\nI. குளிர்வித்தல்\nII. பதங்கமாதல்\nIII. ஆவியாதல்",
+"o": [
+"I மற்றும் II மட்டும்",
+"I மற்றும் III மட்டும்",
+"II மற்றும் III மட்டும்",
+"I மட்டும்"
+],
+"a": 2,
+"x": "பதங்கமாதல் (திண்மம் ஆவியாதல்) மற்றும் ஆவியாதல் (திரவம் ஆவியாதல்) ஆகியவற்றில் வெப்பம் உட்கவரப்படுகிறது; குளிர்வித்தலில் (ஆவி திரவமாதல்) வெப்பம் வெளியிடப்படுகிறது.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC VAO",
+"ok": 0,
+"qe": "Identify the process(es) from the following which involves absorption of heat :\nI. Condensation\nII. Sublimation\nIII. Evaporation",
+"oe": [
+"I and II only",
+"I and III only",
+"II and III only",
+"I only"
+],
+"xe": "Sublimation (solid to vapour) and evaporation (liquid to vapour) absorb heat, whereas condensation (vapour to liquid) releases heat."
+},
+{
+"id": "OF-VAO-2016-143",
+"s": "G",
+"u": "1",
+"t": "தொலைவின் அலகுகள்",
+"te": "Units of distance",
+"q": "1 கி.மீ (A), 1 ஒளி ஆண்டு (B) மற்றும் 1 வானியல் அலகு (C) இம்மூன்றிற்குமான தொடர்பு",
+"o": [
+"A = B = C",
+"A < B < C",
+"A < B > C",
+"A > B > C"
+],
+"a": 2,
+"x": "1 ஒளி ஆண்டு சுமார் 9.46 × 10^12 கி.மீ; 1 வானியல் அலகு சுமார் 1.5 × 10^8 கி.மீ. எனவே ஒளி ஆண்டு கி.மீ மற்றும் வானியல் அலகு இரண்டையும் விடப் பெரியது: A < B > C.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC VAO",
+"ok": 0,
+"qe": "1 KM (A), 1 Light year (B) and 1 Astronomical unit (C) are related as",
+"oe": [
+"A = B = C",
+"A < B < C",
+"A < B > C",
+"A > B > C"
+],
+"xe": "1 light year is about 9.46 × 10^12 km and 1 astronomical unit is about 1.5 × 10^8 km, so the light year is larger than both the kilometre and the astronomical unit: A < B > C."
+},
+{
+"id": "OF-VAO-2016-144",
+"s": "G",
+"u": "1",
+"t": "நிறை மற்றும் எடை",
+"te": "Mass and weight",
+"q": "ஒரு பொருளின் நிறை 10 கி.கி எனில் புவி, விண்வெளியில் அதன் முறையான எடைகள் எவை?",
+"o": [
+"5 N, 10 N",
+"10 N, 10 N",
+"10 N, சுழி N",
+"98 N, சுழி N"
+],
+"a": 3,
+"x": "எடை = mg = 10 × 9.8 = 98 N (புவியில்); விண்வெளியில் பொருள் எடையற்ற நிலையில் இருப்பதால் எடை சுழி.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC VAO",
+"ok": 0,
+"qe": "Mass of an object is 10 kilogram. Its weight on the earth and is space respectively are",
+"oe": [
+"5 N, 10 N",
+"10 N, 10 N",
+"10 N, zero N",
+"98 N, zero N"
+],
+"xe": "Weight = mg = 10 × 9.8 = 98 N on the earth; in space, where the object is weightless, the weight is zero."
+},
+{
+"id": "OF-VAO-2016-145",
+"s": "G",
+"u": "1",
+"t": "வேதியியல் - நாணய உலோகங்கள்",
+"te": "Chemistry - Coinage metals",
+"q": "சில உலோகங்கள் நாணயங்கள் தயாரிக்கப் பயன்படுகிறது. அவைகளில் எந்த உலோகங்கள் – நாணய உலோகங்கள் என அழைக்கப்படுகிறது?",
+"o": [
+"Cu, Co, Hg",
+"Au, Ag, Cu",
+"Ag, As, Sb",
+"Fe, At, Pb"
+],
+"a": 1,
+"x": "தொகுதி 11-ஐச் சேர்ந்த தாமிரம் (Cu), வெள்ளி (Ag), தங்கம் (Au) ஆகியவை பாரம்பரியமாக நாணயங்கள் செய்யப் பயன்பட்டதால் நாணய உலோகங்கள் எனப்படுகின்றன.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC VAO",
+"ok": 0,
+"qe": "Some metals are used to manufacture coins. Among the metals, which are called coinage metals?",
+"oe": [
+"Cu, Co, Hg",
+"Au, Ag, Cu",
+"Ag, As, Sb",
+"Fe, At, Pb"
+],
+"xe": "The group 11 metals copper (Cu), silver (Ag) and gold (Au) are called coinage metals because they were traditionally used for making coins."
+},
+{
+"id": "OF-VAO-2016-146",
+"s": "G",
+"u": "1",
+"t": "வேதியியல் - காரங்களின் பயன்கள்",
+"te": "Chemistry - Uses of bases",
+"q": "I. சோடியம் ஹைட்ராக்சைடு துணிகளில் உள்ள கிரீஸ் கறைகளை நீக்கப் பயன்படுகிறது.\nII. கால்சியம் ஹைட்ராக்சைடு மெழுகு தயாரிக்கப் பயன்படுகிறது.\nIII. அம்மோனியம் ஹைட்ராக்சைடு கட்டிடங்களுக்கு சுண்ணாம்பு அடிக்கப் பயன்படுகிறது.\nIV. மெக்னீசியம் ஹைட்ராக்சைடு மருத்துவத்துறையில் வயிற்று உபாதைகளுக்குப் பயன்படுகிறது.\n– மேற்கண்ட கூற்றுகளில்",
+"o": [
+"I மற்றும் II சரியானவை",
+"II மட்டும் சரியானவை",
+"III மற்றும் I சரியானவை",
+"IV மட்டும் சரியானவை"
+],
+"a": 3,
+"x": "மெக்னீசியம் ஹைட்ராக்சைடு வயிற்று உபாதைகளுக்கு அமில நீக்கியாகப் பயன்படுகிறது; கிரீஸ் கறைகளை நீக்க அம்மோனியம் ஹைட்ராக்சைடும், சுண்ணாம்பு அடிக்க கால்சியம் ஹைட்ராக்சைடும், சோப்பு தயாரிக்க சோடியம் ஹைட்ராக்சைடும் பயன்படுகின்றன.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC VAO",
+"ok": 0,
+"qe": "I. Sodium hydroxide is used to remove grease stains from cloths.\nII. Calcium hydroxide is used in the manufacture of wax.\nIII. Ammonium hydroxide is used in the white washing of buildings.\nIV. Magnesium hydroxide is used as a medicine for stomach troubles.\n– Of these",
+"oe": [
+"I and II correct",
+"II only correct",
+"III and I correct",
+"IV only correct"
+],
+"xe": "Magnesium hydroxide is used as an antacid for stomach troubles; grease stains are removed with ammonium hydroxide, white washing uses calcium hydroxide, and sodium hydroxide is used in making soap."
+},
+{
+"id": "OF-VAO-2016-147",
+"s": "G",
+"u": "1",
+"t": "செல் உயிரியல் - மைட்டோகாண்ட்ரியா",
+"te": "Cell biology - Mitochondria",
+"q": "கொடுக்கப்பட்டுள்ள வாக்கியங்களை கவனி :\nகூற்று (A) : மைட்டோகாண்ட்ரியா செல்லின் ஆற்றல் நிலையங்கள் என்று அழைக்கப்படுகிறது.\nகாரணம் (R) : சுவாசித்தலின் போது உணவு ஆக்ஸிகரணம் அடைய தேவையான நொதிகள் மைட்டோகாண்ட்ரியாவில் உள்ளன. மேலும் ATP மூலக்கூறுகள் வடிவில் ஆற்றல் வெளிப்படுகிறது.",
+"o": [
+"(A) மற்றும் (R) இரண்டுமே சரி. மேலும் (R) என்பது (A)விற்கு சரியான விளக்கம்",
+"(A) மற்றும் (R) இரண்டுமே சரி. மேலும் (R) என்பது (A)விற்கு சரியான விளக்கமல்ல",
+"(A) சரி ஆனால் (R) என்பது (A)விற்கு சரியான விளக்கமல்ல",
+"(A) தவறு ஆனால் (R) சரி"
+],
+"a": 0,
+"x": "மைட்டோகாண்ட்ரியா சுவாசித்தலின் போது உணவை ஆக்ஸிகரணம் செய்து ATP வடிவில் ஆற்றலை வெளியிடுகிறது; இதனாலேயே அவை செல்லின் ஆற்றல் நிலையங்கள் எனப்படுகின்றன.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC VAO",
+"ok": 0,
+"qe": "Consider the following statements :\nAssertion (A) : Mitochondria are called power houses of the cell.\nReason (R) : Mitochondria contain enzymes necessary for the oxidation of food during respiration and release energy in the form of ATP molecules.",
+"oe": [
+"Both (A) and (R) are true (R) explains (A)",
+"Both (A) and (R) are true (R) does not explain (A)",
+"(A) is true but (R) does not explain (A)",
+"(A) is false but (R) is true"
+],
+"xe": "Mitochondria oxidise food during respiration and release the energy as ATP, which is exactly why they are called the power houses of the cell."
+},
+{
+"id": "OF-VAO-2016-148",
+"s": "G",
+"u": "1",
+"t": "மனித இனப்பெருக்கம்",
+"te": "Human reproduction",
+"q": "வளரும் விந்து செல்களுக்கு ஊட்டம் அளிப்பது",
+"o": [
+"செர்டோலி செல்கள்",
+"இடையீட்டு செல்கள்",
+"அண்ட செல்கள்",
+"பாலிக்கிள் செல்கள்"
+],
+"a": 0,
+"x": "விந்தகத்தின் விந்து நுண்குழல்களில் உள்ள செர்டோலி செல்கள் வளரும் விந்து செல்களுக்கு ஊட்டம் அளிக்கின்றன.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC VAO",
+"ok": 0,
+"qe": "The cells which provide nourishment to developing sperms",
+"oe": [
+"Sertoli cells",
+"Interstitial cells",
+"Egg cells",
+"Follicle cells"
+],
+"xe": "Sertoli cells in the seminiferous tubules of the testis nourish the developing sperms."
+},
+{
+"id": "OF-VAO-2016-149",
+"s": "G",
+"u": "1",
+"t": "மனித உடற்கூறியல்",
+"te": "Human anatomy",
+"q": "மீடியாஸ்டீனம் எனப்படுவது?",
+"o": [
+"நுரையீரலைச் சுற்றியுள்ள படலம்",
+"இதயத்தை சுற்றியுள்ள படலம்",
+"சிறுநீரகத்தை சுற்றியுள்ள படலம்",
+"இரண்டு நுரையீரல்களுக்கு இடையே உள்ள இடைவெளி"
+],
+"a": 3,
+"x": "மீடியாஸ்டீனம் என்பது மார்பறையில் இரண்டு நுரையீரல்களுக்கு இடையே உள்ள இடைவெளி; இதில் இதயம் அமைந்துள்ளது.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC VAO",
+"ok": 0,
+"qe": "What is Mediasteanum?",
+"oe": [
+"Membrane around the lungs",
+"Membrane around the heart",
+"Membrane around the kidney",
+"Space between the two lungs"
+],
+"xe": "The mediastinum is the space in the chest between the two lungs, in which the heart lies."
+},
+{
+"id": "OF-VAO-2016-150",
+"s": "G",
+"u": "1",
+"t": "சுற்றுச்சூழல் - கழிவு அகற்றல்",
+"te": "Environment - Waste disposal",
+"q": "இடர்பாடு தரும் உயிரியல் மருத்துவ கழிவுகள் எம்முறையின் மூலம் அகற்றப்படுகின்றன?",
+"o": [
+"நிலத்தில் நிரப்புதல்",
+"ஆழ்கிணறு பாய்ச்சல்",
+"எரித்து சாம்பலாக்குதல்",
+"மேற்பரப்பில் மூடி வைத்தல்"
+],
+"a": 2,
+"x": "இடர்பாடு தரும் உயிரியல் மருத்துவக் கழிவுகள் எரியூட்டிகளில் உயர் வெப்பநிலையில் எரித்து சாம்பலாக்கப்படுகின்றன; இதனால் நோய்க்கிருமிகள் அழிக்கப்படுகின்றன.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC VAO",
+"ok": 0,
+"qe": "Hazardous bio-medical wastes are usually disposed off by means of",
+"oe": [
+"Land fills",
+"Deep well injection",
+"Incineration",
+"Surface impoundment"
+],
+"xe": "Hazardous bio-medical wastes are burnt at high temperature in incinerators, which destroys the disease-causing organisms."
+},
+{
+"id": "OF-VAO-2016-151",
+"s": "G",
+"u": "3",
+"t": "முகலாயர்கள் - அக்பர்",
+"te": "Mughals - Akbar",
+"q": "தவறுபடா ஆணையை பிரகடனப்படுத்திய முகலாய அரசர்",
+"o": [
+"பாபர்",
+"ஹூமாயூன்",
+"ஷெர்ஷா",
+"அக்பர்"
+],
+"a": 3,
+"x": "அக்பர் 1579-ல் தவறுபடா ஆணையை (மஹ்ஸர்) வெளியிட்டு, சமய விவகாரங்களில் இறுதி அதிகாரம் தமக்கே என அறிவித்தார்.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC VAO",
+"ok": 0,
+"qe": "The King who issued the infallibility decree was",
+"oe": [
+"Babar",
+"Humayun",
+"Shersha",
+"Akbar"
+],
+"xe": "Akbar issued the Infallibility Decree (Mahzar) in 1579, making himself the final authority in religious matters."
+},
+{
+"id": "OF-VAO-2016-152",
+"s": "G",
+"u": "6",
+"t": "நாயக்கர் கட்டடக்கலை",
+"te": "Nayak architecture",
+"q": "அருணாச்சலேஸ்வர ஆலய கோபுரத்தை கட்டி முடித்தவர் ---------- ஆவார்.",
+"o": [
+"திருமலை நாயக்கர்",
+"அச்சுதப்பர்",
+"விஜயராகவா",
+"கிருஷ்ண தேவராயர்"
+],
+"a": 1,
+"x": "திருவண்ணாமலை அருணாச்சலேஸ்வரர் ஆலய கோபுரத்தை தஞ்சை நாயக்க மன்னர் அச்சுதப்ப நாயக்கர் கட்டி முடித்தார்.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC VAO",
+"ok": 0,
+"qe": "The tower of Arunachalaeswara temple was completed by",
+"oe": [
+"Thirumalai Nayak",
+"Achutappa",
+"Vijaya Ragava",
+"Krishnadevaraya"
+],
+"xe": "The tower of the Arunachaleswara temple at Tiruvannamalai was completed by Achutappa Nayak of Thanjavur."
+},
+{
+"id": "OF-VAO-2016-153",
+"s": "G",
+"u": "3",
+"t": "சிந்துவெளி நாகரிகம்",
+"te": "Indus Valley Civilization",
+"q": "சிந்துவெளி அகழ்வாராய்ச்சி மேற்கொள்ளப்பட்ட ஆண்டு",
+"o": [
+"1921",
+"1922",
+"1924",
+"1926"
+],
+"a": 0,
+"x": "சிந்துவெளி நாகரிகத்தின் அகழ்வாராய்ச்சி 1921-ல் ஹரப்பாவில் தொடங்கியது.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC VAO",
+"ok": 0,
+"qe": "The excavation of the Indus Valley Civilization was done in",
+"oe": [
+"1921",
+"1922",
+"1924",
+"1926"
+],
+"xe": "The excavation of the Indus Valley Civilization began in 1921 at Harappa."
+},
+{
+"id": "OF-VAO-2016-154",
+"s": "G",
+"u": "6",
+"t": "தமிழகத் தலைவர்கள் - கே. காமராஜர்",
+"te": "Tamil Nadu leaders - K. Kamaraj",
+"q": "கே. காமராஜர் 1930 ல் எங்கு சிறையில் அடைக்கப்பட்டார்? 1947 ம் ஆண்டு இந்திய தேசியக் கொடியை எங்கு ஏற்றினார்?",
+"o": [
+"அலிப்பூர், சத்திய மூர்த்தி வீடு",
+"டில்லி, சென்னை கோட்டை",
+"அந்தமான், டில்லி கோட்டை",
+"வேலூர், விருதுநகர் வீடு"
+],
+"a": 0,
+"x": "1930 உப்புச் சத்தியாகிரகத்தில் பங்கேற்றதற்காக காமராஜர் அலிப்பூர் சிறையில் அடைக்கப்பட்டார்; 1947 ஆகஸ்ட் 15 அன்று தம் அரசியல் குரு சத்தியமூர்த்தியின் வீட்டில் தேசியக் கொடியை ஏற்றினார்.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC VAO",
+"ok": 0,
+"qe": "Where K. Kamaraj was kept in prison in 1930? Where did he hoist the Indian National Flag in 1947?",
+"oe": [
+"Alipore, Sathyamoorthy's house",
+"Delhi, Chennai Fort",
+"Andaman, Delhi Fort",
+"Vellore, Virudunagar Home"
+],
+"xe": "Kamaraj was imprisoned in Alipore jail for taking part in the 1930 Salt Satyagraha, and on 15 August 1947 he hoisted the national flag at the house of his political guru Sathyamoorthy."
+},
+{
+"id": "OF-VAO-2016-155",
+"s": "G",
+"u": "6",
+"t": "சங்க இலக்கியம்",
+"te": "Sangam literature",
+"q": "சங்க கால தமிழர்களின் சமூக நிலையை ---------- விளக்குகிறது.",
+"o": [
+"மணிமேகலை",
+"தொல்காப்பியம்",
+"பத்துப்பாட்டு",
+"எட்டுத்தொகை"
+],
+"a": 1,
+"x": "தொல்காப்பியம், குறிப்பாக அதன் பொருளதிகாரம், சங்க கால தமிழர்களின் வாழ்க்கையையும் சமூக நிலையையும் விளக்குகிறது.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC VAO",
+"ok": 0,
+"qe": "---------- describes the social condition of the Sangam Tamils.",
+"oe": [
+"Manimegalai",
+"Tholkappiam",
+"Pathupattu",
+"Ettuthogai"
+],
+"xe": "Tholkappiam, especially its Porul Adhikaram, describes the life and social conditions of the Tamils of the Sangam age."
+},
+{
+"id": "OF-VAO-2016-156",
+"s": "G",
+"u": "3",
+"t": "இந்திய தேசிய இயக்கம் - தலைவர்கள்",
+"te": "Indian National Movement - Leaders",
+"q": "கீழ்க்கண்டவர்களில் மகாத்மா காந்தியின் அரசியல் குருவாக கருதப்பட்டவர் யார்?",
+"o": [
+"G. சுப்பிரமணிய அய்யர்",
+"சுரேந்திரநாத் பானர்ஜி",
+"பிரோஷ் ஷா மேத்தா",
+"கோபால கிருஷ்ண கோகலே"
+],
+"a": 3,
+"x": "காந்தியடிகள் கோபால கிருஷ்ண கோகலேவைத் தம் அரசியல் குருவாகக் கருதினார்.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC VAO",
+"ok": 0,
+"qe": "Who among the following was the political Guru of Gandhiji?",
+"oe": [
+"G. Subramanya Iyyer",
+"Surendranath Banerjee",
+"Feroz Shah Mehtha",
+"Gopala Krishna Gokhale"
+],
+"xe": "Gandhiji regarded Gopala Krishna Gokhale as his political guru."
+},
+{
+"id": "OF-VAO-2016-157",
+"s": "G",
+"u": "3",
+"t": "இந்திய தேசிய இயக்கம் - பூரண சுயராஜ்யம்",
+"te": "Indian National Movement - Poorna Swaraj",
+"q": "எந்த ஆண்டு ஜவஹர்லால் நேரு இந்தியாவின் 'பூர்ண சுயராஜ்ஜியம்' பற்றி பேசினார்?",
+"o": [
+"1926",
+"1927",
+"1928",
+"1929"
+],
+"a": 3,
+"x": "1929 டிசம்பரில் ஜவஹர்லால் நேரு தலைமையில் நடந்த லாகூர் காங்கிரஸ் மாநாட்டில் பூரண சுயராஜ்யமே காங்கிரசின் குறிக்கோள் என அறிவிக்கப்பட்டது.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC VAO",
+"ok": 0,
+"qe": "In which year Jawaharlal Nehru declared the \"Poornaswaraj\" of India?",
+"oe": [
+"1926",
+"1927",
+"1928",
+"1929"
+],
+"xe": "Poorna Swaraj (complete independence) was declared as the goal of the Congress at its Lahore session in December 1929, presided over by Jawaharlal Nehru."
+},
+{
+"id": "OF-VAO-2016-159",
+"s": "G",
+"u": "2",
+"t": "வளிமண்டல அடுக்குகள்",
+"te": "Layers of the atmosphere",
+"q": "சரியான விடையை தேர்ந்தெடுக்கவும் :\nஉயரம் அதிகரிக்கும் பொழுது குறைகின்ற வெப்பநிலை விகிதம் (லாப்ஸ் விகிதம்) உள்ள வளிமண்டல அடுக்கு.",
+"o": [
+"ட்ரோப்போஸ்பியர்",
+"ஸ்ட்ரடோஸ்பியர்",
+"தெர்மோஸ்பியர்",
+"எக்ஸோஸ்பியர்"
+],
+"a": 0,
+"x": "ட்ரோப்போஸ்பியரில் உயரம் அதிகரிக்க வெப்பநிலை இயல்பு லாப்ஸ் விகிதத்தில், அதாவது ஒரு கி.மீ.க்கு சுமார் 6.5°C (165 மீட்டருக்கு 1°C) வீதம் குறைகிறது.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC VAO",
+"ok": 0,
+"qe": "Choose the correct answer :\nThe Atmospheric layer where the decrease of temperature with increasing elevation at a Normal lapse rate.",
+"oe": [
+"Troposphere",
+"Stratosphere",
+"Thermosphere",
+"Exosphere"
+],
+"xe": "In the troposphere temperature falls with height at the normal lapse rate of about 6.5°C per kilometre (1°C for every 165 m)."
+},
+{
+"id": "OF-VAO-2016-160",
+"s": "G",
+"u": "5",
+"t": "பொருளியல் சிந்தனை - இயற்கைவாதிகள்",
+"te": "Economic thought - Physiocrats",
+"q": "இயற்கைவாதிகள் அதிக முக்கியத்துவம் கொடுத்தது",
+"o": [
+"உற்பத்தித் தொழில்",
+"வேளாண்மை",
+"சேவைத் துறை",
+"படை வீரர்கள்"
+],
+"a": 1,
+"x": "நிலம் மட்டுமே நிகர உபரியைத் தருவதால் வேளாண்மை மட்டுமே உற்பத்தித் திறன் கொண்ட தொழில் என இயற்கைவாதிகள் கருதினர்.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC VAO",
+"ok": 0,
+"qe": "The physiocrafts considered only the following as productive occupation",
+"oe": [
+"Manufacturing Industry",
+"Agriculture",
+"Service Sectors",
+"Soldiers"
+],
+"xe": "The Physiocrats held that agriculture alone is productive because only land yields a net surplus."
+},
+{
+"id": "OF-VAO-2016-161",
+"s": "G",
+"u": "5",
+"t": "நாட்டு வருமானம்",
+"te": "National income",
+"q": "நிகர நாட்டு உற்பத்திக்கும் (NNP) நிகர உள்நாட்டு உற்பத்திக்கும் (NDP) இடையே உள்ள வேறுபாடானது",
+"o": [
+"தேய்மானம்",
+"உலகின் பிற பகுதிகளிலிருந்து நடப்பு மாற்றம்",
+"மறைமுக வரி",
+"வெளிநாடுகளிலிருந்து வரும் நிகரக் காரணி வருவாய்"
+],
+"a": 3,
+"x": "NNP = NDP + வெளிநாடுகளிலிருந்து வரும் நிகரக் காரணி வருவாய்; எனவே இரண்டுக்கும் இடையிலான வேறுபாடு வெளிநாடுகளிலிருந்து வரும் நிகரக் காரணி வருவாய் ஆகும்.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC VAO",
+"ok": 0,
+"qe": "The difference between NNP and NDP",
+"oe": [
+"Depreciation",
+"Current transfers from rest of the world",
+"Indirect tax",
+"Net factor income from abroad"
+],
+"xe": "NNP = NDP + net factor income from abroad, so the difference between the two is net factor income from abroad."
+},
+{
+"id": "OF-VAO-2016-162",
+"s": "G",
+"u": "4",
+"t": "தகவல் அறியும் உரிமைச் சட்டம்",
+"te": "Right to Information Act",
+"q": "கீழ்க்காணும் வாக்கியங்களைக் கவனி :\nகூற்று (A) : தகவல் அறியும் சட்டம், 2005 ஆம் ஆண்டு அக்டோபர் 12ஆம் நாள் பாராளுமன்றத்தால் நிறைவேற்றப்பட்டது.\nகாரணம் (R) : தகவல் அறியும் சட்டம் மக்களின் அடிப்படை உரிமை என பாராளுமன்றத்தால் சட்டமாக நிறைவேற்றப்பட்டது.",
+"o": [
+"(A) மற்றும் (R) இரண்டும் சரி",
+"(A) சரி ஆனால் (R) தவறு",
+"(A) மற்றும் (R) இரண்டும் தவறு",
+"(A) தவறு ஆனால் (R) சரி"
+],
+"a": 0,
+"x": "தகவல் அறியும் உரிமைச் சட்டம், 2005, 2005 அக்டோபர் 12 முதல் நடைமுறைக்கு வந்தது; இது பொது அதிகார அமைப்புகளிடமிருந்து தகவல் பெறும் உரிமையை குடிமக்களுக்கு வழங்குகிறது.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC VAO",
+"ok": 0,
+"qe": "Consider the following statements :\nAssertion (A) : The right to Information Act was passed by the Parliament on 12th October 2005\nReason (R) : Parliament passes the Act to enable all the citizens' fundamental right to access information from public bodies.",
+"oe": [
+"Both (A) and (R) are individually true",
+"(A) is true but (R) is false",
+"Both (A) and (R) are false",
+"(A) is false but (R) is true"
+],
+"xe": "The Right to Information Act, 2005 came into force on 12 October 2005 and gives citizens the right to obtain information from public authorities."
+},
+{
+"id": "OF-VAO-2016-163",
+"s": "G",
+"u": "1",
+"t": "வேதியியல் - இயற்கை அமிலங்கள்",
+"te": "Chemistry - Natural acids",
+"q": "பட்டியல் I லிருந்து பட்டியல் IIஐ சரியாக பொருத்துக :\nபட்டியல் I (மூலம்) - பட்டியல் II (அமிலம்)\n(a) எலுமிச்சை - 1. மாலிக் அமிலம்\n(b) திராட்சை - 2. ஆக்சாலிக் அமிலம்\n(c) தக்காளி - 3. சிட்ரிக் அமிலம்\n(d) ஆப்பிள் - 4. டார்டாரிக் அமிலம்",
+"o": [
+"(a)-3, (b)-4, (c)-2, (d)-1",
+"(a)-3, (b)-2, (c)-4, (d)-1",
+"(a)-2, (b)-4, (c)-1, (d)-3",
+"(a)-4, (b)-2, (c)-3, (d)-1"
+],
+"a": 0,
+"x": "எலுமிச்சையில் சிட்ரிக் அமிலம், திராட்சையில் டார்டாரிக் அமிலம், தக்காளியில் ஆக்சாலிக் அமிலம், ஆப்பிளில் மாலிக் அமிலம் உள்ளன.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC VAO",
+"ok": 0,
+"qe": "Match the following List I – List II with suitable options :\nList I (Source) - List II (Acid)\n(a) Lemon - 1. Malic acid\n(b) Grapes - 2. Oxalic acid\n(c) Tomatto - 3. Citric acid\n(d) Apple - 4. Tartaric acid",
+"oe": [
+"(a)-3, (b)-4, (c)-2, (d)-1",
+"(a)-3, (b)-2, (c)-4, (d)-1",
+"(a)-2, (b)-4, (c)-1, (d)-3",
+"(a)-4, (b)-2, (c)-3, (d)-1"
+],
+"xe": "Lemon contains citric acid, grapes contain tartaric acid, tomato contains oxalic acid and apple contains malic acid."
+},
+{
+"id": "OF-VAO-2016-164",
+"s": "G",
+"u": "4",
+"t": "மாநில மனித உரிமைகள் ஆணையம்",
+"te": "State Human Rights Commission",
+"q": "தமிழ்நாட்டில் மாநில மனித உரிமைகள் ஆணையம் உருவாக்கப்பட்ட ஆண்டு",
+"o": [
+"1997",
+"1998",
+"1999",
+"2000"
+],
+"a": 0,
+"x": "தமிழ்நாடு மாநில மனித உரிமைகள் ஆணையம் மனித உரிமைகள் பாதுகாப்புச் சட்டம், 1993-ன் கீழ் 1997 ஏப்ரல் 17 அன்று உருவாக்கப்பட்டது.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC VAO",
+"ok": 0,
+"qe": "In Tamil Nadu, the State Human Rights Commission was constituted in",
+"oe": [
+"1997",
+"1998",
+"1999",
+"2000"
+],
+"xe": "The Tamil Nadu State Human Rights Commission was constituted on 17 April 1997 under the Protection of Human Rights Act, 1993."
+},
+{
+"id": "OF-VAO-2016-165",
+"s": "G",
+"u": "4",
+"t": "தேர்தல்கள் மற்றும் அடிப்படைக் கடமைகள்",
+"te": "Elections and Fundamental Duties",
+"q": "பின்வருவனவற்றை பொருத்துக :\n(a) வாக்களிக்கும் வயது - 1. தேர்தல் ஆணையம்\n(b) சின்னங்கள் ஒதுக்குவது - 2. 18 ஆண்டுகள்\n(c) வெளிப்படையான வாக்குப்பதிவு - 3. 42வது திருத்தச் சட்டம்\n(d) அடிப்படைக் கடமைகள் - 4. கைகளை உயர்த்துதல்",
+"o": [
+"(a)-1, (b)-2, (c)-3, (d)-4",
+"(a)-2, (b)-1, (c)-4, (d)-3",
+"(a)-3, (b)-4, (c)-2, (d)-1",
+"(a)-4, (b)-3, (c)-1, (d)-2"
+],
+"a": 1,
+"x": "வாக்களிக்கும் வயது 18 ஆண்டுகள்; சின்னங்களை ஒதுக்குவது தேர்தல் ஆணையம்; வெளிப்படையான வாக்குப்பதிவு என்பது கைகளை உயர்த்தி வாக்களிப்பது; அடிப்படைக் கடமைகள் 42வது திருத்தச் சட்டத்தால் சேர்க்கப்பட்டன.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC VAO",
+"ok": 0,
+"qe": "Match the following :\n(a) Age of voting - 1. Election Commission\n(b) Symbols allocation - 2. 18 years\n(c) Open ballot - 3. 42nd Amendment\n(d) Fundamental duties - 4. Raising hands",
+"oe": [
+"(a)-1, (b)-2, (c)-3, (d)-4",
+"(a)-2, (b)-1, (c)-4, (d)-3",
+"(a)-3, (b)-4, (c)-2, (d)-1",
+"(a)-4, (b)-3, (c)-1, (d)-2"
+],
+"xe": "The voting age is 18 years, election symbols are allotted by the Election Commission, open ballot is voting by raising hands, and Fundamental Duties were added by the 42nd Amendment."
+},
+{
+"id": "OF-VAO-2016-166",
+"s": "G",
+"u": "4",
+"t": "நீதித்துறை - உயர்நீதிமன்றம்",
+"te": "Judiciary - High Court",
+"q": "உயர்நீதிமன்ற நீதிபதியின் வயது வரம்பு",
+"o": [
+"60",
+"62",
+"65",
+"70"
+],
+"a": 1,
+"x": "உயர்நீதிமன்ற நீதிபதி 62 வயது வரை பதவியில் இருக்கலாம்; உச்சநீதிமன்ற நீதிபதியின் ஓய்வு வயது 65.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC VAO",
+"ok": 0,
+"qe": "What is the age limit of Judges of High Court?",
+"oe": [
+"60",
+"62",
+"65",
+"70"
+],
+"xe": "A High Court judge holds office until the age of 62 years, while a Supreme Court judge retires at 65."
+},
+{
+"id": "OF-VAO-2016-167",
+"s": "G",
+"u": "4",
+"t": "அரசியலமைப்பு உருவாக்கம்",
+"te": "Making of the Constitution",
+"q": "அரசியலமைப்பு வரைவுக் குழுவின் தலைவர்",
+"o": [
+"டாக்டர். பி. ஆர். அம்பேத்கார்",
+"டாக்டர். சின்கா",
+"டாக்டர். இராஜேந்திர பிரசாத்",
+"ஜவஹர்லால் நேரு"
+],
+"a": 0,
+"x": "1947 ஆகஸ்டில் அமைக்கப்பட்ட அரசியல் நிர்ணய சபையின் வரைவுக் குழுவின் தலைவர் டாக்டர் பி. ஆர். அம்பேத்கார்.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC VAO",
+"ok": 0,
+"qe": "The Chairman of the Constitution Drafting Committee was",
+"oe": [
+"Dr. B.R. Ambedkar",
+"Dr. Sinha",
+"Dr. Rajendra Prasad",
+"Jawaharlal Nehru"
+],
+"xe": "Dr. B.R. Ambedkar was the Chairman of the Drafting Committee of the Constituent Assembly, set up in August 1947."
+},
+{
+"id": "OF-VAO-2016-168",
+"s": "G",
+"u": "5",
+"t": "பெண்கள் நலத் திட்டங்கள்",
+"te": "Women welfare schemes",
+"q": "---------- திட்டம் பெண்கள் சுய உதவிக் குழுக்கள் போன்ற திட்டங்கள் வழியாகப் பெண்களின் அதிகாரக் குவிப்பு மற்றும் சமூகப் பொருளாதார வளர்ச்சிக்கான வழிகாட்டுகிறது.",
+"o": [
+"குறுகிய கால இல்லங்கள்",
+"குடும்ப ஆலோசனை மையம்",
+"சுயம்ஸிதா",
+"திறன் மேம்பாடு"
+],
+"a": 2,
+"x": "சுயம்ஸிதா என்பது சுய உதவிக் குழுக்களை உருவாக்குவதன் மூலம் பெண்களின் சமூகப் பொருளாதார மேம்பாட்டிற்கான மத்திய அரசுத் திட்டம்.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC VAO",
+"ok": 0,
+"qe": "---------- deals with the socio-economic development and empowerment of women through self-help groups.",
+"oe": [
+"Short Stay Home",
+"Family Counselling Centres",
+"Swayamsidha",
+"Skill development"
+],
+"xe": "Swayamsidha is a central scheme for the socio-economic empowerment of women through the formation of self-help groups."
+},
+{
+"id": "OF-VAO-2016-169",
+"s": "M",
+"u": "1",
+"t": "சராசரி - வருமானம் மற்றும் செலவு",
+"te": "Average - Income and expenditure",
+"q": "ஒரு பணியாளர் வருடத்தின் முதல் 8 மாதங்களில் சராசரி ரூ. 2,500-யும் அடுத்த 4 மாதங்களில் சராசரி ரூ. 1,500-ம் செலவு செய்கிறார். அவர் அந்த ஆண்டில் ரூ. 10,000 சேமித்தார் என்றால், அவரது மாத ஊதியம் ---------- ஆகும்.",
+"o": [
+"2,500",
+"3,000",
+"2,600",
+"3,200"
+],
+"a": 1,
+"x": "ஆண்டுச் செலவு = 8 × 2,500 + 4 × 1,500 = 26,000; ஆண்டு வருமானம் = 26,000 + 10,000 = 36,000; மாத ஊதியம் = 36,000/12 = ரூ. 3,000.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC VAO",
+"ok": 0,
+"qe": "An employee spends on an average Rs. 2,500 for the first 8 months of a year and Rs. 1,500 for the next 4 months. If he saves Rs. 10,000 that year, then his monthly income is Rs.",
+"oe": [
+"2,500",
+"3,000",
+"2,600",
+"3,200"
+],
+"xe": "Yearly expenditure = 8 × 2,500 + 4 × 1,500 = 26,000; yearly income = 26,000 + 10,000 = 36,000; monthly income = 36,000/12 = Rs. 3,000."
+},
+{
+"id": "OF-VAO-2016-170",
+"s": "M",
+"u": "1",
+"t": "வயது கணக்குகள்",
+"te": "Problems on ages",
+"q": "தாயின் வயதானது மகளின் வயதைக் காட்டிலும் 20 அதிகம். 4 வருடங்களுக்கு முன்பு தாயின் வயதானது, மகளின் வயதைப் போல் 5 மடங்கு எனில், தற்போது மகளின் வயது",
+"o": [
+"9",
+"12",
+"18",
+"16"
+],
+"a": 0,
+"x": "மகளின் வயது x எனில் தாயின் வயது x + 20. 4 வருடங்களுக்கு முன்: x + 16 = 5(x − 4), எனவே 4x = 36, x = 9.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC VAO",
+"ok": 0,
+"qe": "A Mother is 20 years older than her daughter, 4 years before she was 5 times of her daughter's age at that time. How old is the daughter now?",
+"oe": [
+"9",
+"12",
+"18",
+"16"
+],
+"xe": "Let the daughter's age be x; mother's age is x + 20. Four years ago: x + 16 = 5(x − 4), so 4x = 36 and x = 9."
+},
+{
+"id": "OF-VAO-2016-171",
+"s": "M",
+"u": "1",
+"t": "தனிவட்டி மற்றும் கூட்டுவட்டி",
+"te": "Simple and compound interest",
+"q": "ரூ. 8,000க்கு 10% ஆண்டு வட்டி வீதம் எனில் இரண்டு ஆண்டுகளில் கிடைக்கும் கூட்டு வட்டிக்கும், தனிவட்டிக்கும் உள்ள வித்தியாசத்தைக் காண்க.",
+"o": [
+"90",
+"100",
+"80",
+"70"
+],
+"a": 2,
+"x": "2 ஆண்டுகளுக்கு, கூட்டுவட்டி − தனிவட்டி = P(r/100)^2 = 8,000 × (10/100)^2 = 80 (தனிவட்டி = 1,600, கூட்டுவட்டி = 1,680).",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC VAO",
+"ok": 0,
+"qe": "Find the difference between simple interest and compound interest for a sum of Rs. 8,000 lent at 10% p.a. in 2 years",
+"oe": [
+"90",
+"100",
+"80",
+"70"
+],
+"xe": "For 2 years, CI − SI = P(r/100)^2 = 8,000 × (10/100)^2 = 80 (SI = 1,600, CI = 1,680)."
+},
+{
+"id": "OF-VAO-2016-172",
+"s": "M",
+"u": "1",
+"t": "விகிதம் மற்றும் விகிதாசாரம்",
+"te": "Ratio and proportion",
+"q": "A : B = 2 : 3 மற்றும் B : C = 4 : 5 எனில் C : A ன் விகிதம் காண்க.",
+"o": [
+"15 : 8",
+"8 : 15",
+"5 : 4",
+"5 : 20"
+],
+"a": 0,
+"x": "B-ஐ சமமாக்கினால்: A : B = 8 : 12, B : C = 12 : 15; எனவே A : B : C = 8 : 12 : 15, C : A = 15 : 8.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC VAO",
+"ok": 0,
+"qe": "If A : B = 2 : 3 and B : C = 4 : 5 then find the ratio of C : A",
+"oe": [
+"15 : 8",
+"8 : 15",
+"5 : 4",
+"5 : 20"
+],
+"xe": "Making B common: A : B = 8 : 12 and B : C = 12 : 15, so A : B : C = 8 : 12 : 15 and C : A = 15 : 8."
+},
+{
+"id": "OF-VAO-2016-173",
+"s": "M",
+"u": "1",
+"t": "அளவியல் - கூம்பு",
+"te": "Mensuration - Cone",
+"q": "5 செ.மீ உயரமும், 48 ச.செ.மீ அடிப்பக்கப்பரப்பும் கொண்ட ஒரு நேர்வட்டக் கூம்பின் கனஅளவு",
+"o": [
+"240 செ.மீ^3",
+"120 செ.மீ^3",
+"80 செ.மீ^3",
+"480 செ.மீ^3"
+],
+"a": 2,
+"x": "கூம்பின் கன அளவு = (1/3) × அடிப்பக்கப் பரப்பு × உயரம் = (1/3) × 48 × 5 = 80 செ.மீ^3.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC VAO",
+"ok": 0,
+"qe": "If the height and the base area of a right circular cone are 5 cm and 48 sq.cm respectively, then the volume of the cone is equal to",
+"oe": [
+"240 cm^3",
+"120 cm^3",
+"80 cm^3",
+"480 cm^3"
+],
+"xe": "Volume of a cone = (1/3) × base area × height = (1/3) × 48 × 5 = 80 cm^3."
+},
+{
+"id": "OF-VAO-2016-174",
+"s": "M",
+"u": "1",
+"t": "சுருக்குதல்",
+"te": "Simplification",
+"q": "மதிப்பு காண்க (1 − 1/3)(1 − 1/4)(1 − 1/5)...........(1 − 1/100)",
+"o": [
+"1/100",
+"1/50",
+"2/3",
+"99/100"
+],
+"a": 1,
+"x": "பெருக்கல் (2/3)(3/4)(4/5)...(99/100); இடையிலுள்ள உறுப்புகள் அனைத்தும் நீங்கி 2/100 = 1/50 கிடைக்கிறது.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC VAO",
+"ok": 0,
+"qe": "Find the value of (1 − 1/3)(1 − 1/4)(1 − 1/5)...........(1 − 1/100)",
+"oe": [
+"1/100",
+"1/50",
+"2/3",
+"99/100"
+],
+"xe": "The product is (2/3)(3/4)(4/5)...(99/100); all middle terms cancel, leaving 2/100 = 1/50."
+},
+{
+"id": "OF-VAO-2016-175",
+"s": "M",
+"u": "1",
+"t": "விகிதம் மற்றும் விகிதாசாரம்",
+"te": "Ratio and proportion",
+"q": "a : b = 2 : 3, b : c = 6 : 5 மற்றும் a + b + c = 30 எனில் 2a + 3b + 4c என்பது",
+"o": [
+"30",
+"92",
+"100",
+"90"
+],
+"a": 1,
+"x": "a : b : c = 4 : 6 : 5; மொத்தம் 15 பங்குகள் = 30, எனவே a = 8, b = 12, c = 10; 2a + 3b + 4c = 16 + 36 + 40 = 92.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC VAO",
+"ok": 0,
+"qe": "If a : b = 2 : 3, b : c = 6 : 5 and a + b + c = 30, then 2a + 3b + 4c is",
+"oe": [
+"30",
+"92",
+"100",
+"90"
+],
+"xe": "a : b : c = 4 : 6 : 5 with sum 15 parts = 30, so a = 8, b = 12, c = 10; 2a + 3b + 4c = 16 + 36 + 40 = 92."
+},
+{
+"id": "OF-VAO-2016-176",
+"s": "M",
+"u": "1",
+"t": "சுருக்குதல் - இயற்கணித முற்றொருமைகள்",
+"te": "Simplification - Algebraic identities",
+"q": "(0.98)^3 + 3(0.98)^2(0.02) + 3(0.98)(0.02)^2 + (0.02)^3 - ன் மதிப்பு",
+"o": [
+"2",
+"1",
+"0",
+"3"
+],
+"a": 1,
+"x": "a^3 + 3a^2b + 3ab^2 + b^3 = (a + b)^3 என்பதைப் பயன்படுத்தினால் மதிப்பு (0.98 + 0.02)^3 = 1^3 = 1.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC VAO",
+"ok": 0,
+"qe": "Find the value of (0.98)^3 + 3(0.98)^2(0.02) + 3(0.98)(0.02)^2 + (0.02)^3",
+"oe": [
+"2",
+"1",
+"0",
+"3"
+],
+"xe": "Using a^3 + 3a^2b + 3ab^2 + b^3 = (a + b)^3, the value is (0.98 + 0.02)^3 = 1^3 = 1."
+},
+{
+"id": "OF-VAO-2016-177",
+"s": "M",
+"u": "1",
+"t": "குழாய்களும் தொட்டிகளும்",
+"te": "Pipes and cisterns",
+"q": "ஒரு குழாய் காலியாக உள்ள தொட்டியை 15 நிமிடங்களில் நிரப்பும். மற்றொரு குழாய் அத்தொட்டியை 20 நிமிடங்களில் காலி செய்யும். ஆரம்பத்தில் தொட்டி காலியாக இருந்து, இரு குழாய்களும் ஒரே நேரத்தில் திறந்து விடப்பட்டால் அத்தொட்டி எவ்வளவு நேரத்தில் நிரம்பும்?",
+"o": [
+"1 மணி",
+"3 மணி",
+"2 மணி",
+"4 மணி"
+],
+"a": 0,
+"x": "ஒரு நிமிடத்தில் நிகரமாக நிரம்புவது = 1/15 − 1/20 = 1/60 பங்கு; எனவே தொட்டி 60 நிமிடம் = 1 மணியில் நிரம்பும்.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC VAO",
+"ok": 0,
+"qe": "A tap can fill a tank in 15 minutes. Another tap can empty it in 20 minutes. Initially the tank is empty, if both the taps start functioning at the same time, when will the tank become full?",
+"oe": [
+"1 hour",
+"3 hours",
+"2 hours",
+"4 hours"
+],
+"xe": "Net filling in one minute = 1/15 − 1/20 = 1/60 of the tank, so the tank fills in 60 minutes = 1 hour."
+},
+{
+"id": "OF-VAO-2016-178",
+"s": "M",
+"u": "2",
+"t": "குறியீடு மற்றும் குறிவிலக்கம்",
+"te": "Coding and decoding",
+"q": "ROAD என்பதை URDG எனும் குறியீட்டால் தரப்படின் SWAN எனும் குறியீடு எதனைக் குறிக்கும்?",
+"o": [
+"VXDQ",
+"VZDQ",
+"VZCP",
+"UXDQ"
+],
+"a": 1,
+"x": "ஒவ்வொரு எழுத்தும் 3 இடங்கள் முன்னே நகர்த்தப்படுகிறது (R→U, O→R, A→D, D→G); எனவே S→V, W→Z, A→D, N→Q, அதாவது VZDQ.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC VAO",
+"ok": 0,
+"qe": "If ROAD is coded as URDG then SWAN is coded as",
+"oe": [
+"VXDQ",
+"VZDQ",
+"VZCP",
+"UXDQ"
+],
+"xe": "Each letter is moved 3 places forward (R→U, O→R, A→D, D→G); so S→V, W→Z, A→D, N→Q, giving VZDQ."
+},
+{
+"id": "OF-VAO-2016-179",
+"s": "G",
+"u": "0",
+"t": "நடப்பு நிகழ்வுகள் - விண்வெளி",
+"te": "Current affairs - Space",
+"q": "சூரியனின் நிறமண்டலம் மற்றும் மீவெளிப்படலங்கள் பற்றி ஆராய்வதற்காக அர்பணிக்கப்பட்டுள்ள முதல் இந்திய அறிவியல் திட்டப்பணி",
+"o": [
+"இரவி",
+"ஆதித்யா",
+"கிரண்",
+"ஜ்வாலா"
+],
+"a": 1,
+"x": "ஆதித்யா (ஆதித்யா-L1) என்பது சூரியனின் கொரோனா மற்றும் நிறமண்டலம் உள்ளிட்டவற்றை ஆராய இஸ்ரோ வடிவமைத்த முதல் பிரத்யேகத் திட்டம்.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC VAO",
+"ok": 0,
+"qe": "India's first dedicated scientific mission to study the outermost layer and the chromosphere of sun is",
+"oe": [
+"Ravi",
+"Aditya",
+"Kiran",
+"Jwala"
+],
+"xe": "Aditya (Aditya-L1) is ISRO's first dedicated mission to study the Sun, including its corona and chromosphere."
+},
+{
+"id": "OF-VAO-2016-180",
+"s": "G",
+"u": "0",
+"t": "நடப்பு நிகழ்வுகள் - வங்கியியல்",
+"te": "Current affairs - Banking",
+"q": "M – விசா கைப்பேசி கட்டணம் செலுத்தும் முறையை அக்டோபர் 2015 ல் அறிமுகப்படுத்திய வங்கி எது?",
+"o": [
+"ஐ.டி.பி.ஐ",
+"ஐ.சி.ஐ.சி.ஐ",
+"ஆக்சிஸ்",
+"எச்.டி.எப்.சி"
+],
+"a": 1,
+"x": "ஐ.சி.ஐ.சி.ஐ வங்கி 2015 அக்டோபரில் mVisa கைப்பேசி கட்டண முறையை அறிமுகப்படுத்தியது.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC VAO",
+"ok": 0,
+"qe": "Which bank has launched M – Visa mobile payment solution in October 2015?",
+"oe": [
+"IDBI",
+"ICICI",
+"Axis",
+"HDFC"
+],
+"xe": "ICICI Bank launched the mVisa mobile payment solution in October 2015."
+},
+{
+"id": "OF-VAO-2016-181",
+"s": "G",
+"u": "0",
+"t": "நடப்பு நிகழ்வுகள் - நியமனங்கள்",
+"te": "Current affairs - Appointments",
+"q": "டிசம்பர் 2015 இல், இந்தியாவின் 43 ஆம் தலைமை நீதிபதியாக நியமிக்கப்பட்டவர்",
+"o": [
+"ஜஸ்டிஸ் கே. என். பாஷா",
+"ஜஸ்டிஸ் ஹெச். சி. டாட்டு",
+"ஜஸ்டிஸ் சுவதந்திரா குமார்",
+"ஜஸ்டிஸ் டி. எஸ். தாக்கூர்"
+],
+"a": 3,
+"x": "ஜஸ்டிஸ் டி. எஸ். தாக்கூர் 2015 டிசம்பர் 3 அன்று ஜஸ்டிஸ் ஹெச். எல். தத்துவைத் தொடர்ந்து இந்தியாவின் 43-வது தலைமை நீதிபதியாகப் பொறுப்பேற்றார்.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC VAO",
+"ok": 0,
+"qe": "The 43rd Chief Justice of India appointed in December 2015 is",
+"oe": [
+"Justice K.N. Basha",
+"Justice H.C. Dattu",
+"Justice Swatantra Kumar",
+"Justice T.S. Thakur"
+],
+"xe": "Justice T.S. Thakur took charge as the 43rd Chief Justice of India on 3 December 2015, succeeding Justice H.L. Dattu."
+},
+{
+"id": "OF-VAO-2016-182",
+"s": "G",
+"u": "0",
+"t": "நடப்பு நிகழ்வுகள் - மாநிலங்கள்",
+"te": "Current affairs - States",
+"q": "முதல் தெலுங்கானா மொழி தினம் அனுசரிக்கப்பட்ட நாள்",
+"o": [
+"செப்டம்பர் 9, 2015",
+"அக்டோபர் 4, 2015",
+"ஜனவரி 1, 2015",
+"டிசம்பர் 14, 2015"
+],
+"a": 0,
+"x": "கவிஞர் காளோஜி நாராயண ராவின் பிறந்த நாளான செப்டம்பர் 9 தெலுங்கானா மொழி தினமாக அனுசரிக்கப்படுகிறது; இது முதன் முதலில் 2015-ல் அனுசரிக்கப்பட்டது.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC VAO",
+"ok": 0,
+"qe": "The First Telungana Language Day was observed on",
+"oe": [
+"September 9, 2015",
+"October 4, 2015",
+"January 1, 2015",
+"December 14, 2015"
+],
+"xe": "Telangana Language Day is observed on 9 September, the birth anniversary of the poet Kaloji Narayana Rao; it was first observed in 2015."
+},
+{
+"id": "OF-VAO-2016-183",
+"s": "G",
+"u": "0",
+"t": "நடப்பு நிகழ்வுகள் - மின் ஆளுமை",
+"te": "Current affairs - e-Governance",
+"q": "அரசு சேவைகள் அனைத்தையும் ஒரே குடையின் கீழ் கொண்டு வருவதற்காக e-Pragati என்ற திட்டத்தை 2015ல் துவக்கிய மாநிலம் எது?",
+"o": [
+"ஆந்திர பிரதேசம்",
+"கேரளம்",
+"உத்திர பிரதேசம்",
+"டெல்லி"
+],
+"a": 0,
+"x": "e-Pragati என்பது அனைத்து அரசு சேவைகளையும் ஒரே தளத்தில் வழங்க ஆந்திர பிரதேச அரசு 2015-ல் தொடங்கிய மின் ஆளுமைத் திட்டம்.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC VAO",
+"ok": 0,
+"qe": "Which state launched e-Pragati in 2015, a scheme to bring all government services under one roof?",
+"oe": [
+"Andhra Pradesh",
+"Kerala",
+"Uttar Pradesh",
+"Delhi"
+],
+"xe": "e-Pragati is the Andhra Pradesh government's e-governance project launched in 2015 to deliver all government services on a single platform."
+},
+{
+"id": "OF-VAO-2016-184",
+"s": "G",
+"u": "0",
+"t": "நடப்பு நிகழ்வுகள் - மாநிலத் திட்டங்கள்",
+"te": "Current affairs - State schemes",
+"q": "தாழ்த்தப்பட்ட மற்றும் பழங்குடி மாணவர்களுக்கு தரமான இலவச கல்வி பயில்வதற்கு வழி செய்யும் 'அன்வேசா' திட்டத்தை எந்த மாநில அரசு டிசம்பர் 2015ல் தொடங்கியது?",
+"o": [
+"ஜார்கண்ட்",
+"சட்டீஸ்கர்",
+"ஒடிசா",
+"மணிப்பூர்"
+],
+"a": 2,
+"x": "தாழ்த்தப்பட்ட மற்றும் பழங்குடி மாணவர்களுக்கு நகர்ப்புறங்களிலுள்ள சிறந்த தனியார் பள்ளிகளில் இலவசக் கல்வி வழங்க ஒடிசா அரசு 2015 டிசம்பரில் அன்வேசா திட்டத்தைத் தொடங்கியது.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC VAO",
+"ok": 0,
+"qe": "Which state government has launched Anwesha Scheme in December 2015 to provide quality education to scheduled caste and scheduled tribe students?",
+"oe": [
+"Jharkand",
+"Chattisgarh",
+"Odisha",
+"Manipur"
+],
+"xe": "The Odisha government launched the Anwesha scheme in December 2015 to give SC and ST students free education in good private schools in urban areas."
+},
+{
+"id": "OF-VAO-2016-185",
+"s": "G",
+"u": "0",
+"t": "நடப்பு நிகழ்வுகள் - தமிழ்நாடு",
+"te": "Current affairs - Tamil Nadu",
+"q": "செப்டம்பர் 2015இல், வண்டலூர் அறிஞர் அண்ணா வனவிலங்கு பூங்காவிற்குள் தமிழக முதலமைச்சர் எந்த உயிரினத்தின் பூங்காவை துவக்கி வைத்தார்?",
+"o": [
+"வண்ணத்துப்பூச்சி பூங்கா",
+"யானை பூங்கா",
+"புலி பூங்கா",
+"பறவை பூங்கா"
+],
+"a": 0,
+"x": "வண்டலூர் அறிஞர் அண்ணா உயிரியல் பூங்காவிற்குள் 2015 செப்டம்பரில் வண்ணத்துப்பூச்சி பூங்கா துவக்கி வைக்கப்பட்டது.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC VAO",
+"ok": 0,
+"qe": "In September 2015, the Chief Minister of Tamil Nadu inaugurated a new park inside the Vandaloor Zoo. It is the",
+"oe": [
+"Butterfly Park",
+"Elephant Park",
+"Tiger Park",
+"Bird Park"
+],
+"xe": "A Butterfly Park was inaugurated inside the Arignar Anna Zoological Park, Vandalur, in September 2015."
+},
+{
+"id": "OF-VAO-2016-186",
+"s": "G",
+"u": "0",
+"t": "நடப்பு நிகழ்வுகள் - உலகம்",
+"te": "Current affairs - World",
+"q": "எந்த நாடு பசுவை அதன் தேசிய விலங்காக சமீபத்தில் அறிவித்தது?",
+"o": [
+"இந்தோனேசியா",
+"மலேஷியா",
+"நேபாளம்",
+"மொரீஷியஸ்"
+],
+"a": 2,
+"x": "2015 செப்டம்பரில் நடைமுறைக்கு வந்த தனது புதிய அரசியலமைப்பில் நேபாளம் பசுவை தேசிய விலங்காக அறிவித்தது.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC VAO",
+"ok": 0,
+"qe": "Which country was recently declared the cow as its National Animal?",
+"oe": [
+"Indonesia",
+"Malaysia",
+"Nepal",
+"Mauritius"
+],
+"xe": "Nepal declared the cow as its national animal in its new Constitution promulgated in September 2015."
+},
+{
+"id": "OF-VAO-2016-187",
+"s": "G",
+"u": "1",
+"t": "அண்டம் - பெரும் வெடிப்புக் கொள்கை",
+"te": "Universe - Big Bang Theory",
+"q": "\"பெரும் வெடிப்புக் கொள்கை\" பற்றி முதன் முதலில் விவரித்துக் கூறியவர் யார்?",
+"o": [
+"எட்வின் ஹபிள்",
+"ஆப் ஜார்ஜ் லெமெட்ரி",
+"தாலமி",
+"ஆரியபட்டர்"
+],
+"a": 1,
+"x": "பெரும் வெடிப்புக் கொள்கையை முதன் முதலில் 1927-ல் பெல்ஜிய பாதிரியாரும் வானியலாளருமான ஜார்ஜ் லெமெட்ரி முன்வைத்தார்.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC VAO",
+"ok": 0,
+"qe": "The scientist who explained \"Big Bang Theory\" at first was",
+"oe": [
+"Edwin Hubble",
+"Ab George Lematry",
+"Ptolemy",
+"Aryiabatta"
+],
+"xe": "The Big Bang theory was first proposed by the Belgian priest and astronomer Abbe Georges Lemaitre in 1927."
+},
+{
+"id": "OF-VAO-2016-188",
+"s": "G",
+"u": "0",
+"t": "நடப்பு நிகழ்வுகள் - ஐக்கிய நாடுகள்",
+"te": "Current affairs - United Nations",
+"q": "ஐக்கிய நாடுகள் நிறுவியதன் 70 ஆம் ஆண்டின் நிறைவு நாள்",
+"o": [
+"24 அக்டோபர் 2015",
+"12 அக்டோபர் 2015",
+"21 அக்டோபர் 2015",
+"15 அக்டோபர் 2015"
+],
+"a": 0,
+"x": "ஐக்கிய நாடுகள் சபை 1945 அக்டோபர் 24 அன்று நிறுவப்பட்டது; எனவே அதன் 70-ஆம் ஆண்டு நிறைவு 2015 அக்டோபர் 24.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC VAO",
+"ok": 0,
+"qe": "70th Anniversary of United Nations Foundation Day was on",
+"oe": [
+"24 October 2015",
+"12 October 2015",
+"21 October 2015",
+"15 October 2015"
+],
+"xe": "The United Nations was founded on 24 October 1945, so its 70th anniversary fell on 24 October 2015."
+},
+{
+"id": "OF-VAO-2016-198",
+"s": "G",
+"u": "2",
+"t": "வேளாண் சார்ந்த தொழில்கள்",
+"te": "Agro-based industries",
+"q": "கீழ்க்காண்பனவற்றுள் மிக முக்கியமான வேளாண்மையே அடிப்படையாகக் கொண்ட தொழில்",
+"o": [
+"இரும்பு எஃகு",
+"சிமெண்ட்",
+"சர்க்கரை",
+"சணல்"
+],
+"a": 2,
+"x": "சர்க்கரைத் தொழில் வேளாண் விளைபொருளான கரும்பை மூலப்பொருளாகக் கொண்டது; இது மிக முக்கியமான வேளாண் சார்ந்த தொழில்களில் ஒன்று.",
+"src": "OF",
+"y": 2016,
+"paper": "TNPSC VAO",
+"ok": 0,
+"qe": "Which of the following is called as an important agro-based industry?",
+"oe": [
+"Steel",
+"Cement",
+"Sugar",
+"Jute"
+],
+"xe": "The sugar industry uses sugarcane, an agricultural product, as its raw material and is one of the most important agro-based industries."
+}
+]
+}

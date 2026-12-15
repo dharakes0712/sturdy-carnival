@@ -1,0 +1,2722 @@
+{
+"id": "of-g4-2012-gk",
+"kind": "official-paper",
+"date": "2012",
+"questions": [
+{
+"id": "OF-G4-2012-GK-001",
+"s": "G",
+"u": "4",
+"t": "இந்திய குடியரசுத் தலைவர்கள்",
+"te": "Presidents of India",
+"q": "கால வரிசைப்படி எழுதுக :\nI. Dr. A. P. J. அப்துல் கலாம்\nII. Dr. சங்கர்தயால் சர்மா\nIII. K. R. நாராயணன்\nIV. P. வெங்கடராமன்\nஇவற்றுள் :",
+"o": [
+"IV, II, III மற்றும் I",
+"III, I, II மற்றும் IV",
+"I, III, IV மற்றும் II",
+"II, IV, I மற்றும் III"
+],
+"a": 0,
+"x": "வெங்கடராமன் (1987), சங்கர்தயால் சர்மா (1992), கே. ஆர். நாராயணன் (1997), அப்துல் கலாம் (2002) என்ற வரிசையில் குடியரசுத் தலைவர்களாக இருந்தனர்.",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "Arrange in chronological order :\nI. Dr. A. P. J. Abdul Kalam\nII. Dr. Shankar Dayal Sharma\nIII. K. R. Narayanan\nIV. P. Venkataraman.\nOf these",
+"oe": [
+"IV, II, III and I",
+"III, I, II and IV",
+"I, III, IV and II",
+"II, IV, I and III"
+],
+"xe": "Venkataraman (1987) was followed by Shankar Dayal Sharma (1992), K. R. Narayanan (1997) and A. P. J. Abdul Kalam (2002)."
+},
+{
+"id": "OF-G4-2012-GK-002",
+"s": "G",
+"u": "5",
+"t": "தொழில் வளர்ச்சி நிறுவனங்கள்",
+"te": "Industrial development institutions",
+"q": "கீழ்க்கண்டவற்றுள் 'தொழில் வளர்ச்சி மற்றும் நிதியுதவி' என்ற துறையின் கீழ்வராத நிறுவனம் எது ?",
+"o": [
+"டிட்கோ",
+"சிப்காட்",
+"டிக்",
+"ஐடிசி"
+],
+"a": 3,
+"x": "டிட்கோ, சிப்காட், டிக் ஆகியவை தமிழ்நாடு அரசின் தொழில் வளர்ச்சி மற்றும் நிதி நிறுவனங்கள்; ஐடிசி ஒரு தனியார் நிறுவனம்.",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "Among the following which is not related to Industrial Development and Finance ?",
+"oe": [
+"TIDCO",
+"SIPCOT",
+"TIIC",
+"ITC"
+],
+"xe": "TIDCO, SIPCOT and TIIC are Tamil Nadu government industrial development and finance bodies; ITC is a private company."
+},
+{
+"id": "OF-G4-2012-GK-003",
+"s": "G",
+"u": "5",
+"t": "பொதுத்துறை நிறுவனங்கள்",
+"te": "Public sector companies",
+"q": "பொதுத்துறை நிறுவனத்தின் கீழ் வராத எண்ணெய் நிறுவனம் கீழ்க்கண்டவற்றுள் எது ?",
+"o": [
+"சென்னை பெட்ரோலியம் கம்பெனி",
+"மங்களூர் சுத்திகரிப்பு & பெட்ரோ கெமிக்கல்ஸ்",
+"இந்துஸ்தான் ஆயில் கம்பெனிகள்",
+"ரிலையன்ஸ் பெட்ரோலியம் லிமிடெட்"
+],
+"a": 3,
+"x": "ரிலையன்ஸ் பெட்ரோலியம் லிமிடெட் ஒரு தனியார் துறை நிறுவனம்.",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "Which of the following oil companies is not a public sector company ?",
+"oe": [
+"Chennai Petroleum Company",
+"Mangalore Refineries & Petrochemicals",
+"Hindustan Oil Companies Ltd.",
+"Reliance Petroleum Ltd."
+],
+"xe": "Reliance Petroleum Ltd. is a private sector company."
+},
+{
+"id": "OF-G4-2012-GK-004",
+"s": "G",
+"u": "4",
+"t": "பிரதமர் அலுவலகம்",
+"te": "Prime Minister's Office",
+"q": "கீழ்க்கண்டவைகளில் எவை பிரதமரின் அலுவலகத்திலிருந்து நேரடியாக கையாளப்படுகிறது ?\nI. பிரதமரின் தேசிய நிவாரண நிதி\nII. தேசிய பாதுகாப்பு நிதி.\nஇவற்றுள் :",
+"o": [
+"I மட்டும்",
+"II மட்டும்",
+"I மற்றும் II",
+"I ம் இல்லை II ம் இல்லை"
+],
+"a": 2,
+"x": "பிரதமரின் தேசிய நிவாரண நிதி, தேசிய பாதுகாப்பு நிதி ஆகிய இரண்டும் பிரதமர் அலுவலகத்திலிருந்து நிர்வகிக்கப்படுகின்றன.",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "Which of the following fund(s) is/are operated directly from the Prime Minster's Office ?\nI. The Prime Minister's National Relief Fund ( PMNRF ).\nII. National Defence Fund ( NDF ).\nOf these",
+"oe": [
+"I only",
+"II only",
+"Both I & II",
+"Neither I nor II"
+],
+"xe": "Both the Prime Minister's National Relief Fund and the National Defence Fund are administered from the Prime Minister's Office."
+},
+{
+"id": "OF-G4-2012-GK-005",
+"s": "G",
+"u": "1",
+"t": "இரத்தம் மற்றும் சுவாச நிறமிகள்",
+"te": "Blood and respiratory pigments",
+"q": "சுவாசித்தலுக்குப் பயன்படும் நிறமி ஹீமோகுளோபின். இது இரத்த சிவப்பு அணுக்களில் காணப்படுகிறது. அத்தகைய நிறமியற்ற இரத்தம் பெற்ற விலங்கு",
+"o": [
+"மனிதன்",
+"பறவைகள்",
+"மண்புழு",
+"கரப்பான் பூச்சி"
+],
+"a": 3,
+"x": "கரப்பான் பூச்சியின் இரத்தம் (ஹீமோலிம்ப்) நிறமற்றது; அதில் சுவாச நிறமி இல்லை.",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "Haemoglobin is the pigment useful to transport gases. They are present in Red Blood cells. Identify the animal which has blood without pigments.",
+"oe": [
+"Human",
+"Birds",
+"Earthworm",
+"Cockroach"
+],
+"xe": "The blood (haemolymph) of the cockroach is colourless and has no respiratory pigment."
+},
+{
+"id": "OF-G4-2012-GK-006",
+"s": "G",
+"u": "2",
+"t": "ஆறுகளும் தோன்றும் இடங்களும்",
+"te": "Rivers and their origin",
+"q": "பட்டியல் I ஐ பட்டியல் II உடன் பொருத்தி, கீழே கொடுக்கப்பட்டுள்ள குறியீடுகளைக் கொண்டு சரியான விடையைத் தேர்ந்தெடு :\nபட்டியல் I ( ஆறுகள் ) - பட்டியல் II ( தோன்றும் இடம் )\n(a) மகாநதி - 1. நாசிக் குன்றுகள்\n(b) பெரியார் - 2. மகாபலீஸ்வரர் மலை\n(c) கோதாவரி - 3. அமர்காண்டாக்\n(d) கிருஷ்ணா - 4. கார்டமன் மலை.\nகுறியீடுகள் :",
+"o": [
+"a-3, b-4, c-1, d-2",
+"a-2, b-3, c-1, d-4",
+"a-4, b-1, c-3, d-2",
+"a-1, b-2, c-4, d-3"
+],
+"a": 0,
+"x": "பெரியார் ஏலக்காய் (கார்டமம்) மலையிலும், கோதாவரி நாசிக் குன்றுகளிலும், கிருஷ்ணா மகாபலேஸ்வர் மலையிலும் தோன்றுகின்றன; இது குறியீடு A உடன் மட்டுமே பொருந்துகிறது.",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "Match List I with List II correctly and select your answer using the codes given below :\nList I ( Rivers ) - List II ( Origin )\n(a) Mahanadi - 1. Nasik Hills\n(b) Periyar - 2. Mahabaleswar hills\n(c) Godavari - 3. Amarkantak\n(d) Krishna - 4. Cardamon hills.\nCodes :",
+"oe": [
+"a-3, b-4, c-1, d-2",
+"a-2, b-3, c-1, d-4",
+"a-4, b-1, c-3, d-2",
+"a-1, b-2, c-4, d-3"
+],
+"xe": "Periyar rises in the Cardamom hills, Godavari in the Nasik hills and Krishna in the Mahabaleshwar hills, which fits only code A."
+},
+{
+"id": "OF-G4-2012-GK-007",
+"s": "G",
+"u": "1",
+"t": "நோய்களும் நோய்க்காரணிகளும்",
+"te": "Diseases and causative organisms",
+"q": "பட்டியல் I ஐ பட்டியல் II உடன் பொருத்தி, கீழே கொடுக்கப்பட்டுள்ள குறியீடுகளைக் கொண்டு சரியான விடையைத் தேர்ந்தெடு :\nபட்டியல் I - பட்டியல் II\n(a) காலரா - 1. பூஞ்சை\n(b) ஆப்பிரிக்க தூக்க வியாதி - 2. வைரஸ்\n(c) மார்புச் சளி - 3. பாக்டீரியா\n(d) பொடுகு - 4. புரோட்டோசோவா.\nகுறியீடுகள் :",
+"o": [
+"a-3, b-4, c-2, d-1",
+"a-4, b-2, c-1, d-3",
+"a-2, b-1, c-3, d-4",
+"a-1, b-3, c-4, d-2"
+],
+"a": 0,
+"x": "காலரா பாக்டீரியாவால் (விப்ரியோ காலரே), ஆப்பிரிக்க தூக்க வியாதி புரோட்டோசோவாவால் (டிரிப்பனோசோமா), பொடுகு பூஞ்சையால் ஏற்படுகின்றன.",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "Match List I with List II correctly and select your answer using the codes given below :\nList I - List II\n(a) Cholera - 1. Fungi\n(b) African sleeping sickness - 2. Virus\n(c) Phlegm - 3. Bacteria\n(d) Dandruff - 4. Protozoa.\nCodes :",
+"oe": [
+"a-3, b-4, c-2, d-1",
+"a-4, b-2, c-1, d-3",
+"a-2, b-1, c-3, d-4",
+"a-1, b-3, c-4, d-2"
+],
+"xe": "Cholera is caused by a bacterium (Vibrio cholerae), African sleeping sickness by a protozoan (Trypanosoma) and dandruff by a fungus."
+},
+{
+"id": "OF-G4-2012-GK-008",
+"s": "G",
+"u": "2",
+"t": "தமிழ்நாட்டில் காற்றாலை மின்சக்தி",
+"te": "Wind energy in Tamil Nadu",
+"q": "தமிழ்நாட்டில் அதிக காற்றாலை உள்ள மாவட்டங்கள் ?",
+"o": [
+"கன்னியாகுமரி, கோயம்புத்தூர், திருப்பூர்",
+"தூத்துக்குடி, கன்னியாகுமரி, திருநெல்வேலி",
+"நெய்வேலி, காஞ்சிபுரம், சென்னை",
+"கோயம்புத்தூர், ஈரோடு, தர்மபுரி"
+],
+"a": 1,
+"x": "தமிழ்நாட்டில் காற்றாலைகள் முப்பந்தல், ஆரல்வாய்மொழி பகுதிகளைச் சுற்றியுள்ள தென் மாவட்டங்களில் (கன்னியாகுமரி, திருநெல்வேலி, தூத்துக்குடி) அதிகம் உள்ளன.",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "In Tamil Nadu the most windforms are with districts of",
+"oe": [
+"Kanyakumari, Coimbatore, Tiruppur",
+"Tuticorin, Kanyakumari, Tirunelveli",
+"Neyveli, Kanchipuram, Chennai",
+"Coimbatore, Erode, Dharmapuri"
+],
+"xe": "The largest concentration of wind farms in Tamil Nadu is in the southern districts around Muppandal and Aralvaimozhi (Kanyakumari, Tirunelveli, Tuticorin)."
+},
+{
+"id": "OF-G4-2012-GK-009",
+"s": "G",
+"u": "1",
+"t": "சந்திராயன் 1 திட்டம்",
+"te": "Chandrayaan-1 mission",
+"q": "சந்திராயன் I. உடன் தொடர்புடைய சில அமைப்புகள் கீழே குறிக்கப்பட்டுள்ளன. அவற்றில் எது தவறானது என்பதை குறிப்பிடுக ?",
+"o": [
+"ISRO",
+"BARC",
+"NASA",
+"ONGC"
+],
+"a": 3,
+"x": "ONGC எண்ணெய் மற்றும் இயற்கை எரிவாயு நிறுவனம்; சந்திராயன் 1 திட்டத்துடன் அதற்குத் தொடர்பில்லை.",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "The name of the organisations which are associated in the Chandrayan I mission are given below. Identify the wrong one :",
+"oe": [
+"ISRO",
+"BARC",
+"NASA",
+"ONGC"
+],
+"xe": "ONGC is an oil and natural gas company and was not associated with the Chandrayaan-1 mission."
+},
+{
+"id": "OF-G4-2012-GK-010",
+"s": "G",
+"u": "2",
+"t": "சூரியக் குடும்பம் - சனிக்கோள்",
+"te": "Solar system - Saturn",
+"q": "கீழ்க்கண்ட வாக்கியங்களைக் கவனி :\nகூற்று (A) : சனிக்கோள் தண்ணீரில் போடும்பொழுது மிதக்கும்.\nகாரணம் (R) : சனிக்கோளின் ஒப்படர்த்தி ஒன்றைவிட குறைவு.\nகீழே குறிப்பிட்டுள்ள குறியீட்டில் சரியான விடையைத் தேர்ந்தெடு :",
+"o": [
+"(A) மற்றும் (R) இரண்டும் சரி, மேலும் (R) என்பது (A) விற்கு சரியான விளக்கம்",
+"(A) மற்றும் (R) இரண்டும் சரி, மேலும் (R) என்பது (A) விற்கு சரியான விளக்கமல்ல",
+"(A) சரி, ஆனால் (R) தவறு",
+"(A) தவறு, ஆனால் (R) சரி"
+],
+"a": 0,
+"x": "சனிக்கோளின் சராசரி அடர்த்தி சுமார் 0.69 கி/செ.மீ^3; இது நீரின் அடர்த்தியை விடக் குறைவு என்பதால் அது மிதக்கும்.",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "Consider the following statements :\nAssertion (A) : Planet Saturn when put in water it would float.\nReason (R) : The planet Saturn has a specific gravity less than one.\nNow select your answer according to the coding scheme given below :",
+"oe": [
+"Both (A) and (R) are true and (R) is the correct explanation of (A)",
+"Both (A) and (R) are true, but (R) is not the correct explanation of (A)",
+"(A) is true, but (R) is false",
+"(A) is false, but (R) is true"
+],
+"xe": "Saturn's average density is about 0.69 g/cm^3, less than that of water, so it would float."
+},
+{
+"id": "OF-G4-2012-GK-011",
+"s": "G",
+"u": "1",
+"t": "மின்னோட்டம் மற்றும் மின்திறன்",
+"te": "Electric current and power",
+"q": "வீட்டில் பயன்படுத்தப்படும் 40 வாட் குழல் விளக்குக்கு எவ்வளவு மின்னோட்டம் செலவிடப்படுகிறது ?",
+"o": [
+"0.2 ஆம்பியர்",
+"0.5 ஆம்பியர்",
+"1 ஆம்பியர்",
+"5.75 ஆம்பியர்"
+],
+"a": 0,
+"x": "I = P/V = 40 வாட் / 220 வோல்ட் ≈ 0.18 ஆம்பியர், அதாவது சுமார் 0.2 ஆம்பியர்.",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "How much current is consumed for a tubelight which has 40W for domestic use ?",
+"oe": [
+"0.2 A",
+"0.5 A",
+"1 A",
+"5.75 A"
+],
+"xe": "I = P/V = 40 W / 220 V ≈ 0.18 A, about 0.2 A."
+},
+{
+"id": "OF-G4-2012-GK-012",
+"s": "G",
+"u": "1",
+"t": "இந்திய விண்வெளித் திட்டம்",
+"te": "Indian space programme",
+"q": "இந்தியாவில் தும்பா புவிநடுவரை ராக்கெட் ஏவுதளம் எங்குள்ளது ?\nI. பெங்களூர்\nII. ஸ்ரீ ஹரிக்கோட்டா\nIII. மகேந்திரகிரி\nIV. திருவனந்தபுரம்.\nஇவற்றுள் :",
+"o": [
+"III மட்டும்",
+"I மட்டும்",
+"IV மட்டும்",
+"II மட்டும்"
+],
+"a": 2,
+"x": "தும்பா புவிநடுவரை ராக்கெட் ஏவுதளம் (TERLS) கேரளாவில் திருவனந்தபுரம் அருகே தும்பாவில் உள்ளது.",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "Thumba equatorial rocket launching station was established at which place in India ?\nI. Bangalore\nII. Sriharikota\nIII. Mahendragiri\nIV. Thiruvananthapuram.\nOf these",
+"oe": [
+"III only",
+"I only",
+"IV only",
+"II only"
+],
+"xe": "The Thumba Equatorial Rocket Launching Station (TERLS) is at Thumba near Thiruvananthapuram, Kerala."
+},
+{
+"id": "OF-G4-2012-GK-013",
+"s": "G",
+"u": "5",
+"t": "நேர்முக மற்றும் மறைமுக வரிகள்",
+"te": "Direct and indirect taxes",
+"q": "கீழ்க்காணும் வரிகளில் எது நேர்முக வரி அல்ல என்பதை குறிப்பிடுக ?",
+"o": [
+"வருமான வரி",
+"விற்பனை வரி",
+"வெகுமதி வரி",
+"சொத்து வரி"
+],
+"a": 1,
+"x": "விற்பனை வரியின் சுமை வாங்குபவருக்கு மாற்றப்படுவதால் அது மறைமுக வரி ஆகும்.",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "Among the following taxes which is not considered as a direct tax ?",
+"oe": [
+"Income tax",
+"Sales tax",
+"Gift tax",
+"Wealth tax"
+],
+"xe": "Sales tax is an indirect tax because its burden is passed on to the buyer."
+},
+{
+"id": "OF-G4-2012-GK-014",
+"s": "G",
+"u": "2",
+"t": "தொழில் நடவடிக்கைகளும் பணியாளர் வகைகளும்",
+"te": "Economic activities and collar workers",
+"q": "பட்டியல் I ஐ பட்டியல் II உடன் பொருத்தி, கீழே கொடுக்கப்பட்டுள்ள குறியீடுகளைக் கொண்டு சரியான விடையைத் தேர்ந்தெடு :\nபட்டியல் I - பட்டியல் II\n(a) தங்க கழுத்துப்பட்டை பணியாளர்கள் - 1. நான்காம் நிலைத் தொழில் நடவடிக்கைகளில் ஈடுபட்டுள்ளவர்கள்\n(b) வெள்ளை கழுத்துப்பட்டை பணியாளர்கள் - 2. இரண்டாம் நிலைத்தொழில் நடவடிக்கையில் ஈடுபட்டுள்ளவர்கள்\n(c) சிவப்பு கழுத்துப்பட்டை பணியாளர்கள் - 3. ஐந்தாம் நிலைத் தொழில் நடவடிக்கையில் ஈடுபட்டுள்ளவர்கள்\n(d) நீல கழுத்துப்பட்டை பணியாளர்கள் - 4. அடிப்படை தொழில் நடவடிக்கையில் ஈடுபட்டுள்ளவர்கள்.\nகுறியீடுகள் :",
+"o": [
+"a-4, b-2, c-1, d-3",
+"a-1, b-3, c-2, d-4",
+"a-3, b-1, c-4, d-2",
+"a-3, b-1, c-2, d-4"
+],
+"a": 2,
+"x": "தங்க கழுத்துப்பட்டை பணியாளர்கள் ஐந்தாம் நிலை, வெள்ளை நான்காம் நிலை, சிவப்பு அடிப்படை (முதல் நிலை), நீலம் இரண்டாம் நிலைத் தொழில்களில் ஈடுபட்டுள்ளவர்கள்.",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "Match List I with List II correctly and select your answer using the codes given below :\nList I - List II\n(a) Gold collar workers - 1. Involved in quaternary activities\n(b) White collar workers - 2. Involved in secondary activities\n(c) Red collar workers - 3. Involved in quinary activities\n(d) Blue collar workers - 4. Involved in primary activities.\nCodes :",
+"oe": [
+"a-4, b-2, c-1, d-3",
+"a-1, b-3, c-2, d-4",
+"a-3, b-1, c-4, d-2",
+"a-3, b-1, c-2, d-4"
+],
+"xe": "Gold collar workers are in quinary activities, white collar in quaternary, red collar in primary and blue collar in secondary activities."
+},
+{
+"id": "OF-G4-2012-GK-015",
+"s": "G",
+"u": "3",
+"t": "ஆங்கிலேய வைசிராய்கள்",
+"te": "British Viceroys",
+"q": "இந்தியாவில் முதன்முதலாக வேளாண்மை ஆராய்ச்சி மையத்தைத் தொடங்கியவர்",
+"o": [
+"லிட்டன் பிரபு",
+"கர்சன் பிரபு",
+"கானிங் பிரபு",
+"ரிப்பன் பிரபு"
+],
+"a": 1,
+"x": "கர்சன் பிரபு 1905-ல் பூசாவில் வேளாண்மை ஆராய்ச்சி நிறுவனத்தை நிறுவினார்.",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "In India, the first Agriculture Research Centre was started by",
+"oe": [
+"Lord Lytton",
+"Lord Curzon",
+"Lord Canning",
+"Lord Ripon"
+],
+"xe": "Lord Curzon established the Agricultural Research Institute at Pusa in 1905."
+},
+{
+"id": "OF-G4-2012-GK-016",
+"s": "G",
+"u": "3",
+"t": "வங்கப் பிரிவினை 1905",
+"te": "Partition of Bengal 1905",
+"q": "கீழ்க்கண்ட வாக்கியங்களைக் கவனி :\nகூற்று (A) : இந்திய தேசிய இயக்கத்தில் கர்சன் பிரபுவின் 1905 ம் ஆண்டின் வங்கப் பிரிவினை தீவிரவாதத்துக்கு உடனடி காரணமாக அமைந்தது.\nகாரணம் (R) : வங்காளத்திலிருந்த இந்துக்களையும் முஸ்லீம்களையும் பிளவுபடுத்தி, வங்காளத்தின் தேசிய ஒற்றுமையை சீர்குலைப்பதே, கர்சனின் உண்மையான நோக்கமாகும்.\nகீழே குறிப்பிட்டுள்ள குறியீட்டில் சரியான விடையைத் தேர்ந்தெடு :",
+"o": [
+"(A) மற்றும் (R) இரண்டும் சரி, மேலும் (R) என்பது (A) விற்கு சரியான விளக்கமல்ல",
+"(A) மற்றும் (R) இரண்டும் சரி, மேலும் (R) என்பது (A) விற்கு சரியான விளக்கம்",
+"(A) சரி, ஆனால் (R) தவறு",
+"(A) தவறு, ஆனால் (R) சரி"
+],
+"a": 0,
+"x": "இரண்டு கூற்றுகளும் சரி; விடைக்குறிப்பின்படி (R) என்பது (A) விற்கான விளக்கம் அல்ல.",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "Consider the following statements :\nAssertion (A) : The partition of Bengal in 1905 provided a spark for the rise of extremism in the Indian National movement.\nReason (R) : Curzon's real motives were to divide the Hindus and Muslims in Bengal and to break the growth of Bengali nationalism.\nNow select your answer according to the coding scheme given below :",
+"oe": [
+"Both (A) and (R) are true, but (R) is not the correct explanation of (A)",
+"Both (A) and (R) are true and (R) is the correct explanation of (A)",
+"(A) is true, but (R) is false",
+"(A) is false, but (R) is true"
+],
+"xe": "Both statements are true; the key marks (R) as not being the explanation of (A)."
+},
+{
+"id": "OF-G4-2012-GK-017",
+"s": "G",
+"u": "5",
+"t": "வரி நிகழ்வும் வரிச்சுமையும்",
+"te": "Incidence and impact of tax",
+"q": "எந்த வரியில் வரி நிகழ்வும் வரிச்சுமையும் ஒருவர் மீதே விழுகிறது ?",
+"o": [
+"வருமான வரி",
+"விற்பனை வரி",
+"மதிப்புக்கூட்டுவரி",
+"சேவைக்கட்டணம் ( வரி )"
+],
+"a": 0,
+"x": "வருமான வரி நேர்முக வரி; அதைச் செலுத்துபவரே அதன் சுமையையும் தாங்குகிறார்.",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "In which tax the incidence and impact is on one and the same person ?",
+"oe": [
+"Income tax",
+"Sales tax",
+"Value added tax",
+"Service tax"
+],
+"xe": "Income tax is a direct tax, so the person who pays it also bears its burden."
+},
+{
+"id": "OF-G4-2012-GK-018",
+"s": "G",
+"u": "3",
+"t": "வேதங்கள்",
+"te": "Vedas",
+"q": "கால வரிசைப்படி எழுதுக :\nI. சாம வேதம்\nII. ரிக் வேதம்\nIII. யஜுர் வேதம்\nIV. அதர்வண வேதம்.\nஇவற்றுள் :",
+"o": [
+"I, III, II மற்றும் IV",
+"III, IV, I மற்றும் II",
+"IV, I, II மற்றும் III",
+"II, III, I மற்றும் IV"
+],
+"a": 3,
+"x": "ரிக் வேதம் மிகப் பழமையானது, அதர்வண வேதம் கடைசியானது; மரபு வரிசை ரிக், யஜுர், சாம, அதர்வண.",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "Arrange the following in chronological order :\nI. Sama Veda\nII. Rig Veda\nIII. Yajur Veda\nIV. Atharva Veda.\nOf these",
+"oe": [
+"I, III, II & IV",
+"III, IV, I & II",
+"IV, I, II & III",
+"II, III, I & IV"
+],
+"xe": "The Rig Veda is the oldest and the Atharva Veda the latest; the traditional order is Rig, Yajur, Sama, Atharva."
+},
+{
+"id": "OF-G4-2012-GK-019",
+"s": "G",
+"u": "5",
+"t": "ஐந்தாண்டு திட்டங்கள்",
+"te": "Five-Year Plans",
+"q": "பட்டியல் I ஐ பட்டியல் II உடன் பொருத்தி, கீழே கொடுக்கப்பட்டுள்ள குறியீடுகளைக் கொண்டு சரியான விடையைத் தேர்ந்தெடு :\nபட்டியல் I - பட்டியல் II\n(a) முதல் ஐந்தாண்டு திட்டம் - 1. தன்னிறைவு பெறுதல்\n(b) இரண்டாம் ஐந்தாண்டு திட்டம் - 2. வேளாண்மை மற்றும் தொழில் வளர்ச்சி\n(c) மூன்றாம் ஐந்தாண்டு திட்டம் - 3. வேளாண்மை வளர்ச்சி\n(d) நான்காம் ஐந்தாண்டு திட்டம் - 4. கனரகத் தொழில் வளர்ச்சி.\nகுறியீடுகள் :",
+"o": [
+"a-2, b-4, c-1, d-3",
+"a-1, b-2, c-3, d-4",
+"a-3, b-4, c-2, d-1",
+"a-3, b-4, c-1, d-2"
+],
+"a": 3,
+"x": "முதல் திட்டம் வேளாண்மைக்கும், இரண்டாம் திட்டம் கனரகத் தொழில்களுக்கும் முன்னுரிமை அளித்தன.",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "Match List I with List II correctly and select your answer using the codes given below :\nList I - List II\n(a) First Five-Year Plan - 1. Self-sufficiency\n(b) Second Five-Year Plan - 2. Agriculture and Industrial development\n(c) Third Five-Year Plan - 3. Agriculture development\n(d) Fourth Five-Year Plan - 4. Heavy industries development.\nCodes :",
+"oe": [
+"a-2, b-4, c-1, d-3",
+"a-1, b-2, c-3, d-4",
+"a-3, b-4, c-2, d-1",
+"a-3, b-4, c-1, d-2"
+],
+"xe": "The First Plan gave priority to agriculture and the Second Plan to heavy industries."
+},
+{
+"id": "OF-G4-2012-GK-020",
+"s": "G",
+"u": "1",
+"t": "இந்திய அறிவியலாளர்களும் நிறுவனங்களும்",
+"te": "Indian scientists and institutions",
+"q": "பட்டியல் I ஐ பட்டியல் II உடன் பொருத்தி, கீழே கொடுக்கப்பட்டுள்ள குறியீடுகளைக் கொண்டு சரியான விடையைத் தேர்ந்தெடு :\nபட்டியல் I - பட்டியல் II\n(a) எச். ஜே. பாபா - 1. அறிவியல் தொழில் ஆராய்ச்சி கழகம்\n(b) எஸ். எஸ். பட்நாகர் - 2. அணுசக்தி துறை\n(c) டி. எஸ். கோத்தாரி - 3. விண்வெளி ஆராய்ச்சி நிறுவனம்\n(d) விக்ரம் சாராபாய் - 4. பாதுகாப்பு அறிவியல் நிறுவனம்.\nகுறியீடுகள் :",
+"o": [
+"a-2, b-1, c-4, d-3",
+"a-2, b-4, c-1, d-3",
+"a-1, b-2, c-3, d-4",
+"a-3, b-2, c-4, d-1"
+],
+"a": 0,
+"x": "பாபா அணுசக்தித் துறையையும், பட்நாகர் CSIR-ஐயும், கோத்தாரி பாதுகாப்பு அறிவியலையும், சாராபாய் விண்வெளித் திட்டத்தையும் வழிநடத்தினர்.",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "Match List I with List II correctly and select your answer using the codes given below :\nList I - List II\n(a) H. J. Bhaba - 1. Scientific and industrial research\n(b) S. S. Bhatnagar - 2. Atomic energy\n(c) D. S. Kothari - 3. Indian Space Research Organisation\n(d) Vikram Sarabhai - 4. Defence Science Organisation.\nCodes :",
+"oe": [
+"a-2, b-1, c-4, d-3",
+"a-2, b-4, c-1, d-3",
+"a-1, b-2, c-3, d-4",
+"a-3, b-2, c-4, d-1"
+],
+"xe": "Bhabha led atomic energy, Bhatnagar the CSIR, Kothari defence science and Sarabhai the space programme."
+},
+{
+"id": "OF-G4-2012-GK-021",
+"s": "G",
+"u": "3",
+"t": "வரலாற்றுக்கு முந்தைய காலங்கள்",
+"te": "Prehistoric periods",
+"q": "கீழ்க்கண்டவைகளை காலமுறைப்படி வரிசைப்படுத்தி எழுதுக :\nI. புதிய கற்காலம்\nII. இடைக் கற்காலம்\nIII. செப்புக் காலம்\nIV. பழைய கற்காலம்.\nஇவற்றுள் :",
+"o": [
+"II, III, I மற்றும் IV",
+"IV, II, I மற்றும் III",
+"I, III, II மற்றும் IV",
+"III, I, IV மற்றும் II"
+],
+"a": 1,
+"x": "பழைய கற்காலம், இடைக் கற்காலம், புதிய கற்காலம், அதன் பின் செப்புக் காலம் என்பதே சரியான வரிசை.",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "Arrange the following periods in a chronological order :\nI. Neolithic period\nII. Mesolithic period\nIII. Chalcolithic period\nIV. Palaeolithic period.\nOf these",
+"oe": [
+"II, III, I & IV",
+"IV, II, I & III",
+"I, III, II & IV",
+"III, I, IV & II"
+],
+"xe": "The order is Palaeolithic (Old Stone Age), Mesolithic, Neolithic and then Chalcolithic (Copper Age)."
+},
+{
+"id": "OF-G4-2012-GK-022",
+"s": "G",
+"u": "1",
+"t": "இந்தியாவில் அணுசக்தி",
+"te": "Atomic energy in India",
+"q": "கீழ்க்கண்ட வாக்கியங்களைக் கவனி :\nI. அணுசக்தி ஆணையம் ஹோமி ஜெ. பாபா என்பவர் தலைமையில் நிறுவப்பட்டது. நாட்டில் மேற்கொள்ளப்படும் அணுசக்தி நடவடிக்கைகள் குறித்த கொள்கையை இது வகுக்கிறது.\nII. 1956-ல், முதலாவது அணுசக்தி நிலையம் பம்பாய்க்கு அருகிலுள்ள டிராம்பேயில் அமைக்கப்பட்டு நடைபெறுகிறது.\nஇவற்றுள் எது/எவை சரி :",
+"o": [
+"I மட்டும்",
+"II மட்டும்",
+"I மற்றும் II",
+"I ம் இல்லை II ம் இல்லை"
+],
+"a": 2,
+"x": "அணுசக்தி ஆணையம் 1948-ல் ஹோமி ஜெ. பாபா தலைமையில் அமைக்கப்பட்டது; இந்தியாவின் முதல் அணு உலை அப்சரா 1956-ல் டிராம்பேயில் செயல்படத் தொடங்கியது.",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "Consider the following statements :\nI. The Atomic Energy Commission was set up under the Chairmanship of Homi J. Bhaba to formulate a policy for all atomic energy activities in the country.\nII. In 1956 India's first nuclear reactor in Trombay near Bombay began to function.\nWhich of the statements is/are correct ?",
+"oe": [
+"I only",
+"II only",
+"Both I & II",
+"Neither I nor II"
+],
+"xe": "The Atomic Energy Commission was set up in 1948 with Homi J. Bhabha as chairman, and India's first reactor Apsara at Trombay began working in 1956."
+},
+{
+"id": "OF-G4-2012-GK-023",
+"s": "G",
+"u": "6",
+"t": "தமிழ்நாட்டு சமூக சீர்திருத்தவாதிகள்",
+"te": "Social reformers of Tamil Nadu",
+"q": "பட்டியல் I ஐ பட்டியல் II உடன் பொருத்தி, கீழே கொடுக்கப்பட்டுள்ள குறியீடுகளைக் கொண்டு சரியான விடையைத் தேர்ந்தெடு :\nபட்டியல் I - பட்டியல் II\n(a) நீதிக்கட்சி - 1. பெரியார் ஈ. வே. ராமசாமி\n(b) தேவதாசி முறை - 2. டாக்டர் எஸ். தருமாம்பாள்\n(c) வைக்கம் வீரர் - 3. டாக்டர் முத்துலட்சுமி ரெட்டி\n(d) வீரத்தமிழன்னை - 4. தியகராய செட்டியார்.\nகுறியீடுகள் :",
+"o": [
+"a-4, b-3, c-1, d-2",
+"a-1, b-2, c-3, d-4",
+"a-2, b-3, c-4, d-1",
+"a-4, b-2, c-1, d-3"
+],
+"a": 0,
+"x": "தியாகராய செட்டியார் நீதிக்கட்சியை நிறுவியவர்களுள் ஒருவர், முத்துலட்சுமி ரெட்டி தேவதாசி முறையை எதிர்த்தவர், பெரியார் வைக்கம் வீரர், தருமாம்பாள் வீரத்தமிழன்னை என அழைக்கப்பட்டார்.",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "Match List I with List II correctly and select your answer using the codes given below :\nList I - List II\n(a) Justice Party - 1. E. V. Ramasamy Periyar\n(b) Devadasi system - 2. Dr. S. Dharmambal\n(c) Vaikam Hero - 3. Dr. Muthulakshmi Reddy\n(d) Veera Tamilannai - 4. Thiyagaraja Chetty.\nCodes :",
+"oe": [
+"a-4, b-3, c-1, d-2",
+"a-1, b-2, c-3, d-4",
+"a-2, b-3, c-4, d-1",
+"a-4, b-2, c-1, d-3"
+],
+"xe": "Thiyagaraya Chetty was a founder of the Justice Party, Dr. Muthulakshmi Reddy fought the Devadasi system, Periyar is the Vaikom Hero and Dr. Dharmambal was called Veera Tamilannai."
+},
+{
+"id": "OF-G4-2012-GK-024",
+"s": "G",
+"u": "3",
+"t": "மராத்திய கூட்டமைப்பு",
+"te": "Maratha confederacy",
+"q": "கீழ்க்கண்டவற்றுள் எது சரியாகப் பொருந்தவில்லை ?",
+"o": [
+"போன்ஸ்லே — நாக்பூர்",
+"ஹோல்கார் — இந்தோர்",
+"பேஷ்வா — டில்லி",
+"சிந்தியா — குவாலியர்"
+],
+"a": 2,
+"x": "பேஷ்வாவின் தலைமையிடம் பூனா; டில்லி அல்ல.",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "Which one of the following is incorrectly matched ?",
+"oe": [
+"Bhonsle — Nagpur",
+"Holkar — Indore",
+"Peshwa — Delhi",
+"Scindia — Gwalior"
+],
+"xe": "The Peshwa's seat was Poona (Pune), not Delhi."
+},
+{
+"id": "OF-G4-2012-GK-025",
+"s": "G",
+"u": "3",
+"t": "அரசியல் கட்சிகளும் நிறுவனர்களும்",
+"te": "Political parties and founders",
+"q": "கீழ்க்கண்டவற்றுள் எது சரியாகப் பொருந்தவில்லை ?",
+"o": [
+"சுயராஜ்யக் கட்சி — C. R. தாஸ்",
+"பார்வர்டு பிளாக் — சுபாஷ் சந்திரபோஸ்",
+"முஸ்லீம் லீக் கட்சி — நவாப் சலிமுல்லாகான்",
+"நீதிக்கட்சி — பெரியார் ஈ.வே.ரா."
+],
+"a": 3,
+"x": "நீதிக்கட்சியை 1916-ல் டி. எம். நாயர், பி. தியாகராய செட்டியார் ஆகியோர் நிறுவினர்; பெரியார் அல்ல.",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "Which one of the following is incorrectly matched ?",
+"oe": [
+"Swaraj Party — C. R. Das",
+"Forward Bloc — Subhash Chandra Bose",
+"Muslim League — Nawab Salimullah Khan",
+"Justice Party — E. V. R. Periyar"
+],
+"xe": "The Justice Party was founded in 1916 by T. M. Nair and P. Thiyagaraya Chetty, not by Periyar."
+},
+{
+"id": "OF-G4-2012-GK-026",
+"s": "G",
+"u": "3",
+"t": "தேசிய இயக்க அமைப்புகள்",
+"te": "Organisations of the national movement",
+"q": "கீழ்க்கண்டவற்றுள் எது சரியாகப் பொருந்துகிறது ?",
+"o": [
+"டெல்லி தர்பார் — S. N. பானர்ஜி",
+"அபிநவ பாரத் சங்கம் — சவார்க்கர் சகோதரர்கள்",
+"இந்திய சங்கம் — தாதாபாய் நௌரோஜி",
+"இந்திய பணியாளர் சங்கம் — W. C. பானர்ஜி"
+],
+"a": 1,
+"x": "அபிநவ பாரத் சங்கத்தை சவார்க்கர் சகோதரர்கள் நிறுவினர்; இந்திய சங்கத்தை எஸ். என். பானர்ஜியும், இந்திய பணியாளர் சங்கத்தை கோகலேயும் நிறுவினர்.",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "Which one of the following is correctly matched ?",
+"oe": [
+"Delhi Durbar — S. N. Bannerjee",
+"Abhinava Bharat — Savarkar Brothers",
+"Indian Association — Dadabhai Naoroji",
+"Servant of India Society — W. C. Bannerjee"
+],
+"xe": "Abhinav Bharat was founded by the Savarkar brothers; the Indian Association was founded by S. N. Banerjee and the Servants of India Society by G. K. Gokhale."
+},
+{
+"id": "OF-G4-2012-GK-027",
+"s": "G",
+"u": "3",
+"t": "வேலூர் கலகம்",
+"te": "Vellore Mutiny",
+"q": "கீழ்க்கண்டவற்றுள் எது சரியாக பொருந்தவில்லை ?",
+"o": [
+"புதிய இராணுவ விதிமுறைகள் — வேலூர் கலகம்",
+"சர் ஜான் கிரடாக் — படைத் தளபதி",
+"வில்லியம் பெண்டிங் பிரபு — சென்னை ஆளுநர்",
+"4 ம் படைப்பிரிவு கிளர்ச்சியில் ஈடுபட்டது — கலோனல் போர்ப்ஸ்"
+],
+"a": 3,
+"x": "சென்னை ஆளுநர் வில்லியம் பெண்டிங் காலத்தில் படைத் தளபதி சர் ஜான் கிரடாக் கொண்டுவந்த புதிய இராணுவ விதிமுறைகளே 1806 வேலூர் கலகத்துக்குக் காரணம்; எனவே முதல் மூன்று இணைகளும் சரி.",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "Which one of the following is incorrectly matched ?",
+"oe": [
+"New army regulations — Vellore mutiny",
+"Sir John Cradock — Commander-in-Chief",
+"Lord William Bentinck — Governor of Madras",
+"4th Regiment rose in revolt against — Colonel Forbes"
+],
+"xe": "The new army regulations of Commander-in-Chief Sir John Cradock, when William Bentinck was Governor of Madras, led to the Vellore Mutiny of 1806, so the first three pairs are correct."
+},
+{
+"id": "OF-G4-2012-GK-028",
+"s": "G",
+"u": "2",
+"t": "இடப்பெயர்வு வேளாண்மையின் பெயர்கள்",
+"te": "Shifting cultivation names",
+"q": "பட்டியல் I ஐ பட்டியல் II உடன் பொருத்தி, கீழே கொடுக்கப்பட்டுள்ள குறியீடுகளைக் கொண்டு சரியான விடையைத் தேர்ந்தெடு :\nபட்டியல் I - பட்டியல் II\n(a) அஸ்ஸாம் - 1. பொன்னம்\n(b) ஒரிசா - 2. மாசன்\n(c) ஆந்திரபிரதேசம் - 3. ஜூம்\n(d) கேரளா - 4. பொடு.\nகுறியீடுகள் :",
+"o": [
+"a-3, b-2, c-1, d-4",
+"a-4, b-3, c-1, d-2",
+"a-3, b-4, c-2, d-1",
+"a-2, b-1, c-4, d-3"
+],
+"a": 2,
+"x": "இடப்பெயர்வு வேளாண்மை அஸ்ஸாமில் ஜூம் என்றும் கேரளாவில் பொன்னம் என்றும் அழைக்கப்படுகிறது.",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "Match List I with List II correctly and select your answer using the codes given below :\nList I - List II\n(a) Assam - 1. Ponam\n(b) Orissa - 2. Mashan\n(c) Andhra Pradesh - 3. Jhum\n(d) Kerala - 4. Podu.\nCodes :",
+"oe": [
+"a-3, b-2, c-1, d-4",
+"a-4, b-3, c-1, d-2",
+"a-3, b-4, c-2, d-1",
+"a-2, b-1, c-4, d-3"
+],
+"xe": "Shifting cultivation is called Jhum in Assam and Ponam in Kerala."
+},
+{
+"id": "OF-G4-2012-GK-029",
+"s": "G",
+"u": "1",
+"t": "கணினி தலைமுறைகள்",
+"te": "Generations of computers",
+"q": "பட்டியல் I ஐ பட்டியல் II உடன் பொருத்தி, கீழே கொடுக்கப்பட்டுள்ள குறியீடுகளைக் கொண்டு சரியான விடையைத் தேர்ந்தெடு :\n( கணினி தலைமுறைகள் )\nபட்டியல் I - பட்டியல் II\n(a) தற்போதைய தலைமுறை - 1. வால்வுகள்\n(b) முதலாவது - 2. ஒருங்கிணைந்த மின்சுற்றை\n(c) இரண்டாவது - 3. ஐந்தாம் தலைமுறை\n(d) மூன்றாவது - 4. டிரான்சிஸ்டர்.\nகுறியீடுகள் :",
+"o": [
+"a-2, b-3, c-4, d-1",
+"a-4, b-2, c-1, d-3",
+"a-3, b-1, c-4, d-2",
+"a-1, b-4, c-3, d-2"
+],
+"a": 2,
+"x": "முதல் தலைமுறை கணினிகள் வால்வுகளையும், இரண்டாம் தலைமுறை டிரான்சிஸ்டர்களையும், மூன்றாம் தலைமுறை ஒருங்கிணைந்த மின்சுற்றுகளையும் பயன்படுத்தின; தற்போதையவை ஐந்தாம் தலைமுறை.",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "Match List I with List II correctly and select your answer using the codes given below :\n( Generation of Computers )\nList I - List II\n(a) Present day - 1. Valves\n(b) First - 2. Integrated Circuits\n(c) Second - 3. Fifth generation\n(d) Third - 4. Transistors.\nCodes :",
+"oe": [
+"a-2, b-3, c-4, d-1",
+"a-4, b-2, c-1, d-3",
+"a-3, b-1, c-4, d-2",
+"a-1, b-4, c-3, d-2"
+],
+"xe": "First generation computers used valves (vacuum tubes), the second transistors and the third integrated circuits; present day computers are fifth generation."
+},
+{
+"id": "OF-G4-2012-GK-030",
+"s": "G",
+"u": "2",
+"t": "வேளாண்மை - மறுதாம்பு பயிர்",
+"te": "Agriculture - ratooning",
+"q": "கீழ்க்கண்ட கூற்றுகளை ஆய்க :\nஅடிப்பகுதியை வெட்டிய பின் மீண்டும் வளரும் முறைக்கு 'ரோட்டான்' என்று பெயர் இது எப்பயிரில் செய்யப்படுகிறது ?\nI. கரும்பு\nII. நெல்\nIII. பருத்தி\nIV. சணல்.\nஇவற்றுள் :",
+"o": [
+"I மட்டும்",
+"II மட்டும்",
+"III மட்டும்",
+"IV மட்டும்"
+],
+"a": 0,
+"x": "அறுவடைக்குப் பின் எஞ்சிய அடிக்கட்டையிலிருந்து மீண்டும் கரும்புப் பயிரை வளர்ப்பதே ரட்டூனிங் (மறுதாம்பு) ஆகும்.",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "Which is the correct statement ?\n'Ratooning' is the process followed in the cultivation of\nI. Sugarcane\nII. Paddy\nIII. Cotton\nIV. Jute.\nOf these",
+"oe": [
+"I only",
+"II only",
+"III only",
+"IV only"
+],
+"xe": "Ratooning is raising a fresh sugarcane crop from the stubble left after harvest."
+},
+{
+"id": "OF-G4-2012-GK-031",
+"s": "G",
+"u": "2",
+"t": "உலகின் பாலைவனங்கள்",
+"te": "Deserts of the world",
+"q": "பட்டியல் I ( பாலைவனங்கள் ) ஐ பட்டியல் II ( நாடுகள் ) உடன் பொருத்தி, கீழே கொடுக்கப்பட்டுள்ள குறியீடுகளைக் கொண்டு சரியான விடையைத் தேர்ந்தெடு :\nபட்டியல் I - பட்டியல் II\n(a) தார் - 1. ஆப்பிரிக்கா\n(b) அடகாமா - 2. சீனா\n(c) சாகேல் - 3. சிலி\n(d) கோபி - 4. இந்தியா.\nகுறியீடுகள் :",
+"o": [
+"a-1, b-3, c-4, d-2",
+"a-2, b-1, c-3, d-4",
+"a-4, b-3, c-1, d-2",
+"a-3, b-2, c-1, d-4"
+],
+"a": 2,
+"x": "தார் இந்தியாவிலும், அடகாமா சிலியிலும், சாகேல் ஆப்பிரிக்காவிலும், கோபி சீனாவிலும் உள்ளன.",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "Match the deserts in List I with their respective countries in List II correctly and select your answer using the codes given below :\nList I - List II\n(a) Thar - 1. Africa\n(b) Atacama - 2. China\n(c) Sahel - 3. Chile\n(d) Gobi - 4. India.\nCodes :",
+"oe": [
+"a-1, b-3, c-4, d-2",
+"a-2, b-1, c-3, d-4",
+"a-4, b-3, c-1, d-2",
+"a-3, b-2, c-1, d-4"
+],
+"xe": "Thar is in India, Atacama in Chile, Sahel in Africa and Gobi in China."
+},
+{
+"id": "OF-G4-2012-GK-032",
+"s": "G",
+"u": "2",
+"t": "சூரியக் குடும்பம் - கோள்கள்",
+"te": "Solar system - planets",
+"q": "கீழ்க்கண்ட கூற்றுகளை ஆய்க :\nI. கோள் பாதையில் மிக வேகமாக சுற்றும் கோள் புதன்\nII. செவ்வாய் சூரியனை ஒருமுறை சுற்றிவர 687 நாட்கள் தேவைப்படுகிறது\nIII. சனிக்கோள் சூரியனிடமிருந்து 5 ஆம் இடத்தில் அமைந்துள்ளது.\nஇவற்றுள் எது / எவை சரி :",
+"o": [
+"I மட்டும்",
+"I மற்றும் II",
+"II மற்றும் III",
+"I, II மற்றும் III"
+],
+"a": 1,
+"x": "புதன் மிக வேகமாகச் சுற்றும் கோள்; செவ்வாய் சூரியனைச் சுற்ற 687 நாட்கள் ஆகும்; ஆனால் சனி ஆறாவது கோள் (ஐந்தாவது வியாழன்).",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "Consider the following statements :\nI. Mercury has the fastest orbital motion\nII. Mars requires 687 days to complete one revolution\nIII. Saturn is the fifth planet from the sun.\nWhich of the statement(s) is/are correct ?",
+"oe": [
+"I only",
+"I and II",
+"II and III",
+"I, II and III"
+],
+"xe": "Mercury is the fastest planet and Mars takes 687 days to orbit the sun, but Saturn is the sixth planet (Jupiter is the fifth)."
+},
+{
+"id": "OF-G4-2012-GK-033",
+"s": "G",
+"u": "2",
+"t": "தமிழ்நாட்டின் மலைகள்",
+"te": "Hills of Tamil Nadu",
+"q": "தமிழ்நாட்டில் உள்ள மலைப்பகுதிகள் வெவ்வேறு பகுதிகளில் பல்வேறு பெயர்களால் அழைக்கப்படுகின்றன. பட்டியல் I ( மலைப்பகுதிகள் உள்ள பகுதிகள் ) ஐ பட்டியல் II ( அவற்றின் பெயர்கள் ) உடன் பொருத்தி, கீழே கொடுக்கப்பட்டுள்ள குறியீடுகளைக் கொண்டு சரியான விடையைத் தேர்ந்தெடு :\nபட்டியல் I - பட்டியல் II\n(a) வேலூர் - 1. கொல்லிமலை\n(b) நாமக்கல் - 2. கல்வராயன் மலை\n(c) விழுப்புரம் - 3. செஞ்சி மலை\n(d) திருவண்ணாமலை - 4. ஏலகிரி மலை.\nகுறியீடுகள் :",
+"o": [
+"a-2, b-3, c-4, d-1",
+"a-3, b-2, c-1, d-4",
+"a-4, b-1, c-2, d-3",
+"a-1, b-2, c-3, d-4"
+],
+"a": 2,
+"x": "ஏலகிரி மலை வேலூர் பகுதியிலும், கொல்லிமலை நாமக்கல்லிலும், கல்வராயன் மலை விழுப்புரம் பகுதியிலும் உள்ளன.",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "In Tamil Nadu hill rocks are called by different names in different areas.\nMatch hill rocks areas in List I with their different names in List II correctly and select your answer using the codes given below :\nList I - List II\n(a) Vellore - 1. Kolli hills\n(b) Namakkal - 2. Kalvarayan\n(c) Villupuram - 3. Gingee hills\n(d) Tiruvannamalai - 4. Elagiri hills.\nCodes :",
+"oe": [
+"a-2, b-3, c-4, d-1",
+"a-3, b-2, c-1, d-4",
+"a-4, b-1, c-2, d-3",
+"a-1, b-2, c-3, d-4"
+],
+"xe": "Elagiri hills are in the Vellore area, Kolli hills in Namakkal and Kalvarayan hills in the Villupuram area."
+},
+{
+"id": "OF-G4-2012-GK-034",
+"s": "G",
+"u": "2",
+"t": "பருவக்காற்றுகள்",
+"te": "Monsoon winds",
+"q": "கீழ்க்கண்ட கூற்றுகளை ஆராய்ந்து எது / எவை சரி என கொடுக்கப்பட்டுள்ள குறியீடுகள் மூலம் தேர்க :\nI. வடக்கிலிருந்து வீசும் பின்னடையும் பருவக்காற்று புவியின் சுழற்சியினால் திசை மாறி வடமேற்காக வீசுகிறது. இதை பின்னடையும் பருவக்காற்று என்பர்.\nII. வடக்கிலிருந்து வீசும் பின்னடையும் பருவக்காற்று, புவியின் சுழற்சியினால் திசை மாறி வடகிழக்காக வீசுகிறது. இதை பின்னடையும் பருவக்காற்று என்பர்.\nஇவற்றுள் :",
+"o": [
+"I மட்டும்",
+"II மட்டும்",
+"I மற்றும் II",
+"I ம் இல்லை II ம் இல்லை"
+],
+"a": 1,
+"x": "பின்னடையும் பருவக்காற்று புவியின் சுழற்சியால் திசை மாறி வடகிழக்கிலிருந்து வீசுகிறது (வடகிழக்குப் பருவக்காற்று).",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "Which of the following statements is/are correct ?\nI. In India, the winds that blow from north get deflected and come from the north west. These winds are known as the 'retreating monsoon'.\nII. In India, the winds that blow from the north get deflected and come from the north east. These winds are known as the 'retreating monsoon'.\nOf these",
+"oe": [
+"I only",
+"II only",
+"Both I and II",
+"Neither I nor II"
+],
+"xe": "The retreating monsoon winds are deflected by the earth's rotation and blow from the north east (north-east monsoon)."
+},
+{
+"id": "OF-G4-2012-GK-035",
+"s": "G",
+"u": "2",
+"t": "இமயமலைத் தொடர்களும் கணவாய்களும்",
+"te": "Himalayan ranges and passes",
+"q": "கீழ்க்கண்ட கூற்றுகளை ஆய்க :\nI. இமாத்திரி தொடருக்கும் - சிவாலிக் தொடருக்கும் இடையில் அமைந்துள்ளது இமாச்சல் தொடர்.\nII. மலைகளுக்கு இடையே இயற்கையாகவே அமைந்த பாதை கணவாய் எனப்படும்.\nஇவற்றுள் எது / எவை சரி ?",
+"o": [
+"I மட்டும்",
+"II மட்டும்",
+"I மற்றும் II",
+"I ம் இல்லை II ம் இல்லை"
+],
+"a": 2,
+"x": "இமாச்சல் தொடர் இமாத்திரிக்கும் சிவாலிக்கிற்கும் இடையில் உள்ளது; கணவாய் என்பது மலைகளுக்கிடையிலான இயற்கைப் பாதை; இரண்டும் சரி.",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "Consider the following statements :\nI. Himachal lies between Himadri and Siwalik ranges.\nII. Passes are the natural gaps across the mountains.\nWhich of the statements given above is/are correct ?",
+"oe": [
+"I only",
+"II only",
+"Both I and II",
+"Neither I nor II"
+],
+"xe": "The Himachal (Lesser Himalaya) lies between the Himadri and the Siwaliks, and a pass is a natural gap across mountains; both are correct."
+},
+{
+"id": "OF-G4-2012-GK-036",
+"s": "G",
+"u": "2",
+"t": "உலகின் புல்வெளி விலங்குகள்",
+"te": "Grassland animals of the world",
+"q": "பட்டியல் I ஐ பட்டியல் II உடன் பொருத்தி, கீழே கொடுக்கப்பட்டுள்ள குறியீடுகளைக் கொண்டு சரியான விடையைத் தேர்ந்தெடு :\nபட்டியல் I - பட்டியல் II\n(a) ஆஸ்திரேலியா - 1. காட்டுக்குதிரை\n(b) தென் ஆப்பிரிக்கா - 2. காட்டெருமை\n(c) யுரேஷியா - 3. கங்காரு\n(d) வட அமெரிக்கா - 4. வரிக்குதிரை.\nகுறியீடுகள் :",
+"o": [
+"a-4, b-3, c-2, d-1",
+"a-4, b-3, c-1, d-2",
+"a-3, b-4, c-1, d-2",
+"a-1, b-2, c-3, d-4"
+],
+"a": 2,
+"x": "கங்காரு ஆஸ்திரேலியாவிலும், வரிக்குதிரை ஆப்பிரிக்காவிலும், காட்டுக்குதிரை யுரேஷியப் புல்வெளிகளிலும், காட்டெருமை வட அமெரிக்காவிலும் காணப்படுகின்றன.",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "Match List I with List II correctly and select your answer using the codes given below :\nList I - List II\n(a) Australia - 1. Horses\n(b) South Africa - 2. Bisons\n(c) Eurasia - 3. Kangaroos\n(d) North America - 4. Zebras.\nCodes :",
+"oe": [
+"a-4, b-3, c-2, d-1",
+"a-4, b-3, c-1, d-2",
+"a-3, b-4, c-1, d-2",
+"a-1, b-2, c-3, d-4"
+],
+"xe": "Kangaroos belong to Australia, zebras to Africa, wild horses to the Eurasian steppes and bisons to North America."
+},
+{
+"id": "OF-G4-2012-GK-037",
+"s": "M",
+"u": "1",
+"t": "இசைச்சராசரி மற்றும் பெருக்கல் சராசரி",
+"te": "Harmonic and geometric mean",
+"q": "இரு எண்களின் இசைச்சராசரி மற்றும் பெருக்கல் சராசரி, முறையே 6.4 மற்றும் 8 ஆகும். அவ்வெண்களாவன",
+"o": [
+"8 மற்றும் 8",
+"32 மற்றும் 2",
+"4 மற்றும் 16",
+"10 மற்றும் 6"
+],
+"a": 2,
+"x": "பெருக்கல் சராசரி 8 எனில் ab = 64; இசைச்சராசரி 2ab/(a+b) = 128/(a+b) = 6.4 எனில் a+b = 20; எனவே எண்கள் 4 மற்றும் 16.",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "The harmonic mean and geometric mean of two values are 6.4 and 8 respectively. The values are",
+"oe": [
+"8 and 8",
+"32 and 2",
+"4 and 16",
+"10 and 6"
+],
+"xe": "GM = 8 gives ab = 64; HM = 2ab/(a+b) = 128/(a+b) = 6.4 gives a+b = 20, so the numbers are 4 and 16."
+},
+{
+"id": "OF-G4-2012-GK-038",
+"s": "M",
+"u": "1",
+"t": "அடுத்தடுத்த முழு எண்கள்",
+"te": "Consecutive integers",
+"q": "அடுத்தடுத்து வரும் மூன்று முழு மதிப்புகளின் கூட்டுத்தொகை 540 எனில், அம்மதிப்புகளைக் காண்க.",
+"o": [
+"178, 179, 183",
+"176, 186, 178",
+"178, 180, 182",
+"179, 180, 181"
+],
+"a": 3,
+"x": "நடு எண் 540 ÷ 3 = 180; எனவே எண்கள் 179, 180, 181.",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "If the sum of 3 consecutive integers is 540, then integers are",
+"oe": [
+"178, 179, 183",
+"176, 186, 178",
+"178, 180, 182",
+"179, 180, 181"
+],
+"xe": "The middle number is 540 ÷ 3 = 180, so the integers are 179, 180, 181."
+},
+{
+"id": "OF-G4-2012-GK-039",
+"s": "M",
+"u": "1",
+"t": "நிகழ்தகவு",
+"te": "Probability",
+"q": "5 ஆண்கள் மற்றும் 5 பெண்கள் கொண்ட குழு ஒன்றிலிருந்து இருவர் சமவாய்ப்பு முறையில் தேர்ந்தெடுக்கப்படுகின்றனர். அதில் ஒருவர் ஆணாகவும், மற்றொருவர் பெண்ணாகவும் இருக்க நிகழ்தகவு .................... ஆகும்.",
+"o": [
+"2/5",
+"3/5",
+"5/9",
+"4/9"
+],
+"a": 2,
+"x": "சாதகமான வழிகள் = 5 × 5 = 25; மொத்த வழிகள் = 10C2 = 45; நிகழ்தகவு = 25/45 = 5/9.",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "From the group of 5 men and 5 women, two persons are chosen at random. The probability that one of them is man and the other woman is",
+"oe": [
+"2/5",
+"3/5",
+"5/9",
+"4/9"
+],
+"xe": "Favourable ways = 5 × 5 = 25; total ways = 10C2 = 45; probability = 25/45 = 5/9."
+},
+{
+"id": "OF-G4-2012-GK-040",
+"s": "M",
+"u": "1",
+"t": "நிகழ்தகவு",
+"te": "Probability",
+"q": "ஒரு பெட்டியில் ஒத்த அளவுள்ள 4 சிவப்பு, 5 நீலம் மற்றும் 6 பச்சை பந்துகள் உள்ளன. இரு பந்துகள் சமவாய்ப்பு முறையில் தேர்ந்தெடுக்கப்படுகின்றன. அவற்றில் ஒன்று நீலமாகவும் அடுத்தது பச்சையாகவும் இருக்க நிகழ்தகவு",
+"o": [
+"(5 × 6)/(15 × 14)",
+"(5 × 6 × 2)/(15 × 14)",
+"(4 × 5)/(15 × 14)",
+"(4 × 5 × 2)/(14 × 15)"
+],
+"a": 1,
+"x": "சாதகமான வழிகள் = 5 × 6; மொத்த வழிகள் = 15C2 = (15 × 14)/2; நிகழ்தகவு = (5 × 6 × 2)/(15 × 14).",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "A box contains 4 red, 5 blue and 6 green balls of identical size. Two balls are drawn at random. The probability that one is blue and the other is green is",
+"oe": [
+"(5 × 6)/(15 × 14)",
+"(5 × 6 × 2)/(15 × 14)",
+"(4 × 5)/(15 × 14)",
+"(4 × 5 × 2)/(14 × 15)"
+],
+"xe": "Favourable ways = 5 × 6; total ways = 15C2 = (15 × 14)/2; probability = (5 × 6 × 2)/(15 × 14)."
+},
+{
+"id": "OF-G4-2012-GK-041",
+"s": "G",
+"u": "1",
+"t": "நாளமில்லா சுரப்பிகள்",
+"te": "Endocrine glands",
+"q": "மனித சிறுநீரகத்துடன் தொடர்புடைய நாளமில்லா சுரப்பி எது ?",
+"o": [
+"பிட்யூட்டரி சுரப்பி",
+"தைராய்டு சுரப்பி",
+"கணைய சுரப்பி",
+"அட்ரீனல் சுரப்பி"
+],
+"a": 3,
+"x": "அட்ரீனல் சுரப்பிகள் சிறுநீரகங்களின் மேல் அமைந்துள்ளன.",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "Which endocrine gland is attached to kidney ?",
+"oe": [
+"Pituitary gland",
+"Thyroid gland",
+"Pancreas",
+"Adrenal gland"
+],
+"xe": "The adrenal glands sit on top of the kidneys."
+},
+{
+"id": "OF-G4-2012-GK-042",
+"s": "G",
+"u": "1",
+"t": "கண் குறைபாடுகள்",
+"te": "Eye defects",
+"q": "கண் லென்ஸின் ஒளி புகாத் தன்மை ................... என்று அழைக்கப்படுகிறது.",
+"o": [
+"ரெடினோபதி",
+"கண்புரை",
+"அஸ்டிக் மாட்டிசம்",
+"பிரஸ்பியோபியா"
+],
+"a": 1,
+"x": "கண் லென்ஸ் ஒளிபுகாததாக மாறுவதே கண்புரை ஆகும்.",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "The opaqueness of the lens of the eye is known as",
+"oe": [
+"Retinopathy",
+"Cataract",
+"Astigmatism",
+"Presbiopia"
+],
+"xe": "Cataract is the clouding (opacity) of the eye lens."
+},
+{
+"id": "OF-G4-2012-GK-043",
+"s": "G",
+"u": "1",
+"t": "தேனின் மூலப்பொருட்கள்",
+"te": "Composition of honey",
+"q": "தேனில் காணப்படும் சரியான மூலப்பொருட்கள் யாவை ?",
+"o": [
+"சர்க்கரை, தாது உப்புக்கள், மகரந்ததூள், வைட்டமின்",
+"சர்க்கரை, புரதம், மகரந்ததூள், வைட்டமின்",
+"சர்க்கரை, தாது உப்புக்கள், கொழுப்பு, வைட்டமின்",
+"சர்க்கரை, தாது உப்புகள், கொழுப்பு, அமினோ அமிலம்"
+],
+"a": 0,
+"x": "தேனில் முக்கியமாக சர்க்கரையும், சிறிதளவு தாது உப்புக்கள், வைட்டமின்கள், மகரந்தத்தூள் ஆகியவையும் உள்ளன; கொழுப்பு இல்லை.",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "Find out the correct composition of Honey :",
+"oe": [
+"Sugar, Mineral, Pollen, Vitamin",
+"Sugar, Protein, Pollen, Vitamin",
+"Sugar, Mineral, Fat, Vitamin",
+"Sugar, Mineral, Fat, Amino acid"
+],
+"xe": "Honey is mainly sugars with small amounts of minerals, vitamins and pollen grains; it has no fat."
+},
+{
+"id": "OF-G4-2012-GK-044",
+"s": "G",
+"u": "1",
+"t": "ஜீன் சிகிச்சை",
+"te": "Gene therapy",
+"q": "மரபியல் குறைபாடு நோய்களை அடுத்த தலைமுறைக்கு செல்லாமல் தடுக்க உதவும் முறை",
+"o": [
+"உடற்செல் ஜீன் சிகிச்சை முறை",
+"கருச்செல் ஜீன் சிகிச்சை முறை",
+"குளோனிங் முறை",
+"கேரியோடைப்பிங் முறை"
+],
+"a": 1,
+"x": "கருச்செல் ஜீன் சிகிச்சையில் அண்டம் அல்லது விந்து செல்களில் ஜீன் சரிசெய்யப்படுவதால், அந்தத் திருத்தம் அடுத்த தலைமுறைக்குக் கடத்தப்படுகிறது.",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "Inheritance of genetic defects to children can be prevented by",
+"oe": [
+"Somatic cell gene therapy",
+"Germ cell gene therapy",
+"Cloning technique",
+"Karyotyping"
+],
+"xe": "Germ cell gene therapy corrects the gene in egg or sperm cells, so the correction is passed on to the next generation."
+},
+{
+"id": "OF-G4-2012-GK-045",
+"s": "G",
+"u": "1",
+"t": "காடழிப்பும் சூழ்மண்டலமும்",
+"te": "Deforestation and ecosystems",
+"q": "கீழ்க்கண்ட கூற்றுகளை ஆய்க :\nI. மரங்களை வெட்டுவதால் சூழ்மண்டலம் ( நீர் மற்றும் நில வாழிட ) பாதிக்கப்படுகிறது.\nII. உயிரிகளுக்கு அதிக உணவு கிடைக்கும்.\nஇவற்றுள் :",
+"o": [
+"I சரி ஆனால் II தவறு",
+"I தவறு ஆனால் II சரி",
+"இரண்டுமே சரி",
+"இரண்டுமே தவறு"
+],
+"a": 0,
+"x": "மரங்களை வெட்டுவது நில, நீர் சூழ்மண்டலங்களைப் பாதிக்கிறது; உயிரிகளுக்குக் கிடைக்கும் உணவு குறையுமே தவிர அதிகரிக்காது.",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "Consider the following statements :\nI. Removal of trees and vegetation would affect both land and water ecosystems.\nII. There will be lot of food for organisms.\nOf these",
+"oe": [
+"I is correct, but II is wrong",
+"I is wrong, but II is correct",
+"Both are correct",
+"Both are wrong"
+],
+"xe": "Cutting trees damages land and water ecosystems and reduces, not increases, the food available to organisms."
+},
+{
+"id": "OF-G4-2012-GK-046",
+"s": "G",
+"u": "1",
+"t": "செல் கண்டுபிடிப்பு",
+"te": "Discovery of the cell",
+"q": "கார்க்கினை லென்சினால் நோக்கும் போது பல அறைகளாகத் தெரிகின்றன. இந்த நிகழ்ச்சி மூலம் தாவரங்கள் பல செல்களால் ஆனவை என்று கண்டறிந்தவர்",
+"o": [
+"கிரிகர் மெண்டல்",
+"சார்லஸ் டார்வின்",
+"இராபர்ட் ஹூக்",
+"இராபர்ட் பிரவுன்"
+],
+"a": 2,
+"x": "இராபர்ட் ஹூக் 1665-ல் கார்க் துண்டில் செல்களைக் கண்டறிந்தார்.",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "The bottle lid made of cork is viewed with the help of lens. There are many chambers in it. This observation by .................... led to the discovery of cell.",
+"oe": [
+"Gregor Mendel",
+"Charles Darwin",
+"Robert Hooke",
+"Robert Brown"
+],
+"xe": "Robert Hooke observed cells in a thin slice of cork in 1665."
+},
+{
+"id": "OF-G4-2012-GK-047",
+"s": "G",
+"u": "1",
+"t": "ஒளிச்சேர்க்கை",
+"te": "Photosynthesis",
+"q": "ஒளிச்சேர்க்கை நடைபெறத் தேவையான முக்கியப் மூலப்பொருட்கள்\nI. சூரிய ஒளி, பசுங்கணிகம்\nII. CO2, H2O\nIII. சூரிய ஒளி, பைலி புரதம்\nIV. H2O, வைட்டமின்கள்.\nஇவற்றுள் :",
+"o": [
+"I & IV",
+"II & IV",
+"I & II",
+"III & IV"
+],
+"a": 2,
+"x": "ஒளிச்சேர்க்கைக்கு சூரிய ஒளி, பச்சையம் ஆகியவற்றின் முன்னிலையில் கார்பன் டை ஆக்சைடும் நீரும் தேவை.",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "Raw materials of photosynthesis are\nI. Sunlight, chlorophyll\nII. CO2, H2O\nIII. Sunlight, biliprotein\nIV. H2O, vitamins.\nOf these",
+"oe": [
+"I & IV",
+"II & IV",
+"I & II",
+"III & IV"
+],
+"xe": "Photosynthesis needs carbon dioxide and water in the presence of sunlight and chlorophyll."
+},
+{
+"id": "OF-G4-2012-GK-048",
+"s": "G",
+"u": "1",
+"t": "கனி வகைகள்",
+"te": "Types of fruits",
+"q": "பட்டியல் I ஐ பட்டியல் II உடன் பொருத்தி, கீழே கொடுக்கப்பட்டுள்ள குறியீடுகளைக் கொண்டு சரியான விடையைத் தேர்ந்தெடு :\nபட்டியல் I - பட்டியல் II\n(a) கத்தரி - 1. லெக்யூம்\n(b) ஆப்பிள் - 2. பெர்ரி\n(c) பட்டாணி - 3. அறை வெடிகனி\n(d) வெண்டை - 4. போம்.\nகுறியீடுகள் :",
+"o": [
+"a-2, b-4, c-1, d-3",
+"a-4, b-1, c-3, d-2",
+"a-3, b-1, c-2, d-4",
+"a-1, b-2, c-3, d-4"
+],
+"a": 0,
+"x": "கத்தரி பெர்ரி வகை, ஆப்பிள் போம் வகை, பட்டாணி லெக்யூம் வகை, வெண்டை வெடிகனி வகை.",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "Match List I with List II correctly and select your answer using the codes given below :\nList I - List II\n(a) Brinjal - 1. Legume\n(b) Apple - 2. Berry\n(c) Pea - 3. Septicidal capsule\n(d) Lady's finger - 4. Pome.\nCodes :",
+"oe": [
+"a-2, b-4, c-1, d-3",
+"a-4, b-1, c-3, d-2",
+"a-3, b-1, c-2, d-4",
+"a-1, b-2, c-3, d-4"
+],
+"xe": "Brinjal is a berry, apple a pome, pea a legume and lady's finger a capsule."
+},
+{
+"id": "OF-G4-2012-GK-049",
+"s": "G",
+"u": "1",
+"t": "சுவாசம்",
+"te": "Respiration",
+"q": "சுவாசத் தளப்பொருட்கள் என்பன\nI. கார்போஹைட்ரேட்\nII. கொழுப்பு\nIII. புரதம்\nIV. வைட்டமின்கள்.\nஇவற்றுள் :",
+"o": [
+"I, II மற்றும் IV",
+"I, II மற்றும் III",
+"I, III மற்றும் IV",
+"I, II, III மற்றும் IV"
+],
+"a": 1,
+"x": "கார்போஹைட்ரேட், கொழுப்பு, புரதம் ஆகியவை சுவாசத்தில் ஆக்ஸிஜனேற்றம் அடைந்து ஆற்றலைத் தருகின்றன; வைட்டமின்கள் சுவாசத் தளப்பொருட்கள் அல்ல.",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "Respiratory substrates are\nI. Carbohydrates\nII. Fats\nIII. Proteins\nIV. Vitamins.\nOf these",
+"oe": [
+"I, II and IV",
+"I, II and III",
+"I, III and IV",
+"I, II, III and IV"
+],
+"xe": "Carbohydrates, fats and proteins are oxidised in respiration to release energy; vitamins are not respiratory substrates."
+},
+{
+"id": "OF-G4-2012-GK-050",
+"s": "M",
+"u": "2",
+"t": "திசை அறிதல்",
+"te": "Direction sense",
+"q": "ஒரு பூங்காவில் A, B, C, D மற்றும் E எனும் ஐந்து மாணவர்கள் வட்ட வடிவத்தில் அமர்ந்துள்ளனர். இவர்களில் A எனும் மாணவர் தென்மேற்கை பார்த்தும், D எனும் மாணவர் தென்கிழக்கைப் பார்த்தும் அமர்ந்துள்ளனர். B மற்றும் E எனும் மாணவர்கள் A மற்றும் D க்கு நேர் எதிராக உள்ளனர். மேலும் C எனும் மாணவர் D மற்றும் B க்கு சமதொலைவில் இருப்பின் C எனும் மாணவர் எத்திசையை நோக்கி இருப்பார் ?",
+"o": [
+"மேற்கு",
+"தெற்கு",
+"வடக்கு",
+"கிழக்கு"
+],
+"a": 3,
+"x": "மையத்தை நோக்கி அமர்ந்தால் A வடகிழக்கிலும் D வடமேற்கிலும் உள்ளனர்; எனவே B தென்மேற்கில் உள்ளார்; D க்கும் B க்கும் நடுவில் மேற்கில் அமர்ந்த C கிழக்கை நோக்குவார்.",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "Five boys A, B, C, D & E are sitting in a park in a circle. A is facing south west. D is facing south east. B and E are right opposite to A and D respectively and C is equidistant between D and B. Which direction is C facing to ?",
+"oe": [
+"West",
+"South",
+"North",
+"East"
+],
+"xe": "Facing the centre, A sits at the north-east and D at the north-west, so B is at the south-west; C, midway between D and B, sits at the west and faces east."
+},
+{
+"id": "OF-G4-2012-GK-051",
+"s": "M",
+"u": "1",
+"t": "வட்ட விளக்கப்படம் - சதவீதம்",
+"te": "Pie chart - percentage",
+"q": "ஒருவரின் மாத வருமானம் ரூ. 28,000. அவருடைய செலவினமும், சேமிப்பும் படத்தில் கொடுக்கப்பட்டுள்ளது. அவர் பொழுதுபோக்கிற்கு செலவிடும் தொகை யாது ?\n[வட்ட விளக்கப்படம் : வாடகை 13%, போக்குவரத்து 20%, உணவு 45%, சேமிப்பு 15%, பொழுதுபோக்கு 7%]",
+"o": [
+"ரூ 1950",
+"ரூ.1960",
+"ரூ. 1970",
+"ரூ. 1980"
+],
+"a": 1,
+"x": "பொழுதுபோக்கு = 28,000 இல் 7% = 28,000 × 7/100 = ரூ. 1,960.",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "A man earns Rs. 28,000 as monthly salary. His expenditure and savings are given in the diagram. How much did he spend on entertainment ?\n[Pie chart : Rent 13%, Travel 20%, Food 45%, Savings 15%, Entertainment 7%]",
+"oe": [
+"Rs. 1,950",
+"Rs. 1,960",
+"Rs. 1,970",
+"Rs. 1,980"
+],
+"xe": "Entertainment = 7% of 28,000 = 28,000 × 7/100 = Rs. 1,960."
+},
+{
+"id": "OF-G4-2012-GK-052",
+"s": "M",
+"u": "1",
+"t": "இலாபம் மற்றும் தள்ளுபடி",
+"te": "Profit and discount",
+"q": "ஒரு வியாபாரியானவர் தன்னிடம் உள்ள பொருட்களை அடக்க விலையைவிட 20% கூடுதலாக விலை நிர்ணயம் செய்து குறிப்பிட்டு, பின் 10% தள்ளுபடியில் விற்பனை செய்கிறார் எனில், அவரது இலாப சதவீதம்",
+"o": [
+"6%",
+"8%",
+"10%",
+"12%"
+],
+"a": 1,
+"x": "அடக்க விலை = 100 எனில் குறித்த விலை = 120; விற்ற விலை = 120 × 90/100 = 108; இலாபம் = 8%.",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "The trader marks his goods at 20% above cost price and allows 10% discount. Then the gain per cent is",
+"oe": [
+"6%",
+"8%",
+"10%",
+"12%"
+],
+"xe": "Let cost price = 100; marked price = 120; selling price = 120 × 90/100 = 108; gain = 8%."
+},
+{
+"id": "OF-G4-2012-GK-053",
+"s": "M",
+"u": "1",
+"t": "வகுத்தல் - வகுபடும் எண்",
+"te": "Division - dividend and remainder",
+"q": "ஒரு வகுபடும் எண்ணின் வகுத்தியானது ஈவைப்போல் 12 மடங்கு, மீதியைப் போல் 5 மடங்கு உள்ளது. மேலும் மீதியானது 24 எனில், வகுபடும் எண்",
+"o": [
+"1224",
+"1242",
+"1222",
+"120"
+],
+"a": 0,
+"x": "வகுத்தி = 5 × 24 = 120; ஈவு = 120 ÷ 12 = 10; வகுபடும் எண் = 120 × 10 + 24 = 1224.",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "In a division sum the divisor is 12 times the quotient and 5 times the remainder. If the remainder is 24, then the dividend is",
+"oe": [
+"1224",
+"1242",
+"1222",
+"120"
+],
+"xe": "Divisor = 5 × 24 = 120; quotient = 120 ÷ 12 = 10; dividend = 120 × 10 + 24 = 1224."
+},
+{
+"id": "OF-G4-2012-GK-054",
+"s": "G",
+"u": "1",
+"t": "அலுமினோ வெப்ப ஒடுக்க முறை",
+"te": "Aluminothermic process",
+"q": "அலுமினோ வெப்ப ஒடுக்க முறையில் அலுமினியத்தின் பங்கு",
+"o": [
+"ஆக்ஸிஜனேற்றி",
+"வினைவேக மாற்றி",
+"ஒடுக்கி",
+"மட்டாக்கி"
+],
+"a": 2,
+"x": "அலுமினோ வெப்ப முறையில் அலுமினியம் உலோக ஆக்சைடுகளை உலோகமாக ஒடுக்குகிறது; எனவே அது ஒடுக்கியாகச் செயல்படுகிறது.",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "The role of aluminium in aluminothermic process is",
+"oe": [
+"oxidising agent",
+"catalyst",
+"reducing agent",
+"moderator"
+],
+"xe": "In the aluminothermic process aluminium reduces metal oxides to the metal, so it acts as a reducing agent."
+},
+{
+"id": "OF-G4-2012-GK-055",
+"s": "G",
+"u": "1",
+"t": "ஆக்ஸிஜனேற்றம் மற்றும் ஒடுக்கம்",
+"te": "Oxidation and reduction",
+"q": "பட்டியல் I ஐ பட்டியல் II உடன் பொருத்தி, கீழே கொடுக்கப்பட்டுள்ள குறியீடுகளைக் கொண்டு சரியான விடையைத் தேர்ந்தெடு :\nபட்டியல் I - பட்டியல் II\n(a) நன்கு தூளாக்கப்பட்ட நிக்கல் - 1. ஆக்ஸிஜனேற்றம்\n(b) அமிலங்கலந்த பொட்டாசியம் டைகுரோமைட் - 2. ஒடுக்க வினை காரணி\n(c) எலக்ட்ரான் இழத்தல் - 3. ஒடுக்கம்\n(d) எலக்ட்ரான் ஏற்றல் - 4. ஆக்ஸிஜனேற்றி.\nகுறியீடுகள் :",
+"o": [
+"a-2, b-1, c-3, d-4",
+"a-3, b-2, c-1, d-4",
+"a-2, b-4, c-1, d-3",
+"a-1, b-2, c-4, d-3"
+],
+"a": 2,
+"x": "அமிலம் கலந்த பொட்டாசியம் டைகுரோமேட் ஓர் ஆக்ஸிஜனேற்றி; எலக்ட்ரான் இழத்தல் ஆக்ஸிஜனேற்றம்; எலக்ட்ரான் ஏற்றல் ஒடுக்கம்.",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "Match List I with List II correctly and select your answer using the codes given below :\nList I - List II\n(a) Finely divided nickel - 1. Oxidation\n(b) Acidified potassium dichromate - 2. Reducing agent\n(c) Loss of electrons - 3. Reduction\n(d) Gain of electrons - 4. Oxidising agent.\nCodes :",
+"oe": [
+"a-2, b-1, c-3, d-4",
+"a-3, b-2, c-1, d-4",
+"a-2, b-4, c-1, d-3",
+"a-1, b-2, c-4, d-3"
+],
+"xe": "Acidified potassium dichromate is an oxidising agent, loss of electrons is oxidation and gain of electrons is reduction."
+},
+{
+"id": "OF-G4-2012-GK-056",
+"s": "G",
+"u": "1",
+"t": "பசுந்தாள் உரம்",
+"te": "Green manure",
+"q": "பசுந்தாள் உரம் கீழ்காண்பவற்றுள் எதிலிருந்து பெறப்படுகிறது ?",
+"o": [
+"பசுஞ்சாணம் மற்றும் தாவரக் கழிவுகள்",
+"சணப்பை மற்றும் கொத்தவரை",
+"சணப்பை மற்றும் பசுஞ்சாணம்",
+"பசுஞ்சாணம் மற்றும் விலங்குக் கழிவுகள்"
+],
+"a": 1,
+"x": "சணப்பை, கொத்தவரை போன்ற பசுந்தாவரங்களை மண்ணில் மடக்கி உழுவதன் மூலம் பசுந்தாள் உரம் கிடைக்கிறது.",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "Green manures can be obtained from which of the following ?",
+"oe": [
+"Cowdung and plant wastage",
+"Sun-hemp and cluster bean",
+"Sun-hemp and cowdung",
+"Cowdung and animal wastage"
+],
+"xe": "Green manure comes from green plants such as sun-hemp and cluster bean ploughed into the soil."
+},
+{
+"id": "OF-G4-2012-GK-057",
+"s": "G",
+"u": "1",
+"t": "மின்முலாம் பூசுதல்",
+"te": "Electroplating",
+"q": "மின்முலாம் பூசுதல் என்பது ஓர் உலோகத்தின் பரப்பின் மீது மற்றோர் உலோகத்தினை மின்னாற்பகுப்பு மூலம் பூசப்படுதல் ஆகும். ஒரு வெள்ளிக் கரண்டியின் மீது தங்கத்தினை மின்முலாம் பூசுதல் முறையில், வெள்ளிக் கரண்டி ................... ஆக எடுத்துக் கொள்ளப்பட வேண்டும்.",
+"o": [
+"எதிர்மின்வாய்",
+"நேர்மின்வாய்",
+"மின்பகுளி",
+"(A) மற்றும் (B) இரண்டும்"
+],
+"a": 0,
+"x": "முலாம் பூசப்பட வேண்டிய பொருள் எதிர்மின்வாயாக வைக்கப்படுகிறது; அங்கு உலோக அயனிகள் படிகின்றன.",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "Electroplating is a process of coating one metal over the other metal by electrolysis. In the electroplating of silver spoon with gold, the silver spoon must be taken as",
+"oe": [
+"cathode",
+"anode",
+"electrolyte",
+"both (A) & (B)"
+],
+"xe": "The article to be plated is made the cathode, where the metal ions are deposited."
+},
+{
+"id": "OF-G4-2012-GK-058",
+"s": "G",
+"u": "1",
+"t": "ஆக்ஸிஜனேற்றம்",
+"te": "Oxidation",
+"q": "கீழ்க்கண்ட கூற்றுகளை ஆய்ந்து எது / எவை சரி என கொடுக்கப்பட்டுள்ள குறிப்புகள் மூலம் தேர்க :\nI. ஆக்ஸிஜனேற்றத்தில், ஹைட்ரஜன் சேர்க்கை நடைபெறுகிறது\nII. ஆக்ஸிஜனேற்றத்தில், எலக்ட்ரான் இழத்தல் நடைபெறுகிறது\nIII. ஆக்ஸிஜனேற்றத்தில், எலக்ட்ரான் ஏற்றல் நடைபெறுகிறது\nIV. ஆக்ஸிஜனேற்றத்தில், நேர்மின் சுமையுடைய அயனி சேர்க்கப்படுகிறது.\nஇவற்றுள் :",
+"o": [
+"I மற்றும் III சரியானவை",
+"III மட்டும் சரியானது",
+"II மட்டும் சரியானது",
+"I மற்றும் IV சரியானவை"
+],
+"a": 2,
+"x": "ஆக்ஸிஜனேற்றம் என்பது எலக்ட்ரான் இழத்தல்; ஹைட்ரஜன் சேர்க்கை, எலக்ட்ரான் ஏற்றல், நேர்மின் அயனி சேர்க்கை ஆகியவை ஒடுக்கம்.",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "Which of the following statements is/are correct ?\nI. During oxidation, addition of hydrogen takes place.\nII. During oxidation, loss of electrons takes place.\nIII. During oxidation, gain of electrons takes place.\nIV. During oxidation, addition of electropositive ion takes place.\nOf these",
+"oe": [
+"I & III are correct",
+"III alone is correct",
+"II alone is correct",
+"I & IV are correct"
+],
+"xe": "Oxidation is loss of electrons; addition of hydrogen, gain of electrons and addition of electropositive ions are reduction."
+},
+{
+"id": "OF-G4-2012-GK-059",
+"s": "G",
+"u": "1",
+"t": "வேதியியல் - அறிஞர்களும் கருத்துகளும்",
+"te": "Chemistry - scientists and terms",
+"q": "கீழ்க்காண்பவற்றில் எது சரியாக பொருத்தப்பட்டுள்ளது ?",
+"o": [
+"pH மதிப்பீடு — S. P. L. சோரன்சன்",
+"அமிலம் — ஃபாரடே",
+"மின்கலன் — அர்ஹீனியஸ்",
+"ஜெர்மானியம் — மின்கடத்தி"
+],
+"a": 0,
+"x": "pH அளவீட்டை S. P. L. சோரன்சன் அறிமுகப்படுத்தினார்; ஜெர்மானியம் குறைகடத்தி, மின்கடத்தி அல்ல.",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "Which one of the following is correctly matched ?",
+"oe": [
+"pH value — S. P. L. Sorenson",
+"Acid — Faraday",
+"Battery — Arrhenius",
+"Germanium — Conductor"
+],
+"xe": "The pH scale was introduced by S. P. L. Sorensen; germanium is a semiconductor, not a conductor."
+},
+{
+"id": "OF-G4-2012-GK-060",
+"s": "G",
+"u": "5",
+"t": "ஐந்தாண்டு திட்டங்கள்",
+"te": "Five-Year Plans",
+"q": "கீழ்க்கண்டவற்றில் எது சரியாக பொருந்துகிறது ?",
+"o": [
+"ஐந்தாவது ஐந்தாண்டு திட்டம் — வேலைவாய்ப்பை உருவாக்குதல்",
+"ஏழாவது ஐந்தாண்டு திட்டம் — வறுமை ஒழிப்பு மற்றும் சுயசார்பு",
+"எட்டாவது ஐந்தாண்டு திட்டம் — 2000 ல் முழு வேலைவாய்ப்பை சாதிக்கும் வேலையை உருவாக்குதல்",
+"பத்தாவது ஐந்தாண்டு திட்டம் — சமூக நீதியுடன் வளர்ச்சி மற்றும் சமத்துவம்"
+],
+"a": 2,
+"x": "எட்டாவது திட்டம் (1992-97) 2000-ஆம் ஆண்டுக்குள் முழு வேலைவாய்ப்பை அடையும் வகையில் வேலைவாய்ப்பை உருவாக்குவதை நோக்கமாகக் கொண்டது.",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "Which one of the following is correctly matched ?",
+"oe": [
+"Fifth Five-Year Plan — Generation of Employment",
+"Seventh Five-Year Plan — Poverty eradication and self-reliance.",
+"Eighth Five-Year Plan — Employment generation leading to achieve full employment by 2000",
+"Tenth Five-Year Plan — Growth with social justice and equality."
+],
+"xe": "The Eighth Plan (1992-97) aimed at generating employment to achieve near full employment by the year 2000."
+},
+{
+"id": "OF-G4-2012-GK-061",
+"s": "G",
+"u": "4",
+"t": "பன்னாட்டு அமைப்புகள் - தலைமையிடங்கள்",
+"te": "International organisations - headquarters",
+"q": "பட்டியல் I ஐ பட்டியல் II உடன் பொருத்தி, கீழே கொடுக்கப்பட்டுள்ள குறியீடுகளைக் கொண்டு சரியான விடையைத் தேர்ந்தெடு :\nபட்டியல் I - பட்டியல் II\n(a) உலக சுகாதார நிறுவனம் - 1. பாரிஸ்\n(b) பெண்கள் காப்பகம் - 2. ரோம்\n(c) ஐக்கிய நாடுகளின் கல்வி அறிவியல் மற்றும் கலாச்சார அமைப்பு - 3. நியூயார்க்\n(d) பன்னாட்டு வேளாண்மை வளர்ச்சி நிதி - 4. ஜெனீவா.\nகுறியீடுகள் :",
+"o": [
+"a-3, b-4, c-2, d-1",
+"a-4, b-3, c-1, d-2",
+"a-2, b-3, c-4, d-1",
+"a-4, b-3, c-1, d-4"
+],
+"a": 1,
+"x": "உலக சுகாதார நிறுவனத்தின் தலைமையிடம் ஜெனீவா, யுனெஸ்கோ பாரிஸ், IFAD ரோம்; பெண்கள் காப்பகம் (Women Watch) நியூயார்க்கை மையமாகக் கொண்ட ஐ.நா. அமைப்பு.",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "Match List I with List II correctly and select your answer using the codes given below :\nList I - List II\n(a) World Health Organization - 1. Paris\n(b) Women watch - 2. Rome\n(c) United Nations Educational Scientific and Cultural Organization - 3. New York\n(d) International fund for agricultural development - 4. Geneva.\nCodes :",
+"oe": [
+"a-3, b-4, c-2, d-1",
+"a-4, b-3, c-1, d-2",
+"a-2, b-3, c-4, d-1",
+"a-4, b-3, c-1, d-4"
+],
+"xe": "WHO is headquartered in Geneva, UNESCO in Paris and IFAD in Rome; Women Watch is a UN initiative based in New York."
+},
+{
+"id": "OF-G4-2012-GK-062",
+"s": "G",
+"u": "4",
+"t": "நிதிக்குழு",
+"te": "Finance Commission",
+"q": "நிதிக்குழுவின் தலைவரை நியமனம் செய்வது",
+"o": [
+"குடியரசுத் தலைவர்",
+"பிரதம அமைச்சர்",
+"மக்களவை சபாநாயகர்",
+"நிதி அமைச்சர்"
+],
+"a": 0,
+"x": "விதி 280-இன் படி குடியரசுத் தலைவர் நிதிக்குழுவை அமைத்து அதன் தலைவரை நியமிக்கிறார்.",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "The Chairman of the Finance Commission is appointed by",
+"oe": [
+"the President",
+"the Prime Minister",
+"the Speaker of the Lok Sabha",
+"the Finance Minister"
+],
+"xe": "Under Article 280 the President constitutes the Finance Commission and appoints its Chairman."
+},
+{
+"id": "OF-G4-2012-GK-063",
+"s": "G",
+"u": "4",
+"t": "இந்தியப் பிரதமர்கள்",
+"te": "Prime Ministers of India",
+"q": "கீழ்க்கண்ட பிரதம அமைச்சர்களை காலவரிசைப்படுத்துக :\nI. திரு. சரண்சிங்\nII. திரு. வி. பி.சிங்\nIII. திரு. லால்பகதூர் சாஸ்திரி\nIV. திரு சந்திரசேகர்.\nஇவற்றுள் :",
+"o": [
+"III, I, II & IV",
+"IV, II, III & I",
+"II, III, IV & I",
+"IV, III, I & II"
+],
+"a": 0,
+"x": "லால்பகதூர் சாஸ்திரி (1964), சரண்சிங் (1979), வி. பி. சிங் (1989), சந்திரசேகர் (1990).",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "Arrange the following Prime Ministers in chronological order :\nI. Charan Singh\nII. V. P. Singh\nIII. Lal Bahadur Shastri\nIV. Chandrasekhar.\nOf these",
+"oe": [
+"III, I, II & IV",
+"IV, II, III & I",
+"II, III, IV & I",
+"IV, III, I & II"
+],
+"xe": "Lal Bahadur Shastri (1964), Charan Singh (1979), V. P. Singh (1989), Chandrasekhar (1990)."
+},
+{
+"id": "OF-G4-2012-GK-064",
+"s": "G",
+"u": "4",
+"t": "அரசியல் கருத்தியல்",
+"te": "Political ideology",
+"q": "கீழ்க்கண்ட வாக்கியங்களைக் கவனி :\nகூற்று (A) : பிரெஞ்சு அறிஞரான டிரேசி என்பவரால் கருத்தியல் சொல்லாக்கம் செய்யப்பட்டது.\nகாரணம் (R) : மக்களுடைய இலட்சியங்கள், உறுதிப்பாடுகள் நம்பிக்கைகள் மற்றும் கருத்துக்கள் ஆகியவற்றின் தொகுப்பினை கருத்தியல் குறிப்பிடுகிறது.\nகீழே குறிப்பிட்டுள்ள குறியீட்டில் சரியான விடையைத் தேர்ந்தெடு :",
+"o": [
+"(A) மற்றும் (R) இரண்டும் தவறு, மேலும் (R) என்பது (A) விற்கு சரியான விளக்கமல்ல",
+"(A) மற்றும் (R) இரண்டும் சரி, மேலும் (R) என்பது (A) விற்கு சரியான விளக்கம்",
+"(A) சரி, ஆனால் (R) தவறு",
+"(A) தவறு, ஆனால் (R) சரி"
+],
+"a": 1,
+"x": "பிரெஞ்சு அறிஞர் டெஸ்டட் டி டிரேசி 'கருத்தியல்' என்ற சொல்லை உருவாக்கினார்; அது மக்களின் நம்பிக்கைகள், இலட்சியங்களின் தொகுப்பைக் குறிக்கிறது.",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "Consider the following statements :\nAssertion (A) : The term 'ideology' was coined by French scholar Tracy.\nReason (R) : Ideology refers to a set of beliefs, convictions and ideals of the people.\nNow select your answer according to the coding scheme given below :",
+"oe": [
+"Both (A) and (R) are false and (R) is not the correct explanation of (A)",
+"Both (A) and (R) are true and (R) is the correct explanation of (A)",
+"(A) is true, but (R) is false",
+"(A) is false, but (R) is true"
+],
+"xe": "The French scholar Destutt de Tracy coined the term 'ideology', which means a set of beliefs and ideals of a people."
+},
+{
+"id": "OF-G4-2012-GK-065",
+"s": "G",
+"u": "4",
+"t": "இந்திய துணை குடியரசுத்தலைவர்",
+"te": "Vice-President of India",
+"q": "பின்வருவனவற்றுள் இந்திய துணை குடியரசுத்தலைவராக தேர்ந்தெடுக்கப்படுவதற்கு அவசியமான தகுதி அல்லாதது எது ?",
+"o": [
+"அவர் இந்திய குடிமகனாக இருக்க வேண்டும்",
+"அவருக்கு இந்தி பேசவும், படிக்கவும் எழுதவும் தெரிந்திருக்க வேண்டும்",
+"அவர் 35 வயது நிரம்பியவராக இருக்க வேண்டும்",
+"அவர், மாநிலங்களவையில் உறுப்பினராகத் தேர்ந்தெடுக்கப்பட்ட தகுதி பெற்றவராக இருக்க வேண்டும்"
+],
+"a": 1,
+"x": "விதி 66-இன் படி இந்தியக் குடியுரிமை, 35 வயது, மாநிலங்களவை உறுப்பினராகும் தகுதி ஆகியவை தேவை; மொழித் தகுதி எதுவும் இல்லை.",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "Which one of the following is not a qualification required to be the Vice-President of India ?",
+"oe": [
+"He must be a citizen of India",
+"He must be able to speak, read and write in Hindi",
+"He must have completed 35 years of age",
+"He must be eligible for election as a member of the Rajya Sabha"
+],
+"xe": "Article 66 requires Indian citizenship, 35 years of age and eligibility for Rajya Sabha membership; there is no language requirement."
+},
+{
+"id": "OF-G4-2012-GK-066",
+"s": "G",
+"u": "4",
+"t": "இந்தியாவில் முதன்மையானவர்கள்",
+"te": "Firsts in India",
+"q": "கீழ்க்கண்டவற்றில் எது சரியாக பொருந்தும் ?",
+"o": [
+"இந்திய திட்டமிடலின் தந்தை — காந்திஜி",
+"தமிழ்நாட்டின் முதல் ஆளுநர் — P. C. அலெக்சாண்டர்",
+"இந்தியாவின் முதல் பெண் பிரதமர் — இந்திரா காந்தி",
+"இந்தியாவின் முதல் ஜனாதிபதி — நேரு"
+],
+"a": 2,
+"x": "இந்திரா காந்தி இந்தியாவின் முதல் பெண் பிரதமர்; முதல் ஜனாதிபதி டாக்டர் இராஜேந்திர பிரசாத்.",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "Which one of the following is correctly matched ?",
+"oe": [
+"Father of Indian Planning — Gandhiji",
+"The First Governor of Tamil Nadu — P. C. Alexander",
+"First Woman Prime Minister in India — Indira Gandhi",
+"First President of India — Nehru"
+],
+"xe": "Indira Gandhi was the first woman Prime Minister of India; the first President was Dr. Rajendra Prasad."
+},
+{
+"id": "OF-G4-2012-GK-067",
+"s": "G",
+"u": "5",
+"t": "நுகர்வு - அபரிகரக",
+"te": "Consumerism - Aparigraha",
+"q": "நுகர்வு என்ற பட்சத்தில் 'அபரிகரக' என்பதின் பொருள்",
+"o": [
+"தேவைகளைக் கட்டுப்படுத்துதல்",
+"குறைந்தபட்ச தேவைகளை பூர்த்தி செய்தல்",
+"எது தேவையோ அவற்றை மட்டும் பூர்த்தி செய்தல்",
+"இவை அனைத்தும்"
+],
+"a": 3,
+"x": "அபரிகிரகம் என்பது பற்றின்மை; தேவைகளைக் கட்டுப்படுத்தி அவசியமானதை மட்டும் ஏற்பது; எனவே அனைத்தும் பொருந்தும்.",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "In the context of consumerism, the term 'Aparigraha' means",
+"oe": [
+"limiting our wants",
+"satisfying with minimum needs",
+"satisfying only what is necessary",
+"all of these"
+],
+"xe": "Aparigraha means non-possession: limiting wants and taking only what is necessary, so all the options apply."
+},
+{
+"id": "OF-G4-2012-GK-068",
+"s": "G",
+"u": "6",
+"t": "பல்லவர் கட்டடக்கலை",
+"te": "Pallava architecture",
+"q": "எந்த மன்னனால் காஞ்சிக் கைலாசநாதர் கோயில் கட்டப்பட்டது ?",
+"o": [
+"இராஜசிம்மன்",
+"இரண்டாம் மகேந்திரன்",
+"முதலாம் நரசிம்மவர்மன்",
+"மூன்றாம் நந்திவர்மன்"
+],
+"a": 0,
+"x": "காஞ்சி கைலாசநாதர் கோயிலை பல்லவ மன்னன் இராஜசிம்மன் (இரண்டாம் நரசிம்மவர்மன்) கட்டினான்.",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "The King who built the Kanchi Kailasanath temple is",
+"oe": [
+"Rajasimman",
+"Mahendran II",
+"Narasimma Varman I",
+"Nandi Varman III"
+],
+"xe": "The Kailasanatha temple at Kanchipuram was built by the Pallava king Rajasimha (Narasimhavarman II)."
+},
+{
+"id": "OF-G4-2012-GK-069",
+"s": "G",
+"u": "6",
+"t": "தமிழ் பக்தி இலக்கியம்",
+"te": "Tamil devotional literature",
+"q": "எல்லோரும் இன்புற்றிருக்க நினைப்பதுவே\nஅல்லாமல் வேறொன்றறியேன் பராபரமே ! - என்று பாடியவர் யார் ?",
+"o": [
+"தாயுமானவர்",
+"வள்ளலார்",
+"அருணகிரிநாதர்",
+"குமரகுருபரர்"
+],
+"a": 0,
+"x": "இவ்வரிகள் தாயுமானவரின் பராபரக்கண்ணியில் இடம்பெற்றவை.",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "Who had written the following lines ?\n\"Ellorum Inbuttrikka Ninaipathuve\nAllamal Verondrariyen Para Parame\"",
+"oe": [
+"Thaiyumanavar",
+"Vallalar",
+"Arunagirinathar",
+"Kumarakuruparar"
+],
+"xe": "These lines are from the Paraparakkanni of Thayumanavar."
+},
+{
+"id": "OF-G4-2012-GK-070",
+"s": "G",
+"u": "6",
+"t": "தமிழ் இலக்கணம் - குற்றியலுகரம்",
+"te": "Tamil grammar - Kutriyalugaram",
+"q": "விறகு - இச்சொல்லில் எவ்வகைக் குற்றியலுகரம் இடம்பெற்றுள்ளது ?",
+"o": [
+"வன்தொடர்க் குற்றியலுகரம்",
+"மென்தொடர்க் குற்றியலுகரம்",
+"உயிர்த்தொடர்க் குற்றியலுகரம்",
+"இடைத் தொடர்க் குற்றியலுகரம்"
+],
+"a": 2,
+"x": "'விறகு' என்பதில் ஈற்று 'கு' விற்கு முன் 'ற' (ற் + அ) என உயிரொலி வருவதால் இது உயிர்த்தொடர்க் குற்றியலுகரம்.",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "Which type of Kutriyalugaram takes place in the word 'Viraku' ?",
+"oe": [
+"Vanthodar Kutriyalugaram",
+"Menthodar Kutriyalugaram",
+"Uiyirthodar Kutriyalugaram",
+"Idaithodar Kutriyalugaram"
+],
+"xe": "In 'viraku' the final 'ku' follows 'ra' (r + a), a vowel sound, so it is Uyirthodar Kutriyalugaram."
+},
+{
+"id": "OF-G4-2012-GK-071",
+"s": "G",
+"u": "6",
+"t": "சைவத் திருமுறைகள்",
+"te": "Saiva Thirumurai",
+"q": "திருமுறைகளைத் தொகுத்தவர் யார் ?",
+"o": [
+"முதலம் இராஜராஜன்",
+"மூன்றாம் குலோத்துங்கன்",
+"நம்பியாண்டார் நம்பி",
+"கருவூர்த் தேவர்"
+],
+"a": 2,
+"x": "சைவத் திருமுறைகளைத் தொகுத்தவர் நம்பியாண்டார் நம்பி.",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "Who has compiled Thirumuraikal ?",
+"oe": [
+"Rajarajan I",
+"Kulothungan III",
+"Nambiyandar Nambi",
+"Karuvur Devar"
+],
+"xe": "The Saiva Thirumurais were compiled by Nambiyandar Nambi."
+},
+{
+"id": "OF-G4-2012-GK-072",
+"s": "G",
+"u": "6",
+"t": "ஐம்பெருங்காப்பியங்கள்",
+"te": "Five great epics",
+"q": "ஐம்பெருங்காப்பியங்களில் ஐந்து ஒழுக்க நெறிகளை விளக்கும் காப்பியம் எது ?",
+"o": [
+"சிலப்பதிகாரம்",
+"மணிமேகலை",
+"சீவகசிந்தாமணி",
+"வளையாபதி"
+],
+"a": 1,
+"x": "பௌத்த காப்பியமான மணிமேகலை ஐந்து ஒழுக்க நெறிகளை (பஞ்சசீலம்) விளக்குகிறது.",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "Which literature deals with the five disciplines to be followed in life ?",
+"oe": [
+"Silappathikaram",
+"Manimegalai",
+"Seevaga Sinthamani",
+"Valaiyapathi"
+],
+"xe": "Manimekalai, a Buddhist epic, explains the five moral precepts (Pancha Sila)."
+},
+{
+"id": "OF-G4-2012-GK-073",
+"s": "G",
+"u": "6",
+"t": "பதினெண்கீழ்க்கணக்கு நூல்கள்",
+"te": "Pathinenkilkanakku works",
+"q": "'இனியவை நாற்பது' என்ற நூலின் ஆசிரியர் யார் ?",
+"o": [
+"விளம்பி நாகனார்",
+"கபிலர்",
+"பூதஞ்சேந்தனார்",
+"மதுரைக்கண்ணன் கூத்தனார்"
+],
+"a": 2,
+"x": "இனியவை நாற்பது நூலை இயற்றியவர் பூதஞ்சேந்தனார்.",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "Who is the author of Iniyavai Narpathu ?",
+"oe": [
+"Vilambi Naganar",
+"Kabilar",
+"Poothan Senthanar",
+"Madurai Kannan Koothanar"
+],
+"xe": "Iniyavai Narpathu was written by Poothanchenthanar."
+},
+{
+"id": "OF-G4-2012-GK-074",
+"s": "G",
+"u": "6",
+"t": "சாகித்திய அகாதமி விருது - தமிழ்",
+"te": "Sahitya Akademi award - Tamil",
+"q": "புதுக்கவிதைக்கு சாகித்திய அகாதமி விருது பெற்றவர் யார் ?",
+"o": [
+"வைரமுத்து",
+"திலகவதி",
+"ஈரோடு தமிழன்பன்",
+"இந்திரா பார்த்தசாரதி"
+],
+"a": 2,
+"x": "ஈரோடு தமிழன்பன் 'வணக்கம் வள்ளுவ' கவிதை நூலுக்காக 2004-ல் சாகித்திய அகாதமி விருது பெற்றார்.",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "Which one of the following persons got Sahitya Academy award for Puthu Kavithai ?",
+"oe": [
+"Vairamuthu",
+"Thilagavathi",
+"Erode Thamizanban",
+"Indra Parthasarathi"
+],
+"xe": "Erode Tamilanban won the Sahitya Akademi award in 2004 for his poetry collection Vanakkam Valluva."
+},
+{
+"id": "OF-G4-2012-GK-075",
+"s": "G",
+"u": "6",
+"t": "தொல்காப்பியம் - மெய்ப்பாடு",
+"te": "Tholkappiyam - Meyppadu",
+"q": "தொல்காப்பியர் குறிப்பிடும் நகை, அழுகை முதலான மெய்ப்பாடுகளின் எண்ணிக்கையைக் குறிப்பிடுக.",
+"o": [
+"ஏழு",
+"எட்டு",
+"ஒன்பது",
+"பத்து"
+],
+"a": 1,
+"x": "தொல்காப்பியர் நகை, அழுகை, இளிவரல், மருட்கை, அச்சம், பெருமிதம், வெகுளி, உவகை என எட்டு மெய்ப்பாடுகளைக் குறிப்பிடுகிறார்.",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "How many Human emotions are mentioned by Tholkappiyar ?",
+"oe": [
+"Seven",
+"Eight",
+"Nine",
+"Ten"
+],
+"xe": "Tholkappiyar lists eight meyppadus: laughter, weeping, contempt, wonder, fear, pride, anger and joy."
+},
+{
+"id": "OF-G4-2012-GK-076",
+"s": "G",
+"u": "6",
+"t": "பாரதியார் கவிதைகள்",
+"te": "Bharathiyar's poetry",
+"q": "கீழ்வரும் தொடர்களில் பாரதியார் கூறாத தொடரைச் சுட்டுக.",
+"o": [
+"நிமிர்ந்த நன்னடை",
+"தமிழன் என்றொரு இனமுண்டு",
+"தனியொருவனுக்கு உணவிலை எனில்",
+"காக்கைக் குருவி எங்கள் ஜாதி"
+],
+"a": 1,
+"x": "'தமிழன் என்றொரு இனமுண்டு' என்பது நாமக்கல் கவிஞர் வெ. இராமலிங்கம் பிள்ளையின் வரி; பாரதியாருடையது அல்ல.",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "Which one of the following poetry lines is not written by Bharathiyar ?",
+"oe": [
+"Nemirntha Nannadai",
+"Tamizhan Enruoru Enamundu",
+"Thani Oruvanukku Unnavilaiyenil",
+"Kakai Kuruve Engal Sathi"
+],
+"xe": "'Tamizhan endroru inamundu' was written by Namakkal Kavignar V. Ramalingam Pillai, not Bharathiyar."
+},
+{
+"id": "OF-G4-2012-GK-077",
+"s": "G",
+"u": "6",
+"t": "புறநானூறு - அறநெறி",
+"te": "Purananuru - ethics",
+"q": "மனிதர்களின் குணங்களில் கீழ்வருவனவற்றுள் எது மிகவும் உயர்ந்தது என்பதைக் குறிப்பிடுக ?",
+"o": [
+"கொள்ளெனக் கொடுத்தல்",
+"ஈயேன் என்றல்",
+"கொள்ளேன் என்றல்",
+"ஈயென இரத்தல்"
+],
+"a": 2,
+"x": "'கொள்ளெனக் கொடுத்தல் உயர்ந்தன்று; கொள்ளேன் என்றல் அதனினும் உயர்ந்தன்று' என்பது புறநானூற்று வரி.",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "Which one of the following is considered as a great character in human being ?",
+"oe": [
+"Kollena Kodothal",
+"Eeyan Enral",
+"Kollaen Enral",
+"Eeyana Erathal"
+],
+"xe": "The Purananuru verse says that refusing to accept ('kollen endral') is nobler even than giving."
+},
+{
+"id": "OF-G4-2012-GK-078",
+"s": "G",
+"u": "6",
+"t": "திருவள்ளுவர் தங்க நாணயம்",
+"te": "Thiruvalluvar gold coin",
+"q": "ஆங்கிலேயர் காலத்தில், திருவள்ளுவர் உருவில் தங்க நாணயம் வெளியிட்டவர் யார் ?",
+"o": [
+"ஜி. யு. போப்",
+"கால்டுவெல்",
+"எல்லீசு",
+"வின்சுலோ"
+],
+"a": 2,
+"x": "சென்னை ஆட்சியராக இருந்த எல்லீசு திருவள்ளுவர் உருவம் பொறித்த தங்க நாணயத்தை வெளியிட்டார்.",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "Who released gold coin for Thiruvalluvar in British period ?",
+"oe": [
+"G. U. Pope",
+"Caldwell",
+"Ellize",
+"Vinsulo"
+],
+"xe": "F. W. Ellis, Collector of Madras, issued a gold coin bearing the image of Thiruvalluvar."
+},
+{
+"id": "OF-G4-2012-GK-079",
+"s": "G",
+"u": "6",
+"t": "பருவப் பெயர்கள்",
+"te": "Tamil terms for stages of life",
+"q": "பொருந்தாததைச் சுட்டுக :",
+"o": [
+"அரிவை",
+"மடந்தை",
+"விடலை",
+"மங்கை"
+],
+"a": 2,
+"x": "அரிவை, மடந்தை, மங்கை ஆகியவை பெண்களின் பருவப் பெயர்கள்; விடலை என்பது ஆணின் பருவப் பெயர்.",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "Choose the odd man out :",
+"oe": [
+"Arivai",
+"Madanthai",
+"Vidalai",
+"Mangai"
+],
+"xe": "Arivai, Madanthai and Mangai are stages of a woman's life, while Vidalai denotes a young man."
+},
+{
+"id": "OF-G4-2012-GK-080",
+"s": "G",
+"u": "6",
+"t": "தற்கால தமிழ் நாவல்கள்",
+"te": "Modern Tamil novels",
+"q": "கீழ்க்காணும் நூல்களுள் ஜெயகாந்தன் எழுதியது எது ?",
+"o": [
+"மரப்பசு",
+"பாரிசுக்குப் போ",
+"கள்ளோ காவியமோ",
+"மோக முள்"
+],
+"a": 1,
+"x": "'பாரிசுக்குப் போ' ஜெயகாந்தனின் நாவல்; மரப்பசு, மோக முள் தி. ஜானகிராமனுடையவை; கள்ளோ காவியமோ மு. வரதராசனுடையது.",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "Which of the following was written by Jayakanthan ?",
+"oe": [
+"Marrapasu",
+"Parasikku po",
+"Kallo Kaviyamo",
+"Moga Mul"
+],
+"xe": "Parisukku Po is a novel by Jayakanthan; Marappasu and Moga Mul are by T. Janakiraman and Kallo Kaviyamo by Mu. Varadarajan."
+},
+{
+"id": "OF-G4-2012-GK-081",
+"s": "G",
+"u": "2",
+"t": "கண்டங்களும் பெருங்கடல்களும்",
+"te": "Continents and oceans",
+"q": "ஒலிம்பிக் கொடியில் 5 கண்டங்களைக் குறிக்கும் வகையில் 5 வளையங்கள் உள்ளன. அவற்றில் எந்த இரு கண்டங்கள் இந்து சமுத்திரத்தைத் தொடவில்லை ?",
+"o": [
+"ஆசியா, ஐரோப்பா",
+"ஐரோப்பா, ஆப்பிரிக்கா",
+"ஐரோப்பா, ஆஸ்திரேலியா",
+"ஐரோப்பா, வட அமெரிக்கா"
+],
+"a": 3,
+"x": "இந்து சமுத்திரம் ஆசியா, ஆப்பிரிக்கா, ஆஸ்திரேலியா ஆகியவற்றைத் தொடுகிறது; ஐரோப்பாவும் வட அமெரிக்காவும் அதைத் தொடவில்லை.",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "Olympic flag contains 5 rings representing five continents. Which two continents do not touch Indian ocean ?",
+"oe": [
+"Asia, Europe",
+"Europe, Africa",
+"Europe, Australia",
+"Europe, North America"
+],
+"xe": "The Indian Ocean is bordered by Asia, Africa and Australia; Europe and North America do not touch it."
+},
+{
+"id": "OF-G4-2012-GK-082",
+"s": "G",
+"u": "0",
+"t": "மக்கள்தொகைக் கணக்கெடுப்பு 2011",
+"te": "Census 2011",
+"q": "கீழே கொடுக்கப்பட்டுள்ள வாக்கியங்களில் எது மக்கள்தொகைக் கணக்கெடுப்பு-2011 பற்றி தவறான தகவலைத் தருகிறது ?",
+"o": [
+"சுதந்திரத்திற்குப் பிறகு நடைபெற்ற 7வது மக்கள்தொகைக் கணக்கெடுப்பு",
+"'நமது மக்கள்தொகைக் கணக்கெடுப்பு நமது எதிர்காலம்' என்பது இதன் முக்கிய வாசகமாகும்",
+"இரண்டு கட்டங்களாக நடைபெற்றது. வீட்டுப்பட்டியல் மற்றும் வீட்டுக் கணக்கெடுப்பு, மக்கள்தொகைக் கணக்கெடுப்பு",
+"கைப்பேசி, கணினி மற்றும் இணையம் பயன்படுத்துவோர் பற்றிய தகவல் சேகரிக்கப்படவில்லை."
+],
+"a": 3,
+"x": "2011 கணக்கெடுப்பின் வீட்டுப்பட்டியல் கட்டத்தில் கைப்பேசி, கணினி, இணையப் பயன்பாடு பற்றிய தகவல்கள் சேகரிக்கப்பட்டன; எனவே D தவறான கூற்று.",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "Which one of the following statements is incorrect regarding Census, 2011 ?",
+"oe": [
+"7th Census after independence",
+"Slogan is \"Our Census, Our Future\"",
+"Conducted in two phases namely house listing and housing census, population enumeration phase",
+"Information about mobile, computer and internet users are not collected."
+],
+"xe": "Census 2011 did collect information on mobile phones, computers and internet use in the house listing phase, so statement D is incorrect."
+},
+{
+"id": "OF-G4-2012-GK-084",
+"s": "G",
+"u": "5",
+"t": "இந்திய ரிசர்வ் வங்கி",
+"te": "Reserve Bank of India",
+"q": "பின்வருவனவற்றுள் இந்திய ரிசர்வ் வங்கியின் பணி அல்லாதது எது ?",
+"o": [
+"பல்வேறு மதிப்பிலான ரூபாய் நோட்டுக்களை வழங்குதல்",
+"அரசாங்கத்திற்கான வங்கியாகச் செயல்படுதல்",
+"வங்கிகளின் வங்கியாகச் செயல்படுதல்",
+"தனி நபர்களுக்குக் கடன் வழங்குதல்."
+],
+"a": 3,
+"x": "ரிசர்வ் வங்கி மைய வங்கி; அது தனி நபர்களுக்குக் கடன் வழங்குவதில்லை; அதை வணிக வங்கிகளே செய்கின்றன.",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "Which one of the following is not a function of the Reserve Bank of India ?",
+"oe": [
+"Issue of currency notes of various denominations",
+"It is the banker to the Government",
+"It is bankers' bank",
+"Issues credit to individuals."
+],
+"xe": "The RBI is a central bank; it does not lend to individuals, which is done by commercial banks."
+},
+{
+"id": "OF-G4-2012-GK-086",
+"s": "G",
+"u": "2",
+"t": "சூரியக் குடும்பம் - குறுங்கோள்",
+"te": "Solar system - dwarf planet",
+"q": "கீழ்க்கண்டவற்றுள் மிகவும் குறுகிய கோள் யாது ?",
+"o": [
+"சனி",
+"வீனஸ்",
+"புளூட்டோ",
+"நெப்டியூன்"
+],
+"a": 2,
+"x": "பன்னாட்டு வானியல் கழகம் 2006-ல் புளூட்டோவை குறுங்கோளாக வகைப்படுத்தியது.",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "Which one of the following is considered as dwarf planet ?",
+"oe": [
+"Saturn",
+"Venus",
+"Pluto",
+"Neptune"
+],
+"xe": "Pluto was reclassified as a dwarf planet by the International Astronomical Union in 2006."
+},
+{
+"id": "OF-G4-2012-GK-087",
+"s": "G",
+"u": "2",
+"t": "இந்தியாவின் ஆற்றல் வளங்கள்",
+"te": "Energy resources of India",
+"q": "கீழ்க்கண்ட கூற்றுகளை ஆய்க :\nஇந்தியாவில் கிடைக்கும் முதன்மை ஆற்றல் மூலங்கள்\nI. நிலக்கரி மற்றும் லிக்னைட்\nII. எண்ணெய் மற்றும் வாயு\nIII. எண்ணெய் மட்டும்\nIV. மின்சாரம்.\nஇவற்றுள் :",
+"o": [
+"I மற்றும் II சரியானவை",
+"II மற்றும் III சரியானவை",
+"III மட்டும் சரியானது",
+"I, II மற்றும் IV சரியானவை"
+],
+"a": 3,
+"x": "",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "Consider the following statements :\nAvailable primary energy sources in India are\nI. Coal and Lignite\nII. Oil and Gas\nIII. Oil alone\nIV. Electricity.\nOf these",
+"oe": [
+"I & II are correct",
+"II & III are correct",
+"III alone is correct",
+"I, II & IV are correct"
+]
+},
+{
+"id": "OF-G4-2012-GK-088",
+"s": "G",
+"u": "1",
+"t": "மின்னல்",
+"te": "Lightning",
+"q": "கீழே கொடுக்கப்பட்டுள்ளதில் சரியானதைத் தேர்ந்தெடு :",
+"o": [
+"மின்னல் சூரியனை விட வெப்பமானது அல்ல",
+"இது சூரியனை விட மூன்று மடங்கு வெப்பமானது",
+"இது சூடானது அல்ல",
+"இது மிக அதிக குளிர்ச்சியானது"
+],
+"a": 1,
+"x": "மின்னல் காற்றை சூரியனின் மேற்பரப்பு வெப்பநிலையை விடப் பல மடங்கு அதிகமாகச் சூடாக்குகிறது.",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "Pick out the correct statement :",
+"oe": [
+"Lightning bolt is not hotter than sun",
+"Lightning bolt is 3 times hotter than sun",
+"Lightning bolt is not hot",
+"Lightning bolt is very cold"
+],
+"xe": "A lightning bolt heats the air to a temperature several times that of the sun's surface."
+},
+{
+"id": "OF-G4-2012-GK-089",
+"s": "G",
+"u": "1",
+"t": "இரத்த குளுக்கோஸ் அளவு",
+"te": "Blood glucose level",
+"q": "மனித உடலில் இயல்பான இரத்த குளுக்கோஸின் அளவு",
+"o": [
+"80-120 mg/100 ml",
+"70-110 mg/100 ml",
+"60-110 mg/100 ml",
+"50-110 mg/100 ml"
+],
+"a": 0,
+"x": "இயல்பான இரத்த குளுக்கோஸ் அளவு 100 மி.லி. இரத்தத்தில் 80-120 மி.கி. எனக் கொள்ளப்படுகிறது.",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "The normal blood glucose level is",
+"oe": [
+"80-120 mg/100 ml",
+"70-110 mg/100 ml",
+"60-110 mg/100 ml",
+"50-110 mg/100 ml"
+],
+"xe": "The normal blood glucose level is taken as 80-120 mg per 100 ml of blood."
+},
+{
+"id": "OF-G4-2012-GK-090",
+"s": "G",
+"u": "1",
+"t": "இனப்பெருக்க முறைகள்",
+"te": "Modes of reproduction",
+"q": "பட்டியல் I ஐ பட்டியல் II உடன் பொருத்தி, கீழே கொடுக்கப்பட்டுள்ள குறியீடுகளைக் கொண்டு சரியான விடையைத் தேர்ந்தெடு :\nபட்டியல் I - பட்டியல் II\n(a) பிளத்தல் - 1. ஈஸ்ட்\n(b) மொட்டுகள் - 2. பூக்கும் தாவரங்கள்\n(c) துண்டாதல் - 3. பாக்டீரியா\n(d) மகரந்தச் சேர்க்கை - 4. ஆல்கா.\nகுறியீடுகள் :",
+"o": [
+"a-3, b-1, c-4, d-2",
+"a-1, b-4, c-2, d-3",
+"a-4, b-2, c-3, d-1",
+"a-2, b-3, c-1, d-4"
+],
+"a": 0,
+"x": "பாக்டீரியா பிளத்தல் மூலமும், ஈஸ்ட் மொட்டுவிடுதல் மூலமும், ஆல்கா துண்டாதல் மூலமும் பெருகுகின்றன; மகரந்தச் சேர்க்கை பூக்கும் தாவரங்களில் நிகழ்கிறது.",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "Match List I with List II correctly and select your answer using the codes given below :\nList I - List II\n(a) Fission - 1. Yeast\n(b) Budding - 2. Flowering plants\n(c) Fragmentation - 3. Bacteria\n(d) Pollination - 4. Algae.\nCodes :",
+"oe": [
+"a-3, b-1, c-4, d-2",
+"a-1, b-4, c-2, d-3",
+"a-4, b-2, c-3, d-1",
+"a-2, b-3, c-1, d-4"
+],
+"xe": "Bacteria reproduce by fission, yeast by budding, algae by fragmentation, and pollination occurs in flowering plants."
+},
+{
+"id": "OF-G4-2012-GK-091",
+"s": "G",
+"u": "1",
+"t": "மரபியல் - ஓங்கு மற்றும் ஒடுங்கு பண்புகள்",
+"te": "Heredity - dominant and recessive traits",
+"q": "நாவினை உருளையாக உருளச் செய்தல் மனிதரில் ஓங்குத்தன்மை. 80 மாணவர்கள் உள்ள ஒரு வகுப்பில் 72 மாணவர்கள் நாவினை உருளச் செய்ய முடியும். 8 மாணவர்கள் செய்ய இயலாதவர்கள். இந்த பண்பின் ஓங்கு மற்றும் ஒடுங்குப் பண்பின் சதவீதம்",
+"o": [
+"ஓங்குத்தன்மை 90% ஒடுங்குத் தன்மை 10%",
+"ஓங்குத்தன்மை 10% ஒடுங்குத் தன்மை 90%",
+"ஓங்குத்தன்மை 20% ஒடுங்குத் தன்மை 80%",
+"ஓங்குத்தன்மை 80% ஒடுங்குத் தன்மை 20%"
+],
+"a": 0,
+"x": "ஓங்கு பண்பு = 72/80 × 100 = 90%; ஒடுங்கு பண்பு = 8/80 × 100 = 10%.",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "Rolling of tongue is a domiant character in human beings. Out of 80 students in a class, 72 students are capable of rolling their tongue and 8 students not. Find the percentage of dominant and recessive character.",
+"oe": [
+"dominant 90%, recessive 10%",
+"dominant 10%, recessive 90%",
+"dominant 20%, recessive 80%",
+"dominant 80%, recessive 20%"
+],
+"xe": "Dominant = 72/80 × 100 = 90%; recessive = 8/80 × 100 = 10%."
+},
+{
+"id": "OF-G4-2012-GK-092",
+"s": "G",
+"u": "1",
+"t": "சுகாதார மற்றும் சுற்றுச்சூழல் திட்டங்கள் - சுருக்கங்கள்",
+"te": "Health and environment programmes - abbreviations",
+"q": "பட்டியல் I ஐ பட்டியல் II உடன் பொருத்தி, கீழே கொடுக்கப்பட்டுள்ள குறியீடுகளைக் கொண்டு சரியான விடையைத் தேர்ந்தெடு :\nபட்டியல் I - பட்டியல் II\n(a) WHO - 1. மனிதனும் உயிர்க்கோளமும்\n(b) NPCB - 2. தேசிய தொழுநோய் ஒழிப்புத் திட்டம்\n(c) NLEP - 3. தேசிய பார்வை நோய்க் கட்டுப்பாட்டுத் திட்டம்\n(d) MAB - 4. உலக சுகாதார நிறுவனம்.\nகுறியீடுகள் :",
+"o": [
+"a-1, b-2, c-3, d-4",
+"a-2, b-3, c-4, d-1",
+"a-4, b-3, c-2, d-1",
+"a-4, b-1, c-3, d-2"
+],
+"a": 2,
+"x": "WHO - உலக சுகாதார நிறுவனம், NPCB - தேசிய பார்வையிழப்புக் கட்டுப்பாட்டுத் திட்டம், NLEP - தேசிய தொழுநோய் ஒழிப்புத் திட்டம், MAB - மனிதனும் உயிர்க்கோளமும்.",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "Match List I with List II correctly and select your answer using the codes given below :\nList I - List II\n(a) WHO - 1. Man and Biosphere\n(b) NPCB - 2. National Leprosy Eradicating Programme\n(c) NLEP - 3. National Programme of Control of Blindness\n(d) MAB - 4. World Health Organiation.\nCodes :",
+"oe": [
+"a-1, b-2, c-3, d-4",
+"a-2, b-3, c-4, d-1",
+"a-4, b-3, c-2, d-1",
+"a-4, b-1, c-3, d-2"
+],
+"xe": "WHO is the World Health Organization, NPCB the National Programme for Control of Blindness, NLEP the National Leprosy Eradication Programme and MAB Man and Biosphere."
+},
+{
+"id": "OF-G4-2012-GK-093",
+"s": "G",
+"u": "0",
+"t": "மக்கள்தொகைக் கணக்கெடுப்பு 2011 - பாலின விகிதம்",
+"te": "Census 2011 - sex ratio",
+"q": "2011 மக்கள்தொகை கணக்கெடுப்பின்படி பாலின விகிதம் அதிகம் உள்ள மாநிலத்தை குறிப்பிடுக.",
+"o": [
+"தமிழ்நாடு",
+"பீகார்",
+"கேரளா",
+"குஜராத்"
+],
+"a": 2,
+"x": "2011 கணக்கெடுப்பின்படி கேரளாவில் பாலின விகிதம் மிக அதிகம்; 1000 ஆண்களுக்கு 1084 பெண்கள்.",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "Find out which state has highest sex-ratio as per 2011 Census :",
+"oe": [
+"Tamil Nadu",
+"Bihar",
+"Kerala",
+"Gujarat"
+],
+"xe": "Kerala has the highest sex ratio in the 2011 Census, 1084 females per 1000 males."
+},
+{
+"id": "OF-G4-2012-GK-094",
+"s": "G",
+"u": "0",
+"t": "கிரிக்கெட் மைதானங்கள்",
+"te": "Cricket stadiums",
+"q": "லண்டனுக்கு சிறப்பு சேர்ப்பது லார்ட்ஸ்,\nசென்னைக்கு சிறப்பு சேர்ப்பது சேப்பாக்கம்\nகொல்கத்தாவுக்கு சிறப்பு சேர்ப்பது ஈடன் கார்டன்ஸ் எனில்,\nகிரின்பார்க் எதற்கு சிறப்பு சேர்க்கிறது ?",
+"o": [
+"இந்தூர்",
+"ஹைதராபாத்",
+"கான்பூர்",
+"நாக்பூர்"
+],
+"a": 2,
+"x": "கிரீன் பார்க் கான்பூரில் உள்ள கிரிக்கெட் மைதானம்.",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "If Lords is to London,\nChepauk is to Chennai,\nEden Garden is to Kolkata\nthen Green Park is to",
+"oe": [
+"Indore",
+"Hyderabad",
+"Kanpur",
+"Nagpur"
+],
+"xe": "Green Park is the cricket stadium in Kanpur."
+},
+{
+"id": "OF-G4-2012-GK-095",
+"s": "G",
+"u": "1",
+"t": "கணினி பயன்பாடுகள் - எம்.எஸ். எக்செல்",
+"te": "Computer applications - MS Excel",
+"q": "மைக்ரோசாப்ட் எக்செல் கீழ்க்கண்டவாறு பயன்படுகிறது",
+"o": [
+"வரைபடம் உருவாக்க",
+"ஆவணங்கள் உருவாக்க",
+"இணைய தளத்தில் உலவ",
+"ஒலிக்கோப்புகளை உருவாக்க"
+],
+"a": 0,
+"x": "எம்.எஸ். எக்செல் ஒரு விரிதாள் மென்பொருள்; கணக்கீடுகளுக்கும் தரவுகளிலிருந்து வரைபடங்கள் உருவாக்கவும் பயன்படுகிறது.",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "Microsoft Excel can be used for",
+"oe": [
+"creating charts",
+"creating documents",
+"navigating web pages",
+"creating sound files"
+],
+"xe": "MS Excel is a spreadsheet program used for calculations and for creating charts from data."
+},
+{
+"id": "OF-G4-2012-GK-096",
+"s": "G",
+"u": "2",
+"t": "ஓதங்கள்",
+"te": "Tides",
+"q": "புவிக்கும் சந்திரனுக்கும் இடையேயான ஈர்ப்பு விசையினால் உருவாவது",
+"o": [
+"அலைகள்",
+"ஓதங்கள்",
+"நீரோட்டங்கள்",
+"சுனாமி"
+],
+"a": 1,
+"x": "சந்திரனின் ஈர்ப்பு விசையால் கடல் நீர் காலமுறைப்படி உயர்ந்து தாழ்வதே ஓதங்கள்.",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "Which is caused by the gravitational attraction between Moon and Earth ?",
+"oe": [
+"Waves",
+"Tides",
+"Currents",
+"Tsunami"
+],
+"xe": "Tides are the periodic rise and fall of sea water caused mainly by the moon's gravitational pull on the earth."
+},
+{
+"id": "OF-G4-2012-GK-097",
+"s": "G",
+"u": "0",
+"t": "விளையாட்டு வீரர்கள்",
+"te": "Sports personalities",
+"q": "தவறான இணை எது ?",
+"o": [
+"கிரிக்கெட் — வினோத் காம்ளி",
+"கால்பந்து — மரடோனா",
+"டென்னிஸ் — சானியா மிர்சா",
+"ஹாக்கி — செய்னா நெய்வால்"
+],
+"a": 3,
+"x": "செய்னா நெய்வால் பூப்பந்து (பேட்மிண்டன்) வீராங்கனை; ஹாக்கி வீராங்கனை அல்ல.",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "Which one is not correct ?",
+"oe": [
+"Cricket — Vinod Kambli",
+"Football — Maradona",
+"Tennis — Sania Mirza",
+"Hockey — Saina Nehwal"
+],
+"xe": "Saina Nehwal is a badminton player, not a hockey player."
+},
+{
+"id": "OF-G4-2012-GK-098",
+"s": "G",
+"u": "1",
+"t": "நீர் தூய்மைப்படுத்துதல்",
+"te": "Water purification",
+"q": "களிமண் கலந்த நீரை தூய நீராக மாற்றப்பயன்படுத்தப்படும் பொதுவான வேதிப்பொருள் எது ?",
+"o": [
+"சலவைத்தூள்",
+"படிகாரம்",
+"குளோரின் டை ஆக்ஸைடு",
+"மயில் துத்தம்"
+],
+"a": 1,
+"x": "படிகாரம் கலங்கிய நீரில் மிதக்கும் களிமண் துகள்களைத் திரளச் செய்து படிய வைக்கிறது.",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "The common chemical used to purify muddy water to drinking water is",
+"oe": [
+"bleaching powder",
+"potash alum",
+"chlorine dioxide",
+"copper sulphate"
+],
+"xe": "Potash alum coagulates the suspended clay particles in muddy water and makes them settle."
+},
+{
+"id": "OF-G4-2012-GK-099",
+"s": "G",
+"u": "1",
+"t": "தலைகீழ் சவ்வூடு பரவல்",
+"te": "Reverse osmosis",
+"q": "கீழ்க்கண்ட வாக்கியங்களைக் கவனி :\nகூற்று (A) : தலைகீழ் சவ்வூடு பரவல் நீரைத் தூய்மைப்படுத்துதலில் உதவுகிறது.\nகாரணம் (R) : இது ஒரு சவ்வின் மூலம் நிகழும் தொழில்முறை வடிகட்டுதல் ஆகும். குறிப்பிட்ட சவ்வின் வழியே அழுத்தம் செலுத்துவதால் மிகப்பெரிய அளவிலான மூலக்கூறுகள் மற்றும் அயனிகள் நீக்கப்படுகின்றன.\nகீழ்க்காண்பவற்றில் எது சரியானது ? கீழே குறிப்பிட்டுள்ள குறியீட்டில் சரியான விடையைத் தேர்ந்தெடு :",
+"o": [
+"(A) மற்றும் (R) சரியானவை",
+"(A) சரியான கூற்று ஆனால் (R) அதற்கு சரியான விளக்கம் அல்ல",
+"(A) தவறானது, ஆனால் (R) சரியானது",
+"(A) மற்றும் (R) தவறானவை"
+],
+"a": 0,
+"x": "தலைகீழ் சவ்வூடு பரவலில் நீர் அழுத்தத்தின் கீழ் அரை ஊடுருவும் சவ்வின் வழியே செலுத்தப்படுகிறது; அயனிகளும் பெரிய மூலக்கூறுகளும் தடுக்கப்படுகின்றன.",
+"src": "OF",
+"y": 2012,
+"paper": "TNPSC Group 4",
+"ok": 0,
+"qe": "Consider the following statements :\nAssertion (A) : Reverse osmosis is used to purify water.\nReason (R) : It is a membrane technology filtration method that removes many types of large molecules and ions by applying pressure to the solution on one side of a selective membrane.\nNow select your answer according to the coding scheme given below :",
+"oe": [
+"Both (A) and (R) are correct",
+"(A) is correct, but (R) is not relevant",
+"(A) is not correct, but (R) is correct",
+"Both (A) and (R) are wrong"
+],
+"xe": "Reverse osmosis purifies water by forcing it under pressure through a semi-permeable membrane that holds back ions and large molecules."
+}
+]
+}

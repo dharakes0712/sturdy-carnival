@@ -25,3 +25,16 @@ Written for this app. Each one carries `ref` (where the fact was reported) and `
 A fact is used only when at least two news sources agree. These are study aids without any warranty; check doubtful ones.
 
 Licence for the questions written here: Creative Commons Attribution 4.0 (CC BY 4.0).
+
+## Official past papers
+
+`feed/of-*.json` hold questions read from TNPSC's own scanned papers (Group 4 2012, 2016, 2018, 2019 and VAO 2016).
+The answer is the tick printed in the official paper; for 2016 (General Studies), 2018 and 2019 it was also compared with
+the final key in `tools/official_keys.json`, and questions for which TNPSC gave marks to everyone were left out.
+`tools/make_official.py <folder>` rebuilds these files from the transcribed parts. The wording belongs to TNPSC.
+
+## The app on a phone
+
+`app/index.html` is a copy of the study app. With GitHub Pages switched on for this repository
+(Settings → Pages → Deploy from a branch → main, / (root)) it opens at
+https://dharakes0712.github.io/sturdy-carnival/app/ . Progress is kept separately in each browser.
