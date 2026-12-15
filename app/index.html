@@ -58,7 +58,7 @@ button:disabled { cursor: default; }
 .grow1 { flex: 1 1 280px; } .grow2 { flex: 2 1 480px; }
 .card { background: var(--card); border: 1px solid var(--line2); border-radius: 14px; padding: 24px 28px; display: flex; flex-direction: column; gap: 12px; min-width: 0; }
 .card h2 { font-size: 21px; font-weight: 700; }
-.card h3 { font-size: 22px; font-weight: 700; color: var(--blue); scroll-margin-top: 16px; }
+.card h3 { font-size: 19px; font-weight: 600; color: var(--blue); scroll-margin-top: 16px; }
 .card.warm { background: var(--warm); border-color: var(--warm-line); }
 .card.warm h2 { color: var(--brown); }
 .card-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
@@ -111,20 +111,20 @@ button:disabled { cursor: default; }
 
 /* lessons */
 .types { flex: 1 1 250px; max-width: 320px; background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 12px; display: flex; flex-direction: column; gap: 4px; }
-.type { display: flex; flex-direction: column; justify-content: center; min-height: 60px; padding: 4px 12px; border: 0; border-radius: 8px; background: transparent; text-align: left; }
+.type { display: flex; flex-direction: row; align-items: center; justify-content: space-between; gap: 8px; min-height: 44px; padding: 4px 12px; border: 0; border-radius: 8px; background: transparent; text-align: left; }
 .type:hover { background: var(--bg); }
-.type-en { font-weight: 600; } .type-ta { font-size: 16px; color: var(--muted); } .type-acc { font-size: 14px; color: var(--muted); }
-.type.on { background: var(--blue); color: #fff; }
-.type.on .type-en { font-weight: 700; } .type.on .type-ta, .type.on .type-acc { color: var(--blue-t); }
+.type-en { font-weight: 400; } .type-ta { font-size: 16px; color: var(--muted); } .type-acc { font-size: 14px; color: var(--muted); }
+.type.on { background: var(--blue-l); color: var(--blue-d); }
+.type.on .type-en { font-weight: 700; } .type.on .type-acc { color: var(--blue-d); }
 .lesson { flex: 999 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 20px; }
 .lesson-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 16px; }
-.lesson-title { font-size: 30px; font-weight: 700; } .lesson-ta { font-size: 21px; color: var(--muted); }
+.lesson-title { font-size: 26px; font-weight: 700; } .lesson-ta { font-size: 18px; color: var(--muted); }
 .jump { display: flex; flex-wrap: wrap; gap: 8px; }
 .jump-btn { min-height: 44px; padding: 0 16px; border: 0; border-radius: 999px; background: var(--blue-l); color: var(--blue-d); font-weight: 600; }
 .jump-btn:hover { background: var(--blue-t); }
-.story-ta, .exq-ta { font-size: 21px; font-weight: 600; }
+.story-ta, .exq-ta { font-size: 18px; font-weight: 400; }
 .defs { display: flex; flex-direction: column; gap: 12px; }
-.term { font-size: 20px; font-weight: 700; } .def-ta { color: var(--ink2); line-height: 1.7; }
+.term { font-size: 18px; font-weight: 600; } .def-ta { color: var(--ink2); line-height: 1.7; font-size: 17px; }
 .pic { background: var(--bg); border-radius: 12px; padding: 16px 20px; display: flex; flex-direction: column; gap: 8px; }
 .pic-title { font-weight: 600; color: var(--muted); } .pic-label { font-weight: 600; }
 .bars { display: flex; height: 38px; }
@@ -133,11 +133,11 @@ button:disabled { cursor: default; }
 .seg.a { background: #A9CDBF; color: #16392F; } .seg.b { background: var(--blue); color: #fff; }
 .pic-cap .ta { color: var(--blue-d); font-weight: 600; }
 .formula { padding: 12px 20px; border-radius: 10px; background: var(--blue-l); }
-.f-ta { font-size: 21px; font-weight: 700; color: var(--blue-d); line-height: 1.6; }
+.f-ta { font-size: 18px; font-weight: 600; color: var(--blue-d); line-height: 1.6; }
 .formula .sub { color: var(--ink2); }
 .ex-step { display: flex; gap: 16px; align-items: flex-start; }
-.ex-title { font-weight: 700; line-height: 1.6; } .ex-body { font-size: 20px; }
-.answer { padding: 14px 20px; border-radius: 10px; background: var(--blue); color: #fff; font-size: 22px; font-weight: 700; }
+.ex-title { font-weight: 600; line-height: 1.6; } .ex-body { font-size: 18px; color: var(--ink2); }
+.answer { padding: 12px 18px; border-radius: 10px; background: var(--blue-l); color: var(--blue-d); font-size: 19px; font-weight: 600; }
 .answer .en { font-weight: 600; }
 .mistake { background: var(--warm); border: 1px solid var(--warm-line); border-radius: 12px; padding: 16px 20px; color: var(--brown-d); }
 .mistake-title { font-weight: 700; color: var(--brown); } .mistake .sub { color: var(--brown-d); }
@@ -230,6 +230,23 @@ button:disabled { cursor: default; }
 .qtime { margin-right: 14px; font-variant-numeric: tabular-nums; color: #5F6D66; }
 .qtime.low { color: #8A5A0C; font-weight: 600; }
 .tbl.notes td, .tbl.notes th { text-align: left; font-weight: 400; }
+
+/* animated picture in a maths lesson */
+.viz { display: flex; flex-direction: column; gap: 10px; }
+.viz-stage { width: 100%; max-width: 720px; height: auto; align-self: center; background: var(--bg); border-radius: 12px; font-family: inherit; }
+.viz-cap { font-size: 18px; line-height: 1.7; min-height: 3.4em; color: var(--ink); }
+.viz-cap-en { font-size: 16px; color: var(--muted); min-height: 1.5em; }
+.viz-bar { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.viz-dots { display: flex; gap: 8px; }
+.viz-dot { width: 10px; height: 10px; border-radius: 50%; background: var(--line); }
+.viz-dot.done { background: var(--blue-t); } .viz-dot.on { background: var(--blue); }
+.card.warm h3.trick-title { color: var(--brown); }
+.trick { font-size: 18px; line-height: 1.7; color: var(--brown-d); }
+.fold { background: var(--card); border: 1px solid var(--line2); border-radius: 14px; padding: 0 24px; }
+.fold > summary { cursor: pointer; padding: 16px 0; font-weight: 600; color: var(--ink2); }
+.fold[open] { padding-bottom: 20px; display: flex; flex-direction: column; gap: 12px; }
+.fold[open] > summary { color: var(--blue-d); }
+.tip { color: var(--ink2); }
 
 </style>
 </head>
@@ -1592,6 +1609,338 @@ window.NOTES = {
 
 </script>
 <script>
+/* visuals.js — a small animated picture for each maths topic.
+   Each topic is a list of steps. A step is a caption [tamil, english] and the shapes on the stage.
+   Shapes that keep the same key from one step to the next glide to their new place; new ones fade in.
+   MATHS_VIZ.mount(host, typeId, lang) puts a player (picture, caption, Back / Next) into host. */
+(function (root) {
+  'use strict';
+  var NS = 'http://www.w3.org/2000/svg', W = 640, H = 240;
+  var SOFT = '#CFE3DC', MID = '#8FBFAE', DEEP = '#2E6B5E', HONEY = '#EBCB7A', INK = '#26322D', MUTE = '#6B7A72', LINE = '#B9C7BF', RED = '#E3938A', BLUE = '#8FB4DD', PAPER = '#FCFDFB';
+
+  // ---------- shape helpers ----------
+  function R(k, x, y, w, h, fill, o) { o = o || {}; return { k: k, t: 'rect', x: x, y: y, w: w, h: h, fill: fill, rx: o.rx === undefined ? 6 : o.rx, stroke: o.stroke || 'none', o: o.o === undefined ? 1 : o.o }; }
+  function T(k, x, y, s, o) { o = o || {}; return { k: k, t: 'text', x: x, y: y, s: String(s), size: o.size || 18, fill: o.fill || INK, anchor: o.anchor || 'middle', bold: o.bold ? 600 : 400, o: o.o === undefined ? 1 : o.o }; }
+  function C(k, cx, cy, r, fill, o) { return { k: k, t: 'circle', cx: cx, cy: cy, r: r, fill: fill, o: o === undefined ? 1 : o }; }
+  function L(k, x1, y1, x2, y2, o) { o = o || {}; return { k: k, t: 'line', x1: x1, y1: y1, x2: x2, y2: y2, stroke: o.stroke || INK, sw: o.sw || 2, dash: o.dash || '', o: o.o === undefined ? 1 : o.o }; }
+  function P(k, pts, fill, o) { o = o || {}; return { k: k, t: 'poly', pts: pts, fill: fill, stroke: o.stroke || INK, o: o.o === undefined ? 1 : o.o }; }
+  /* n equal boxes in a row; fills[i] colours box i */
+  function boxes(k, x, y, w, h, n, fills) { var out = [], bw = w / n; for (var i = 0; i < n; i++) out.push(R(k + i, x + i * bw + 1, y, bw - 2, h, fills[i] || fills[fills.length - 1])); return out; }
+  function rep(v, n) { var a = []; while (n--) a.push(v); return a; }
+
+  // ---------- the 18 stories ----------
+  var V = {};
+
+  V.pct = [
+    { cap: ['கேள்வி: 400-இன் 15% எவ்வளவு? முழுப் பட்டை 400.', 'Question: what is 15% of 400? The whole bar is 400.'],
+      items: boxes('b', 40, 90, 560, 56, 10, [SOFT]).concat([T('n', 320, 70, '400', { size: 22, bold: 1 })]) },
+    { cap: ['பட்டையை 10 சம பங்குகளாகப் பிரி. ஒரு பங்கு = 10% = 40.', 'Cut the bar into 10 equal parts. One part = 10% = 40.'],
+      items: boxes('b', 40, 90, 560, 56, 10, [DEEP, SOFT]).concat([T('n', 68, 70, '10% = 40', { size: 18, bold: 1, anchor: 'start', fill: DEEP })]) },
+    { cap: ['5% என்பது அதில் பாதி = 20.', '5% is half of that = 20.'],
+      items: boxes('b', 40, 90, 560, 56, 10, [DEEP, SOFT]).concat([R('half', 97, 90, 27, 56, HONEY), T('n', 68, 70, '10% = 40', { size: 18, bold: 1, anchor: 'start', fill: DEEP }), T('m', 111, 172, '5% = 20', { size: 16, fill: '#7A5A12' })]) },
+    { cap: ['15% = 10% + 5% = 40 + 20 = 60.', '15% = 10% + 5% = 40 + 20 = 60.'],
+      items: boxes('b', 40, 90, 560, 56, 10, [DEEP, SOFT]).concat([R('half', 97, 90, 27, 56, DEEP), T('n', 82, 70, '15% = 60', { size: 24, bold: 1, anchor: 'start', fill: DEEP })]) }
+  ];
+
+  V.ratio = [
+    { cap: ['கேள்வி: ₹600-ஐ 2 : 3 என்ற விகிதத்தில் பிரி.', 'Question: share ₹600 in the ratio 2 : 3.'],
+      items: boxes('b', 40, 90, 560, 56, 5, [SOFT]).concat([T('n', 320, 70, '₹600', { size: 22, bold: 1 })]) },
+    { cap: ['2 + 3 = 5 பங்குகள். ஒரு பங்கு = 600 ÷ 5 = ₹120.', '2 + 3 = 5 parts. One part = 600 ÷ 5 = ₹120.'],
+      items: boxes('b', 40, 90, 560, 56, 5, [SOFT]).concat([0, 1, 2, 3, 4].map(function (i) { return T('p' + i, 96 + i * 112, 124, '120', { size: 17 }); })).concat([T('n', 320, 70, '5 × 120 = 600', { size: 20, bold: 1 })]) },
+    { cap: ['முதல் நபருக்கு 2 பங்குகள் = ₹240. இரண்டாம் நபருக்கு 3 பங்குகள் = ₹360.', 'The first person gets 2 parts = ₹240. The second gets 3 parts = ₹360.'],
+      items: boxes('b', 40, 90, 560, 56, 5, [HONEY, HONEY, DEEP]).concat([T('x', 152, 180, '2 × 120 = ₹240', { size: 19, bold: 1, fill: '#7A5A12' }), T('y', 432, 180, '3 × 120 = ₹360', { size: 19, bold: 1, fill: DEEP })]) }
+  ];
+
+  V.hcf = [
+    { cap: ['இரண்டு கயிறுகள்: 12 மீ மற்றும் 18 மீ.', 'Two ropes: 12 m and 18 m.'],
+      items: [R('a', 40, 60, 180, 36, SOFT), R('b', 40, 130, 270, 36, MID), T('ta', 130, 84, '12', { bold: 1 }), T('tb', 175, 154, '18', { bold: 1 })] },
+    { cap: ['இரண்டையும் மீதமின்றி வெட்டக்கூடிய மிக நீளமான துண்டு 6 மீ. அதுவே மீ.பொ.வ.', 'The longest piece that cuts both with nothing left over is 6 m. That is the HCF.'],
+      items: boxes('a', 40, 60, 180, 36, 2, [SOFT]).concat(boxes('b', 40, 130, 270, 36, 3, [MID])).concat([T('ta', 400, 84, '12 = 6 + 6', { anchor: 'start' }), T('tb', 400, 154, '18 = 6 + 6 + 6', { anchor: 'start' }), T('h', 400, 205, 'மீ.பொ.வ / HCF = 6', { anchor: 'start', bold: 1, fill: DEEP, size: 20 })]) },
+    { cap: ['இப்போது கயிறுகளை அடுத்தடுத்து வை. 12, 24, 36 … மற்றும் 18, 36 … முதலில் சந்திக்கும் இடம் 36. அதுவே மீ.சி.ம.', 'Now lay ropes end to end. 12, 24, 36 … and 18, 36 … They first meet at 36. That is the LCM.'],
+      items: boxes('a', 40, 60, 540, 36, 3, [SOFT]).concat(boxes('b', 40, 130, 540, 36, 2, [MID])).concat([L('m', 580, 40, 580, 185, { stroke: DEEP, dash: '5 4' }), T('h', 572, 215, 'மீ.சி.ம / LCM = 36', { anchor: 'end', bold: 1, fill: DEEP, size: 20 })]) }
+  ];
+
+  function tokens(list, hi, eq) {       // list: [slot, text]; hi: [fromSlot, toSlot]
+    var out = [];
+    if (hi) out.push(R('hi', 52 + hi[0] * 60, 86, (hi[1] - hi[0] + 1) * 60 - 4, 56, HONEY));
+    list.forEach(function (t) { out.push(T('s' + t[0], 80 + t[0] * 60, 124, t[1], { size: 28, bold: /\d/.test(t[1]) })); });
+    if (eq) out.push(T('eq', 320, 200, eq, { size: 26, bold: 1, fill: DEEP }));
+    return out;
+  }
+  V.simp = [
+    { cap: ['8 + 6 × 2 − 4 ÷ 2. இடமிருந்து வலமாகச் செய்யக்கூடாது. முதலில் பெருக்கல், வகுத்தல்.', '8 + 6 × 2 − 4 ÷ 2. Do not go left to right. Multiplying and dividing come first.'],
+      items: tokens([[0, '8'], [1, '+'], [2, '6'], [3, '×'], [4, '2'], [5, '−'], [6, '4'], [7, '÷'], [8, '2']]) },
+    { cap: ['முதலில் 6 × 2 = 12.', 'First 6 × 2 = 12.'],
+      items: tokens([[0, '8'], [1, '+'], [2, '6'], [3, '×'], [4, '2'], [5, '−'], [6, '4'], [7, '÷'], [8, '2']], [2, 4]) },
+    { cap: ['அடுத்து 4 ÷ 2 = 2.', 'Next 4 ÷ 2 = 2.'],
+      items: tokens([[0, '8'], [1, '+'], [3, '12'], [5, '−'], [6, '4'], [7, '÷'], [8, '2']], [6, 8]) },
+    { cap: ['இப்போது கூட்டலும் கழித்தலும் மட்டும்: 8 + 12 − 2 = 18.', 'Now only adding and subtracting are left: 8 + 12 − 2 = 18.'],
+      items: tokens([[0, '8'], [1, '+'], [3, '12'], [5, '−'], [7, '2']], null, '= 18') }
+  ];
+
+  V.si = [
+    { cap: ['₹1,000 கடன். ஆண்டுக்கு 10% தனிவட்டி. 3 ஆண்டுகள்.', '₹1,000 is lent at 10% simple interest a year, for 3 years.'],
+      items: [R('p', 40, 95, 380, 50, SOFT), T('tp', 230, 127, '₹1,000', { bold: 1 })] },
+    { cap: ['முதல் ஆண்டு வட்டி = 1,000-இன் 10% = ₹100.', 'Interest for year 1 = 10% of 1,000 = ₹100.'],
+      items: [R('p', 40, 95, 380, 50, SOFT), T('tp', 230, 127, '₹1,000', { bold: 1 }), R('i1', 424, 95, 50, 50, HONEY), T('t1', 449, 127, '100', { size: 16 })] },
+    { cap: ['தனிவட்டியில் ஒவ்வொரு ஆண்டும் அதே ₹100 தான்.', 'In simple interest it is the same ₹100 every year.'],
+      items: [R('p', 40, 95, 380, 50, SOFT), T('tp', 230, 127, '₹1,000', { bold: 1 }), R('i1', 424, 95, 50, 50, HONEY), T('t1', 449, 127, '100', { size: 16 }), R('i2', 478, 95, 50, 50, HONEY), T('t2', 503, 127, '100', { size: 16 }), R('i3', 532, 95, 50, 50, HONEY), T('t3', 557, 127, '100', { size: 16 })] },
+    { cap: ['வட்டி = 100 × 3 = ₹300. மொத்தத் தொகை = ₹1,300.', 'Interest = 100 × 3 = ₹300. Amount = ₹1,300.'],
+      items: [R('p', 40, 95, 380, 50, SOFT), T('tp', 230, 127, '₹1,000', { bold: 1 }), R('i1', 424, 95, 50, 50, DEEP), R('i2', 478, 95, 50, 50, DEEP), R('i3', 532, 95, 50, 50, DEEP), T('t2', 503, 80, '₹300', { bold: 1, fill: DEEP }), T('tot', 320, 195, '1,000 + 300 = ₹1,300', { size: 22, bold: 1, fill: DEEP })] }
+  ];
+
+  V.ci = [
+    { cap: ['₹1,000. ஆண்டுக்கு 10% கூட்டுவட்டி. 2 ஆண்டுகள்.', '₹1,000 at 10% compound interest a year, for 2 years.'],
+      items: [R('p', 40, 95, 380, 50, SOFT), T('tp', 230, 127, '₹1,000', { bold: 1 })] },
+    { cap: ['முதல் ஆண்டு வட்டி = ₹100. இப்போது தொகை ₹1,100.', 'Year 1 interest = ₹100. The amount is now ₹1,100.'],
+      items: [R('p', 40, 95, 380, 50, SOFT), T('tp', 230, 127, '₹1,000', { bold: 1 }), R('i1', 424, 95, 38, 50, HONEY), T('t1', 443, 80, '100', { size: 16 })] },
+    { cap: ['இரண்டாம் ஆண்டு வட்டி ₹1,100-க்கு: 10% = ₹110. வட்டிக்கும் வட்டி கிடைக்கிறது.', 'Year 2 interest is on ₹1,100: 10% = ₹110. The interest earns interest too.'],
+      items: [R('p', 40, 95, 380, 50, SOFT), T('tp', 230, 127, '₹1,000', { bold: 1 }), R('i1', 424, 95, 38, 50, HONEY), T('t1', 443, 80, '100', { size: 16 }), R('i2', 466, 95, 42, 50, DEEP), T('t2', 487, 80, '110', { size: 16, bold: 1, fill: DEEP })] },
+    { cap: ['கூட்டுவட்டி = 100 + 110 = ₹210. தனிவட்டியாக இருந்தால் ₹200 மட்டுமே.', 'Compound interest = 100 + 110 = ₹210. Simple interest would be only ₹200.'],
+      items: [R('p', 40, 95, 380, 50, SOFT), T('tp', 230, 127, '₹1,000', { bold: 1 }), R('i1', 424, 95, 38, 50, DEEP), R('i2', 466, 95, 42, 50, DEEP), T('tot', 320, 195, '100 + 110 = ₹210', { size: 22, bold: 1, fill: DEEP })] }
+  ];
+
+  V.pl = [
+    { cap: ['₹400-க்கு வாங்கி ₹500-க்கு விற்றால்?', 'Bought for ₹400 and sold for ₹500.'],
+      items: [R('cp', 40, 60, 320, 40, SOFT), T('tc', 200, 86, 'வாங்கிய விலை / CP ₹400', { size: 16 }), R('sp', 40, 130, 320, 40, MID), R('pr', 360, 130, 80, 40, MID, { rx: 0 }), T('ts', 240, 156, 'விற்ற விலை / SP ₹500', { size: 16 })] },
+    { cap: ['விற்ற விலையில் கூடுதலாக உள்ள பகுதி இலாபம் = 500 − 400 = ₹100.', 'The extra part of the selling price is the profit = 500 − 400 = ₹100.'],
+      items: [R('cp', 40, 60, 320, 40, SOFT), T('tc', 200, 86, 'CP ₹400', { size: 16 }), R('sp', 40, 130, 320, 40, MID), R('pr', 362, 130, 78, 40, HONEY), T('ts', 200, 156, 'SP ₹500', { size: 16 }), T('tp', 401, 156, '₹100', { size: 16, bold: 1 })] },
+    { cap: ['இலாப சதவீதம் எப்போதும் வாங்கிய விலையை வைத்து. ₹100 என்பது ₹400-இல் நான்கில் ஒரு பங்கு.', 'Profit per cent is always measured on the cost price. ₹100 is one quarter of ₹400.'],
+      items: boxes('q', 40, 60, 320, 40, 4, [HONEY, SOFT]).concat([T('tc', 420, 86, '100 ÷ 400 = ¼', { size: 18, anchor: 'start' }), R('sp', 40, 130, 320, 40, MID), R('pr', 362, 130, 78, 40, HONEY), T('tp', 401, 156, '₹100', { size: 16, bold: 1 })]) },
+    { cap: ['இலாபம் = ¼ × 100 = 25%.', 'Profit = ¼ × 100 = 25%.'],
+      items: boxes('q', 40, 60, 320, 40, 4, [DEEP, SOFT]).concat([T('tc', 420, 86, 'இலாபம் / Profit = 25%', { size: 20, anchor: 'start', bold: 1, fill: DEEP }), R('sp', 40, 130, 320, 40, MID), R('pr', 362, 130, 78, 40, DEEP)]) }
+  ];
+
+  V.age = [
+    { cap: ['தந்தையின் வயது மகனின் வயதைப் போல் 3 மடங்கு. இருவர் வயதின் கூடுதல் 48.', 'The father is 3 times as old as the son. Their ages add up to 48.'],
+      items: [T('ls', 40, 82, 'மகன் / Son', { anchor: 'start', size: 16 }), R('s0', 190, 58, 96, 40, HONEY), T('lf', 40, 152, 'தந்தை / Father', { anchor: 'start', size: 16 })].concat(boxes('f', 190, 128, 300, 40, 3, [MID])) },
+    { cap: ['மொத்தம் 4 சம பெட்டிகள் = 48.', '4 equal boxes in all = 48.'],
+      items: [T('ls', 40, 82, 'மகன் / Son', { anchor: 'start', size: 16 }), R('s0', 190, 58, 96, 40, HONEY), T('lf', 40, 152, 'தந்தை / Father', { anchor: 'start', size: 16 })].concat(boxes('f', 190, 128, 300, 40, 3, [MID])).concat([T('e', 320, 212, '4 பெட்டிகள் / boxes = 48', { size: 20, bold: 1 })]) },
+    { cap: ['ஒரு பெட்டி = 48 ÷ 4 = 12.', 'One box = 48 ÷ 4 = 12.'],
+      items: [T('ls', 40, 82, 'மகன் / Son', { anchor: 'start', size: 16 }), R('s0', 190, 58, 96, 40, HONEY), T('n0', 238, 84, '12'), T('lf', 40, 152, 'தந்தை / Father', { anchor: 'start', size: 16 })].concat(boxes('f', 190, 128, 300, 40, 3, [MID])).concat([T('n1', 240, 154, '12'), T('n2', 340, 154, '12'), T('n3', 440, 154, '12')]) },
+    { cap: ['மகன் = 12 வயது. தந்தை = 3 × 12 = 36 வயது.', 'Son = 12 years. Father = 3 × 12 = 36 years.'],
+      items: [T('ls', 40, 82, 'மகன் / Son', { anchor: 'start', size: 16 }), R('s0', 190, 58, 96, 40, HONEY), T('n0', 238, 84, '12', { bold: 1 }), T('lf', 40, 152, 'தந்தை / Father', { anchor: 'start', size: 16 })].concat(boxes('f', 190, 128, 300, 40, 3, [DEEP])).concat([T('e', 545, 154, '= 36', { size: 22, bold: 1, fill: DEEP })]) }
+  ];
+
+  function tank(fill) { return boxes('k', 120, 80, 400, 60, 6, fill).concat([R('frame', 118, 78, 404, 64, 'none', { stroke: INK, rx: 8 })]); }
+  V.tw = [
+    { cap: ['ஒரு வேலையை A 6 நாட்களில், B 3 நாட்களில் முடிப்பர். வேலையை 6 பங்குகளாகப் பார்.', 'A finishes a job in 6 days, B in 3 days. See the job as 6 parts.'],
+      items: tank(rep(PAPER, 6)) },
+    { cap: ['A ஒரு நாளில் 1 பங்கு செய்வார் (6-இல் 1).', 'A does 1 part in a day (1 of 6).'],
+      items: tank([HONEY, PAPER, PAPER, PAPER, PAPER, PAPER]).concat([T('a', 153, 170, 'A', { bold: 1 })]) },
+    { cap: ['B ஒரு நாளில் 2 பங்குகள் செய்வார் (3 நாட்களில் 6).', 'B does 2 parts in a day (6 parts in 3 days).'],
+      items: tank([HONEY, MID, MID, PAPER, PAPER, PAPER]).concat([T('a', 153, 170, 'A', { bold: 1 }), T('b', 253, 170, 'B', { bold: 1 })]) },
+    { cap: ['இருவரும் சேர்ந்து ஒரு நாளில் 3 பங்குகள். 6 பங்குகளுக்கு 2 நாட்கள்.', 'Together they do 3 parts a day. 6 parts take 2 days.'],
+      items: tank([HONEY, MID, MID, HONEY, MID, MID]).concat([T('a', 220, 170, 'நாள் 1 / Day 1', { size: 16 }), T('b', 420, 170, 'நாள் 2 / Day 2', { size: 16 }), T('e', 320, 215, '6 ÷ 3 = 2 நாட்கள் / days', { size: 20, bold: 1, fill: DEEP })]) }
+  ];
+
+  function grid(n, cols, x, y, s, fillFn, k) { var out = []; for (var i = 0; i < n; i++) out.push(R((k || 'g') + i, x + (i % cols) * s, y + Math.floor(i / cols) * s, s - 3, s - 3, fillFn(i), { rx: 4 })); return out; }
+  V.area = [
+    { cap: ['5 மீ நீளம், 3 மீ அகலம் உள்ள அறை. தரையில் 1 மீ சதுர ஓடுகள் பதிக்கிறோம்.', 'A room 5 m long and 3 m wide. We lay 1 m square tiles on the floor.'],
+      items: grid(15, 5, 200, 45, 46, function () { return PAPER; }).concat([R('fr', 197, 42, 233, 141, 'none', { stroke: INK, rx: 6 }), T('l', 315, 30, '5 மீ / m', { size: 16 }), T('b', 165, 118, '3 மீ / m', { size: 16 })]) },
+    { cap: ['ஒரு வரிசையில் 5 ஓடுகள்.', 'One row takes 5 tiles.'],
+      items: grid(15, 5, 200, 45, 46, function (i) { return i < 5 ? HONEY : PAPER; }).concat([R('fr', 197, 42, 233, 141, 'none', { stroke: INK, rx: 6 }), T('l', 315, 30, '5', { size: 18, bold: 1 })]) },
+    { cap: ['3 வரிசைகள். மொத்த ஓடுகள் = 5 × 3 = 15. பரப்பளவு = 15 சதுர மீட்டர்.', '3 rows. Tiles in all = 5 × 3 = 15. Area = 15 square metres.'],
+      items: grid(15, 5, 200, 45, 46, function () { return MID; }).concat([R('fr', 197, 42, 233, 141, 'none', { stroke: INK, rx: 6 }), T('e', 315, 215, 'நீளம் × அகலம் = 5 × 3 = 15', { size: 20, bold: 1, fill: DEEP })]) },
+    { cap: ['சுற்றளவு என்பது வேலியின் நீளம்: 5 + 3 + 5 + 3 = 16 மீ.', 'Perimeter is the length of the fence around it: 5 + 3 + 5 + 3 = 16 m.'],
+      items: grid(15, 5, 200, 45, 46, function () { return SOFT; }).concat([R('fr', 195, 40, 237, 145, 'none', { stroke: '#B07A1F', rx: 6 }), R('fr2', 197, 42, 233, 141, 'none', { stroke: '#B07A1F', rx: 6 }), T('e', 315, 215, '2 × (5 + 3) = 16 மீ / m', { size: 20, bold: 1, fill: '#7A5A12' })]) }
+  ];
+
+  V.vol = [
+    { cap: ['4 × 3 என்ற அடித்தளத்தில் 1 செ.மீ கனசதுரங்களை அடுக்குகிறோம். ஓர் அடுக்கில் 12.', 'We stack 1 cm cubes on a 4 × 3 base. One layer holds 12.'],
+      items: grid(12, 4, 200, 90, 44, function () { return MID; }, 'a').concat([T('e', 420, 150, '4 × 3 = 12', { size: 20, anchor: 'start', bold: 1 })]) },
+    { cap: ['அதன் மேல் இன்னோர் அடுக்கு. உயரம் 2.', 'One more layer on top. The height is 2.'],
+      items: grid(12, 4, 200, 90, 44, function () { return MID; }, 'a').concat(grid(12, 4, 216, 70, 44, function () { return HONEY; }, 'b')).concat([T('e', 420, 150, '12 + 12', { size: 20, anchor: 'start', bold: 1 })]) },
+    { cap: ['கன அளவு = நீளம் × அகலம் × உயரம் = 4 × 3 × 2 = 24 கன செ.மீ.', 'Volume = length × breadth × height = 4 × 3 × 2 = 24 cubic cm.'],
+      items: grid(12, 4, 200, 90, 44, function () { return MID; }, 'a').concat(grid(12, 4, 216, 70, 44, function () { return DEEP; }, 'b')).concat([T('e', 420, 150, '4 × 3 × 2 = 24', { size: 22, anchor: 'start', bold: 1, fill: DEEP })]) }
+  ];
+
+  function hops(vals, n, gap, next) {
+    var out = [L('ax', 40, 150, 600, 150, { stroke: LINE })];
+    vals.forEach(function (v, i) { var x = 80 + i * 115; out.push(C('d' + i, x, 150, 7, INK)); out.push(T('v' + i, x, 190, v, { size: 22, bold: 1 })); });
+    for (var i = 0; i < n; i++) { var x1 = 80 + i * 115; out.push(L('h' + i, x1 + 10, 120, x1 + 105, 120, { stroke: '#B07A1F', sw: 3 })); out.push(T('g' + i, x1 + 57, 108, gap, { size: 17, fill: '#7A5A12', bold: 1 })); }
+    if (next) { var xn = 80 + vals.length * 115; out.push(C('dn', xn, 150, 11, DEEP)); out.push(T('vn', xn, 192, next, { size: 26, bold: 1, fill: DEEP })); }
+    return out;
+  }
+  V.series = [
+    { cap: ['3, 7, 11, 15, ? — அடுத்த எண் எது?', '3, 7, 11, 15, ? What comes next?'], items: hops([3, 7, 11, 15], 0).concat([T('q', 540, 190, '?', { size: 26, bold: 1, fill: MUTE })]) },
+    { cap: ['ஒவ்வொரு தாவலும் எவ்வளவு என்று பார்: 7 − 3 = 4, 11 − 7 = 4, 15 − 11 = 4.', 'Look at the size of each jump: 7 − 3 = 4, 11 − 7 = 4, 15 − 11 = 4.'], items: hops([3, 7, 11, 15], 3, '+4').concat([T('q', 540, 190, '?', { size: 26, bold: 1, fill: MUTE })]) },
+    { cap: ['தாவல் எப்போதும் 4. எனவே அடுத்த எண் = 15 + 4 = 19.', 'The jump is always 4. So the next number = 15 + 4 = 19.'], items: hops([3, 7, 11, 15], 4, '+4', 19) }
+  ];
+
+  function cols(hs, fill, lab) {
+    var out = [L('base', 150, 200, 490, 200, { stroke: LINE })];
+    hs.forEach(function (h, i) { out.push(R('c' + i, 190 + i * 100, 200 - h * 18, 60, h * 18, fill)); out.push(T('n' + i, 220 + i * 100, 222, lab[i], { size: 18, bold: 1 })); });
+    return out;
+  }
+  V.stat = [
+    { cap: ['மூன்று தேர்வுகளில் மதிப்பெண்கள்: 2, 4, 9.', 'Marks in three tests: 2, 4, 9.'], items: cols([2, 4, 9], MID, ['2', '4', '9']) },
+    { cap: ['உயரமான தூணிலிருந்து எடுத்துக் குறைவான தூண்களுக்குக் கொடு.', 'Take from the tall column and give to the short ones.'], items: cols([4, 5, 6], MID, ['4', '5', '6']) },
+    { cap: ['எல்லாம் சம உயரம் ஆனால் அதுவே சராசரி: (2 + 4 + 9) ÷ 3 = 5.', 'When all are level, that height is the mean: (2 + 4 + 9) ÷ 3 = 5.'], items: cols([5, 5, 5], DEEP, ['5', '5', '5']).concat([L('m', 150, 110, 490, 110, { stroke: '#B07A1F', dash: '6 4' }), T('e', 500, 116, 'சராசரி / Mean = 5', { anchor: 'start', size: 17, bold: 1, fill: '#7A5A12' })]) },
+    { cap: ['இடைநிலை: வரிசைப்படுத்தி நடு எண்ணை எடு. 2, 4, 9 → 4. வீச்சு: 9 − 2 = 7.', 'Median: sort and take the middle one. 2, 4, 9 → 4. Range: 9 − 2 = 7.'], items: cols([2, 4, 9], SOFT, ['2', '4', '9']).concat([R('hi', 286, 124, 68, 106, 'none', { stroke: '#B07A1F', rx: 8 })]) }
+  ];
+
+  function road(x, hrs) {
+    var out = [L('rd', 60, 150, 580, 150, { stroke: LINE, sw: 6 })];
+    [0, 40, 80, 120].forEach(function (km, i) { out.push(L('m' + i, 80 + i * 160, 140, 80 + i * 160, 160, { stroke: MUTE })); out.push(T('k' + i, 80 + i * 160, 185, km + ' கி.மீ', { size: 15, fill: MUTE })); });
+    out.push(R('car', x - 28, 112, 56, 26, DEEP, { rx: 8 })); out.push(C('w1', x - 14, 140, 7, INK)); out.push(C('w2', x + 14, 140, 7, INK));
+    out.push(T('h', x, 96, hrs, { size: 17, bold: 1, fill: DEEP }));
+    return out;
+  }
+  V.speed = [
+    { cap: ['ஒரு மகிழுந்து மணிக்கு 40 கி.மீ வேகத்தில் செல்கிறது.', 'A car moves at 40 km per hour.'], items: road(80, '0 மணி / h') },
+    { cap: ['1 மணி நேரத்தில் 40 கி.மீ.', 'In 1 hour it covers 40 km.'], items: road(240, '1 மணி / h') },
+    { cap: ['2 மணி நேரத்தில் 80 கி.மீ.', 'In 2 hours, 80 km.'], items: road(400, '2 மணி / h') },
+    { cap: ['3 மணி நேரத்தில் 120 கி.மீ. தொலைவு = வேகம் × நேரம் = 40 × 3.', 'In 3 hours, 120 km. Distance = speed × time = 40 × 3.'], items: road(560, '3 மணி / h').concat([T('e', 320, 226, '40 × 3 = 120 கி.மீ / km', { size: 20, bold: 1, fill: DEEP })]) }
+  ];
+
+  function balls(dim, text) {
+    var out = [R('bag', 170, 40, 300, 130, 'none', { stroke: LINE, rx: 28 })];
+    for (var i = 0; i < 8; i++) out.push(C('b' + i, 215 + (i % 4) * 70, 80 + Math.floor(i / 4) * 54, 20, i < 3 ? RED : BLUE, i >= 3 ? dim : 1));
+    if (text) out.push(T('e', 320, 215, text, { size: 22, bold: 1, fill: DEEP }));
+    return out;
+  }
+  V.prob = [
+    { cap: ['ஒரு பையில் 3 சிவப்பு, 5 நீலப் பந்துகள். கண்ணை மூடி ஒன்றை எடுக்கிறோம்.', 'A bag has 3 red and 5 blue balls. We pick one without looking.'], items: balls(1) },
+    { cap: ['எடுக்கக்கூடிய பந்துகள் மொத்தம் 8.', 'There are 8 balls we could pick.'], items: balls(1, 'மொத்தம் / Total = 8') },
+    { cap: ['அவற்றில் சிவப்பு 3 மட்டும்.', 'Only 3 of them are red.'], items: balls(0.25, 'சிவப்பு / Red = 3') },
+    { cap: ['சிவப்பு கிடைக்கும் நிகழ்தகவு = 3 ÷ 8 = 3/8.', 'Probability of red = 3 ÷ 8 = 3/8.'], items: balls(0.25, 'நிகழ்தகவு / Probability = 3/8') }
+  ];
+
+  var FIELD = '110,150 300,60 530,150 360,215';
+  V.survey = [
+    { cap: ['நான்கு பக்கங்கள் கொண்ட ஒரு நிலம். இதன் பரப்பளவு எவ்வளவு?', 'A field with four sides. What is its area?'], items: [P('f', FIELD, SOFT)] },
+    { cap: ['ஒரு மூலையிலிருந்து எதிர் மூலைக்குக் கோடு வரை: மூலைவிட்டம் 40 மீ. நிலம் இரண்டு முக்கோணங்கள் ஆகிறது.', 'Draw a line from one corner to the opposite corner: the diagonal, 40 m. The field becomes two triangles.'],
+      items: [P('f', FIELD, SOFT), L('d', 110, 150, 530, 150, { stroke: DEEP, sw: 3 }), T('td', 210, 142, '40 மீ / m', { size: 16, bold: 1, fill: DEEP })] },
+    { cap: ['ஒவ்வொரு முக்கோணத்தின் உயரம்: மேலே 10 மீ, கீழே 15 மீ.', 'The height of each triangle: 10 m above, 15 m below.'],
+      items: [P('f', FIELD, SOFT), L('d', 110, 150, 530, 150, { stroke: DEEP, sw: 3 }), L('h1', 300, 60, 300, 150, { stroke: '#B07A1F', dash: '5 4' }), L('h2', 360, 150, 360, 215, { stroke: '#B07A1F', dash: '5 4' }), T('t1', 308, 112, '10', { anchor: 'start', size: 17, bold: 1, fill: '#7A5A12' }), T('t2', 368, 190, '15', { anchor: 'start', size: 17, bold: 1, fill: '#7A5A12' })] },
+    { cap: ['பரப்பளவு = ½ × 40 × (10 + 15) = 500 சதுர மீட்டர்.', 'Area = ½ × 40 × (10 + 15) = 500 square metres.'],
+      items: [P('f', FIELD, MID), L('d', 110, 150, 530, 150, { stroke: DEEP, sw: 3 }), L('h1', 300, 60, 300, 150, { stroke: '#B07A1F', dash: '5 4' }), L('h2', 360, 150, 360, 215, { stroke: '#B07A1F', dash: '5 4' }), T('td', 210, 142, '40', { size: 16, bold: 1, fill: DEEP }), T('t1', 308, 112, '10', { anchor: 'start', size: 17, bold: 1, fill: '#7A5A12' }), T('t2', 368, 190, '15', { anchor: 'start', size: 17, bold: 1, fill: '#7A5A12' }), T('e', 320, 40, '½ × 40 × 25 = 500', { size: 22, bold: 1, fill: DEEP })] }
+  ];
+
+  function strip(hi, from, to) {
+    var out = [];
+    'ABCDEFGH'.split('').forEach(function (c, i) { out.push(R('s' + i, 84 + i * 60, 40, 54, 48, hi.indexOf(c) < 0 ? PAPER : (c === to ? DEEP : HONEY), { stroke: LINE })); out.push(T('l' + i, 111 + i * 60, 72, c, { size: 22, bold: 1, fill: c === to ? '#fff' : INK })); });
+    if (from) out.push(T('ar', 320, 120, from + ' → ' + to + '  (+2)', { size: 20, bold: 1, fill: DEEP }));
+    return out;
+  }
+  V.code = [
+    { cap: ['விதி: ஒவ்வொரு எழுத்தும் 2 இடம் பின்னால் உள்ள எழுத்தாக மாறும். CAB எப்படி எழுதப்படும்?', 'Rule: each letter becomes the letter 2 places after it. How is CAB written?'], items: strip('').concat([T('w', 320, 190, 'C A B  →  ? ? ?', { size: 28, bold: 1 })]) },
+    { cap: ['C-இலிருந்து 2 இடம் தாவு: D, E. எனவே C → E.', 'From C jump 2 places: D, E. So C → E.'], items: strip('CE', 'C', 'E').concat([T('w', 320, 190, 'C A B  →  E ? ?', { size: 28, bold: 1 })]) },
+    { cap: ['A → C. B → D.', 'A → C. B → D.'], items: strip('AC', 'A', 'C').concat([T('w', 320, 190, 'C A B  →  E C ?', { size: 28, bold: 1 })]) },
+    { cap: ['விடை: ECD. கடைசி எழுத்தையும் சரிபார்: B → D.', 'Answer: ECD. Check the last letter too: B → D.'], items: strip('BD', 'B', 'D').concat([T('w', 320, 190, 'C A B  →  E C D', { size: 28, bold: 1, fill: DEEP })]) }
+  ];
+
+  function chairs(names, clue) {
+    var out = [T('lt', 60, 60, 'இடம் / Left', { size: 14, fill: MUTE }), T('rt', 580, 60, 'வலம் / Right', { size: 14, fill: MUTE })];
+    names.forEach(function (n, i) { out.push(R('c' + i, 95 + i * 94, 80, 76, 70, n ? (n.charAt(0) === '*' ? HONEY : SOFT) : PAPER, { stroke: LINE, rx: 12 })); out.push(T('n' + i, 133 + i * 94, 124, n ? n.replace('*', '') : '', { size: 26, bold: 1 })); });
+    if (clue) out.push(T('cl', 320, 200, clue, { size: 18, fill: DEEP, bold: 1 }));
+    return out;
+  }
+  V.seat = [
+    { cap: ['A, B, C, D, E ஆகிய ஐவர் ஒரு வரிசையில். முதலில் ஐந்து காலி இருக்கைகளை வரை.', 'Five people A, B, C, D, E in a row. First draw five empty seats.'], items: chairs(['', '', '', '', '']) },
+    { cap: ['உறுதியான குறிப்புகளை முதலில் நிரப்பு: A இடது ஓரம், E வலது ஓரம்.', 'Fill the sure clues first: A at the left end, E at the right end.'], items: chairs(['*A', '', '', '', '*E']) },
+    { cap: ['B, A-க்கு அடுத்து வலப்பக்கம்.', 'B is to the immediate right of A.'], items: chairs(['A', '*B', '', '', 'E']) },
+    { cap: ['C, B-க்கும் D-க்கும் நடுவில். எனவே C மூன்றாவது, D நான்காவது. நடுவில் இருப்பவர் C.', 'C is between B and D. So C is third and D is fourth. The middle seat is C.'], items: chairs(['A', 'B', '*C', '*D', 'E'], 'A  B  C  D  E') }
+  ];
+
+  // ---------- one quick method per topic (the kind coaching classes teach) ----------
+  var TRICK = {
+    pct: ['x-இன் y% = y-இன் x%. 25-இன் 16% கடினம்; 16-இன் 25% = 16 ÷ 4 = 4. இரண்டும் ஒன்றே.', 'x% of y = y% of x. 16% of 25 is hard; 25% of 16 = 16 ÷ 4 = 4. Both are the same.'],
+    ratio: ['A : B = 2 : 3, B : C = 4 : 5 என்றால் B-ஐச் சமமாக்கு (12): A : B : C = 8 : 12 : 15.', 'If A : B = 2 : 3 and B : C = 4 : 5, make B equal (12): A : B : C = 8 : 12 : 15.'],
+    hcf: ['மீ.பொ.வ × மீ.சி.ம = இரு எண்களின் பெருக்கற்பலன். 12, 18: 6 × 36 = 216 = 12 × 18.', 'HCF × LCM = product of the two numbers. For 12 and 18: 6 × 36 = 216 = 12 × 18.'],
+    simp: ['வரிசை: அடைப்புக்குறி → வகுத்தல், பெருக்கல் → கூட்டல், கழித்தல். ஒவ்வொரு படிக்கும் கணக்கை மீண்டும் எழுது.', 'Order: brackets → divide and multiply → add and subtract. Rewrite the sum after every step.'],
+    si: ['தனிவட்டியில் பணம் இரட்டிப்பாக: வட்டி வீதம் × ஆண்டுகள் = 100. 10% என்றால் 10 ஆண்டுகள்; 8% என்றால் 12½ ஆண்டுகள்.', 'Money doubles at simple interest when rate × years = 100. At 10% it takes 10 years; at 8%, 12½ years.'],
+    ci: ['2 ஆண்டுகளுக்கு: கூட்டுவட்டி − தனிவட்டி = அசல் × (வீதம் ÷ 100)². ₹1,000, 10%: 1,000 × 0.01 = ₹10.', 'For 2 years: CI − SI = principal × (rate ÷ 100)². For ₹1,000 at 10%: 1,000 × 0.01 = ₹10.'],
+    pl: ['அடுத்தடுத்த இரு மாற்றங்கள் a%, b%: நிகர மாற்றம் = a + b + (a × b ÷ 100). +20%, பின் −10%: 20 − 10 − 2 = +8%.', 'Two changes one after the other, a% and b%: net change = a + b + (a × b ÷ 100). +20% then −10%: 20 − 10 − 2 = +8%.'],
+    age: ['x என்று தொடங்காதே. விகிதத்திற்குப் பெட்டிகள் வரை; ஒரு பெட்டியின் மதிப்பைக் கண்டுபிடி.', 'Do not start with x. Draw boxes for the ratio and find the value of one box.'],
+    tw: ['மீ.சி.ம முறை: மொத்த வேலை = நாட்களின் மீ.சி.ம. A 6 நாள், B 3 நாள் → வேலை 6 அலகு; A நாளுக்கு 1, B நாளுக்கு 2; சேர்ந்து 3 → 2 நாட்கள். பின்னங்கள் தேவையில்லை.', 'LCM method: total work = LCM of the days. A 6 days, B 3 days → work is 6 units; A does 1 a day, B does 2; together 3 → 2 days. No fractions needed.'],
+    area: ['எல்லாப் பக்கங்களும் 2 மடங்கானால்: சுற்றளவு 2 மடங்கு, பரப்பளவு 4 மடங்கு.', 'If every side is doubled: the perimeter doubles, the area becomes 4 times.'],
+    vol: ['1 கன மீட்டர் = 1,000 லிட்டர். எல்லாப் பக்கங்களும் 2 மடங்கானால் கன அளவு 8 மடங்கு.', '1 cubic metre = 1,000 litres. If every side is doubled, the volume becomes 8 times.'],
+    series: ['இடைவெளிகள் சமமில்லை என்றால், இடைவெளிகளின் இடைவெளியைப் பார். 2, 5, 10, 17: இடைவெளி 3, 5, 7 → அடுத்தது 9 → 26.', 'If the gaps are not equal, look at the gaps of the gaps. 2, 5, 10, 17: gaps 3, 5, 7 → next gap 9 → 26.'],
+    stat: ['சம இடைவெளி எண்களின் சராசரி = (முதல் + கடைசி) ÷ 2. 10, 20, 30, 40, 50: (10 + 50) ÷ 2 = 30.', 'Mean of evenly spaced numbers = (first + last) ÷ 2. For 10, 20, 30, 40, 50: (10 + 50) ÷ 2 = 30.'],
+    speed: ['கி.மீ/மணி → மீ/விநாடி: × 5/18. 72 கி.மீ/மணி = 20 மீ/விநாடி. ஒரே தொலைவை a, b வேகங்களில் சென்றால் சராசரி வேகம் = 2ab ÷ (a + b).', 'km per hour → m per second: × 5/18. 72 km/h = 20 m/s. Same distance at speeds a and b: average speed = 2ab ÷ (a + b).'],
+    prob: ['நிகழ்தகவு எப்போதும் 0-க்கும் 1-க்கும் இடையில். விடை 1-ஐ விட அதிகமானால் மேல் – கீழ் மாறிவிட்டது.', 'A probability is always between 0 and 1. If your answer is more than 1, you have put the numbers upside down.'],
+    survey: ['நில அலகுகள்: 1 ஏர் = 100 ச.மீ. 1 ஹெக்டேர் = 10,000 ச.மீ. 1 ஏக்கர் = 100 சென்ட். 1 சென்ட் = 435.6 சதுர அடி.', 'Land units: 1 are = 100 sq. m. 1 hectare = 10,000 sq. m. 1 acre = 100 cents. 1 cent = 435.6 sq. ft.'],
+    code: ['EJOTY: E = 5, J = 10, O = 15, T = 20, Y = 25. எதிர் எழுத்துகள் சேர்ந்து 27: A–Z, B–Y, C–X.', 'EJOTY: E = 5, J = 10, O = 15, T = 20, Y = 25. Opposite letters add up to 27: A–Z, B–Y, C–X.'],
+    seat: ['உறுதியான குறிப்புகள் (ஓரம், சரியான இடம்) முதலில். "நடுவில்", "அடுத்து" குறிப்புகள் கடைசியில்.', 'Sure clues first (an end, an exact seat). "Between" and "next to" clues last.']
+  };
+
+  // ---------- player ----------
+  var NUM = { x: 1, y: 1, w: 1, h: 1, cx: 1, cy: 1, r: 1, x1: 1, y1: 1, x2: 1, y2: 1, o: 1, size: 1 };
+  var ATTR = { w: 'width', h: 'height', o: 'opacity', size: 'font-size', sw: 'stroke-width', anchor: 'text-anchor', bold: 'font-weight', dash: 'stroke-dasharray', pts: 'points' };
+  var TAG = { rect: 'rect', text: 'text', circle: 'circle', line: 'line', poly: 'polygon' };
+  function setAttr(node, k, v) { if (k === 's') node.textContent = v; else if (k !== 'k' && k !== 't') node.setAttribute(ATTR[k] || k, v); }
+
+  function mount(host, id, lang) {
+    var steps = V[id]; if (!steps) return false;
+    var still = root.matchMedia && root.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var svg = document.createElementNS(NS, 'svg'); svg.setAttribute('viewBox', '0 0 ' + W + ' ' + H); svg.setAttribute('class', 'viz-stage'); svg.setAttribute('role', 'img');
+    var capTa = document.createElement('div'), capEn = document.createElement('div'), dots = document.createElement('div');
+    capTa.className = 'viz-cap ta'; capTa.lang = 'ta'; capEn.className = 'viz-cap-en'; dots.className = 'viz-dots';
+    var back = document.createElement('button'), next = document.createElement('button');
+    back.type = next.type = 'button'; back.className = 'btn'; next.className = 'btn primary'; back.textContent = 'Back';
+    var bar = document.createElement('div'); bar.className = 'viz-bar'; bar.appendChild(back); bar.appendChild(dots); bar.appendChild(next);
+    host.appendChild(svg); host.appendChild(capTa); host.appendChild(capEn); host.appendChild(bar);
+    var live = {}, at = 0, raf = 0, timer = 0, pending = null;
+
+    function show(i, first) {
+      at = i; if (pending) pending(); pending = null;
+      var st = steps[i], want = {}, moves = [];
+      st.items.forEach(function (it) {
+        want[it.k] = 1;
+        var e = live[it.k];
+        if (!e || e.t !== it.t) {
+          if (e) svg.removeChild(e.node);
+          var node = document.createElementNS(NS, TAG[it.t]);
+          Object.keys(it).forEach(function (k) { setAttr(node, k, k === 'o' ? 0 : it[k]); });
+          svg.appendChild(node);
+          e = live[it.k] = { t: it.t, node: node, v: {} };
+          Object.keys(it).forEach(function (k) { if (NUM[k]) e.v[k] = k === 'o' ? 0 : it[k]; });
+        }
+        Object.keys(it).forEach(function (k) {
+          if (NUM[k]) { if (e.v[k] !== it[k]) moves.push([e, k, e.v[k], it[k]]); }
+          else setAttr(e.node, k, it[k]);
+        });
+      });
+      Object.keys(live).forEach(function (k) { if (!want[k]) { var e = live[k]; delete live[k]; moves.push([e, 'o', e.v.o === undefined ? 1 : e.v.o, 0, true]); } });
+      // The last frame is also applied by a timer, so the picture is complete even if the browser skips animation frames.
+      function apply(q) { moves.forEach(function (m) { var v = m[2] + (m[3] - m[2]) * q; m[0].v[m[1]] = v; setAttr(m[0].node, m[1], Math.round(v * 100) / 100); }); }
+      function finish() { cancelAnimationFrame(raf); clearTimeout(timer); apply(1); moves.forEach(function (m) { if (m[4] && m[0].node.parentNode) m[0].node.parentNode.removeChild(m[0].node); }); moves = []; }
+      pending = finish;
+      if (still || first) finish();
+      else {
+        var t0 = null, dur = 520;
+        var frame = function (t) {
+          if (t0 === null) t0 = t;
+          var p = Math.min(1, (t - t0) / dur);
+          if (p >= 1) return finish();
+          apply(p < 0.5 ? 2 * p * p : 1 - Math.pow(-2 * p + 2, 2) / 2);
+          raf = requestAnimationFrame(frame);
+        };
+        raf = requestAnimationFrame(frame); timer = setTimeout(finish, dur + 200);
+      }
+      capTa.textContent = lang === 'en' ? st.cap[1] : st.cap[0];
+      capEn.textContent = lang === 'both' ? st.cap[1] : '';
+      svg.setAttribute('aria-label', st.cap[1]);
+      back.disabled = i === 0;
+      next.textContent = i === steps.length - 1 ? 'Watch again' : 'Next';
+      dots.innerHTML = '';
+      steps.forEach(function (_, j) { var d = document.createElement('span'); d.className = 'viz-dot' + (j === i ? ' on' : j < i ? ' done' : ''); dots.appendChild(d); });
+    }
+    back.addEventListener('click', function () { if (at > 0) show(at - 1); });
+    next.addEventListener('click', function () { show(at === steps.length - 1 ? 0 : at + 1); });
+    show(0, true);
+    return true;
+  }
+
+  var api = { mount: mount, has: function (id) { return !!V[id]; }, steps: V, trick: TRICK };
+  if (typeof module !== 'undefined' && module.exports) module.exports = api;
+  root.MATHS_VIZ = api;
+})(typeof window !== 'undefined' ? window : globalThis);
+
+</script>
+<script>
 /* core.js — helpers, saved progress, mistake book and the question picker. No screen code here. */
 (function () {
   'use strict';
@@ -2332,50 +2681,51 @@ window.NOTES = {
   }
 
   // ---------- Maths lessons ----------
-  function both(pair, cls) { return [el('div', { class: (cls || '') + ' ta', lang: 'ta', text: pair[0] }), el('div', { class: 'en sub', lang: 'en', text: pair[1] })]; }
+  /* Lesson text in the chosen question language: Tamil, English, or Tamil with small English under it. */
+  function one(pair, cls) {
+    var L = C.state().lang || 'both';
+    if (L === 'en') return [el('div', { class: (cls || '') + ' en', lang: 'en', text: pair[1] })];
+    var out = [el('div', { class: (cls || '') + ' ta', lang: 'ta', text: pair[0] })];
+    if (L === 'both' && pair[1] !== pair[0]) out.push(el('div', { class: 'en sub', lang: 'en', text: pair[1] }));
+    return out;
+  }
+  function fold(title, kids) { return el('details', { class: 'fold' }, [el('summary', { text: title })].concat(kids)); }
   function lessons() {
-    var S = C.state(), id = view.lesson, T = MATHS_GEN.TYPE_BY_ID[id], L = MATHS_LESSONS[id];
+    var S = C.state(), id = view.lesson, T = MATHS_GEN.TYPE_BY_ID[id], L = MATHS_LESSONS[id], lang = S.lang || 'both';
     var list = el('nav', { class: 'types', 'aria-label': 'Problem types' }, MATHS_GEN.TYPES.map(function (t) {
       var a = S.gen[t.id];
       return el('button', { type: 'button', class: 'type' + (t.id === id ? ' on' : ''), 'aria-current': t.id === id ? 'true' : null, onclick: function () { go('lessons', { lesson: t.id }); } }, [
-        el('span', { class: 'type-en', text: t.en }), el('span', { class: 'type-ta', lang: 'ta', text: t.ta }),
+        el('span', { class: 'type-en', text: lang === 'ta' ? t.ta : t.en }),
         a && a[0] ? el('span', { class: 'type-acc', text: C.pct(a[1], a[0]) + '% right' }) : null
       ]);
     }));
-    var pic = L.pic ? el('div', { class: 'pic' }, [el('div', { class: 'pic-title', text: 'See it as a picture' })].concat(L.pic.rows.map(function (r) {
-      return el('div', { class: 'pic-row' }, [el('div', { class: 'pic-label' }, [el('span', { lang: 'ta', text: r.label[0] }), el('span', { class: 'en sub', text: ' · ' + r.label[1] })]),
-        el('div', { class: 'bars' }, r.segs.map(function (g) { return el('div', { class: 'seg ' + g[1], style: 'width:' + g[0] + '%', text: g[2] }); }))]);
-    })).concat([el('div', { class: 'pic-cap' }, both(L.pic.cap))])) : null;
+    var stage = el('div', { class: 'viz' });
+    var hasViz = window.MATHS_VIZ && MATHS_VIZ.mount(stage, id, lang);
+    var trick = window.MATHS_VIZ && MATHS_VIZ.trick[id];
     var lesson = el('section', { class: 'lesson' }, [
       el('div', { class: 'lesson-head' }, [el('h2', { class: 'lesson-title', text: T.en }), el('div', { class: 'lesson-ta', lang: 'ta', text: T.ta })]),
-      el('div', { class: 'jump' }, [['#words', '1. Words'], ['#formulas', '2. Formulas'], ['#example', '3. Solved example'], ['#practice', '4. Practice']].map(function (j) {
-        return el('button', { type: 'button', class: 'jump-btn', onclick: function () { var t = document.querySelector(j[0]); if (t) t.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, text: j[1] });
-      })),
-      card('', [el('h3', { id: 'words', text: '1. Learn the words' }), el('div', { class: 'story' }, both(L.story, 'story-ta'))]
-        .concat([el('div', { class: 'defs' }, L.words.map(function (w) {
-          return el('div', { class: 'def' }, [el('div', { class: 'term' }, [el('span', { lang: 'ta', text: w[0] }), el('span', { class: 'en sub', text: ' · ' + w[1] })]), el('div', { class: 'def-ta', lang: 'ta', text: w[2] }), el('div', { class: 'en sub', text: w[3] })]);
-        })), pic])),
-      card('', [el('h3', { id: 'formulas', text: '2. Formulas to remember' })]
-        .concat(L.formulas.map(function (f) { return el('div', { class: 'formula' }, both(f, 'f-ta')); }))
-        .concat([el('div', { class: 'tip' }, both(L.tip))])),
-      card('', [el('h3', { id: 'example', text: '3. Solve one together' }), el('div', { class: 'exq' }, both(L.ex.q, 'exq-ta'))]
+      hasViz ? card('', [el('h3', { text: 'See how it works' }), el('div', { class: 'muted', text: 'Press Next and watch one step at a time.' }), stage]) : null,
+      card('', [el('h3', { text: 'Remember' })].concat(L.formulas.map(function (f) { return el('div', { class: 'formula' }, one(f, 'f-ta')); }))),
+      trick ? el('section', { class: 'card warm' }, [el('h3', { class: 'trick-title', text: 'Shortcut' })].concat(one(trick, 'trick'))) : null,
+      card('', [el('div', { class: 'try' }, [
+        el('button', { type: 'button', class: 'btn primary big', onclick: function () {
+          Quiz.start({ title: T.en, items: MATHS_GEN.practiceSet(id, 10), onExit: function () { go('lessons'); }, doneLabel: 'Back to the lesson' });
+        }, text: 'Try 10 questions' }),
+        el('div', { class: 'muted', text: 'Easy ones first. New numbers every time.' })
+      ])]),
+      fold('A solved example, step by step', [el('div', { class: 'exq' }, one(L.ex.q, 'exq-ta'))]
         .concat(L.ex.steps.map(function (st, i) {
           return el('div', { class: 'ex-step' }, [el('div', { class: 'num soft', text: String(i + 1), 'aria-hidden': 'true' }),
-            el('div', null, [el('div', { class: 'ex-title' }, [el('span', { lang: 'ta', text: st[0] }), el('span', { class: 'en sub', text: ' · ' + st[1] })]),
-              el('div', { class: 'ex-body ta', lang: 'ta', text: st[2] }), st[3] !== st[2] ? el('div', { class: 'en sub', text: st[3] }) : null])]);
+            el('div', null, one([st[0], st[1]], 'ex-title').concat([el('div', { class: 'ex-body', text: lang === 'en' ? st[3] : st[2] })]))]);
         }))
-        .concat([el('div', { class: 'answer' }, [el('span', { lang: 'ta', text: L.ex.ans[0] }), el('span', { class: 'en', text: ' · ' + L.ex.ans[1] })]),
-          el('div', { class: 'mistake' }, [el('div', { class: 'mistake-title', text: 'Common mistake' })].concat(both(L.mistake)))])),
-      card('', [el('h3', { id: 'practice', text: '4. Now you try' }),
-        el('div', { class: 'try' }, [
-          el('button', { type: 'button', class: 'btn primary big', onclick: function () {
-            Quiz.start({ title: T.en, items: MATHS_GEN.practiceSet(id, 10), onExit: function () { go('lessons'); }, doneLabel: 'Back to the lesson' });
-          }, text: 'Start practice' }),
-          el('div', { class: 'muted', text: '10 questions, easy ones first. New numbers every time.' })
-        ])])
+        .concat([el('div', { class: 'answer' }, one(L.ex.ans, ''))])),
+      fold('Words used in this topic', L.words.map(function (w) {
+        return el('div', { class: 'def' }, one([w[0], w[1]], 'term').concat(one([w[2], w[3]], 'def-ta')));
+      }).concat([el('div', { class: 'tip' }, one(L.tip, ''))])),
+      fold('A common mistake', [el('div', { class: 'mistake' }, one(L.mistake, ''))])
     ]);
     return [
-      el('div', { class: 'head' }, [el('div', null, [el('h1', { class: 'page-title', text: 'Maths lessons' }), el('div', { class: 'muted', text: 'Learn first, then practise. Each lesson goes in four small steps.' })]), examPill()]),
+      el('div', { class: 'head' }, [el('div', null, [el('h1', { class: 'page-title', text: 'Maths lessons' }), el('div', { class: 'muted', text: 'Watch the picture, remember one rule, then practise.' })]), examPill()]),
       el('div', { class: 'row top' }, [list, lesson])
     ];
   }
