@@ -1,0 +1,343 @@
+{
+ "id": "ca-2026-12-15",
+ "kind": "current-affairs",
+ "date": "2026-12-15",
+ "questions": [
+  {
+   "id": "CA-20261215-01",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "சி. ஜோசப் விஜய் தமிழ்நாட்டின் முதலமைச்சராகப் பதவியேற்ற நாள் எது?",
+   "qe": "On which date was C. Joseph Vijay sworn in as the Chief Minister of Tamil Nadu?",
+   "o": [
+    "4 மே 2026",
+    "10 மே 2026",
+    "9 மே 2026",
+    "13 மே 2026"
+   ],
+   "oe": [
+    "4 May 2026",
+    "10 May 2026",
+    "9 May 2026",
+    "13 May 2026"
+   ],
+   "a": 1,
+   "x": "தேர்தல் முடிவுகள் 4 மே 2026 அன்று வெளியாயின. 9 மே அன்று ஆளுநர் அவரை முதலமைச்சராக நியமித்தார். 10 மே 2026 அன்று சென்னை ஜவஹர்லால் நேரு விளையாட்டரங்கில் பதவியேற்றார்.",
+   "xe": "The results were declared on 4 May 2026. The Governor appointed him Chief Minister-designate on 9 May. He took the oath on 10 May 2026 at Jawaharlal Nehru Stadium, Chennai.",
+   "src": "CA",
+   "ca": 1,
+   "d": "10 May 2026",
+   "ref": "Scroll.in; The News Minute"
+  },
+  {
+   "id": "CA-20261215-02",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "2026 தமிழ்நாடு சட்டமன்றத் தேர்தல் குறித்த பின்வரும் கூற்றுகளில் சரியானவை எவை?\n(i) 234 தொகுதிகளில் தமிழக வெற்றிக் கழகம் (த.வெ.க) 108 இடங்களில் வெற்றி பெற்றது.\n(ii) தனிப் பெரும்பான்மைக்கு 118 இடங்கள் தேவை.\n(iii) த.வெ.க எந்தக் கட்சியின் ஆதரவும் இன்றித் தனித்து ஆட்சி அமைத்தது.",
+   "qe": "Which of the following statements about the 2026 Tamil Nadu Assembly election are correct?\n(i) The Tamilaga Vettri Kazhagam (TVK) won 108 of the 234 seats.\n(ii) 118 seats are needed for a majority.\n(iii) The TVK formed the government on its own, without the support of any other party.",
+   "o": [
+    "(i) மட்டும்",
+    "(i) மற்றும் (ii) மட்டும்",
+    "(ii) மற்றும் (iii) மட்டும்",
+    "(i), (ii) மற்றும் (iii)"
+   ],
+   "oe": [
+    "(i) only",
+    "(i) and (ii) only",
+    "(ii) and (iii) only",
+    "(i), (ii) and (iii)"
+   ],
+   "a": 1,
+   "x": "த.வெ.க 108 இடங்களைப் பெற்றது; பெரும்பான்மைக்கு 118 தேவை. எனவே காங்கிரஸ் கட்சியுடன் கூட்டணி அரசு அமைக்கப்பட்டது. கூற்று (iii) தவறு.",
+   "xe": "The TVK won 108 seats, short of the 118 needed, so it formed a coalition government with the Congress. Statement (iii) is wrong.",
+   "src": "CA",
+   "ca": 1,
+   "d": "10 May 2026",
+   "ref": "Scroll.in; Business Today"
+  },
+  {
+   "id": "CA-20261215-03",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "'வெற்றிப் பயணம்' திட்டம் குறித்த பின்வரும் கூற்றுகளில் சரியானவை எவை?\n(i) இது 2 அக்டோபர் 2026 (காந்தி ஜெயந்தி) அன்று தொடங்கப்பட்டது.\n(ii) இத்திட்டம் முன்பு 'விடியல் பயணம்' என்று அழைக்கப்பட்டது.\n(iii) இத்திட்டத்தில் சாதாரண நகரப் பேருந்துகளில் மட்டுமே கட்டணமில்லாப் பயணம் செய்ய முடியும்.",
+   "qe": "Which of the following statements about the 'Vettri Payanam' scheme are correct?\n(i) It was launched on 2 October 2026 (Gandhi Jayanti).\n(ii) The scheme was earlier called 'Vidiyal Payanam'.\n(iii) Under it, free travel is allowed only on ordinary town buses.",
+   "o": [
+    "(i) மட்டும்",
+    "(i) மற்றும் (ii) மட்டும்",
+    "(ii) மற்றும் (iii) மட்டும்",
+    "(i), (ii) மற்றும் (iii)"
+   ],
+   "oe": [
+    "(i) only",
+    "(i) and (ii) only",
+    "(ii) and (iii) only",
+    "(i), (ii) and (iii)"
+   ],
+   "a": 1,
+   "x": "பெண்கள் மற்றும் திருநங்கையருக்கான கட்டணமில்லாப் பேருந்துப் பயணம் விரைவு, குறைந்த நிறுத்த (LSS) மற்றும் டீலக்ஸ் பேருந்துகளுக்கும் விரிவுபடுத்தப்பட்டது. எனவே கூற்று (iii) தவறு.",
+   "xe": "Free travel for women and transgender persons was extended to express, Limited Stop Service and deluxe buses, so statement (iii) is wrong.",
+   "src": "CA",
+   "ca": 1,
+   "d": "2 October 2026",
+   "ref": "DT Next; The Print; Deccan Chronicle"
+  },
+  {
+   "id": "CA-20261215-04",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "'அன்னபூரணி சூப்பர் சிக்ஸ்' திட்டத்தின் முதல் கட்டத்தில், தகுதியுள்ள குடும்பத்திற்கு ஆண்டுக்கு எத்தனை சமையல் எரிவாயு உருளைகள் கட்டணமின்றி வழங்கப்படும் என அறிவிக்கப்பட்டது?",
+   "qe": "In the first phase of the 'Annapoorani Super Six' scheme, how many free LPG cylinders a year were announced for an eligible family?",
+   "o": [
+    "2",
+    "3",
+    "6",
+    "12"
+   ],
+   "oe": [
+    "2",
+    "3",
+    "6",
+    "12"
+   ],
+   "a": 1,
+   "x": "24 ஆகஸ்ட் 2026 அன்று சட்டமன்றத்தில் அறிவிக்கப்பட்டது. தேர்தல் வாக்குறுதி ஆண்டுக்கு 6 உருளைகள்; முதல் கட்டத்தில் 3 உருளைகள். குடும்பத் தலைவியின் பெயரில் பயன் வழங்கப்படும்.",
+   "xe": "It was announced in the Assembly on 24 August 2026. The election promise was six cylinders a year; the first phase gives three. The benefit goes to the woman head of the household.",
+   "src": "CA",
+   "ca": 1,
+   "d": "24 August 2026",
+   "ref": "DT Next; Business Today; The Print"
+  },
+  {
+   "id": "CA-20261215-05",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "'அன்னபூரணி சூப்பர் சிக்ஸ்' திட்டம் எப்போது முதல் செயல்படுத்தப்படும் என அறிவிக்கப்பட்டது?",
+   "qe": "From when was the 'Annapoorani Super Six' scheme announced to begin?",
+   "o": [
+    "தீபாவளி 2026",
+    "பொங்கல் (ஜனவரி 2027)",
+    "தமிழ்ப் புத்தாண்டு 2027",
+    "சுதந்திர தினம் 2027"
+   ],
+   "oe": [
+    "Deepavali 2026",
+    "Pongal (January 2027)",
+    "Tamil New Year 2027",
+    "Independence Day 2027"
+   ],
+   "a": 1,
+   "x": "இத்திட்டம் 2027 ஜனவரி பொங்கல் முதல் தொடங்கும் என முதலமைச்சர் அறிவித்தார்.",
+   "xe": "The Chief Minister announced that the scheme will begin from Pongal in January 2027.",
+   "src": "CA",
+   "ca": 1,
+   "d": "24 August 2026",
+   "ref": "DT Next; Outlook India; GoodReturns"
+  },
+  {
+   "id": "CA-20261215-06",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "5 ஆகஸ்ட் 2026 அன்று தாக்கல் செய்யப்பட்ட தமிழ்நாடு அரசின் 2026–27 நிதிநிலை அறிக்கையில் மதிப்பிடப்பட்ட வருவாய்ப் பற்றாக்குறை எவ்வளவு?",
+   "qe": "What is the revenue deficit estimated in the Tamil Nadu Budget for 2026–27 presented on 5 August 2026?",
+   "o": [
+    "₹48,696 கோடி",
+    "₹55,775 கோடி",
+    "₹1,21,819 கோடி",
+    "₹41,635 கோடி"
+   ],
+   "oe": [
+    "₹48,696 crore",
+    "₹55,775 crore",
+    "₹1,21,819 crore",
+    "₹41,635 crore"
+   ],
+   "a": 1,
+   "x": "வருவாய்ப் பற்றாக்குறை ₹55,775 கோடி (மாநில மொத்த உற்பத்தியில் 1.4%). ₹48,696 கோடி என்பது பிப்ரவரி 2026 இடைக்கால நிதிநிலை அறிக்கையின் மதிப்பீடு. ₹1,21,819 கோடி என்பது நிதிப் பற்றாக்குறை (3%).",
+   "xe": "The revenue deficit is ₹55,775 crore (1.4% of GSDP). ₹48,696 crore was the estimate in the February 2026 interim budget. ₹1,21,819 crore is the fiscal deficit (3% of GSDP).",
+   "src": "CA",
+   "ca": 1,
+   "d": "5 August 2026",
+   "ref": "PRS Legislative Research; NewsBytes"
+  },
+  {
+   "id": "CA-20261215-07",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "2026ஆம் ஆண்டிற்கான அமைதிக்கான நோபல் பரிசு யாருக்கு வழங்கப்பட்டது?",
+   "qe": "Who was awarded the Nobel Peace Prize for 2026?",
+   "o": [
+    "மரியா கொரினா மச்சாடோ",
+    "நவி பிள்ளை",
+    "நர்கீஸ் முகமதி",
+    "நிஹான் ஹிடாங்க்யோ"
+   ],
+   "oe": [
+    "María Corina Machado",
+    "Navi Pillay",
+    "Narges Mohammadi",
+    "Nihon Hidankyo"
+   ],
+   "a": 1,
+   "x": "2026 – நவி (நவநீதம்) பிள்ளை. முந்தைய ஆண்டுகள்: 2025 – மரியா கொரினா மச்சாடோ, 2024 – நிஹான் ஹிடாங்க்யோ, 2023 – நர்கீஸ் முகமதி.",
+   "xe": "2026: Navi (Navanethem) Pillay. Earlier years: 2025 María Corina Machado, 2024 Nihon Hidankyo, 2023 Narges Mohammadi.",
+   "src": "CA",
+   "ca": 1,
+   "d": "9 October 2026",
+   "ref": "nobelprize.org; Devdiscourse"
+  },
+  {
+   "id": "CA-20261215-08",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "நவி பிள்ளை குறித்த பின்வரும் கூற்றுகளில் சரியானவை எவை?\n(i) இவர் தென்னாப்பிரிக்காவைச் சேர்ந்த நீதிபதி.\n(ii) இவர் ஐ.நா. மனித உரிமைகள் உயர் ஆணையராகப் பணியாற்றியவர்.\n(iii) இவருக்கு 2026ஆம் ஆண்டின் அமைதிக்கான நோபல் பரிசு 9 அக்டோபர் 2026 அன்று அறிவிக்கப்பட்டது.",
+   "qe": "Which of the following statements about Navi Pillay are correct?\n(i) She is a jurist from South Africa.\n(ii) She served as the UN High Commissioner for Human Rights.\n(iii) The 2026 Nobel Peace Prize was announced for her on 9 October 2026.",
+   "o": [
+    "(i) மட்டும்",
+    "(i) மற்றும் (ii) மட்டும்",
+    "(ii) மற்றும் (iii) மட்டும்",
+    "(i), (ii) மற்றும் (iii)"
+   ],
+   "oe": [
+    "(i) only",
+    "(i) and (ii) only",
+    "(ii) and (iii) only",
+    "(i), (ii) and (iii)"
+   ],
+   "a": 3,
+   "x": "மூன்று கூற்றுகளும் சரி. அமைதி மற்றும் சர்வதேசச் சட்டத்தை மேம்படுத்திய பணிக்காக இப்பரிசு வழங்கப்பட்டது.",
+   "xe": "All three statements are correct. The prize was given for her efforts to promote peace and international law.",
+   "src": "CA",
+   "ca": 1,
+   "d": "9 October 2026",
+   "ref": "nobelprize.org; Heart News"
+  },
+  {
+   "id": "CA-20261215-09",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "இந்தியாவின் 100ஆவது சதுரங்க கிராண்ட்மாஸ்டர் யார்?",
+   "qe": "Who is India's 100th chess Grandmaster?",
+   "o": [
+    "வி.எஸ். ரத்தன்வேல்",
+    "எஸ். அஸ்வத்",
+    "அனுஜ் ஸ்ரீவத்ரி",
+    "மயங்க் சக்ரவர்த்தி"
+   ],
+   "oe": [
+    "V.S. Rathanvel",
+    "Aswath S.",
+    "Anuj Shrivatri",
+    "Mayank Chakraborty"
+   ],
+   "a": 2,
+   "x": "மத்தியப் பிரதேசத்தைச் சேர்ந்த அனுஜ் ஸ்ரீவத்ரி 8 நவம்பர் 2026 அன்று இந்தியாவின் 100ஆவது கிராண்ட்மாஸ்டர் ஆனார். 99ஆவது – வி.எஸ். ரத்தன்வேல்; 98ஆவது – தமிழ்நாட்டின் எஸ். அஸ்வத்.",
+   "xe": "Anuj Shrivatri of Madhya Pradesh became India's 100th Grandmaster on 8 November 2026. The 99th is V.S. Rathanvel and the 98th is Aswath S. of Tamil Nadu.",
+   "src": "CA",
+   "ca": 1,
+   "d": "8 November 2026",
+   "ref": "ChessBase; Deccan Chronicle; Open Magazine"
+  },
+  {
+   "id": "CA-20261215-10",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "இந்திய சதுரங்க கிராண்ட்மாஸ்டர்கள் குறித்த பின்வரும் கூற்றுகளில் சரியானவை எவை?\n(i) அனுஜ் ஸ்ரீவத்ரி மத்தியப் பிரதேசத்தின் முதல் கிராண்ட்மாஸ்டர்.\n(ii) அவர் நவம்பர் 2026இல் இந்தியாவின் 100ஆவது கிராண்ட்மாஸ்டர் ஆனார்.\n(iii) இந்தியாவின் 99ஆவது கிராண்ட்மாஸ்டர் எஸ். அஸ்வத்.",
+   "qe": "Which of the following statements about Indian chess Grandmasters are correct?\n(i) Anuj Shrivatri is the first Grandmaster from Madhya Pradesh.\n(ii) He became India's 100th Grandmaster in November 2026.\n(iii) India's 99th Grandmaster is Aswath S.",
+   "o": [
+    "(i) மட்டும்",
+    "(i) மற்றும் (ii) மட்டும்",
+    "(ii) மற்றும் (iii) மட்டும்",
+    "(i), (ii) மற்றும் (iii)"
+   ],
+   "oe": [
+    "(i) only",
+    "(i) and (ii) only",
+    "(ii) and (iii) only",
+    "(i), (ii) and (iii)"
+   ],
+   "a": 1,
+   "x": "எஸ். அஸ்வத் 98ஆவது கிராண்ட்மாஸ்டர்; 99ஆவது வி.எஸ். ரத்தன்வேல். எனவே கூற்று (iii) தவறு.",
+   "xe": "Aswath S. is the 98th Grandmaster; the 99th is V.S. Rathanvel. So statement (iii) is wrong.",
+   "src": "CA",
+   "ca": 1,
+   "d": "8 November 2026",
+   "ref": "ChessBase; Open Magazine; newsonair.gov.in"
+  },
+  {
+   "id": "CA-20261215-11",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "23ஆவது ஆசியான்–இந்தியா உச்சி மாநாடு (நவம்பர் 2026) எங்கு நடைபெற்றது?",
+   "qe": "Where was the 23rd ASEAN–India Summit (November 2026) held?",
+   "o": [
+    "கோலாலம்பூர்",
+    "மணிலா",
+    "வியன்டியான்",
+    "ஜகார்த்தா"
+   ],
+   "oe": [
+    "Kuala Lumpur",
+    "Manila",
+    "Vientiane",
+    "Jakarta"
+   ],
+   "a": 1,
+   "x": "2026ஆம் ஆண்டின் ஆசியான் தலைமை நாடு பிலிப்பைன்ஸ். எனவே மாநாடு அதன் தலைநகர் மணிலாவில் 17 நவம்பர் 2026 அன்று நடைபெற்றது.",
+   "xe": "The Philippines was the ASEAN Chair for 2026, so the summit was held in its capital, Manila, on 17 November 2026.",
+   "src": "CA",
+   "ca": 1,
+   "d": "17 November 2026",
+   "ref": "Drishti IAS; newsonair.gov.in; Manorama Yearbook"
+  },
+  {
+   "id": "CA-20261215-12",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "பின்வரும் கூற்றுகளில் சரியானவை எவை?\n(i) 23ஆவது ஆசியான்–இந்தியா உச்சி மாநாடு 17 நவம்பர் 2026 அன்று நடைபெற்றது.\n(ii) அதனுடன் 21ஆவது கிழக்கு ஆசிய உச்சி மாநாடும் நடைபெற்றது.\n(iii) 2026ஆம் ஆண்டின் ஆசியான் தலைமை நாடு மலேசியா.",
+   "qe": "Which of the following statements are correct?\n(i) The 23rd ASEAN–India Summit was held on 17 November 2026.\n(ii) The 21st East Asia Summit was held along with it.\n(iii) Malaysia was the ASEAN Chair for 2026.",
+   "o": [
+    "(i) மட்டும்",
+    "(i) மற்றும் (ii) மட்டும்",
+    "(ii) மற்றும் (iii) மட்டும்",
+    "(i), (ii) மற்றும் (iii)"
+   ],
+   "oe": [
+    "(i) only",
+    "(i) and (ii) only",
+    "(ii) and (iii) only",
+    "(i), (ii) and (iii)"
+   ],
+   "a": 1,
+   "x": "2026ஆம் ஆண்டின் ஆசியான் தலைமை நாடு பிலிப்பைன்ஸ் (மலேசியா 2025இல்). எனவே கூற்று (iii) தவறு.",
+   "xe": "The ASEAN Chair for 2026 was the Philippines (Malaysia held it in 2025). So statement (iii) is wrong.",
+   "src": "CA",
+   "ca": 1,
+   "d": "17 November 2026",
+   "ref": "Drishti IAS; newsonair.gov.in"
+  }
+ ]
+}
