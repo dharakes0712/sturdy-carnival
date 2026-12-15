@@ -247,6 +247,7 @@ button:disabled { cursor: default; }
 .fold[open] { padding-bottom: 20px; display: flex; flex-direction: column; gap: 12px; }
 .fold[open] > summary { color: var(--blue-d); }
 .tip { color: var(--ink2); }
+.types-head { padding: 12px 12px 4px; font-size: 14px; font-weight: 600; color: var(--muted); }
 
 </style>
 </head>
@@ -371,6 +372,240 @@ window.NOTES = {
     ['Statement questions', 'Strike out the statement you are sure is wrong first; it usually removes two options']
   ], lines: ['Read the instructions printed on her hall ticket and question booklet on the day; they are the final word on the bubble rules.'] }
 };
+
+</script>
+<script>
+/* guides.js — picture guides for Tamil and General Studies, in the order of the syllabus units.
+   kind: how the picture is drawn — 'cards' (boxes), 'timeline' (years on a line), 'bands' (layers, bottom first), 'row' (circles in a line).
+   items: one step of the animation each. l = label [tamil, english], v = second line (optional), y = year (timeline), r = size (row), c = sentence shown under the picture.
+   points: lines to remember. trick: one memory aid. note: key of a table in data/notes.js shown under the guide. */
+window.GUIDES = [
+  // ---------------- General Studies ----------------
+  { id: 'vitamins', s: 'G', u: '1', en: 'Vitamins and deficiency diseases', ta: 'வைட்டமின்களும் குறைபாட்டு நோய்களும்', kind: 'cards',
+    intro: ['ஒவ்வொரு வைட்டமின் குறைந்தால் ஒரு நோய் வரும். இது அடிக்கடி கேட்கப்படும் பொருத்துக வினா.', 'Each vitamin, when it is lacking, causes one disease. This is a frequent match-the-following question.'],
+    items: [
+      { l: ['A', 'A'], v: ['மாலைக்கண்', 'Night blindness'], c: ['வைட்டமின் A குறைந்தால் மாலைக்கண் நோய். கேரட், பப்பாளி, கீரைகளில் உள்ளது.', 'Lack of vitamin A causes night blindness. Found in carrot, papaya and greens.'] },
+      { l: ['B1', 'B1'], v: ['பெரிபெரி', 'Beriberi'], c: ['வைட்டமின் B1 (தயமின்) குறைந்தால் பெரிபெரி.', 'Lack of vitamin B1 (thiamine) causes beriberi.'] },
+      { l: ['B3', 'B3'], v: ['பெல்லாக்ரா', 'Pellagra'], c: ['வைட்டமின் B3 (நியாசின்) குறைந்தால் பெல்லாக்ரா.', 'Lack of vitamin B3 (niacin) causes pellagra.'] },
+      { l: ['C', 'C'], v: ['ஸ்கர்வி', 'Scurvy'], c: ['வைட்டமின் C குறைந்தால் ஸ்கர்வி (ஈறுகளில் இரத்தக் கசிவு). நெல்லிக்காய், எலுமிச்சை, ஆரஞ்சில் உள்ளது.', 'Lack of vitamin C causes scurvy (bleeding gums). Found in amla, lemon and orange.'] },
+      { l: ['D', 'D'], v: ['ரிக்கெட்ஸ்', 'Rickets'], c: ['வைட்டமின் D குறைந்தால் குழந்தைகளுக்கு ரிக்கெட்ஸ் (எலும்பு வளைதல்). சூரிய ஒளியால் தோலில் உருவாகிறது.', 'Lack of vitamin D causes rickets in children (bent bones). The skin makes it in sunlight.'] },
+      { l: ['K', 'K'], v: ['இரத்தம் உறையாமை', 'Blood does not clot'], c: ['வைட்டமின் K இரத்தம் உறைய உதவுகிறது. குறைந்தால் இரத்தம் உறையத் தாமதமாகும்.', 'Vitamin K helps blood to clot. Without it, bleeding takes long to stop.'] }
+    ],
+    points: [['கொழுப்பில் கரைபவை: A, D, E, K. நீரில் கரைபவை: B, C.', 'Fat-soluble: A, D, E, K. Water-soluble: B, C.']],
+    trick: ['"ADEK" என்று நினைவில் வை: இவை நான்கும் கொழுப்பில் கரையும். மற்றவை நீரில்.', 'Remember "ADEK": these four dissolve in fat. The rest dissolve in water.'] },
+
+  { id: 'siunits', s: 'G', u: '1', en: 'The seven SI base units', ta: 'ஏழு SI அடிப்படை அலகுகள்', kind: 'cards',
+    intro: ['உலகம் முழுவதும் பயன்படும் அளவீட்டு முறை SI. இதில் ஏழு அடிப்படை அளவுகள் உள்ளன.', 'SI is the system of measurement used all over the world. It has seven base quantities.'],
+    items: [
+      { l: ['நீளம்', 'Length'], v: ['மீட்டர் (m)', 'metre (m)'], c: ['நீளத்தின் அலகு மீட்டர்.', 'The unit of length is the metre.'] },
+      { l: ['நிறை', 'Mass'], v: ['கிலோகிராம் (kg)', 'kilogram (kg)'], c: ['நிறையின் அலகு கிலோகிராம்.', 'The unit of mass is the kilogram.'] },
+      { l: ['காலம்', 'Time'], v: ['விநாடி (s)', 'second (s)'], c: ['காலத்தின் அலகு விநாடி.', 'The unit of time is the second.'] },
+      { l: ['மின்னோட்டம்', 'Electric current'], v: ['ஆம்பியர் (A)', 'ampere (A)'], c: ['மின்னோட்டத்தின் அலகு ஆம்பியர்.', 'The unit of electric current is the ampere.'] },
+      { l: ['வெப்பநிலை', 'Temperature'], v: ['கெல்வின் (K)', 'kelvin (K)'], c: ['வெப்பநிலையின் SI அலகு கெல்வின்; செல்சியஸ் அல்ல.', 'The SI unit of temperature is the kelvin, not Celsius.'] },
+      { l: ['பொருளின் அளவு', 'Amount of substance'], v: ['மோல் (mol)', 'mole (mol)'], c: ['பொருளின் அளவின் அலகு மோல்.', 'The unit of amount of substance is the mole.'] },
+      { l: ['ஒளிச்செறிவு', 'Luminous intensity'], v: ['கேண்டலா (cd)', 'candela (cd)'], c: ['ஒளிச்செறிவின் அலகு கேண்டலா.', 'The unit of luminous intensity is the candela.'] }
+    ],
+    points: [['விசை – நியூட்டன். வேலை, ஆற்றல் – ஜூல். திறன் – வாட். அழுத்தம் – பாஸ்கல். அதிர்வெண் – ஹெர்ட்ஸ்.', 'Force – newton. Work and energy – joule. Power – watt. Pressure – pascal. Frequency – hertz.']],
+    trick: ['0 °C = 273 K. கெல்வினுக்கு மாற்ற 273-ஐக் கூட்டு.', '0 °C = 273 K. To change to kelvin, add 273.'] },
+
+  { id: 'planets', s: 'G', u: '2', en: 'The eight planets', ta: 'எட்டுக் கோள்கள்', kind: 'row',
+    intro: ['சூரியனிலிருந்து தொலைவின் வரிசையில் எட்டுக் கோள்கள்.', 'The eight planets in order of distance from the Sun.'],
+    items: [
+      { l: ['புதன்', 'Mercury'], r: 8, c: ['புதன்: சூரியனுக்கு மிக அருகில்; மிகச் சிறிய கோள்.', 'Mercury: closest to the Sun and the smallest planet.'] },
+      { l: ['வெள்ளி', 'Venus'], r: 13, c: ['வெள்ளி: மிக வெப்பமான, மிகப் பிரகாசமான கோள். "பூமியின் இரட்டை".', 'Venus: the hottest and brightest planet. "Earth\'s twin".'] },
+      { l: ['பூமி', 'Earth'], r: 14, c: ['பூமி: உயிர்கள் வாழும் ஒரே கோள். "நீலக் கோள்".', 'Earth: the only planet with life. The "blue planet".'] },
+      { l: ['செவ்வாய்', 'Mars'], r: 10, c: ['செவ்வாய்: "சிவப்புக் கோள்".', 'Mars: the "red planet".'] },
+      { l: ['வியாழன்', 'Jupiter'], r: 26, c: ['வியாழன்: மிகப்பெரிய கோள்.', 'Jupiter: the largest planet.'] },
+      { l: ['சனி', 'Saturn'], r: 22, c: ['சனி: வளையங்கள் கொண்ட கோள்.', 'Saturn: the planet with rings.'] },
+      { l: ['யுரேனஸ்', 'Uranus'], r: 17, c: ['யுரேனஸ்: பக்கவாட்டில் சாய்ந்து சுழலும் கோள்.', 'Uranus: it spins lying on its side.'] },
+      { l: ['நெப்டியூன்', 'Neptune'], r: 16, c: ['நெப்டியூன்: சூரியனிலிருந்து மிகத் தொலைவில் உள்ள கோள்.', 'Neptune: the planet farthest from the Sun.'] }
+    ],
+    points: [['முதல் நான்கு பாறைக் கோள்கள்; அடுத்த நான்கு வாயுக் கோள்கள்.', 'The first four are rocky planets; the next four are gas planets.'], ['புளூட்டோ 2006 முதல் குறுங்கோள்.', 'Pluto has been a dwarf planet since 2006.']],
+    trick: ['My Very Educated Mother Just Served Us Noodles: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune.', 'My Very Educated Mother Just Served Us Noodles: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune.'] },
+
+  { id: 'atmosphere', s: 'G', u: '2', en: 'Layers of the atmosphere', ta: 'வளிமண்டல அடுக்குகள்', kind: 'bands',
+    intro: ['பூமியைச் சுற்றியுள்ள காற்றுப் போர்வை ஐந்து அடுக்குகளாக உள்ளது. கீழிருந்து மேலே பார்ப்போம்.', 'The blanket of air around the Earth has five layers. We go from the ground upwards.'],
+    items: [
+      { l: ['அடியடுக்கு', 'Troposphere'], c: ['அடியடுக்கு: நாம் வாழும் அடுக்கு. மேகம், மழை, காற்று எல்லாம் இங்கேதான்.', 'Troposphere: the layer we live in. Clouds, rain and wind all happen here.'] },
+      { l: ['படையடுக்கு', 'Stratosphere'], c: ['படையடுக்கு: ஓசோன் படலம் இங்கே உள்ளது. விமானங்கள் பறக்கும் அடுக்கு.', 'Stratosphere: the ozone layer is here. Jet aircraft fly in this layer.'] },
+      { l: ['இடையடுக்கு', 'Mesosphere'], c: ['இடையடுக்கு: மிகக் குளிர்ந்த அடுக்கு. விண்கற்கள் இங்கே எரிந்து விழுகின்றன.', 'Mesosphere: the coldest layer. Meteors burn up here.'] },
+      { l: ['வெப்ப அடுக்கு', 'Thermosphere'], c: ['வெப்ப அடுக்கு: அயனி அடுக்கு இதில் உள்ளது; வானொலி அலைகளைத் திருப்பி அனுப்புகிறது.', 'Thermosphere: it holds the ionosphere, which reflects radio waves back to Earth.'] },
+      { l: ['வெளியடுக்கு', 'Exosphere'], c: ['வெளியடுக்கு: கடைசி அடுக்கு; விண்வெளியுடன் கலக்கிறது.', 'Exosphere: the last layer; it fades into space.'] }
+    ],
+    points: [['காற்றில் நைட்ரஜன் 78%, ஆக்சிஜன் 21%.', 'Air is 78% nitrogen and 21% oxygen.'], ['ஓசோன் படலம் புற ஊதாக் கதிர்களைத் தடுக்கிறது.', 'The ozone layer blocks ultraviolet rays.']],
+    trick: ['கீழிருந்து மேலே: அடி – படை – இடை – வெப்ப – வெளி.', 'From the ground up: Tropo – Strato – Meso – Thermo – Exo.'] },
+
+  { id: 'freedom', s: 'G', u: '3', en: 'Freedom movement in eight dates', ta: 'விடுதலைப் போராட்டம் – எட்டு ஆண்டுகள்', kind: 'timeline',
+    intro: ['இந்த எட்டு ஆண்டுகளும் வரிசையும் தெரிந்தால் பல காலவரிசை வினாக்களுக்கு விடை கிடைக்கும்.', 'Knowing these eight years and their order answers many chronological-order questions.'],
+    items: [
+      { y: '1857', l: ['பெரும் புரட்சி', 'Great Revolt'], c: ['1857: முதல் இந்திய விடுதலைப் போர் (சிப்பாய்ப் புரட்சி).', '1857: the Great Revolt, the first war of independence.'] },
+      { y: '1885', l: ['காங்கிரஸ்', 'Congress'], c: ['1885: இந்திய தேசிய காங்கிரஸ் பம்பாயில் தொடங்கப்பட்டது. முதல் தலைவர் W. C. பானர்ஜி.', '1885: the Indian National Congress was founded in Bombay. First president: W. C. Bonnerjee.'] },
+      { y: '1905', l: ['வங்கப் பிரிவினை', 'Bengal partition'], c: ['1905: கர்சன் பிரபு வங்காளத்தைப் பிரித்தார். சுதேசி இயக்கம் தொடங்கியது.', '1905: Lord Curzon partitioned Bengal. The Swadeshi movement began.'] },
+      { y: '1919', l: ['ஜாலியன் வாலாபாக்', 'Jallianwala Bagh'], c: ['1919: ரௌலட் சட்டம்; ஏப்ரல் 13 அன்று ஜாலியன் வாலாபாக் படுகொலை.', '1919: the Rowlatt Act; the Jallianwala Bagh massacre on 13 April.'] },
+      { y: '1920', l: ['ஒத்துழையாமை', 'Non-cooperation'], c: ['1920: காந்தியடிகள் ஒத்துழையாமை இயக்கத்தைத் தொடங்கினார்.', '1920: Gandhi began the Non-Cooperation Movement.'] },
+      { y: '1930', l: ['உப்புச் சத்தியாகிரகம்', 'Salt March'], c: ['1930: தண்டி யாத்திரை. தமிழகத்தில் இராஜாஜி வேதாரண்யம் உப்புச் சத்தியாகிரகம் நடத்தினார்.', '1930: the Dandi March. In Tamil Nadu, Rajaji led the Vedaranyam salt march.'] },
+      { y: '1942', l: ['வெள்ளையனே வெளியேறு', 'Quit India'], c: ['1942: வெள்ளையனே வெளியேறு இயக்கம். "செய் அல்லது செத்து மடி".', '1942: the Quit India Movement. "Do or die".'] },
+      { y: '1947', l: ['விடுதலை', 'Independence'], c: ['1947 ஆகஸ்ட் 15: இந்தியா விடுதலை பெற்றது.', '15 August 1947: India became independent.'] }
+    ],
+    points: [['1909 – மிண்டோ–மார்லி சீர்திருத்தம். 1919 – மாண்டேகு–செம்ஸ்போர்டு சீர்திருத்தம். 1935 – இந்திய அரசுச் சட்டம்.', '1909 – Minto–Morley reforms. 1919 – Montagu–Chelmsford reforms. 1935 – Government of India Act.']],
+    trick: ['57 – 85 – 05 – 19 – 20 – 30 – 42 – 47 என்று எண்களாகச் சொல்லிப் பழகு.', 'Say them as a chain of numbers: 57 – 85 – 05 – 19 – 20 – 30 – 42 – 47.'] },
+
+  { id: 'rights', s: 'G', u: '4', en: 'The six fundamental rights', ta: 'ஆறு அடிப்படை உரிமைகள்', kind: 'cards', note: 'G4',
+    intro: ['அரசியலமைப்பின் பகுதி III-இல் ஆறு அடிப்படை உரிமைகள் உள்ளன (உறுப்பு 12 முதல் 35 வரை).', 'Part III of the Constitution has six fundamental rights (Articles 12 to 35).'],
+    items: [
+      { l: ['சமத்துவம்', 'Equality'], v: ['14 – 18', '14 – 18'], c: ['சமத்துவ உரிமை: உறுப்பு 14 முதல் 18. உறுப்பு 17 தீண்டாமையை ஒழிக்கிறது.', 'Right to equality: Articles 14 to 18. Article 17 abolishes untouchability.'] },
+      { l: ['சுதந்திரம்', 'Freedom'], v: ['19 – 22', '19 – 22'], c: ['சுதந்திர உரிமை: உறுப்பு 19 முதல் 22. உறுப்பு 21 உயிர் வாழும் உரிமை.', 'Right to freedom: Articles 19 to 22. Article 21 is the right to life.'] },
+      { l: ['சுரண்டலுக்கு எதிர்', 'Against exploitation'], v: ['23 – 24', '23 – 24'], c: ['சுரண்டலுக்கு எதிரான உரிமை: உறுப்பு 23, 24. 14 வயதுக்குட்பட்ட குழந்தைத் தொழிலாளர் தடை.', 'Right against exploitation: Articles 23 and 24. No child labour below 14 years.'] },
+      { l: ['சமயம்', 'Religion'], v: ['25 – 28', '25 – 28'], c: ['சமயச் சுதந்திர உரிமை: உறுப்பு 25 முதல் 28.', 'Right to freedom of religion: Articles 25 to 28.'] },
+      { l: ['பண்பாடு, கல்வி', 'Culture, education'], v: ['29 – 30', '29 – 30'], c: ['பண்பாடு மற்றும் கல்வி உரிமை: உறுப்பு 29, 30 (சிறுபான்மையினர் உரிமை).', 'Cultural and educational rights: Articles 29 and 30 (rights of minorities).'] },
+      { l: ['தீர்வு', 'Remedies'], v: ['32', '32'], c: ['அரசியலமைப்புத் தீர்வு உரிமை: உறுப்பு 32. அம்பேத்கர் இதை "அரசியலமைப்பின் இதயமும் ஆன்மாவும்" என்றார்.', 'Right to constitutional remedies: Article 32. Ambedkar called it the "heart and soul of the Constitution".'] }
+    ],
+    points: [['சொத்துரிமை 44-ஆவது திருத்தத்தால் (1978) அடிப்படை உரிமைப் பட்டியலிலிருந்து நீக்கப்பட்டது; இப்போது உறுப்பு 300A.', 'The right to property was removed from the list by the 44th Amendment (1978); it is now Article 300A.'], ['ஐந்து நீதிப்பேராணைகள்: ஆட்கொணர்வு, கட்டளை, தடை, நெறிமுறை உணர்த்தும், தகுதி வினவும்.', 'Five writs: habeas corpus, mandamus, prohibition, certiorari, quo warranto.']],
+    trick: ['14, 19, 23, 25, 29, 32: ஒவ்வொரு உரிமையும் தொடங்கும் உறுப்பு எண்.', '14, 19, 23, 25, 29, 32: the article where each right begins.'] },
+
+  { id: 'houses', s: 'G', u: '4', en: 'Parliament and Tamil Nadu in numbers', ta: 'நாடாளுமன்றமும் தமிழ்நாடும் – எண்களில்', kind: 'cards',
+    intro: ['இந்த எண்கள் நேரடி வினாக்களாக வருகின்றன.', 'These numbers are asked as direct questions.'],
+    items: [
+      { l: ['மக்களவை', 'Lok Sabha'], v: ['543', '543'], c: ['மக்களவையில் தேர்ந்தெடுக்கப்படும் உறுப்பினர்கள் 543. பதவிக்காலம் 5 ஆண்டுகள்.', 'The Lok Sabha has 543 elected members. Its term is 5 years.'] },
+      { l: ['மாநிலங்களவை', 'Rajya Sabha'], v: ['245', '245'], c: ['மாநிலங்களவை: 245 (233 தேர்வு + 12 நியமனம்). உறுப்பினர் பதவிக்காலம் 6 ஆண்டுகள். இது கலைக்கப்படாது.', 'Rajya Sabha: 245 (233 elected + 12 nominated). A member serves 6 years. It is never dissolved.'] },
+      { l: ['த.நா. சட்டமன்றம்', 'TN Assembly'], v: ['234', '234'], c: ['தமிழ்நாடு சட்டமன்ற உறுப்பினர்கள் 234.', 'The Tamil Nadu Legislative Assembly has 234 members.'] },
+      { l: ['த.நா. மக்களவைத் தொகுதிகள்', 'TN Lok Sabha seats'], v: ['39', '39'], c: ['தமிழ்நாட்டின் மக்களவைத் தொகுதிகள் 39.', 'Tamil Nadu has 39 Lok Sabha seats.'] },
+      { l: ['த.நா. மாநிலங்களவை இடங்கள்', 'TN Rajya Sabha seats'], v: ['18', '18'], c: ['தமிழ்நாட்டின் மாநிலங்களவை இடங்கள் 18.', 'Tamil Nadu has 18 Rajya Sabha seats.'] },
+      { l: ['வாக்களிக்கும் வயது', 'Voting age'], v: ['18', '18'], c: ['வாக்களிக்கும் வயது 18 (61-ஆவது திருத்தம்).', 'The voting age is 18 (61st Amendment).'] }
+    ],
+    points: [['குறைந்தபட்ச வயது: மக்களவை, சட்டமன்றம் 25. மாநிலங்களவை 30. குடியரசுத் தலைவர், ஆளுநர் 35.', 'Minimum age: Lok Sabha and Assembly 25. Rajya Sabha 30. President and Governor 35.'], ['மாநிலங்களவையின் தலைவர் துணைக் குடியரசுத் தலைவர்.', 'The Vice-President is the Chairman of the Rajya Sabha.']],
+    trick: ['25 – 30 – 35: கீழவை, மேலவை, தலைவர்.', '25 – 30 – 35: lower house, upper house, head.'] },
+
+  { id: 'sectors', s: 'G', u: '5', en: 'Three sectors of the economy', ta: 'பொருளாதாரத்தின் மூன்று துறைகள்', kind: 'cards',
+    intro: ['ஒரு நாட்டின் தொழில்கள் மூன்று துறைகளாகப் பிரிக்கப்படுகின்றன.', 'The work done in a country is grouped into three sectors.'],
+    items: [
+      { l: ['முதன்மைத் துறை', 'Primary sector'], v: ['இயற்கையிலிருந்து', 'From nature'], c: ['முதன்மைத் துறை: வேளாண்மை, மீன்பிடித்தல், சுரங்கம், காடு வளர்ப்பு.', 'Primary sector: farming, fishing, mining, forestry.'] },
+      { l: ['இரண்டாம் துறை', 'Secondary sector'], v: ['உற்பத்தி', 'Making'], c: ['இரண்டாம் துறை: தொழிற்சாலை உற்பத்தி, கட்டுமானம்.', 'Secondary sector: factory production and construction.'] },
+      { l: ['மூன்றாம் துறை', 'Tertiary sector'], v: ['சேவைகள்', 'Services'], c: ['மூன்றாம் துறை (சேவைத் துறை): போக்குவரத்து, வங்கி, கல்வி, மருத்துவம், வணிகம்.', 'Tertiary (service) sector: transport, banking, education, health, trade.'] }
+    ],
+    points: [['இந்தியாவின் மொத்த உள்நாட்டு உற்பத்தியில் அதிகப் பங்கு சேவைத் துறைக்கு. அதிக மக்களுக்கு வேலை தருவது வேளாண்மை.', 'The service sector gives the largest share of India\'s GDP. Farming gives work to the most people.']],
+    trick: ['எடுப்பது – செய்வது – சேவை செய்வது.', 'Take it – make it – serve it.'] },
+
+  { id: 'panchayat', s: 'G', u: '5', en: 'Three tiers of Panchayati Raj', ta: 'மூன்றடுக்கு ஊராட்சி அமைப்பு', kind: 'bands',
+    intro: ['ஊரக உள்ளாட்சி மூன்று அடுக்குகளாக உள்ளது. கீழிருந்து மேலே பார்ப்போம்.', 'Rural local government has three tiers. We go from the bottom up.'],
+    items: [
+      { l: ['கிராம ஊராட்சி', 'Village Panchayat'], c: ['கிராம ஊராட்சி: கிராம அளவில். கிராம சபை இதன் அடிப்படை.', 'Village Panchayat: at the village level. The Grama Sabha is its base.'] },
+      { l: ['ஊராட்சி ஒன்றியம்', 'Panchayat Union'], c: ['ஊராட்சி ஒன்றியம்: வட்டார அளவில்.', 'Panchayat Union: at the block level.'] },
+      { l: ['மாவட்ட ஊராட்சி', 'District Panchayat'], c: ['மாவட்ட ஊராட்சி: மாவட்ட அளவில்.', 'District Panchayat: at the district level.'] }
+    ],
+    points: [['73-ஆவது திருத்தம் (1992) ஊராட்சிகளுக்கு; 74-ஆவது திருத்தம் (1992) நகராட்சிகளுக்கு.', 'The 73rd Amendment (1992) is for panchayats; the 74th (1992) is for municipalities.'], ['ஏப்ரல் 24 – தேசிய பஞ்சாயத்து ராஜ் தினம்.', '24 April is National Panchayati Raj Day.'], ['நகர்ப்புறம்: பேரூராட்சி, நகராட்சி, மாநகராட்சி.', 'Urban side: town panchayat, municipality, corporation.']],
+    trick: ['73 – ஊர், 74 – நகர்.', '73 – village, 74 – town.'] },
+
+  { id: 'tnmovement', s: 'G', u: '6', en: 'Social justice movement in Tamil Nadu', ta: 'தமிழ்நாட்டில் சமூகநீதி இயக்கம்', kind: 'timeline',
+    intro: ['தமிழ்நாட்டின் சமூகநீதி வரலாறு இந்த ஏழு ஆண்டுகளில் அடங்கும்.', 'The history of social justice in Tamil Nadu fits into these seven years.'],
+    items: [
+      { y: '1916', l: ['நீதிக்கட்சி', 'Justice Party'], c: ['1916: தென்னிந்திய நல உரிமைச் சங்கம் (நீதிக்கட்சி) தொடங்கப்பட்டது.', '1916: the South Indian Liberal Federation (Justice Party) was founded.'] },
+      { y: '1921', l: ['வகுப்புவாரி ஆணை', 'Communal G.O.'], c: ['1921: நீதிக்கட்சி அரசு முதல் வகுப்புவாரி அரசாணையை வெளியிட்டது.', '1921: the Justice Party government issued the first Communal G.O.'] },
+      { y: '1924', l: ['வைக்கம்', 'Vaikom'], c: ['1924: வைக்கம் போராட்டம். பெரியார் "வைக்கம் வீரர்" எனப்பட்டார்.', '1924: the Vaikom Satyagraha. Periyar was called the "Hero of Vaikom".'] },
+      { y: '1925', l: ['சுயமரியாதை இயக்கம்', 'Self-Respect'], c: ['1925: பெரியார் சுயமரியாதை இயக்கத்தைத் தொடங்கினார்.', '1925: Periyar started the Self-Respect Movement.'] },
+      { y: '1944', l: ['திராவிடர் கழகம்', 'Dravidar Kazhagam'], c: ['1944: நீதிக்கட்சி திராவிடர் கழகம் எனப் பெயர் மாற்றப்பட்டது.', '1944: the Justice Party was renamed Dravidar Kazhagam.'] },
+      { y: '1949', l: ['தி.மு.க', 'DMK'], c: ['1949: அண்ணா திராவிட முன்னேற்றக் கழகத்தைத் தொடங்கினார்.', '1949: Anna founded the Dravida Munnetra Kazhagam.'] },
+      { y: '1969', l: ['தமிழ்நாடு', 'Tamil Nadu'], c: ['1969 ஜனவரி 14: சென்னை மாநிலம் "தமிழ்நாடு" எனப் பெயர் மாற்றப்பட்டது.', '14 January 1969: Madras State was renamed Tamil Nadu.'] }
+    ],
+    points: [['பெரியாரின் இதழ்கள்: குடி அரசு, விடுதலை, புரட்சி, பகுத்தறிவு.', 'Periyar\'s journals: Kudi Arasu, Viduthalai, Puratchi, Pagutharivu.']],
+    trick: ['16 – 21 – 24 – 25 – 44 – 49 – 69.', '16 – 21 – 24 – 25 – 44 – 49 – 69.'] },
+
+  { id: 'kingdoms', s: 'G', u: '6', en: 'The three crowned kings of the Sangam age', ta: 'சங்க கால மூவேந்தர்', kind: 'cards',
+    intro: ['சேரர், சோழர், பாண்டியர்: தலைநகர், சின்னம், மாலை ஆகிய மூன்றும் பொருத்துக வினாவாக வரும்.', 'Chera, Chola, Pandya: capital, emblem and garland come as match-the-following.'],
+    items: [
+      { l: ['சேரர்', 'Chera'], v: ['வஞ்சி · வில்', 'Vanji · bow'], c: ['சேரர்: தலைநகர் வஞ்சி. சின்னம் வில். மாலை பனம்பூ. துறைமுகம் முசிறி, தொண்டி.', 'Chera: capital Vanji. Emblem bow. Garland palmyra flower. Ports Musiri and Thondi.'] },
+      { l: ['சோழர்', 'Chola'], v: ['உறையூர் · புலி', 'Uraiyur · tiger'], c: ['சோழர்: தலைநகர் உறையூர், புகார். சின்னம் புலி. மாலை ஆத்திப்பூ. துறைமுகம் காவிரிப்பூம்பட்டினம்.', 'Chola: capitals Uraiyur and Puhar. Emblem tiger. Garland aathi flower. Port Kaveripoompattinam.'] },
+      { l: ['பாண்டியர்', 'Pandya'], v: ['மதுரை · மீன்', 'Madurai · fish'], c: ['பாண்டியர்: தலைநகர் மதுரை. சின்னம் மீன். மாலை வேப்பம்பூ. துறைமுகம் கொற்கை.', 'Pandya: capital Madurai. Emblem fish. Garland neem flower. Port Korkai.'] }
+    ],
+    points: [['கல்லணையைக் கட்டியவர் கரிகால் சோழன்.', 'Karikala Chola built the Kallanai (Grand Anicut).']],
+    trick: ['வில் – புலி – மீன்: சேர, சோழ, பாண்டியர் வரிசையில்.', 'Bow – tiger – fish, in the order Chera, Chola, Pandya.'] },
+
+  // ---------------- Tamil ----------------
+  { id: 'letters', s: 'T', u: '1', en: 'The 247 Tamil letters', ta: 'தமிழ் எழுத்துகள் 247', kind: 'cards',
+    intro: ['தமிழ் எழுத்துகள் மொத்தம் 247. அவை நான்கு வகை.', 'Tamil has 247 letters in all, of four kinds.'],
+    items: [
+      { l: ['உயிர்', 'Vowels'], v: ['12', '12'], c: ['உயிர் எழுத்துகள் 12: அ முதல் ஔ வரை. குறில் 5, நெடில் 7.', 'Vowels: 12, from அ to ஔ. Short 5, long 7.'] },
+      { l: ['மெய்', 'Consonants'], v: ['18', '18'], c: ['மெய் எழுத்துகள் 18: க் முதல் ன் வரை.', 'Consonants: 18, from க் to ன்.'] },
+      { l: ['உயிர்மெய்', 'Vowel-consonants'], v: ['12 × 18 = 216', '12 × 18 = 216'], c: ['உயிர்மெய் எழுத்துகள் 12 × 18 = 216.', 'Vowel-consonant letters: 12 × 18 = 216.'] },
+      { l: ['ஆய்தம்', 'Aytham'], v: ['1', '1'], c: ['ஆய்த எழுத்து 1 (ஃ). மொத்தம் 12 + 18 + 216 + 1 = 247.', 'Aytham: 1 (ஃ). Total 12 + 18 + 216 + 1 = 247.'] }
+    ],
+    points: [['முதலெழுத்துகள் 30 (உயிர் 12 + மெய் 18). சார்பெழுத்துகள் 10 வகை.', 'Primary letters: 30 (12 vowels + 18 consonants). Dependent letters: 10 kinds.'], ['மாத்திரை: குறில் 1, நெடில் 2, மெய் ½, ஆய்தம் ½.', 'Duration (mathirai): short vowel 1, long vowel 2, consonant ½, aytham ½.']],
+    trick: ['12 + 18 = 30; 12 × 18 = 216; +1 = 247.', '12 + 18 = 30; 12 × 18 = 216; +1 = 247.'] },
+
+  { id: 'mei', s: 'T', u: '1', en: 'Three groups of consonants', ta: 'மெய்யெழுத்தின் மூன்று இனங்கள்', kind: 'cards',
+    intro: ['18 மெய்யெழுத்துகள் ஒலிக்கும் தன்மையால் மூன்று இனங்கள். ஒவ்வொன்றிலும் 6.', 'The 18 consonants fall into three groups by sound, 6 in each.'],
+    items: [
+      { l: ['வல்லினம்', 'Hard'], v: ['க ச ட த ப ற', 'க ச ட த ப ற'], c: ['வல்லினம்: க், ச், ட், த், ப், ற். வன்மையாக ஒலிக்கும்.', 'Vallinam (hard): க், ச், ட், த், ப், ற்.'] },
+      { l: ['மெல்லினம்', 'Soft'], v: ['ங ஞ ண ந ம ன', 'ங ஞ ண ந ம ன'], c: ['மெல்லினம்: ங், ஞ், ண், ந், ம், ன். மூக்கொலி.', 'Mellinam (soft, nasal): ங், ஞ், ண், ந், ம், ன்.'] },
+      { l: ['இடையினம்', 'Medial'], v: ['ய ர ல வ ழ ள', 'ய ர ல வ ழ ள'], c: ['இடையினம்: ய், ர், ல், வ், ழ், ள். இடைப்பட்ட ஒலி.', 'Idaiyinam (medial): ய், ர், ல், வ், ழ், ள்.'] }
+    ],
+    points: [['வல்லினம் மிகும் இடங்கள் வினாவில், அடுத்த சொல் க, ச, த, ப-வில் தொடங்குகிறதா என்று முதலில் பார்.', 'In "does the hard consonant double" questions, first check that the next word begins with க, ச, த or ப.']],
+    trick: ['"கசடதபற – ஙஞணநமன – யரலவழள" என்று ஒரே மூச்சில் சொல்லிப் பழகு.', 'Say "ka-sa-da-tha-pa-Ra – nga-nja-Na-na-ma-na – ya-ra-la-va-zha-La" in one breath.'] },
+
+  { id: 'vetrumai', s: 'T', u: '1', en: 'The eight cases', ta: 'எட்டு வேற்றுமைகள்', kind: 'cards',
+    intro: ['பெயர்ச்சொல்லின் பொருளை வேறுபடுத்துவது வேற்றுமை. எட்டு வகை; ஒவ்வொன்றுக்கும் ஓர் உருபு.', 'A case changes the role of a noun. There are eight, each with its own ending.'],
+    items: [
+      { l: ['1', '1st'], v: ['உருபு இல்லை', 'no ending'], c: ['முதல் வேற்றுமை (எழுவாய்): உருபு இல்லை. "கண்ணன் வந்தான்."', '1st case (subject): no ending. "கண்ணன் வந்தான்."'] },
+      { l: ['2', '2nd'], v: ['ஐ', 'ஐ'], c: ['இரண்டாம் வேற்றுமை: ஐ. "கண்ணனைப் பார்த்தேன்."', '2nd case: ஐ. "கண்ணனைப் பார்த்தேன்."'] },
+      { l: ['3', '3rd'], v: ['ஆல்', 'ஆல்'], c: ['மூன்றாம் வேற்றுமை: ஆல், ஆன், ஒடு, ஓடு. "கத்தியால் வெட்டினான்."', '3rd case: ஆல், ஆன், ஒடு, ஓடு. "கத்தியால் வெட்டினான்."'] },
+      { l: ['4', '4th'], v: ['கு', 'கு'], c: ['நான்காம் வேற்றுமை: கு. "கண்ணனுக்குக் கொடுத்தேன்."', '4th case: கு. "கண்ணனுக்குக் கொடுத்தேன்."'] },
+      { l: ['5', '5th'], v: ['இன்', 'இன்'], c: ['ஐந்தாம் வேற்றுமை: இன், இல். "மலையின் வீழ் அருவி."', '5th case: இன், இல். "மலையின் வீழ் அருவி."'] },
+      { l: ['6', '6th'], v: ['அது', 'அது'], c: ['ஆறாம் வேற்றுமை: அது, ஆது, அ. "கண்ணனது வீடு." (உடைமைப் பொருள்)', '6th case: அது, ஆது, அ. "கண்ணனது வீடு." (possession)'] },
+      { l: ['7', '7th'], v: ['கண்', 'கண்'], c: ['ஏழாம் வேற்றுமை: கண். "வீட்டின்கண் இருந்தான்." (இடப்பொருள்)', '7th case: கண். "வீட்டின்கண் இருந்தான்." (place)'] },
+      { l: ['8', '8th'], v: ['விளி', 'address'], c: ['எட்டாம் வேற்றுமை (விளி): அழைத்தல். "கண்ணா, வா!"', '8th case (address): calling someone. "கண்ணா, வா!"'] }
+    ],
+    points: [['முதல் வேற்றுமைக்கும் எட்டாம் வேற்றுமைக்கும் உருபு இல்லை.', 'The 1st and the 8th cases have no ending.']],
+    trick: ['ஐ – ஆல் – கு – இன் – அது – கண்: 2 முதல் 7 வரை.', 'ஐ – ஆல் – கு – இன் – அது – கண்: cases 2 to 7.'] },
+
+  { id: 'thinai', s: 'T', u: '7', en: 'The five landscapes', ta: 'ஐந்திணை', kind: 'cards',
+    intro: ['சங்க இலக்கியம் நிலத்தை ஐந்து திணைகளாகப் பிரிக்கிறது. ஒவ்வொன்றுக்கும் ஒரு நிலம், ஒரு தெய்வம்.', 'Sangam poetry divides the land into five landscapes, each with its land and its deity.'],
+    items: [
+      { l: ['குறிஞ்சி', 'Kurinji'], v: ['மலை', 'Hills'], c: ['குறிஞ்சி: மலையும் மலை சார்ந்த இடமும். தெய்வம் முருகன் (சேயோன்).', 'Kurinji: hills and the land around them. Deity: Murugan (Seyon).'] },
+      { l: ['முல்லை', 'Mullai'], v: ['காடு', 'Forest'], c: ['முல்லை: காடும் காடு சார்ந்த இடமும். தெய்வம் திருமால் (மாயோன்).', 'Mullai: forest and the land around it. Deity: Thirumal (Mayon).'] },
+      { l: ['மருதம்', 'Marutham'], v: ['வயல்', 'Fields'], c: ['மருதம்: வயலும் வயல் சார்ந்த இடமும். தெய்வம் இந்திரன் (வேந்தன்).', 'Marutham: farm fields and the land around them. Deity: Indra (Vendhan).'] },
+      { l: ['நெய்தல்', 'Neithal'], v: ['கடல்', 'Sea'], c: ['நெய்தல்: கடலும் கடல் சார்ந்த இடமும். தெய்வம் வருணன்.', 'Neithal: the sea and the shore. Deity: Varuna.'] },
+      { l: ['பாலை', 'Palai'], v: ['வறண்ட நிலம்', 'Dry land'], c: ['பாலை: மணலும் மணல் சார்ந்த வறண்ட இடமும். தெய்வம் கொற்றவை.', 'Palai: dry, sandy land. Deity: Kotravai.'] }
+    ],
+    points: [['திணைக்கு உரிய மூன்று பொருள்கள்: முதற்பொருள் (நிலம், பொழுது), கருப்பொருள், உரிப்பொருள்.', 'Each landscape has three sets of things: first things (land and time), native things, and the proper theme.']],
+    trick: ['மலை – காடு – வயல் – கடல் – மணல்: குறிஞ்சி, முல்லை, மருதம், நெய்தல், பாலை.', 'Hill – forest – field – sea – sand: Kurinji, Mullai, Marutham, Neithal, Palai.'] },
+
+  { id: 'kappiyam', s: 'T', u: '7', en: 'The five great epics', ta: 'ஐம்பெருங்காப்பியங்கள்', kind: 'cards',
+    intro: ['நூலும் ஆசிரியரும்: இது ஒவ்வொரு தேர்விலும் வரும் பொருத்துக வினா.', 'Work and author: a match-the-following question in almost every paper.'],
+    items: [
+      { l: ['சிலப்பதிகாரம்', 'Silappathikaram'], v: ['இளங்கோவடிகள்', 'Ilango Adigal'], c: ['சிலப்பதிகாரம் – இளங்கோவடிகள். கண்ணகி, கோவலன் கதை. மூன்று காண்டங்கள்.', 'Silappathikaram – Ilango Adigal. The story of Kannagi and Kovalan. Three cantos.'] },
+      { l: ['மணிமேகலை', 'Manimekalai'], v: ['சீத்தலைச் சாத்தனார்', 'Seethalai Sathanar'], c: ['மணிமேகலை – சீத்தலைச் சாத்தனார். பௌத்த சமயக் காப்பியம்.', 'Manimekalai – Seethalai Sathanar. A Buddhist epic.'] },
+      { l: ['சீவக சிந்தாமணி', 'Seevaka Sinthamani'], v: ['திருத்தக்கதேவர்', 'Thiruthakka Thevar'], c: ['சீவக சிந்தாமணி – திருத்தக்கதேவர். "மணநூல்" என்றும் அழைக்கப்படும்.', 'Seevaka Sinthamani – Thiruthakka Thevar. Also called the "book of marriages".'] },
+      { l: ['வளையாபதி', 'Valayapathi'], v: ['ஆசிரியர் தெரியவில்லை', 'Author not known'], c: ['வளையாபதி: ஆசிரியர் பெயர் தெரியவில்லை. சமணக் காப்பியம்.', 'Valayapathi: the author is not known. A Jain epic.'] },
+      { l: ['குண்டலகேசி', 'Kundalakesi'], v: ['நாதகுத்தனார்', 'Nathakuthanar'], c: ['குண்டலகேசி – நாதகுத்தனார். பௌத்த சமயக் காப்பியம்.', 'Kundalakesi – Nathakuthanar. A Buddhist epic.'] }
+    ],
+    points: [['இரட்டைக் காப்பியங்கள்: சிலப்பதிகாரம், மணிமேகலை.', 'The twin epics: Silappathikaram and Manimekalai.'], ['சிலப்பதிகாரத்தின் காண்டங்கள்: புகார், மதுரை, வஞ்சி.', 'Cantos of Silappathikaram: Puhar, Madurai, Vanji.']],
+    trick: ['சி – ம – சீ – வ – கு.', 'Si – Ma – See – Va – Ku.'] },
+
+  { id: 'ettuthogai', s: 'T', u: '7', en: 'The eight anthologies', ta: 'எட்டுத்தொகை', kind: 'cards',
+    intro: ['சங்க இலக்கியம் = எட்டுத்தொகை + பத்துப்பாட்டு. எட்டுத்தொகை நூல்கள் எட்டு.', 'Sangam literature = Ettuthogai + Pathuppattu. Ettuthogai has eight works.'],
+    items: [
+      { l: ['நற்றிணை', 'Natrinai'], v: ['அகம்', 'Love'], c: ['நற்றிணை: அகநூல்.', 'Natrinai: a work on love (akam).'] },
+      { l: ['குறுந்தொகை', 'Kurunthogai'], v: ['அகம்', 'Love'], c: ['குறுந்தொகை: அகநூல். "நல்ல குறுந்தொகை".', 'Kurunthogai: akam. Praised as the "good Kurunthogai".'] },
+      { l: ['ஐங்குறுநூறு', 'Ainkurunuru'], v: ['அகம்', 'Love'], c: ['ஐங்குறுநூறு: அகநூல். 500 குறும்பாடல்கள்.', 'Ainkurunuru: akam. 500 short poems.'] },
+      { l: ['பதிற்றுப்பத்து', 'Pathitrupathu'], v: ['புறம்', 'Public life'], c: ['பதிற்றுப்பத்து: புறநூல். சேர மன்னர்களைப் பற்றியது.', 'Pathitrupathu: puram. About the Chera kings.'] },
+      { l: ['பரிபாடல்', 'Paripadal'], v: ['அகம் + புறம்', 'Both'], c: ['பரிபாடல்: அகமும் புறமும் கலந்த நூல்.', 'Paripadal: both akam and puram.'] },
+      { l: ['கலித்தொகை', 'Kalithogai'], v: ['அகம்', 'Love'], c: ['கலித்தொகை: அகநூல். "கற்றறிந்தார் ஏத்தும் கலி".', 'Kalithogai: akam.'] },
+      { l: ['அகநானூறு', 'Akananuru'], v: ['அகம்', 'Love'], c: ['அகநானூறு: அகநூல். 400 பாடல்கள். "நெடுந்தொகை".', 'Akananuru: akam. 400 poems. Also called Nedunthogai.'] },
+      { l: ['புறநானூறு', 'Purananuru'], v: ['புறம்', 'Public life'], c: ['புறநானூறு: புறநூல். 400 பாடல்கள். வீரம், கொடை பற்றியது.', 'Purananuru: puram. 400 poems on valour and giving.'] }
+    ],
+    points: [['அகநூல்கள் 5, புறநூல்கள் 2, இரண்டும் கலந்தது 1 (பரிபாடல்).', 'Akam works: 5. Puram works: 2. Both: 1 (Paripadal).']],
+    trick: ['பாடல்: "நற்றிணை நல்ல குறுந்தொகை ஐங்குறுநூறு ஒத்த பதிற்றுப்பத்து ஓங்கு பரிபாடல் கற்றறிந்தார் ஏத்தும் கலியோடு அகம் புறம் என்று இத்திறத்த எட்டுத்தொகை."', 'The old verse lists them in this same order: Natrinai, Kurunthogai, Ainkurunuru, Pathitrupathu, Paripadal, Kali, Akam, Puram.'] },
+
+  { id: 'kural', s: 'T', u: '7', en: 'Thirukkural: three parts', ta: 'திருக்குறள் – முப்பால்', kind: 'cards', note: 'T7',
+    intro: ['திருக்குறள்: 133 அதிகாரங்கள், 1330 குறட்பாக்கள், மூன்று பால்கள்.', 'Thirukkural: 133 chapters, 1330 couplets, three parts.'],
+    items: [
+      { l: ['அறத்துப்பால்', 'Virtue'], v: ['38', '38'], c: ['அறத்துப்பால்: 38 அதிகாரங்கள் (1 – 38).', 'Arathuppal (virtue): 38 chapters (1 – 38).'] },
+      { l: ['பொருட்பால்', 'Wealth'], v: ['70', '70'], c: ['பொருட்பால்: 70 அதிகாரங்கள் (39 – 108).', 'Porutpal (wealth): 70 chapters (39 – 108).'] },
+      { l: ['இன்பத்துப்பால்', 'Love'], v: ['25', '25'], c: ['இன்பத்துப்பால்: 25 அதிகாரங்கள் (109 – 133). 38 + 70 + 25 = 133.', 'Inbathuppal (love): 25 chapters (109 – 133). 38 + 70 + 25 = 133.'] }
+    ],
+    points: [['ஒவ்வொரு அதிகாரத்திலும் 10 குறள்கள்: 133 × 10 = 1330.', 'Each chapter has 10 couplets: 133 × 10 = 1330.']],
+    trick: ['38 – 70 – 25.', '38 – 70 – 25.'] }
+];
 
 </script>
 <script>
@@ -1866,14 +2101,52 @@ window.NOTES = {
     seat: ['உறுதியான குறிப்புகள் (ஓரம், சரியான இடம்) முதலில். "நடுவில்", "அடுத்து" குறிப்புகள் கடைசியில்.', 'Sure clues first (an end, an exact seat). "Between" and "next to" clues last.']
   };
 
+  // ---------- pictures for the study guides (data/guides.js): one step per item, revealed in turn ----------
+  function fit(text, base, room) { return Math.max(11, Math.min(base, Math.floor(room / (Math.max(1, text.length) * 0.62)))); }
+  function guideSteps(g, lang) {
+    var n = g.items.length, pick = function (p) { return p ? (lang === 'en' ? p[1] : p[0]) : ''; };
+    function draw(k) {                       // k items are revealed; item k-1 is the one being explained
+      var out = [];
+      g.items.forEach(function (it, i) {
+        var on = i < k, now = i === k - 1, fill = now ? HONEY : on ? SOFT : PAPER, lab = pick(it.l), sub = pick(it.v);
+        if (g.kind === 'timeline') {
+          var x = 60 + i * (520 / Math.max(1, n - 1));
+          if (i === 0) out.push(L('axis', 40, 110, 600, 110, { stroke: LINE, sw: 3 }));
+          out.push(C('d' + i, x, 110, now ? 11 : 7, now ? '#B07A1F' : on ? DEEP : LINE));
+          out.push(T('y' + i, x, 86, it.y, { size: 16, bold: 1, fill: on ? INK : MUTE, o: on ? 1 : 0.45 }));
+          out.push(T('l' + i, x, 144 + (i % 3) * 24, lab, { size: 13, fill: now ? '#7A5A12' : INK, bold: now, o: on ? 1 : 0 }));
+        } else if (g.kind === 'bands') {
+          var hb = 190 / n, y = 215 - (i + 1) * hb;
+          out.push(R('c' + i, 120, y + 2, 400, hb - 4, fill, { stroke: LINE }));
+          out.push(T('l' + i, 320, y + hb / 2 + 6, lab, { size: fit(lab, 18, 380), bold: now, o: on ? 1 : 0 }));
+        } else if (g.kind === 'row') {
+          var cx = 50 + i * (540 / Math.max(1, n - 1));
+          if (i === 0) out.push(C('sun', -40, 110, 70, HONEY, 0.7));
+          out.push(C('c' + i, cx, 110, it.r || 14, now ? '#B07A1F' : on ? MID : LINE));
+          out.push(T('l' + i, cx, i % 2 ? 190 : 168, lab, { size: 13, bold: now, o: on ? 1 : 0 }));
+        } else {
+          var cols = n <= 4 ? n : n <= 6 ? 3 : 4, rows = Math.ceil(n / cols), cw = 600 / cols, ch = Math.min(100, 216 / rows);
+          var bx = 20 + (i % cols) * cw, by = (H - rows * ch) / 2 + Math.floor(i / cols) * ch;
+          out.push(R('c' + i, bx + 5, by + 5, cw - 10, ch - 10, fill, { stroke: LINE, rx: 12 }));
+          out.push(T('l' + i, bx + cw / 2, by + ch / 2 + (sub ? -4 : 7), lab, { size: fit(lab, cols <= 3 ? 20 : 17, cw - 24), bold: 1, o: on ? 1 : 0.35 }));
+          if (sub) out.push(T('v' + i, bx + cw / 2, by + ch / 2 + 22, sub, { size: fit(sub, /^[\d ×=–+-]+$/.test(sub) ? 20 : 15, cw - 24), bold: /^[\d ×=–+-]+$/.test(sub), fill: now ? '#7A5A12' : DEEP, o: on ? 1 : 0 }));
+        }
+      });
+      return out;
+    }
+    var steps = [{ cap: g.intro, items: draw(0) }];
+    g.items.forEach(function (it, i) { steps.push({ cap: it.c, items: draw(i + 1) }); });
+    return steps;
+  }
+
   // ---------- player ----------
   var NUM = { x: 1, y: 1, w: 1, h: 1, cx: 1, cy: 1, r: 1, x1: 1, y1: 1, x2: 1, y2: 1, o: 1, size: 1 };
   var ATTR = { w: 'width', h: 'height', o: 'opacity', size: 'font-size', sw: 'stroke-width', anchor: 'text-anchor', bold: 'font-weight', dash: 'stroke-dasharray', pts: 'points' };
   var TAG = { rect: 'rect', text: 'text', circle: 'circle', line: 'line', poly: 'polygon' };
   function setAttr(node, k, v) { if (k === 's') node.textContent = v; else if (k !== 'k' && k !== 't') node.setAttribute(ATTR[k] || k, v); }
 
-  function mount(host, id, lang) {
-    var steps = V[id]; if (!steps) return false;
+  function mount(host, id, lang) { return V[id] ? mountSteps(host, V[id], lang) : false; }
+  function mountSteps(host, steps, lang) {
     var still = root.matchMedia && root.matchMedia('(prefers-reduced-motion: reduce)').matches;
     var svg = document.createElementNS(NS, 'svg'); svg.setAttribute('viewBox', '0 0 ' + W + ' ' + H); svg.setAttribute('class', 'viz-stage'); svg.setAttribute('role', 'img');
     var capTa = document.createElement('div'), capEn = document.createElement('div'), dots = document.createElement('div');
@@ -1934,7 +2207,7 @@ window.NOTES = {
     return true;
   }
 
-  var api = { mount: mount, has: function (id) { return !!V[id]; }, steps: V, trick: TRICK };
+  var api = { mount: mount, mountGuide: function (host, g, lang) { return mountSteps(host, guideSteps(g, lang), lang); }, guideSteps: guideSteps, has: function (id) { return !!V[id]; }, steps: V, trick: TRICK };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   root.MATHS_VIZ = api;
 })(typeof window !== 'undefined' ? window : globalThis);
@@ -2494,9 +2767,9 @@ window.NOTES = {
 (function () {
   'use strict';
   var C = window.Core, el = C.el;
-  var NAV = [['today', 'Today'], ['practice', 'Practice questions'], ['lessons', 'Maths lessons'], ['mistakes', 'Mistakes'], ['mock', 'Mock test'], ['progress', 'Progress']];
+  var NAV = [['today', 'Today'], ['practice', 'Practice questions'], ['guides', 'Study guides'], ['lessons', 'Maths lessons'], ['mistakes', 'Mistakes'], ['mock', 'Mock test'], ['progress', 'Progress']];
   var WHY = { dk: 'I didn\'t know it', cf: 'I got confused', cl: 'Careless mistake', tm: 'Ran out of time' };
-  var view = { name: 'today', sec: 'G', lesson: 'simp', note: '' };
+  var view = { name: 'today', sec: 'G', lesson: 'simp', note: '', guide: '' };
 
   function go(name, extra) { view.name = name; if (extra) Object.keys(extra).forEach(function (k) { view[k] = extra[k]; }); render(); window.scrollTo(0, 0); }
   function back() { render(); window.scrollTo(0, 0); }
@@ -2523,7 +2796,7 @@ window.NOTES = {
     var langSel = el('select', { id: 'lang', onchange: function (e) { S.lang = e.target.value; C.save(); } }, [['both', 'Tamil + English'], ['ta', 'Tamil only'], ['en', 'English where available']].map(function (o) {
       return el('option', { value: o[0], selected: S.lang === o[0] }, [o[1]]);
     }));
-    var body = ({ today: today, practice: practice, lessons: lessons, mistakes: mistakes, mock: mock, progress: progress })[view.name]();
+    var body = ({ today: today, practice: practice, guides: guides, lessons: lessons, mistakes: mistakes, mock: mock, progress: progress })[view.name]();
     app.innerHTML = '';
     app.appendChild(el('div', { class: 'shell' }, [
       el('aside', { class: 'side' }, [
@@ -2727,6 +3000,40 @@ window.NOTES = {
     return [
       el('div', { class: 'head' }, [el('div', null, [el('h1', { class: 'page-title', text: 'Maths lessons' }), el('div', { class: 'muted', text: 'Watch the picture, remember one rule, then practise.' })]), examPill()]),
       el('div', { class: 'row top' }, [list, lesson])
+    ];
+  }
+
+  // ---------- Study guides: a picture, a few lines to remember, then practice on that unit ----------
+  function guides() {
+    var S = C.state(), lang = S.lang || 'both', all = window.GUIDES || [];
+    var g = all.filter(function (x) { return x.id === view.guide; })[0] || all[0];
+    var list = el('nav', { class: 'types', 'aria-label': 'Guides' }, [['T', 'Tamil'], ['G', 'General Studies']].reduce(function (acc, sec) {
+      acc.push(el('div', { class: 'types-head', text: sec[1] }));
+      all.filter(function (x) { return x.s === sec[0]; }).forEach(function (x) {
+        acc.push(el('button', { type: 'button', class: 'type' + (x.id === g.id ? ' on' : ''), 'aria-current': x.id === g.id ? 'true' : null, onclick: function () { go('guides', { guide: x.id }); } },
+          [el('span', { class: 'type-en', text: lang === 'en' ? x.en : x.ta, lang: lang === 'en' ? 'en' : 'ta' })]));
+      });
+      return acc;
+    }, []).concat([el('div', { class: 'types-head', text: 'Maths' }),
+      el('button', { type: 'button', class: 'type', onclick: function () { go('lessons'); } }, [el('span', { class: 'type-en', text: 'All 18 maths lessons' })])]));
+    var stage = el('div', { class: 'viz' }); MATHS_VIZ.mountGuide(stage, g, lang);
+    var unit = TAX.sections[g.s].units[g.u], N = g.note && window.NOTES ? NOTES[g.note] : null, has = C.pool(g.s, g.u).length;
+    var page = el('section', { class: 'lesson' }, [
+      el('div', { class: 'lesson-head' }, [el('h2', { class: 'lesson-title', text: g.en }), el('div', { class: 'lesson-ta', lang: 'ta', text: g.ta })]),
+      card('', [el('h3', { text: 'See it step by step' }), el('div', { class: 'muted', text: 'Press Next. One new fact appears each time.' }), stage]),
+      card('', [el('h3', { text: 'Remember' })].concat(g.points.map(function (p) { return el('div', { class: 'formula' }, one(p, 'f-ta')); }))),
+      el('section', { class: 'card warm' }, [el('h3', { class: 'trick-title', text: 'Memory aid' })].concat(one(g.trick, 'trick'))),
+      N ? fold(N.title, [table(N.head, N.rows.map(function (r) { return [el('span', { text: r[0] }), el('span', { text: r[1] })]; }), 'notes')]) : null,
+      has ? card('', [el('div', { class: 'try' }, [
+        el('button', { type: 'button', class: 'btn primary big', onclick: function () {
+          Quiz.start({ title: unit.en, items: C.pickUnit(g.s, g.u, 10), onExit: function () { go('guides'); }, doneLabel: 'Back to the guide' });
+        }, text: 'Try 10 questions' }),
+        el('div', { class: 'muted', text: 'From the unit "' + unit.en + '".' })
+      ])]) : null
+    ]);
+    return [
+      el('div', { class: 'head' }, [el('div', null, [el('h1', { class: 'page-title', text: 'Study guides' }), el('div', { class: 'muted', text: 'Learn a topic with a picture first, then practise it.' })]), examPill()]),
+      el('div', { class: 'row top' }, [list, page])
     ];
   }
 
