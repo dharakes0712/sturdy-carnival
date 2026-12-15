@@ -15,14 +15,18 @@
 
 Changes made to both: converted to one data format; questions with missing options, duplicate options,
 unreadable formula markup or duplicates removed; simple formula markup in explanations turned into plain text;
-the Group 1 level test and option E ("none of the above") left out. No answer key was changed.
+the Group 1 level test and option E ("none of the above") left out. After checking against TNPSC's final keys,
+three answers were changed and eight questions removed (`data/bank-fixes.js`).
+
+3. **Official TNPSC question papers** (tnpsc.gov.in), Group 4 2012, 2016, 2018, 2019 and VAO 2016, delivered through the
+   question feed. Wording and answer keys belong to the Tamil Nadu Public Service Commission; used for non-commercial exam practice.
 
 Because of these licences, `data/bank-open-g4.js` and `data/bank-youth.js` stay under their original licences,
 this app must not be sold, and any shared copy must keep this file.
 
 ## Font
 
-Mukta Malar by Ek Type, SIL Open Font License 1.1 (see `fonts/OFL.txt`).
+Hind Madurai by Indian Type Foundry, SIL Open Font License 1.1 (see `fonts/OFL.txt`).
 
 ## App code and maths lessons
 
