@@ -1,7 +1,16 @@
 {
  "v": 1,
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "files": [
+  {
+   "id": "ca-2026-04",
+   "path": "ca-2026-04.json",
+   "kind": "current-affairs",
+   "date": "2026-12-16",
+   "n": 50,
+   "rev": 2,
+   "hash": "895646df169d4a73"
+  },
   {
    "id": "ca-2026-12-15",
    "path": "ca-2026-12-15.json",
