@@ -3,13 +3,103 @@
  "updated": "2026-12-16",
  "files": [
   {
+   "id": "ca-2026-01",
+   "path": "ca-2026-01.json",
+   "kind": "current-affairs",
+   "date": "2026-12-16",
+   "n": 115,
+   "rev": 1,
+   "hash": "fbf3223bf9e5232c"
+  },
+  {
+   "id": "ca-2026-02",
+   "path": "ca-2026-02.json",
+   "kind": "current-affairs",
+   "date": "2026-12-16",
+   "n": 108,
+   "rev": 1,
+   "hash": "2ea8fb9622003fec"
+  },
+  {
+   "id": "ca-2026-03",
+   "path": "ca-2026-03.json",
+   "kind": "current-affairs",
+   "date": "2026-12-16",
+   "n": 95,
+   "rev": 1,
+   "hash": "eb32d9b071d551fa"
+  },
+  {
    "id": "ca-2026-04",
    "path": "ca-2026-04.json",
    "kind": "current-affairs",
    "date": "2026-12-16",
-   "n": 50,
-   "rev": 2,
-   "hash": "895646df169d4a73"
+   "n": 111,
+   "rev": 3,
+   "hash": "e16ddc6666403aaa"
+  },
+  {
+   "id": "ca-2026-05",
+   "path": "ca-2026-05.json",
+   "kind": "current-affairs",
+   "date": "2026-12-16",
+   "n": 109,
+   "rev": 1,
+   "hash": "8dd39fc9773d3cd3"
+  },
+  {
+   "id": "ca-2026-06",
+   "path": "ca-2026-06.json",
+   "kind": "current-affairs",
+   "date": "2026-12-16",
+   "n": 95,
+   "rev": 1,
+   "hash": "2ac7227c75ce08e1"
+  },
+  {
+   "id": "ca-2026-07",
+   "path": "ca-2026-07.json",
+   "kind": "current-affairs",
+   "date": "2026-12-16",
+   "n": 89,
+   "rev": 1,
+   "hash": "50439751072c9962"
+  },
+  {
+   "id": "ca-2026-08",
+   "path": "ca-2026-08.json",
+   "kind": "current-affairs",
+   "date": "2026-12-16",
+   "n": 98,
+   "rev": 1,
+   "hash": "5453b0b8e6658f9f"
+  },
+  {
+   "id": "ca-2026-09",
+   "path": "ca-2026-09.json",
+   "kind": "current-affairs",
+   "date": "2026-12-16",
+   "n": 97,
+   "rev": 1,
+   "hash": "3aeed4c9cd72e2e0"
+  },
+  {
+   "id": "ca-2026-10",
+   "path": "ca-2026-10.json",
+   "kind": "current-affairs",
+   "date": "2026-12-16",
+   "n": 96,
+   "rev": 1,
+   "hash": "d3c096171d28e2d2"
+  },
+  {
+   "id": "ca-2026-11",
+   "path": "ca-2026-11.json",
+   "kind": "current-affairs",
+   "date": "2026-12-16",
+   "n": 113,
+   "rev": 1,
+   "hash": "f4d9f9351c200de3"
   },
   {
    "id": "ca-2026-12-15",

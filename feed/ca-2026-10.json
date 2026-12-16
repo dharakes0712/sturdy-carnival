@@ -1,0 +1,2695 @@
+{
+ "id": "ca-2026-10",
+ "kind": "current-affairs",
+ "date": "2026-12-16",
+ "questions": [
+  {
+   "id": "CA-202610-01",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "விரிவுபடுத்தப்பட்ட ‘வெற்றிப் பயணம்’ திட்டத்தைத் தமிழ்நாடு முதலமைச்சர் 2 அக்டோபர் 2026 அன்று எங்கு தொடங்கி வைத்தார்?",
+   "qe": "Where did the Tamil Nadu Chief Minister launch the expanded Vettri Payanam scheme on 2 October 2026?",
+   "o": [
+    "தாம்பரம், செங்கல்பட்டு",
+    "மாட்டுத்தாவணி, மதுரை",
+    "கோயம்பேடு, சென்னை",
+    "காந்திபுரம், கோயம்புத்தூர்"
+   ],
+   "oe": [
+    "Tambaram, Chengalpattu",
+    "Mattuthavani, Madurai",
+    "Koyambedu, Chennai",
+    "Gandhipuram, Coimbatore"
+   ],
+   "a": 2,
+   "x": "விரிவுபடுத்தப்பட்ட வெற்றிப் பயணம் திட்டம் 2 அக்டோபர் 2026 அன்று சென்னை கோயம்பேட்டில் தொடங்கப்பட்டது.",
+   "xe": "The expanded Vettri Payanam scheme was launched on 2 October 2026 at Koyambedu, Chennai.",
+   "src": "CA",
+   "ca": 1,
+   "d": "2 October 2026",
+   "ref": "TNPSC Thervupettagam monthly summary, October 2026"
+  },
+  {
+   "id": "CA-202610-02",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "தகுதியுள்ள மணப்பெண்களுக்கு 8 கிராம், 22 காரட் தங்க நாணயமும் பட்டுச் சேலையும் வழங்கத் தமிழ்நாடு அரசு தொடங்கிய திட்டம் எது?",
+   "qe": "Which scheme did the Tamil Nadu government launch to give an 8-gram, 22-carat gold coin and a silk sari to eligible brides?",
+   "o": [
+    "வெற்றி 150 திட்டம்",
+    "அண்ணன் சீர் திட்டம்",
+    "வெற்றிப் பயணம் திட்டம்",
+    "அன்னபூரணி சூப்பர் சிக்ஸ் திட்டம்"
+   ],
+   "oe": [
+    "Vetri 150 scheme",
+    "Annan Seer scheme",
+    "Vettri Payanam scheme",
+    "Annapoorani Super Six scheme"
+   ],
+   "a": 1,
+   "x": "‘அண்ணன் சீர்’ திட்டத்தின் கீழ் தகுதியுள்ள மணப்பெண்களுக்கு 8 கிராம், 22 காரட் தங்க நாணயமும் பட்டுச் சேலையும் வழங்கப்படும்.",
+   "xe": "Under the Annan Seer scheme, eligible brides get an 8-gram, 22-carat gold coin and a silk sari.",
+   "src": "CA",
+   "ca": 1,
+   "d": "October 2026",
+   "ref": "TNPSC Thervupettagam monthly summary, October 2026"
+  },
+  {
+   "id": "CA-202610-03",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "தமிழ்நாடு தனது வனப் படையை வலுப்படுத்த ஐந்து ஆண்டுகளில் (2026–27 முதல் 2030–31 வரை) எவ்வளவு தொகை செலவிட உள்ளது?",
+   "qe": "How much will Tamil Nadu spend over five years (2026–27 to 2030–31) to strengthen its forest force?",
+   "o": [
+    "₹100.72 கோடி",
+    "₹50.36 கோடி",
+    "₹250.50 கோடி",
+    "₹410.25 கோடி"
+   ],
+   "oe": [
+    "₹100.72 crore",
+    "₹50.36 crore",
+    "₹250.50 crore",
+    "₹410.25 crore"
+   ],
+   "a": 0,
+   "x": "வனப் படையை வலுப்படுத்த 2026–27 முதல் 2030–31 வரை ஐந்து ஆண்டுகளில் ₹100.72 கோடி செலவிடப்படும்.",
+   "xe": "₹100.72 crore will be spent over five years from 2026–27 to 2030–31 to strengthen the forest force.",
+   "src": "CA",
+   "ca": 1,
+   "d": "October 2026",
+   "ref": "TNPSC Thervupettagam monthly summary, October 2026"
+  },
+  {
+   "id": "CA-202610-04",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "சுமார் 3,000 ஆண்டுகள் பழமையானதாகக் கருதப்படும் எழுத்து முறை கண்டறியப்பட்ட தெலுங்கனூர் எந்த மாவட்டத்தில் உள்ளது?",
+   "qe": "Thelunganur, where a possible 3,000-year-old writing system was discovered, is in which district?",
+   "o": [
+    "தருமபுரி",
+    "ஈரோடு",
+    "கிருஷ்ணகிரி",
+    "சேலம்"
+   ],
+   "oe": [
+    "Dharmapuri",
+    "Erode",
+    "Krishnagiri",
+    "Salem"
+   ],
+   "a": 3,
+   "x": "தெலுங்கனூர் சேலம் மாவட்டத்தில் மேட்டூர் அணைக்கு அருகில் உள்ளது.",
+   "xe": "Thelunganur is near the Mettur Dam in Salem district.",
+   "src": "CA",
+   "ca": 1,
+   "d": "October 2026",
+   "ref": "TNPSC Thervupettagam monthly summary, October 2026"
+  },
+  {
+   "id": "CA-202610-05",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "தெலுங்கனூர் கண்டுபிடிப்பு குறித்த பின்வரும் கூற்றுகளில் சரியானவை எவை?\n(i) தெலுங்கனூர் மேட்டூர் அணைக்கு அருகில் உள்ளது.\n(ii) அங்கு கண்டறியப்பட்ட எழுத்து முறை சுமார் 3,000 ஆண்டுகள் பழமையானதாக இருக்கலாம்.",
+   "qe": "Which of the following statements about the Thelunganur discovery are correct?\n(i) Thelunganur is near the Mettur Dam.\n(ii) The writing system found there is possibly about 3,000 years old.",
+   "o": [
+    "(i) மட்டும்",
+    "(ii) மட்டும்",
+    "(i) மற்றும் (ii) இரண்டும்",
+    "(i), (ii) இரண்டும் அல்ல"
+   ],
+   "oe": [
+    "(i) only",
+    "(ii) only",
+    "Both (i) and (ii)",
+    "Neither (i) nor (ii)"
+   ],
+   "a": 2,
+   "x": "சேலம் மாவட்டம் மேட்டூர் அணைக்கு அருகிலுள்ள தெலுங்கனூரில் சுமார் 3,000 ஆண்டுகள் பழமையானதாகக் கருதப்படும் எழுத்து முறை கண்டறியப்பட்டது.",
+   "xe": "A possible 3,000-year-old writing system was discovered at Thelunganur near the Mettur Dam in Salem district.",
+   "src": "CA",
+   "ca": 1,
+   "d": "October 2026",
+   "ref": "TNPSC Thervupettagam monthly summary, October 2026"
+  },
+  {
+   "id": "CA-202610-06",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "தேசிய எய்ட்ஸ் கட்டுப்பாட்டுத் திட்டத்தின் ஐந்தாம் கட்டத்தின் (NACP-V) எந்த இலக்கைத் தமிழ்நாடு செப்டம்பர் 2026 இல் அடைந்தது?",
+   "qe": "Which target of the National AIDS Control Programme Phase V (NACP-V) did Tamil Nadu achieve in September 2026?",
+   "o": [
+    "90-90-90",
+    "95-95-95",
+    "80-80-80",
+    "75-75-75"
+   ],
+   "oe": [
+    "90-90-90",
+    "95-95-95",
+    "80-80-80",
+    "75-75-75"
+   ],
+   "a": 1,
+   "x": "தமிழ்நாடு NACP-V இன் 95-95-95 இலக்கை செப்டம்பர் 2026 இல் அடைந்தது.",
+   "xe": "Tamil Nadu achieved the NACP-V target of 95-95-95 in September 2026.",
+   "src": "CA",
+   "ca": 1,
+   "d": "September 2026",
+   "ref": "TNPSC Thervupettagam monthly summary, October 2026"
+  },
+  {
+   "id": "CA-202610-07",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "தமிழ்நாட்டில், பெற்றோர் இருவரையும் இழந்த HIV பாதிப்புடன் வாழும் குழந்தைகளுக்கு உயர்த்தப்பட்ட மாத நிதியுதவி எவ்வளவு?",
+   "qe": "In Tamil Nadu, what is the enhanced monthly assistance for children living with HIV who have lost both parents?",
+   "o": [
+    "₹3,000",
+    "₹2,000",
+    "₹1,000",
+    "₹5,000"
+   ],
+   "oe": [
+    "₹3,000",
+    "₹2,000",
+    "₹1,000",
+    "₹5,000"
+   ],
+   "a": 0,
+   "x": "பெற்றோர் இருவரையும் இழந்த குழந்தைகளுக்கு மாதம் ₹3,000; ஒரு பெற்றோரை இழந்த குழந்தைகளுக்கு மாதம் ₹2,000.",
+   "xe": "Children who have lost both parents get ₹3,000 a month; those who have lost one parent get ₹2,000.",
+   "src": "CA",
+   "ca": 1,
+   "d": "October 2026",
+   "ref": "TNPSC Thervupettagam monthly summary, October 2026"
+  },
+  {
+   "id": "CA-202610-08",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "HIV/எய்ட்ஸால் பாதிக்கப்பட்ட குழந்தைகளுக்கான தமிழ்நாட்டின் மாத நிதியுதவி குறித்த கூற்றுகளில் சரியானவை எவை?\n(i) பெற்றோர் இருவரையும் இழந்த HIV பாதிப்புள்ள குழந்தைகளுக்கு மாதம் ₹3,000 வழங்கப்படும்.\n(ii) ஒரு பெற்றோரை இழந்த குழந்தைகளுக்கு மாதம் ₹1,000 வழங்கப்படும்.",
+   "qe": "Which of the following statements about Tamil Nadu's monthly assistance for children affected by HIV/AIDS are correct?\n(i) Children living with HIV who have lost both parents get ₹3,000 a month.\n(ii) Children who have lost one parent get ₹1,000 a month.",
+   "o": [
+    "(ii) மட்டும்",
+    "(i) மற்றும் (ii) இரண்டும்",
+    "(i), (ii) இரண்டும் அல்ல",
+    "(i) மட்டும்"
+   ],
+   "oe": [
+    "(ii) only",
+    "Both (i) and (ii)",
+    "Neither (i) nor (ii)",
+    "(i) only"
+   ],
+   "a": 3,
+   "x": "ஒரு பெற்றோரை இழந்த குழந்தைகளுக்கு மாதம் ₹2,000 வழங்கப்படும்; ₹1,000 அல்ல. எனவே (i) மட்டும் சரி.",
+   "xe": "Children who have lost one parent get ₹2,000 a month, not ₹1,000. So only (i) is correct.",
+   "src": "CA",
+   "ca": 1,
+   "d": "October 2026",
+   "ref": "TNPSC Thervupettagam monthly summary, October 2026"
+  },
+  {
+   "id": "CA-202610-09",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "பின்வரும் கூற்றுகளில் சரியானவை எவை?\n(i) தமிழ்நாட்டைக் குறைக்கடத்தி மற்றும் மேம்பட்ட மின்னணு உற்பத்தி மையமாக்க ‘TN Semiconductor Ecosystem Scheme 2026’ தொடங்கப்பட்டது.\n(ii) தமிழ்நாடு ‘மின்கல ஆற்றல் சேமிப்பு அமைப்புகள் (BESS) கொள்கை, 2026’-ஐ அறிமுகப்படுத்தியது.",
+   "qe": "Which of the following statements are correct?\n(i) The TN Semiconductor Ecosystem Scheme 2026 was launched to make Tamil Nadu a leading semiconductor and advanced electronics manufacturing hub.\n(ii) Tamil Nadu introduced the Tamil Nadu Battery Energy Storage Systems (BESS) Policy, 2026.",
+   "o": [
+    "(i) மட்டும்",
+    "(ii) மட்டும்",
+    "(i) மற்றும் (ii) இரண்டும்",
+    "(i), (ii) இரண்டும் அல்ல"
+   ],
+   "oe": [
+    "(i) only",
+    "(ii) only",
+    "Both (i) and (ii)",
+    "Neither (i) nor (ii)"
+   ],
+   "a": 2,
+   "x": "இரண்டும் சரி. குறைக்கடத்தித் திட்டம் முதலீடுகளை ஈர்க்கவும் நோக்கம் கொண்டது; BESS கொள்கை, 2026-உம் அறிமுகப்படுத்தப்பட்டது.",
+   "xe": "Both are correct. The semiconductor scheme also aims to attract investments, and the BESS Policy, 2026 was introduced.",
+   "src": "CA",
+   "ca": 1,
+   "d": "October 2026",
+   "ref": "TNPSC Thervupettagam monthly summary, October 2026"
+  },
+  {
+   "id": "CA-202610-10",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "தமிழ்நாடு முதலமைச்சர் திறந்து வைத்த நூலகம் மற்றும் அறிவியல் மையமான ‘பெரியார் அறிவுலகம்’ எங்கு அமைந்துள்ளது?",
+   "qe": "Where is Periyar Arivulagam, the library and science centre inaugurated by the Tamil Nadu Chief Minister, located?",
+   "o": [
+    "ஈரோடு",
+    "காந்திபுரம், கோயம்புத்தூர்",
+    "திருச்சிராப்பள்ளி",
+    "மதுரை"
+   ],
+   "oe": [
+    "Erode",
+    "Gandhipuram, Coimbatore",
+    "Tiruchirappalli",
+    "Madurai"
+   ],
+   "a": 1,
+   "x": "பெரியார் அறிவுலகம் என்ற நூலகம் மற்றும் அறிவியல் மையம் கோயம்புத்தூர் காந்திபுரத்தில் திறக்கப்பட்டது.",
+   "xe": "Periyar Arivulagam, a library and science centre, was inaugurated at Gandhipuram, Coimbatore.",
+   "src": "CA",
+   "ca": 1,
+   "d": "October 2026",
+   "ref": "TNPSC Thervupettagam monthly summary, October 2026"
+  },
+  {
+   "id": "CA-202610-11",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "‘காசநோய் இல்லா ஊராட்சி’ முன்னெடுப்பின் கீழ் 2025 ஆம் ஆண்டுக்குத் தமிழ்நாட்டில் எத்தனை கிராம ஊராட்சிகள் காசநோய் இல்லாதவை என அறிவிக்கப்பட்டன?",
+   "qe": "How many Gram Panchayats in Tamil Nadu were declared TB-free for 2025 under the TB Free Panchayat initiative?",
+   "o": [
+    "2,390",
+    "1,150",
+    "4,720",
+    "6,480"
+   ],
+   "oe": [
+    "2,390",
+    "1,150",
+    "4,720",
+    "6,480"
+   ],
+   "a": 0,
+   "x": "தமிழ்நாட்டில் மொத்தம் 2,390 கிராம ஊராட்சிகள் 2025 ஆம் ஆண்டுக்குக் காசநோய் இல்லாதவை என அறிவிக்கப்பட்டன.",
+   "xe": "A total of 2,390 Gram Panchayats in Tamil Nadu were declared TB-free for 2025.",
+   "src": "CA",
+   "ca": 1,
+   "d": "October 2026",
+   "ref": "TNPSC Thervupettagam monthly summary, October 2026"
+  },
+  {
+   "id": "CA-202610-12",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "தமிழ்நாட்டின் முதல் விஸ்டாடோம் (Vistadome) பெட்டி எந்த ரயிலில் அறிமுகப்படுத்தப்படுகிறது?",
+   "qe": "On which train is Tamil Nadu's first Vistadome coach being introduced?",
+   "o": [
+    "சென்னை–மதுரை வைகை எக்ஸ்பிரஸ்",
+    "சென்னை–கோயம்புத்தூர் கோவை எக்ஸ்பிரஸ்",
+    "சென்னை–செங்கோட்டை பொதிகை எக்ஸ்பிரஸ்",
+    "மதுரை–குருவாயூர் எக்ஸ்பிரஸ்"
+   ],
+   "oe": [
+    "Chennai–Madurai Vaigai Express",
+    "Chennai–Coimbatore Kovai Express",
+    "Chennai–Sengottai Pothigai Express",
+    "Madurai–Guruvayur Express"
+   ],
+   "a": 3,
+   "x": "தெற்கு ரயில்வே 22 அக்டோபர் 2026 முதல் மதுரை–குருவாயூர் எக்ஸ்பிரஸில் தமிழ்நாட்டின் முதல் விஸ்டாடோம் பெட்டியைச் சோதனை அடிப்படையில் அறிமுகப்படுத்துகிறது.",
+   "xe": "Southern Railway is introducing Tamil Nadu's first Vistadome coach on the Madurai–Guruvayur Express from 22 October 2026 on a trial basis.",
+   "src": "CA",
+   "ca": 1,
+   "d": "22 October 2026",
+   "ref": "TNPSC Thervupettagam monthly summary, October 2026"
+  },
+  {
+   "id": "CA-202610-13",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "தமிழ்நாட்டின் முதல் விஸ்டாடோம் பெட்டி குறித்த கூற்றுகளில் சரியானவை எவை?\n(i) அதைத் தெற்கு ரயில்வே 22 அக்டோபர் 2026 முதல் அறிமுகப்படுத்துகிறது.\n(ii) அது 31 மார்ச் 2027 வரை சோதனை அடிப்படையில் இயக்கப்படும்.",
+   "qe": "Which of the following statements about Tamil Nadu's first Vistadome coach are correct?\n(i) Southern Railway is introducing it from 22 October 2026.\n(ii) It will run on a trial basis until 31 March 2027.",
+   "o": [
+    "(ii) மட்டும்",
+    "(i) மற்றும் (ii) இரண்டும்",
+    "(i) மட்டும்",
+    "(i), (ii) இரண்டும் அல்ல"
+   ],
+   "oe": [
+    "(ii) only",
+    "Both (i) and (ii)",
+    "(i) only",
+    "Neither (i) nor (ii)"
+   ],
+   "a": 2,
+   "x": "சோதனை இயக்கம் 16 ஜனவரி 2027 வரை மட்டுமே; 31 மார்ச் 2027 வரை அல்ல. எனவே (i) மட்டும் சரி.",
+   "xe": "The trial runs only until 16 January 2027, not 31 March 2027. So only (i) is correct.",
+   "src": "CA",
+   "ca": 1,
+   "d": "22 October 2026",
+   "ref": "TNPSC Thervupettagam monthly summary, October 2026"
+  },
+  {
+   "id": "CA-202610-14",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "20 அக்டோபர் 2026 அன்று தமிழ்நாடு அரசு ஒப்புதல் அளித்த ‘வெற்றி 150’ திட்டத்தின் நோக்கம் என்ன?",
+   "qe": "What is the aim of the Vetri 150 scheme sanctioned by the Tamil Nadu government on 20 October 2026?",
+   "o": [
+    "கல்லூரி மாணவர்களுக்கு இலவச மடிக்கணினி வழங்குதல்",
+    "நலிவுற்ற கிராமப்புறக் குடும்பங்களுக்குக் கூடுதல் வேலைவாய்ப்பு வழங்குதல்",
+    "நகர்ப்புற ஏழைகளுக்கு இலவச வீடுகள் கட்டித் தருதல்",
+    "சிறு விவசாயிகளின் பயிர்க் கடன்களைத் தள்ளுபடி செய்தல்"
+   ],
+   "oe": [
+    "Giving free laptops to college students",
+    "Providing additional employment to vulnerable rural households",
+    "Building free houses for the urban poor",
+    "Waiving crop loans of small farmers"
+   ],
+   "a": 1,
+   "x": "நலிவுற்ற கிராமப்புறக் குடும்பங்களுக்குக் கூடுதல் வேலைவாய்ப்பு வழங்க ‘வெற்றி 150’ திட்டத்திற்கு 20 அக்டோபர் 2026 அன்று ஒப்புதல் அளிக்கப்பட்டது.",
+   "xe": "The Vetri 150 scheme was sanctioned on 20 October 2026 to provide additional employment to vulnerable rural households.",
+   "src": "CA",
+   "ca": 1,
+   "d": "20 October 2026",
+   "ref": "TNPSC Thervupettagam monthly summary, October 2026"
+  },
+  {
+   "id": "CA-202610-15",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "மறுசீரமைக்கப்பட்ட தமிழ்நாடு ரியல் எஸ்டேட் ஒழுங்குமுறை ஆணையத்தின் (TNRERA) தலைவராக நியமிக்கப்பட்ட ஓய்வுபெற்ற IAS அதிகாரி யார்?",
+   "qe": "Which retired IAS officer was appointed chairperson of the reconstituted Tamil Nadu Real Estate Regulatory Authority (TNRERA)?",
+   "o": [
+    "கே. பணீந்திர ரெட்டி",
+    "வெ. இறையன்பு",
+    "கே. சண்முகம்",
+    "கிரிஜா வைத்தியநாதன்"
+   ],
+   "oe": [
+    "K. Phanindra Reddy",
+    "V. Irai Anbu",
+    "K. Shanmugam",
+    "Girija Vaidyanathan"
+   ],
+   "a": 0,
+   "x": "தமிழ்நாடு அரசு TNRERA-வை மறுசீரமைத்து, ஓய்வுபெற்ற IAS அதிகாரி கே. பணீந்திர ரெட்டியை அதன் தலைவராக நியமித்தது.",
+   "xe": "The Tamil Nadu government reconstituted TNRERA and appointed retired IAS officer K. Phanindra Reddy as its chairperson.",
+   "src": "CA",
+   "ca": 1,
+   "d": "October 2026",
+   "ref": "TNPSC Thervupettagam monthly summary, October 2026"
+  },
+  {
+   "id": "CA-202610-16",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "1 அக்டோபர் 2026 முதல் தமிழ்நாடு சட்டமன்ற உறுப்பினர்களின் மாத ஊதியம் மற்றும் படிகள் எத்தனை சதவீதம் உயர்த்தப்பட்டன?",
+   "qe": "By what percentage were the monthly emoluments of Tamil Nadu MLAs increased from 1 October 2026?",
+   "o": [
+    "25%",
+    "40%",
+    "100%",
+    "71%"
+   ],
+   "oe": [
+    "25%",
+    "40%",
+    "100%",
+    "71%"
+   ],
+   "a": 3,
+   "x": "மாதத் தொகை ₹1.05 லட்சத்திலிருந்து ₹1.80 லட்சமாக, அதாவது 71% உயர்த்தப்பட்டது.",
+   "xe": "The monthly emoluments rose from ₹1.05 lakh to ₹1.80 lakh, an increase of 71%.",
+   "src": "CA",
+   "ca": 1,
+   "d": "1 October 2026",
+   "ref": "TNPSC Thervupettagam monthly summary, October 2026"
+  },
+  {
+   "id": "CA-202610-17",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "1 அக்டோபர் 2026 முதல் தமிழ்நாடு சட்டமன்ற உறுப்பினர்களின் மாத ஊதியம் மற்றும் படிகள் எவ்வளவாக உயர்த்தப்பட்டன?",
+   "qe": "To what amount were the monthly emoluments of Tamil Nadu MLAs raised from 1 October 2026?",
+   "o": [
+    "₹1.05 லட்சம்",
+    "₹1.50 லட்சம்",
+    "₹1.80 லட்சம்",
+    "₹2.50 லட்சம்"
+   ],
+   "oe": [
+    "₹1.05 lakh",
+    "₹1.50 lakh",
+    "₹1.80 lakh",
+    "₹2.50 lakh"
+   ],
+   "a": 2,
+   "x": "முன்பு ₹1.05 லட்சமாக இருந்த மாதத் தொகை ₹1.80 லட்சமாக உயர்த்தப்பட்டது.",
+   "xe": "The monthly amount, earlier ₹1.05 lakh, was raised to ₹1.80 lakh.",
+   "src": "CA",
+   "ca": 1,
+   "d": "1 October 2026",
+   "ref": "TNPSC Thervupettagam monthly summary, October 2026"
+  },
+  {
+   "id": "CA-202610-18",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "தமிழ்நாடு சட்டமன்ற உறுப்பினர்களின் ஊதிய உயர்வு எந்தச் சட்டத்தில் செய்யப்பட்ட திருத்தத்தின் மூலம் வழங்கப்பட்டது?",
+   "qe": "The hike in Tamil Nadu MLAs' emoluments was made through an amendment to which Act?",
+   "o": [
+    "தமிழ்நாடு ஊதியங்கள் வழங்கல் சட்டம், 1937",
+    "தமிழ்நாடு ஊதியங்கள் வழங்கல் சட்டம், 1951",
+    "தமிழ்நாடு ஊதியங்கள் வழங்கல் சட்டம், 1969",
+    "தமிழ்நாடு ஊதியங்கள் வழங்கல் சட்டம், 1994"
+   ],
+   "oe": [
+    "Tamil Nadu Payment of Salaries Act, 1937",
+    "Tamil Nadu Payment of Salaries Act, 1951",
+    "Tamil Nadu Payment of Salaries Act, 1969",
+    "Tamil Nadu Payment of Salaries Act, 1994"
+   ],
+   "a": 1,
+   "x": "தமிழ்நாடு ஊதியங்கள் வழங்கல் சட்டம், 1951-இல் செய்யப்பட்ட திருத்தத்தின் மூலம் ஊதியம் உயர்த்தப்பட்டது.",
+   "xe": "The hike was made through an amendment to the Tamil Nadu Payment of Salaries Act, 1951.",
+   "src": "CA",
+   "ca": 1,
+   "d": "1 October 2026",
+   "ref": "TNPSC Thervupettagam monthly summary, October 2026"
+  },
+  {
+   "id": "CA-202610-19",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "28 அக்டோபர் 2026 முதல் தமிழ்நாட்டில் மாற்றுத்திறனாளிகளும் அவர்களின் உதவியாளர்களும் எந்த அட்டையைப் பயன்படுத்தி இலவசமாகப் பேருந்தில் பயணிக்கலாம்?",
+   "qe": "From 28 October 2026, persons with disabilities and their companions in Tamil Nadu can travel free in buses using which card?",
+   "o": [
+    "தனித்துவ மாற்றுத்திறனாளி அடையாள அட்டை (UDID)",
+    "ஆதார் அட்டை",
+    "குடும்ப அட்டை",
+    "வாக்காளர் அடையாள அட்டை"
+   ],
+   "oe": [
+    "Unique Disability ID (UDID) card",
+    "Aadhaar card",
+    "Ration (family) card",
+    "Voter ID card"
+   ],
+   "a": 0,
+   "x": "UDID அட்டையைப் பயன்படுத்தி மாற்றுத்திறனாளிகளும் அவர்களின் உதவியாளர்களும் இலவசமாகப் பேருந்தில் பயணிக்கும் வசதி 28 அக்டோபர் 2026 முதல் நடைமுறைக்கு வந்தது.",
+   "xe": "Free bus travel for persons with disabilities and their companions using the UDID card took effect on 28 October 2026.",
+   "src": "CA",
+   "ca": 1,
+   "d": "28 October 2026",
+   "ref": "TNPSC Thervupettagam monthly summary, October 2026"
+  },
+  {
+   "id": "CA-202610-20",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "‘Ceropegia tamilnaduensis’ என்ற புதிய தாவர இனம் தமிழ்நாட்டில் எங்கு கண்டறியப்பட்டது?",
+   "qe": "Where in Tamil Nadu was the new plant species Ceropegia tamilnaduensis discovered?",
+   "o": [
+    "வேடந்தாங்கல் பறவைகள் சரணாலயம்",
+    "முதுமலை புலிகள் காப்பகம்",
+    "கோடியக்கரை வனவிலங்கு சரணாலயம்",
+    "நெல்லை வனவிலங்கு சரணாலயம்"
+   ],
+   "oe": [
+    "Vedanthangal Bird Sanctuary",
+    "Mudumalai Tiger Reserve",
+    "Point Calimere Wildlife Sanctuary",
+    "Nellai Wildlife Sanctuary"
+   ],
+   "a": 3,
+   "x": "தாவரவியலாளர்கள் இந்தப் புதிய இனத்தை நெல்லை வனவிலங்கு சரணாலயத்தின் மலைச் சரிவுகளில் கண்டறிந்தனர்.",
+   "xe": "Botanists discovered this new species on the hill slopes of the Nellai Wildlife Sanctuary.",
+   "src": "CA",
+   "ca": 1,
+   "d": "October 2026",
+   "ref": "TNPSC Thervupettagam monthly summary, October 2026"
+  },
+  {
+   "id": "CA-202610-21",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "சென்னையில் முதன்முறையாகப் பதிவு செய்யப்பட்ட பறவை எது?",
+   "qe": "Which bird was recorded for the first time in Chennai?",
+   "o": [
+    "புள்ளி வயிற்றுக் கழுகு ஆந்தை (Spot-bellied Eagle-Owl)",
+    "இந்திய மயில் (Indian Peafowl)",
+    "ஐரோப்பியப் பஞ்சுருட்டான் (European bee-eater)",
+    "ஜென்டூ பென்குயின் (Gentoo penguin)"
+   ],
+   "oe": [
+    "Spot-bellied Eagle-Owl",
+    "Indian Peafowl",
+    "European bee-eater",
+    "Gentoo penguin"
+   ],
+   "a": 2,
+   "x": "Meropidae குடும்பத்தைச் சேர்ந்த ஐரோப்பியப் பஞ்சுருட்டானின் (Merops apiaster) இளம் பறவை சென்னையில் முதன்முறையாகப் பதிவானது.",
+   "xe": "A juvenile European bee-eater (Merops apiaster), of the Meropidae family, was recorded for the first time in Chennai.",
+   "src": "CA",
+   "ca": 1,
+   "d": "October 2026",
+   "ref": "TNPSC Thervupettagam monthly summary, October 2026"
+  },
+  {
+   "id": "CA-202610-22",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "‘Windergy India 2026’-இன் 8-ஆவது பதிப்பு எங்கு நடைபெற்றது?",
+   "qe": "Where was the 8th edition of Windergy India 2026 held?",
+   "o": [
+    "புது தில்லி",
+    "சென்னை",
+    "மும்பை",
+    "அகமதாபாத்"
+   ],
+   "oe": [
+    "New Delhi",
+    "Chennai",
+    "Mumbai",
+    "Ahmedabad"
+   ],
+   "a": 1,
+   "x": "Windergy India 2026-இன் 8-ஆவது பதிப்பு சென்னையில் நடைபெற்றது.",
+   "xe": "The 8th edition of Windergy India 2026 was held in Chennai.",
+   "src": "CA",
+   "ca": 1,
+   "d": "October 2026",
+   "ref": "TNPSC Thervupettagam monthly summary, October 2026"
+  },
+  {
+   "id": "CA-202610-23",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "மகளிர் 400 மீட்டர் தடை ஓட்டத்தில் 54.75 வினாடிகளில் புதிய தேசிய சாதனை படைத்த வித்யா ராம்ராஜ், யாருடைய 42 ஆண்டு காலச் சாதனையை முறியடித்தார்?",
+   "qe": "Vithya Ramraj set a new national record of 54.75 seconds in the women's 400m hurdles. Whose 42-year-old record did she break?",
+   "o": [
+    "பி. டி. உஷா",
+    "ஷைனி வில்சன்",
+    "ஹிமா தாஸ்",
+    "அஞ்சு பாபி ஜார்ஜ்"
+   ],
+   "oe": [
+    "P. T. Usha",
+    "Shiny Wilson",
+    "Hima Das",
+    "Anju Bobby George"
+   ],
+   "a": 0,
+   "x": "பி. டி. உஷா 1984 இல் படைத்த 55.42 வினாடிகள் என்ற சாதனையை வித்யா ராம்ராஜ் 54.75 வினாடிகளில் ஓடி முறியடித்தார்.",
+   "xe": "Vithya Ramraj ran 54.75 seconds to break P. T. Usha's record of 55.42 seconds set in 1984.",
+   "src": "CA",
+   "ca": 1,
+   "d": "October 2026",
+   "ref": "TNPSC Thervupettagam monthly summary, October 2026"
+  },
+  {
+   "id": "CA-202610-24",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "வித்யா ராம்ராஜ், ஒரே ஆசிய விளையாட்டுப் போட்டியில் எத்தனை பதக்கங்கள் வென்ற முதல் தமிழ்நாட்டு விளையாட்டு வீரர் என்ற பெருமையைப் பெற்றார்?",
+   "qe": "Vithya Ramraj became the first Tamil Nadu sportsperson to win how many medals at a single Asian Games?",
+   "o": [
+    "2",
+    "4",
+    "5",
+    "3"
+   ],
+   "oe": [
+    "2",
+    "4",
+    "5",
+    "3"
+   ],
+   "a": 3,
+   "x": "தடகள வீராங்கனை வித்யா ராம்ராஜ் தங்கம், வெள்ளி, வெண்கலம் என மூன்று பதக்கங்கள் வென்றார்.",
+   "xe": "Athlete Vithya Ramraj won a gold, a silver and a bronze: three medals.",
+   "src": "CA",
+   "ca": 1,
+   "d": "October 2026",
+   "ref": "TNPSC Thervupettagam monthly summary, October 2026"
+  },
+  {
+   "id": "CA-202610-25",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "சென்னையிலுள்ள புவிசார் குறியீட்டுப் பதிவகத்திடமிருந்து புவிசார் குறியீடு (GI) பெற்ற ‘மந்தர்’ (Mandar) என்ற பாரம்பரிய நாட்டுப்புறத் தாள இசைக்கருவி எந்த மாநிலத்தைச் சேர்ந்தது?",
+   "qe": "Mandar, a traditional folk percussion instrument that received a GI tag from the Geographical Indications Registry in Chennai, belongs to which state?",
+   "o": [
+    "ஒடிசா",
+    "சத்தீஸ்கர்",
+    "ஜார்க்கண்ட்",
+    "மேற்கு வங்காளம்"
+   ],
+   "oe": [
+    "Odisha",
+    "Chhattisgarh",
+    "Jharkhand",
+    "West Bengal"
+   ],
+   "a": 2,
+   "x": "மந்தர் ஜார்க்கண்டின் பாரம்பரிய நாட்டுப்புறத் தாள இசைக்கருவி. புவிசார் குறியீட்டுப் பதிவகம் சென்னையில் உள்ளது.",
+   "xe": "Mandar is a traditional folk percussion instrument of Jharkhand. The Geographical Indications Registry is in Chennai.",
+   "src": "CA",
+   "ca": 1,
+   "d": "October 2026",
+   "ref": "TNPSC Thervupettagam monthly summary, October 2026"
+  },
+  {
+   "id": "CA-202610-26",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "புதிய சரக்கு மற்றும் சேவை வரி (GST) நிலைக்குழு குறித்த கூற்றுகளில் சரியானவை எவை?\n(i) கேரளா அதன் நிரந்தர உறுப்பினர்.\n(ii) தமிழ்நாடு அதன் நிரந்தர உறுப்பினர்.",
+   "qe": "Which of the following statements about the new GST Standing Committee are correct?\n(i) Kerala is a permanent member.\n(ii) Tamil Nadu is a permanent member.",
+   "o": [
+    "(i) மட்டும்",
+    "(ii) மட்டும்",
+    "(i) மற்றும் (ii) இரண்டும்",
+    "(i), (ii) இரண்டும் அல்ல"
+   ],
+   "oe": [
+    "(i) only",
+    "(ii) only",
+    "Both (i) and (ii)",
+    "Neither (i) nor (ii)"
+   ],
+   "a": 1,
+   "x": "நிரந்தர உறுப்பினர்கள்: கர்நாடகா, மகாராஷ்டிரா, உத்தரப் பிரதேசம், குஜராத், தமிழ்நாடு. கேரளா இதில் இல்லை.",
+   "xe": "The permanent members are Karnataka, Maharashtra, Uttar Pradesh, Gujarat and Tamil Nadu. Kerala is not among them.",
+   "src": "CA",
+   "ca": 1,
+   "d": "October 2026",
+   "ref": "TNPSC Thervupettagam monthly summary, October 2026"
+  },
+  {
+   "id": "CA-202610-27",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "தீன்தயாள், ஜவஹர்லால் நேரு, பாரதீப், முந்த்ரா ஆகிய நான்கு துறைமுகங்கள் எந்தச் சட்டத்தின் கீழ் ‘மெகா துறைமுகங்கள்’ என அறிவிக்கப்பட்டன?",
+   "qe": "Under which Act were four ports — Deendayal, Jawaharlal Nehru, Paradip and Mundra — notified as mega ports?",
+   "o": [
+    "இந்தியத் துறைமுகங்கள் சட்டம், 2025",
+    "பெருந்துறைமுக ஆணையங்கள் சட்டம், 2021",
+    "வணிகக் கப்பல் போக்குவரத்துச் சட்டம், 1958",
+    "இந்தியத் துறைமுகங்கள் சட்டம், 1908"
+   ],
+   "oe": [
+    "Indian Ports Act, 2025",
+    "Major Port Authorities Act, 2021",
+    "Merchant Shipping Act, 1958",
+    "Indian Ports Act, 1908"
+   ],
+   "a": 0,
+   "x": "துறைமுகங்கள், கப்பல் மற்றும் நீர்வழிகள் அமைச்சகம் இந்தியத் துறைமுகங்கள் சட்டம், 2025-இன் கீழ் நான்கு துறைமுகங்களை மெகா துறைமுகங்களாக அறிவித்தது.",
+   "xe": "The Ministry of Ports, Shipping and Waterways notified four ports as mega ports under the Indian Ports Act, 2025.",
+   "src": "CA",
+   "ca": 1,
+   "d": "October 2026",
+   "ref": "TNPSC Thervupettagam monthly summary, October 2026"
+  },
+  {
+   "id": "CA-202610-28",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "புது தில்லியில் தொடங்கப்பட்ட ‘பசுதன் பீமா’ (Pashudhan Bima) இணையதளம் எந்தச் சேவையை எளிதாக்குகிறது?",
+   "qe": "The Pashudhan Bima Portal launched in New Delhi streamlines which service?",
+   "o": [
+    "பயிர்க் காப்பீடு",
+    "மீனவர் விபத்துக் காப்பீடு",
+    "கிராமப்புறத் தொழிலாளர் மருத்துவக் காப்பீடு",
+    "கால்நடைக் காப்பீடு"
+   ],
+   "oe": [
+    "Crop insurance",
+    "Fishermen's accident insurance",
+    "Health insurance for rural workers",
+    "Livestock insurance"
+   ],
+   "a": 3,
+   "x": "மத்திய மீன்வளம், கால்நடை பராமரிப்பு மற்றும் பால்வளத் துறை அமைச்சர் கால்நடைக் காப்பீட்டுச் சேவைகளை எளிதாக்க இந்த இணையதளத்தைத் தொடங்கினார்.",
+   "xe": "The Union Minister for Fisheries, Animal Husbandry and Dairying launched the portal to streamline livestock insurance services.",
+   "src": "CA",
+   "ca": 1,
+   "d": "October 2026",
+   "ref": "TNPSC Thervupettagam monthly summary, October 2026"
+  },
+  {
+   "id": "CA-202610-29",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "இந்தியாவின் முதல் இரு எரிபொருள் (dual-fuel) திரவ இயற்கை எரிவாயு (LNG) ரயில் எங்கிருந்து கொடியசைத்துத் தொடங்கி வைக்கப்பட்டது?",
+   "qe": "From where was India's first dual-fuel LNG train flagged off?",
+   "o": [
+    "சென்னை சென்ட்ரல் ரயில் நிலையம்",
+    "புது தில்லி ரயில் நிலையம்",
+    "சபர்மதி ரயில் நிலையம், அகமதாபாத்",
+    "ஹவுரா ரயில் நிலையம், கொல்கத்தா"
+   ],
+   "oe": [
+    "Chennai Central Railway Station",
+    "New Delhi Railway Station",
+    "Sabarmati Railway Station, Ahmedabad",
+    "Howrah Railway Station, Kolkata"
+   ],
+   "a": 2,
+   "x": "இந்தியாவின் முதல் இரு எரிபொருள் LNG ரயில் குஜராத்தின் அகமதாபாத் சபர்மதி ரயில் நிலையத்திலிருந்து தொடங்கி வைக்கப்பட்டது.",
+   "xe": "India's first dual-fuel LNG train was flagged off from Sabarmati Railway Station, Ahmedabad, Gujarat.",
+   "src": "CA",
+   "ca": 1,
+   "d": "October 2026",
+   "ref": "TNPSC Thervupettagam monthly summary, October 2026"
+  },
+  {
+   "id": "CA-202610-30",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "செம்மொழி மராத்திக்கான மையம் எங்கு அமைக்கப்பட உள்ளது?",
+   "qe": "Where will the Centre for Classical Marathi be set up?",
+   "o": [
+    "தேஜ்பூர் பல்கலைக்கழகம்",
+    "டெக்கான் கல்லூரி, புனே",
+    "விஸ்வபாரதி பல்கலைக்கழகம்",
+    "குஜராத் மத்தியப் பல்கலைக்கழகம்"
+   ],
+   "oe": [
+    "Tezpur University",
+    "Deccan College, Pune",
+    "Visva-Bharati University",
+    "Central University of Gujarat"
+   ],
+   "a": 1,
+   "x": "மராத்தி – டெக்கான் கல்லூரி, புனே; அசாமி – தேஜ்பூர் பல்கலைக்கழகம்; வங்காளம் – விஸ்வபாரதி; பிராகிருதம் – குஜராத் மத்தியப் பல்கலைக்கழகம்.",
+   "xe": "Marathi – Deccan College, Pune; Assamese – Tezpur University; Bengali – Visva-Bharati; Prakrit – Central University of Gujarat.",
+   "src": "CA",
+   "ca": 1,
+   "d": "October 2026",
+   "ref": "TNPSC Thervupettagam monthly summary, October 2026"
+  },
+  {
+   "id": "CA-202610-31",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "செம்மொழி மையங்கள் குறித்த கூற்றுகளில் சரியானவை எவை?\n(i) செம்மொழி வங்காள மையம் மேற்கு வங்காளத்தின் விஸ்வபாரதி பல்கலைக்கழகத்தில் அமையும்.\n(ii) பாலி மொழி மையம் ஒடிசா மத்தியப் பல்கலைக்கழகத்தில் அமையும்.",
+   "qe": "Which of the following statements about the classical language centres are correct?\n(i) The Centre for Classical Bengali will be at Visva-Bharati University, West Bengal.\n(ii) The Pali centre will be at the Central University of Odisha.",
+   "o": [
+    "(i) மற்றும் (ii) இரண்டும்",
+    "(i) மட்டும்",
+    "(ii) மட்டும்",
+    "(i), (ii) இரண்டும் அல்ல"
+   ],
+   "oe": [
+    "Both (i) and (ii)",
+    "(i) only",
+    "(ii) only",
+    "Neither (i) nor (ii)"
+   ],
+   "a": 0,
+   "x": "இரண்டும் சரி: வங்காளம் – விஸ்வபாரதி பல்கலைக்கழகம்; பாலி – ஒடிசா மத்தியப் பல்கலைக்கழகம்.",
+   "xe": "Both are correct: Bengali at Visva-Bharati University and Pali at the Central University of Odisha.",
+   "src": "CA",
+   "ca": 1,
+   "d": "October 2026",
+   "ref": "TNPSC Thervupettagam monthly summary, October 2026"
+  },
+  {
+   "id": "CA-202610-32",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "உலக சுகாதார அமைப்பின் (WHO) மதிப்பீட்டின்படி, 2023 இல் இந்தியாவின் பிறப்பின்போதான ஆயுள் எதிர்பார்ப்பு எவ்வளவு?",
+   "qe": "According to WHO estimates, what was India's life expectancy at birth in 2023?",
+   "o": [
+    "68.2 ஆண்டுகள்",
+    "72.7 ஆண்டுகள்",
+    "64.5 ஆண்டுகள்",
+    "71 ஆண்டுகள்"
+   ],
+   "oe": [
+    "68.2 years",
+    "72.7 years",
+    "64.5 years",
+    "71 years"
+   ],
+   "a": 3,
+   "x": "இந்தியா 71 ஆண்டுகள்; இது பாகிஸ்தானின் 68.2 ஆண்டுகளை விட அதிகம், வங்காளதேசத்தின் 72.7 ஆண்டுகளை விடக் குறைவு.",
+   "xe": "India: 71 years, higher than Pakistan's 68.2 years but lower than Bangladesh's 72.7 years.",
+   "src": "CA",
+   "ca": 1,
+   "d": "October 2026",
+   "ref": "TNPSC Thervupettagam monthly summary, October 2026"
+  },
+  {
+   "id": "CA-202610-33",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "1 அக்டோபர் 2026 அன்று நூற்றாண்டை நிறைவு செய்த அமைப்பு எது?",
+   "qe": "Which body completed 100 years on 1 October 2026?",
+   "o": [
+    "இந்தியத் தேர்தல் ஆணையம்",
+    "இந்திய ரிசர்வ் வங்கி (RBI)",
+    "மத்தியப் பணியாளர் தேர்வாணையம் (UPSC)",
+    "பணியாளர் தேர்வு ஆணையம் (SSC)"
+   ],
+   "oe": [
+    "Election Commission of India",
+    "Reserve Bank of India (RBI)",
+    "Union Public Service Commission (UPSC)",
+    "Staff Selection Commission (SSC)"
+   ],
+   "a": 2,
+   "x": "1926 இல் நிறுவப்பட்ட UPSC, 1 அக்டோபர் 2026 அன்று 100 ஆண்டுகளை நிறைவு செய்தது.",
+   "xe": "The UPSC, established in 1926, completed 100 years on 1 October 2026.",
+   "src": "CA",
+   "ca": 1,
+   "d": "1 October 2026",
+   "ref": "TNPSC Thervupettagam monthly summary, October 2026"
+  },
+  {
+   "id": "CA-202610-34",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "வாகன விதிமுறைகள் குறித்த கூற்றுகளில் சரியானவை எவை?\n(i) பயணிகள் வாகனங்களுக்கான CAFE-III விதிமுறைகள் 1 ஏப்ரல் 2027 முதல் 31 மார்ச் 2032 வரை பொருந்தும்.\n(ii) பயணிகள் கார்களுக்கு BS-VII உமிழ்வுத் தரநிலைகளை 1 ஏப்ரல் 2029 முதல் அறிமுகப்படுத்தச் சாலைப் போக்குவரத்து மற்றும் நெடுஞ்சாலைகள் அமைச்சகம் முன்மொழிந்தது.",
+   "qe": "Which of the following statements about vehicle norms are correct?\n(i) The CAFE-III norms for passenger vehicles will apply from 1 April 2027 to 31 March 2032.\n(ii) The Ministry of Road Transport and Highways proposed BS-VII emission standards for passenger cars from 1 April 2029.",
+   "o": [
+    "(i) மட்டும்",
+    "(i) மற்றும் (ii) இரண்டும்",
+    "(ii) மட்டும்",
+    "(i), (ii) இரண்டும் அல்ல"
+   ],
+   "oe": [
+    "(i) only",
+    "Both (i) and (ii)",
+    "(ii) only",
+    "Neither (i) nor (ii)"
+   ],
+   "a": 1,
+   "x": "இரண்டும் சரி. CAFE என்பது Corporate Average Fuel Efficiency (நிறுவன சராசரி எரிபொருள் திறன்).",
+   "xe": "Both are correct. CAFE stands for Corporate Average Fuel Efficiency.",
+   "src": "CA",
+   "ca": 1,
+   "d": "October 2026",
+   "ref": "TNPSC Thervupettagam monthly summary, October 2026"
+  },
+  {
+   "id": "CA-202610-35",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "8 அக்டோபர் 2026 அன்று புது தில்லியில் தொடங்கப்பட்ட ‘JOSH’ (Joint Squad for Health) குழுக்கள் எந்த இயக்கத்தின் கீழ் செயல்படுகின்றன?",
+   "qe": "The Joint Squad for Health (JOSH) Teams, launched in New Delhi on 8 October 2026, work under which campaign?",
+   "o": [
+    "காசநோய் இல்லா பாரதம் இயக்கம் (TB Mukt Bharat Abhiyaan)",
+    "இரத்தசோகை இல்லா பாரதம் (Anaemia Mukt Bharat)",
+    "ஆயுஷ்மான் பாரத்",
+    "தேசிய எய்ட்ஸ் கட்டுப்பாட்டுத் திட்டம்"
+   ],
+   "oe": [
+    "TB Mukt Bharat Abhiyaan",
+    "Anaemia Mukt Bharat",
+    "Ayushman Bharat",
+    "National AIDS Control Programme"
+   ],
+   "a": 0,
+   "x": "மத்திய சுகாதாரம் மற்றும் குடும்ப நல அமைச்சர் TB Mukt Bharat Abhiyaan-இன் கீழ் JOSH குழுக்களைத் தொடங்கி வைத்தார்.",
+   "xe": "The Union Minister for Health and Family Welfare launched the JOSH Teams under the TB Mukt Bharat Abhiyaan.",
+   "src": "CA",
+   "ca": 1,
+   "d": "8 October 2026",
+   "ref": "TNPSC Thervupettagam monthly summary, October 2026"
+  },
+  {
+   "id": "CA-202610-36",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "கூட்டு உற்பத்திக்கான தேசிய உத்தி (National Strategy for Additive Manufacturing – NSAM) 2.0-ஐச் செயல்படுத்தத் தொடங்கிய அமைச்சகம் எது?",
+   "qe": "Which ministry initiated the rollout of the National Strategy for Additive Manufacturing (NSAM) 2.0?",
+   "o": [
+    "கனரகத் தொழில்கள் அமைச்சகம்",
+    "குறு, சிறு மற்றும் நடுத்தரத் தொழில்கள் அமைச்சகம்",
+    "அறிவியல் மற்றும் தொழில்நுட்ப அமைச்சகம்",
+    "மின்னணு மற்றும் தகவல் தொழில்நுட்ப அமைச்சகம் (MeitY)"
+   ],
+   "oe": [
+    "Ministry of Heavy Industries",
+    "Ministry of Micro, Small and Medium Enterprises",
+    "Ministry of Science and Technology",
+    "Ministry of Electronics and Information Technology (MeitY)"
+   ],
+   "a": 3,
+   "x": "MeitY, NSAM 2.0-ஐச் செயல்படுத்தத் தொடங்கியது.",
+   "xe": "MeitY initiated the rollout of NSAM 2.0.",
+   "src": "CA",
+   "ca": 1,
+   "d": "October 2026",
+   "ref": "TNPSC Thervupettagam monthly summary, October 2026"
+  },
+  {
+   "id": "CA-202610-37",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "இந்தியாவின் முதல் உள்நாட்டுப் பல்நோக்குக் கப்பலான ஐ.என்.எஸ் சமர்த்தக் (INS Samarthak) எங்கு கடற்படையில் சேர்க்கப்பட்டது?",
+   "qe": "Where was INS Samarthak, India's first indigenous multi-purpose vessel, commissioned?",
+   "o": [
+    "கொச்சி, கேரளா",
+    "விசாகப்பட்டினம், ஆந்திரப் பிரதேசம்",
+    "கார்வார், கர்நாடகா",
+    "மும்பை, மகாராஷ்டிரா"
+   ],
+   "oe": [
+    "Kochi, Kerala",
+    "Visakhapatnam, Andhra Pradesh",
+    "Karwar, Karnataka",
+    "Mumbai, Maharashtra"
+   ],
+   "a": 2,
+   "x": "இந்தியாவின் முதல் உள்நாட்டுப் பல்நோக்குக் கப்பலான ஐ.என்.எஸ் சமர்த்தக் கர்நாடகாவின் கார்வாரில் கடற்படையில் சேர்க்கப்பட்டது.",
+   "xe": "INS Samarthak, India's first indigenous multi-purpose vessel, was commissioned at Karwar, Karnataka.",
+   "src": "CA",
+   "ca": 1,
+   "d": "October 2026",
+   "ref": "TNPSC Thervupettagam monthly summary, October 2026"
+  },
+  {
+   "id": "CA-202610-38",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "மும்பை கடற்படைக் கப்பல் தளத்தில் கடற்படையில் சேர்க்கப்பட்ட, நீர்மூழ்கி எதிர்ப்புப் போருக்கான ஆழமற்ற நீர்க் கப்பலான ஐ.என்.எஸ் மங்ரோல் (INS Mangrol) எந்த வகையைச் சேர்ந்தது?",
+   "qe": "INS Mangrol, an Anti-Submarine Warfare Shallow Water Craft commissioned at the Naval Dockyard in Mumbai, belongs to which class?",
+   "o": [
+    "நீலகிரி வகை (Nilgiri-class)",
+    "மாஹே வகை (Mahe-class)",
+    "கல்வாரி வகை (Kalvari-class)",
+    "விசாகப்பட்டினம் வகை (Visakhapatnam-class)"
+   ],
+   "oe": [
+    "Nilgiri-class",
+    "Mahe-class",
+    "Kalvari-class",
+    "Visakhapatnam-class"
+   ],
+   "a": 1,
+   "x": "ஐ.என்.எஸ் மங்ரோல் இந்தியக் கடற்படையின் மூன்றாவது மாஹே வகை நீர்மூழ்கி எதிர்ப்புப் போர்க் கப்பல்.",
+   "xe": "INS Mangrol is the Indian Navy's third Mahe-class Anti-Submarine Warfare Shallow Water Craft.",
+   "src": "CA",
+   "ca": 1,
+   "d": "October 2026",
+   "ref": "TNPSC Thervupettagam monthly summary, October 2026"
+  },
+  {
+   "id": "CA-202610-39",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "இந்தியாவின் மிகப்பெரிய ஒருங்கிணைந்த பீனால் மற்றும் அசிட்டோன் ஆலை எங்கு திறக்கப்பட்டது?",
+   "qe": "Where was India's largest integrated phenol and acetone plant inaugurated?",
+   "o": [
+    "ஹால்டியா, மேற்கு வங்காளம்",
+    "ஜாம்நகர், குஜராத்",
+    "பாரதீப், ஒடிசா",
+    "கொச்சி, கேரளா"
+   ],
+   "oe": [
+    "Haldia, West Bengal",
+    "Jamnagar, Gujarat",
+    "Paradip, Odisha",
+    "Kochi, Kerala"
+   ],
+   "a": 0,
+   "x": "இந்தியாவின் மிகப்பெரிய ஒருங்கிணைந்த பீனால் மற்றும் அசிட்டோன் ஆலை மேற்கு வங்காளத்தின் ஹால்டியாவில் திறக்கப்பட்டது.",
+   "xe": "India's largest integrated phenol and acetone plant was inaugurated in Haldia, West Bengal.",
+   "src": "CA",
+   "ca": 1,
+   "d": "October 2026",
+   "ref": "TNPSC Thervupettagam monthly summary, October 2026"
+  },
+  {
+   "id": "CA-202610-40",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "2026–27 முதல் 2030–31 வரை தொடர மத்திய அமைச்சரவை ஒப்புதல் அளித்து, ‘பிரதான் மந்திரி சமாஜிக் சகாயதா யோஜனா’ எனப் பெயர் மாற்றப்பட்ட திட்டம் எது?",
+   "qe": "Which programme was approved by the Union Cabinet for continuation from 2026–27 to 2030–31 and renamed the Pradhan Mantri Samajik Sahayata Yojana?",
+   "o": [
+    "தேசிய ஊரக வாழ்வாதார இயக்கம் (NRLM)",
+    "தேசிய சுகாதார இயக்கம் (NHM)",
+    "ஒருங்கிணைந்த குழந்தை வளர்ச்சிப் பணிகள் திட்டம் (ICDS)",
+    "தேசிய சமூக உதவித் திட்டம் (NSAP)"
+   ],
+   "oe": [
+    "National Rural Livelihoods Mission (NRLM)",
+    "National Health Mission (NHM)",
+    "Integrated Child Development Services (ICDS)",
+    "National Social Assistance Programme (NSAP)"
+   ],
+   "a": 3,
+   "x": "தேசிய சமூக உதவித் திட்டம் (NSAP) ‘பிரதான் மந்திரி சமாஜிக் சகாயதா யோஜனா’ எனப் பெயர் மாற்றப்பட்டது.",
+   "xe": "The National Social Assistance Programme (NSAP) was renamed the Pradhan Mantri Samajik Sahayata Yojana.",
+   "src": "CA",
+   "ca": 1,
+   "d": "October 2026",
+   "ref": "TNPSC Thervupettagam monthly summary, October 2026"
+  },
+  {
+   "id": "CA-202610-41",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "பகிரப்பட்ட பௌத்த பாரம்பரியத்தைப் பாதுகாக்க ‘SAMHiTA’ (South Asian Manuscript Histories and Textual Archive) திட்டத்தை இந்தியா எந்த நாட்டுடன் இணைந்து தொடங்கியது?",
+   "qe": "With which country did India launch the SAMHiTA (South Asian Manuscript Histories and Textual Archive) Project to preserve shared Buddhist heritage?",
+   "o": [
+    "நேபாளம்",
+    "பூட்டான்",
+    "இலங்கை",
+    "மியான்மர்"
+   ],
+   "oe": [
+    "Nepal",
+    "Bhutan",
+    "Sri Lanka",
+    "Myanmar"
+   ],
+   "a": 2,
+   "x": "இந்தியாவும் இலங்கையும் கொழும்பிலுள்ள கங்காராமய விகாரையில் SAMHiTA திட்டத்தைத் தொடங்கின.",
+   "xe": "India and Sri Lanka launched the SAMHiTA Project at the Gangaramaya Temple, Colombo.",
+   "src": "CA",
+   "ca": 1,
+   "d": "October 2026",
+   "ref": "TNPSC Thervupettagam monthly summary, October 2026"
+  },
+  {
+   "id": "CA-202610-42",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "இந்திய அரசு ஜூன் 2026 இல் ‘இரத்தசோகை இல்லா பாரதம்’ (Anaemia Mukt Bharat) திட்டத்தை எந்த உத்தியாகத் திருத்தியமைத்தது?",
+   "qe": "To which strategy did the Government of India revise the Anaemia Mukt Bharat (AMB) programme in June 2026?",
+   "o": [
+    "6×6×6",
+    "7×7×7",
+    "5×5×5",
+    "3×3×3"
+   ],
+   "oe": [
+    "6×6×6",
+    "7×7×7",
+    "5×5×5",
+    "3×3×3"
+   ],
+   "a": 1,
+   "x": "இரத்தசோகைத் தடுப்பு, பரிசோதனை மற்றும் சிகிச்சையை வலுப்படுத்த AMB திட்டம் 7×7×7 உத்தியாகத் திருத்தப்பட்டது.",
+   "xe": "The AMB programme was revised to a 7×7×7 strategy to strengthen anaemia prevention, testing and treatment.",
+   "src": "CA",
+   "ca": 1,
+   "d": "June 2026",
+   "ref": "TNPSC Thervupettagam monthly summary, October 2026"
+  },
+  {
+   "id": "CA-202610-43",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "இந்தியாவின் ஒருங்கிணைந்த பணப்பரிமாற்ற இடைமுகத்தை (UPI) ஏற்கவுள்ள முதல் கரீபியன் நாடு எது?",
+   "qe": "Which is set to become the first Caribbean country to adopt India's Unified Payments Interface (UPI)?",
+   "o": [
+    "டிரினிடாட் மற்றும் டொபாகோ",
+    "ஜமைக்கா",
+    "பார்படாஸ்",
+    "கியூபா"
+   ],
+   "oe": [
+    "Trinidad and Tobago",
+    "Jamaica",
+    "Barbados",
+    "Cuba"
+   ],
+   "a": 0,
+   "x": "டிரினிடாட் மற்றும் டொபாகோ UPI-ஐ ஏற்கவுள்ள முதல் கரீபியன் நாடு.",
+   "xe": "Trinidad and Tobago is set to become the first Caribbean country to adopt UPI.",
+   "src": "CA",
+   "ca": 1,
+   "d": "October 2026",
+   "ref": "TNPSC Thervupettagam monthly summary, October 2026"
+  },
+  {
+   "id": "CA-202610-44",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "1 அக்டோபர் 2026 நிலவரப்படி, இந்தியா தஜிகிஸ்தான் மற்றும் துர்க்மெனிஸ்தானுக்கு ஏற்றுமதி செய்த ஆயுத அமைப்பு எது?",
+   "qe": "As of 1 October 2026, which weapon system did India export to Tajikistan and Turkmenistan?",
+   "o": [
+    "பிரம்மோஸ் ஏவுகணை",
+    "பினாகா ராக்கெட் அமைப்பு",
+    "பிருத்வி ஏவுகணை",
+    "ஆகாஷ் வான் பாதுகாப்பு அமைப்பு"
+   ],
+   "oe": [
+    "BrahMos missile",
+    "Pinaka rocket system",
+    "Prithvi missile",
+    "Akash Air Defence System"
+   ],
+   "a": 3,
+   "x": "இந்தியா ஆகாஷ் வான் பாதுகாப்பு அமைப்பைத் தஜிகிஸ்தானுக்கும் துர்க்மெனிஸ்தானுக்கும் ஏற்றுமதி செய்தது.",
+   "xe": "India exported the Akash Air Defence System to Tajikistan and Turkmenistan.",
+   "src": "CA",
+   "ca": 1,
+   "d": "1 October 2026",
+   "ref": "TNPSC Thervupettagam monthly summary, October 2026"
+  },
+  {
+   "id": "CA-202610-45",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "துருக்கி, கத்தார், பாகிஸ்தான், இந்தோனேசியா ஆகிய நாடுகள் இராணுவ உற்பத்தி ஒத்துழைப்புக்கான ‘பத்ர்’ (Badr) புரிந்துணர்வு ஒப்பந்தத்தில் எங்கு கையெழுத்திட்டன?",
+   "qe": "Where did Türkiye, Qatar, Pakistan and Indonesia sign the Badr MoU on cooperation in military production?",
+   "o": [
+    "அங்காரா",
+    "இஸ்லாமாபாத்",
+    "தோஹா",
+    "ஜகார்த்தா"
+   ],
+   "oe": [
+    "Ankara",
+    "Islamabad",
+    "Doha",
+    "Jakarta"
+   ],
+   "a": 2,
+   "x": "இராணுவ உற்பத்தி, பாதுகாப்புத் திறன், தொழில்நுட்பப் பயிற்சி, ஆராய்ச்சி ஆகியவற்றில் ஒத்துழைக்க பத்ர் ஒப்பந்தம் தோஹாவில் கையெழுத்தானது.",
+   "xe": "The Badr MoU, on cooperation in military production, defence capabilities, technical training and research, was signed in Doha.",
+   "src": "CA",
+   "ca": 1,
+   "d": "October 2026",
+   "ref": "TNPSC Thervupettagam monthly summary, October 2026"
+  },
+  {
+   "id": "CA-202610-46",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "நிலையான கடல்சார் உள்கட்டமைப்புக்கு நிதி திரட்ட இந்தியாவின் முதல் ‘நீலப் பத்திரத்தை’ (blue bond) வெளியிடவுள்ள நிறுவனம் எது?",
+   "qe": "Which body is set to issue India's first-ever blue bond to fund sustainable maritime infrastructure?",
+   "o": [
+    "நபார்டு (NABARD)",
+    "சாகர்மாலா ஃபைனான்ஸ் கார்ப்பரேஷன் லிமிடெட் (SMFCL)",
+    "இந்தியச் சிறு தொழில் வளர்ச்சி வங்கி (SIDBI)",
+    "இந்தியப் புதுப்பிக்கத்தக்க எரிசக்தி மேம்பாட்டு முகமை (IREDA)"
+   ],
+   "oe": [
+    "NABARD",
+    "Sagarmala Finance Corporation Limited (SMFCL)",
+    "Small Industries Development Bank of India (SIDBI)",
+    "Indian Renewable Energy Development Agency (IREDA)"
+   ],
+   "a": 1,
+   "x": "SMFCL நிலையான கடல்சார் உள்கட்டமைப்பு மற்றும் கடல் பொருளாதாரத் திட்டங்களுக்காக இந்தியாவின் முதல் நீலப் பத்திரத்தை வெளியிட உள்ளது.",
+   "xe": "SMFCL is set to issue India's first blue bond for sustainable maritime infrastructure and ocean economy projects.",
+   "src": "CA",
+   "ca": 1,
+   "d": "October 2026",
+   "ref": "TNPSC Thervupettagam monthly summary, October 2026"
+  },
+  {
+   "id": "CA-202610-47",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "NABKISAN ஃபைனான்ஸ் லிமிடெட் தேசியப் பங்குச் சந்தையில் (NSE) பட்டியலிட்ட இந்தியாவின் முதல் சமூகப் பத்திரம் எந்தத் துறைக்கு மட்டுமே உரியது?",
+   "qe": "The social bond listed on the NSE by NABKISAN Finance Limited is India's first dedicated exclusively to which sector?",
+   "o": [
+    "நீர், துப்புரவு மற்றும் சுகாதாரம் (WASH)",
+    "புதுப்பிக்கத்தக்க எரிசக்தி",
+    "மலிவு விலை வீட்டுவசதி",
+    "தொடக்கக் கல்வி"
+   ],
+   "oe": [
+    "Water, Sanitation and Hygiene (WASH)",
+    "Renewable energy",
+    "Affordable housing",
+    "Primary education"
+   ],
+   "a": 0,
+   "x": "WASH (Water, Sanitation and Hygiene) துறைக்கு மட்டுமே உரிய இந்தியாவின் முதல் சமூகப் பத்திரத்தை NABKISAN ஃபைனான்ஸ் NSE-இல் பட்டியலிட்டது.",
+   "xe": "NABKISAN Finance listed on the NSE India's first social bond dedicated exclusively to the WASH sector.",
+   "src": "CA",
+   "ca": 1,
+   "d": "October 2026",
+   "ref": "TNPSC Thervupettagam monthly summary, October 2026"
+  },
+  {
+   "id": "CA-202610-48",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "உலக சுகாதார அமைப்பின் முன்தகுதி (prequalification) பெற்ற, இந்தியாவில் தயாரிக்கப்பட்ட முதல் நான்கு வகை (quadrivalent) தடுப்பூசியான CERVAVAC எந்த வைரஸுக்கு எதிரானது?",
+   "qe": "CERVAVAC, the first Indian-made quadrivalent vaccine to get WHO prequalification, is a vaccine against which virus?",
+   "o": [
+    "டெங்கு வைரஸ்",
+    "ரோட்டா வைரஸ்",
+    "ஹெபடைடிஸ் B வைரஸ்",
+    "மனித பாப்பிலோமா வைரஸ் (HPV)"
+   ],
+   "oe": [
+    "Dengue virus",
+    "Rotavirus",
+    "Hepatitis B virus",
+    "Human Papillomavirus (HPV)"
+   ],
+   "a": 3,
+   "x": "CERVAVAC, WHO முன்தகுதி பெற்ற இந்தியாவில் தயாரிக்கப்பட்ட முதல் நான்கு வகை HPV தடுப்பூசி.",
+   "xe": "CERVAVAC is the first Indian-made quadrivalent HPV vaccine to receive WHO prequalification.",
+   "src": "CA",
+   "ca": 1,
+   "d": "October 2026",
+   "ref": "TNPSC Thervupettagam monthly summary, October 2026"
+  },
+  {
+   "id": "CA-202610-49",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "சண்டிகரின் சுக்னா ஈரநிலமும் உத்தரப் பிரதேசத்தின் சௌஜ் ஜீலும் ராம்சார் பட்டியலில் சேர்க்கப்பட்டதையடுத்து, இந்தியாவின் மொத்த ராம்சார் தளங்களின் எண்ணிக்கை எவ்வளவு?",
+   "qe": "With the addition of Sukhna Wetland (Chandigarh) and Sauj Jheel (Uttar Pradesh) to the Ramsar list, what is India's total number of Ramsar sites?",
+   "o": [
+    "89",
+    "96",
+    "103",
+    "115"
+   ],
+   "oe": [
+    "89",
+    "96",
+    "103",
+    "115"
+   ],
+   "a": 2,
+   "x": "சுக்னா ஈரநிலம் (சண்டிகர்), சௌஜ் ஜீல் (உத்தரப் பிரதேசம்) சேர்க்கப்பட்டதால் இந்தியாவின் ராம்சார் தளங்கள் 103 ஆயின.",
+   "xe": "With Sukhna Wetland (Chandigarh) and Sauj Jheel (Uttar Pradesh) added, India has 103 Ramsar sites.",
+   "src": "CA",
+   "ca": 1,
+   "d": "October 2026",
+   "ref": "TNPSC Thervupettagam monthly summary, October 2026"
+  },
+  {
+   "id": "CA-202610-50",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "இந்தியாவின் முதல் பனிச்சிறுத்தை எண்ணிக்கை மதிப்பீட்டின் (SPAI) படி, இந்திய இமயமலைப் பகுதியில் உள்ள பனிச்சிறுத்தைகளின் எண்ணிக்கை எவ்வளவு?",
+   "qe": "According to India's first Snow Leopard Population Assessment in India (SPAI), how many snow leopards are there across the Indian Himalayas?",
+   "o": [
+    "218",
+    "718",
+    "1,318",
+    "2,418"
+   ],
+   "oe": [
+    "218",
+    "718",
+    "1,318",
+    "2,418"
+   ],
+   "a": 1,
+   "x": "SPAI மதிப்பீட்டின்படி இந்திய இமயமலைப் பகுதியில் 718 பனிச்சிறுத்தைகள் உள்ளன; அவற்றில் 477 லடாக்கில் உள்ளன.",
+   "xe": "SPAI estimated 718 snow leopards across the Indian Himalayas, including 477 in Ladakh.",
+   "src": "CA",
+   "ca": 1,
+   "d": "October 2026",
+   "ref": "TNPSC Thervupettagam monthly summary, October 2026"
+  },
+  {
+   "id": "CA-202610-51",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "SPAI மதிப்பீட்டின்படி 477 பனிச்சிறுத்தைகள் உள்ள பகுதி எது?",
+   "qe": "According to the SPAI, which region has 477 snow leopards?",
+   "o": [
+    "லடாக்",
+    "உத்தராகண்ட்",
+    "சிக்கிம்",
+    "அருணாச்சலப் பிரதேசம்"
+   ],
+   "oe": [
+    "Ladakh",
+    "Uttarakhand",
+    "Sikkim",
+    "Arunachal Pradesh"
+   ],
+   "a": 0,
+   "x": "மொத்தம் 718 பனிச்சிறுத்தைகளில் 477 லடாக்கில் உள்ளன.",
+   "xe": "Of the total 718 snow leopards, 477 are in Ladakh.",
+   "src": "CA",
+   "ca": 1,
+   "d": "October 2026",
+   "ref": "TNPSC Thervupettagam monthly summary, October 2026"
+  },
+  {
+   "id": "CA-202610-52",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "மத்திய அரசு அதிகாரப்பூர்வமாகத் தடை செய்த பாராகுவாட் டைகுளோரைடு (Paraquat Dichloride) என்பது என்ன?",
+   "qe": "Paraquat Dichloride, officially banned by the Central Government, is what?",
+   "o": [
+    "பூஞ்சைக்கொல்லி",
+    "எலிக்கொல்லி",
+    "இரசாயன உரம்",
+    "களைக்கொல்லி"
+   ],
+   "oe": [
+    "A fungicide",
+    "A rodenticide",
+    "A chemical fertiliser",
+    "A herbicide"
+   ],
+   "a": 3,
+   "x": "பாராகுவாட் டைகுளோரைடு மிகவும் நச்சுத்தன்மை கொண்ட, தேர்ந்தெடுக்காத (non-selective) களைக்கொல்லி.",
+   "xe": "Paraquat Dichloride is a highly toxic non-selective herbicide.",
+   "src": "CA",
+   "ca": 1,
+   "d": "October 2026",
+   "ref": "TNPSC Thervupettagam monthly summary, October 2026"
+  },
+  {
+   "id": "CA-202610-53",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "குஜராத்தின் பர்டா (Barda) எந்த விலங்கின் இரண்டாவது வாழ்விடமாக மேம்படுத்தப்படுகிறது?",
+   "qe": "Barda in Gujarat is being developed as a second habitat for which animal?",
+   "o": [
+    "சிவிங்கிப்புலி",
+    "ஒற்றைக் கொம்பு காண்டாமிருகம்",
+    "ஆசியச் சிங்கம்",
+    "கானமயில் (Great Indian Bustard)"
+   ],
+   "oe": [
+    "Cheetah",
+    "One-horned rhinoceros",
+    "Asiatic lion",
+    "Great Indian Bustard"
+   ],
+   "a": 2,
+   "x": "வன மேலாண்மையை வலுப்படுத்தவும் பர்டாவை ஆசியச் சிங்கங்களின் இரண்டாவது வாழ்விடமாக்கவும் குஜராத் போர்பந்தர் வனக் கோட்டத்தை மறுசீரமைத்தது.",
+   "xe": "Gujarat restructured the Porbandar Forest Division to strengthen forest management and develop Barda as a second habitat for Asiatic lions.",
+   "src": "CA",
+   "ca": 1,
+   "d": "October 2026",
+   "ref": "TNPSC Thervupettagam monthly summary, October 2026"
+  },
+  {
+   "id": "CA-202610-54",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "‘Living Planet Report 2026’-ஐ வெளியிட்ட அமைப்பு எது?",
+   "qe": "Which organisation released the Living Planet Report 2026?",
+   "o": [
+    "ஐக்கிய நாடுகள் சுற்றுச்சூழல் திட்டம் (UNEP)",
+    "உலக இயற்கை நிதியம் (WWF)",
+    "பன்னாட்டு இயற்கைப் பாதுகாப்பு ஒன்றியம் (IUCN)",
+    "ஐக்கிய நாடுகள் வளர்ச்சித் திட்டம் (UNDP)"
+   ],
+   "oe": [
+    "United Nations Environment Programme (UNEP)",
+    "World Wide Fund for Nature (WWF)",
+    "International Union for Conservation of Nature (IUCN)",
+    "United Nations Development Programme (UNDP)"
+   ],
+   "a": 1,
+   "x": "WWF வெளியிட்ட இந்த அறிக்கை, 1970–2022 காலத்தில் கண்காணிக்கப்பட்ட முதுகெலும்பிகளின் சராசரி எண்ணிக்கை 73% குறைந்ததாகக் கூறுகிறது.",
+   "xe": "The WWF report found a 73% decline in average population sizes of monitored vertebrates between 1970 and 2022.",
+   "src": "CA",
+   "ca": 1,
+   "d": "October 2026",
+   "ref": "TNPSC Thervupettagam monthly summary, October 2026"
+  },
+  {
+   "id": "CA-202610-55",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "ஐக்கிய நாடுகள் வளர்ச்சித் திட்டமும் (UNDP) ஆக்ஸ்போர்டு பல்கலைக்கழகமும் இணைந்து எந்தக் குறியீட்டின் சமீபத்திய பதிப்பை வெளியிட்டன?",
+   "qe": "The UNDP and the University of Oxford released the latest update of which index?",
+   "o": [
+    "உலகளாவிய பல பரிமாண வறுமைக் குறியீடு (MPI)",
+    "உலகப் பட்டினிக் குறியீடு (GHI)",
+    "உலகப் புத்தாக்கக் குறியீடு (Global Innovation Index)",
+    "சட்டத்தின் ஆட்சி குறியீடு (Rule of Law Index)"
+   ],
+   "oe": [
+    "Global Multidimensional Poverty Index (MPI)",
+    "Global Hunger Index (GHI)",
+    "Global Innovation Index",
+    "Rule of Law Index"
+   ],
+   "a": 0,
+   "x": "உலகளாவிய MPI-ஐ UNDP-யும் ஆக்ஸ்போர்டு பல்கலைக்கழகமும் வெளியிடுகின்றன.",
+   "xe": "The global MPI is released by the UNDP and the University of Oxford.",
+   "src": "CA",
+   "ca": 1,
+   "d": "October 2026",
+   "ref": "TNPSC Thervupettagam monthly summary, October 2026"
+  },
+  {
+   "id": "CA-202610-56",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "பின்வரும் கூற்றுகளில் சரியானவை எவை?\n(i) ‘World Economic Outlook 2026’ அறிக்கையை உலக வங்கி வெளியிட்டது.\n(ii) ‘2026 GEM Gender Report’ அறிக்கையை UNESCO வெளியிட்டது.",
+   "qe": "Which of the following statements are correct?\n(i) The World Economic Outlook 2026 report was released by the World Bank.\n(ii) The 2026 GEM Gender Report was released by UNESCO.",
+   "o": [
+    "(i) மட்டும்",
+    "(i) மற்றும் (ii) இரண்டும்",
+    "(i), (ii) இரண்டும் அல்ல",
+    "(ii) மட்டும்"
+   ],
+   "oe": [
+    "(i) only",
+    "Both (i) and (ii)",
+    "Neither (i) nor (ii)",
+    "(ii) only"
+   ],
+   "a": 3,
+   "x": "World Economic Outlook அறிக்கையை வெளியிடுவது பன்னாட்டு நாணய நிதியம் (IMF); உலக வங்கி அல்ல. GEM (Global Education Monitoring) அறிக்கையை UNESCO வெளியிட்டது.",
+   "xe": "The World Economic Outlook is released by the IMF, not the World Bank. The GEM (Global Education Monitoring) report was released by UNESCO.",
+   "src": "CA",
+   "ca": 1,
+   "d": "October 2026",
+   "ref": "TNPSC Thervupettagam monthly summary, October 2026"
+  },
+  {
+   "id": "CA-202610-57",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "இந்தியாவின் முதல் பூட்டு அருங்காட்சியகம் (lock museum) எங்கு அமைக்கப்பட உள்ளது?",
+   "qe": "Where will India's first lock museum be set up?",
+   "o": [
+    "மொராதாபாத், உத்தரப் பிரதேசம்",
+    "திண்டுக்கல், தமிழ்நாடு",
+    "அலிகார், உத்தரப் பிரதேசம்",
+    "லூதியானா, பஞ்சாப்"
+   ],
+   "oe": [
+    "Moradabad, Uttar Pradesh",
+    "Dindigul, Tamil Nadu",
+    "Aligarh, Uttar Pradesh",
+    "Ludhiana, Punjab"
+   ],
+   "a": 2,
+   "x": "உத்தரப் பிரதேசம் அலிகாரில் இந்தியாவின் முதல் பூட்டு அருங்காட்சியகத்தை அமைக்க உள்ளது.",
+   "xe": "Uttar Pradesh will set up India's first lock museum in Aligarh.",
+   "src": "CA",
+   "ca": 1,
+   "d": "October 2026",
+   "ref": "TNPSC Thervupettagam monthly summary, October 2026"
+  },
+  {
+   "id": "CA-202610-58",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "ULLAS முன்னெடுப்பின் கீழ் 2026 இல் இந்தியாவின் 6-ஆவது முழு எழுத்தறிவு பெற்ற மாநிலமாக அறிவிக்கப்பட்டது எது?",
+   "qe": "Which state was declared India's 6th fully literate state under the ULLAS initiative in 2026?",
+   "o": [
+    "பீகார்",
+    "உத்தராகண்ட்",
+    "ராஜஸ்தான்",
+    "ஜார்க்கண்ட்"
+   ],
+   "oe": [
+    "Bihar",
+    "Uttarakhand",
+    "Rajasthan",
+    "Jharkhand"
+   ],
+   "a": 1,
+   "x": "ULLAS (Understanding of Lifelong Learning for All in Society) முன்னெடுப்பின் கீழ் உத்தராகண்ட் 6-ஆவது முழு எழுத்தறிவு பெற்ற மாநிலம்.",
+   "xe": "Uttarakhand is the 6th fully literate state under ULLAS (Understanding of Lifelong Learning for All in Society).",
+   "src": "CA",
+   "ca": 1,
+   "d": "October 2026",
+   "ref": "TNPSC Thervupettagam monthly summary, October 2026"
+  },
+  {
+   "id": "CA-202610-59",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "யூனியன் பிரதேசங்கள் குறித்த கூற்றுகளில் சரியானவை எவை?\n(i) லடாக் இந்தியாவின் முதல் 100% இயற்கை வேளாண்மை (organic) யூனியன் பிரதேசமாக அறிவிக்கப்பட்டது.\n(ii) லட்சத்தீவு ULLAS-இன் கீழ் 100% எழுத்தறிவு பெற்ற யூனியன் பிரதேசமாக அறிவிக்கப்பட்டது.",
+   "qe": "Which of the following statements about Union Territories are correct?\n(i) Ladakh was declared India's first 100% organic Union Territory.\n(ii) Lakshadweep was declared a 100% literate Union Territory under ULLAS.",
+   "o": [
+    "(i) மற்றும் (ii) இரண்டும்",
+    "(i) மட்டும்",
+    "(ii) மட்டும்",
+    "(i), (ii) இரண்டும் அல்ல"
+   ],
+   "oe": [
+    "Both (i) and (ii)",
+    "(i) only",
+    "(ii) only",
+    "Neither (i) nor (ii)"
+   ],
+   "a": 0,
+   "x": "இரண்டும் சரி: லடாக் – முதல் 100% இயற்கை வேளாண்மை யூனியன் பிரதேசம்; லட்சத்தீவு – 100% எழுத்தறிவு பெற்ற யூனியன் பிரதேசம்.",
+   "xe": "Both are correct: Ladakh is the first 100% organic UT and Lakshadweep is a 100% literate UT.",
+   "src": "CA",
+   "ca": 1,
+   "d": "October 2026",
+   "ref": "TNPSC Thervupettagam monthly summary, October 2026"
+  },
+  {
+   "id": "CA-202610-60",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "கேரளா தொடங்க ஒப்புதல் அளித்த ‘Co-Keralam’ இந்தியாவின் முதல் எதுவாக முன்மொழியப்பட்டுள்ளது?",
+   "qe": "Co-Keralam, whose launch Kerala approved, is proposed as India's first what?",
+   "o": [
+    "கூட்டுறவுத் துறை கப்பல் நிறுவனம்",
+    "மாநில அரசின் OTT தளம்",
+    "கூட்டுறவுத் துறை பல்கலைக்கழகம்",
+    "கூட்டுறவுத் துறை விமான நிறுவனம்"
+   ],
+   "oe": [
+    "Cooperative-sector shipping company",
+    "State-run OTT platform",
+    "Cooperative-sector university",
+    "Cooperative-sector airline"
+   ],
+   "a": 3,
+   "x": "கேரள சிவில் விமானப் போக்குவரத்து மேம்பாட்டுக் கூட்டுறவுச் சங்கத்தின் மூலம் Co-Keralam இந்தியாவின் முதல் கூட்டுறவுத் துறை விமான நிறுவனமாக முன்மொழியப்பட்டுள்ளது.",
+   "xe": "Co-Keralam is proposed as India's first cooperative-sector airline, through the Kerala Civil Aviation Development Cooperative Society.",
+   "src": "CA",
+   "ca": 1,
+   "d": "October 2026",
+   "ref": "TNPSC Thervupettagam monthly summary, October 2026"
+  },
+  {
+   "id": "CA-202610-61",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "24 மாநிலங்களில் 50 முன்மாதிரி நகரங்களை உருவாக்கும் ‘PRAGATI-50’ முன்னெடுப்பு எந்த அமைச்சகத்தினுடையது?",
+   "qe": "The PRAGATI-50 Initiative, to develop 50 model cities across 24 states, is of which ministry?",
+   "o": [
+    "ஊரக வளர்ச்சி அமைச்சகம்",
+    "பஞ்சாயத்து ராஜ் அமைச்சகம்",
+    "வீட்டுவசதி மற்றும் நகர்ப்புற விவகாரங்கள் அமைச்சகம்",
+    "உள்துறை அமைச்சகம்"
+   ],
+   "oe": [
+    "Ministry of Rural Development",
+    "Ministry of Panchayati Raj",
+    "Ministry of Housing and Urban Affairs",
+    "Ministry of Home Affairs"
+   ],
+   "a": 2,
+   "x": "PRAGATI-50: வீட்டுவசதி மற்றும் நகர்ப்புற விவகாரங்கள் அமைச்சகம்; 24 மாநிலங்களில் 50 முன்மாதிரி நகரங்கள்.",
+   "xe": "PRAGATI-50 is an initiative of the Ministry of Housing and Urban Affairs for 50 model cities across 24 states.",
+   "src": "CA",
+   "ca": 1,
+   "d": "October 2026",
+   "ref": "TNPSC Thervupettagam monthly summary, October 2026"
+  },
+  {
+   "id": "CA-202610-62",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "மிக இளம் வயதில் மகளிர் கிராண்ட்மாஸ்டர் (Woman Grandmaster) ஆன சதுரங்க வீராங்கனை யார்?",
+   "qe": "Which chess player became the youngest-ever Woman Grandmaster?",
+   "o": [
+    "திவ்யா தேஷ்முக்",
+    "போதனா சிவானந்தன்",
+    "ஆர். வைஷாலி",
+    "கோனேரு ஹம்பி"
+   ],
+   "oe": [
+    "Divya Deshmukh",
+    "Bodhana Sivanandan",
+    "R. Vaishali",
+    "Koneru Humpy"
+   ],
+   "a": 1,
+   "x": "சதுரங்க வீராங்கனை போதனா சிவானந்தன் மிக இளம் வயது மகளிர் கிராண்ட்மாஸ்டர் ஆனார்.",
+   "xe": "Chess player Bodhana Sivanandan became the youngest-ever Woman Grandmaster.",
+   "src": "CA",
+   "ca": 1,
+   "d": "October 2026",
+   "ref": "TNPSC Thervupettagam monthly summary, October 2026"
+  },
+  {
+   "id": "CA-202610-63",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "எஸ்ஸஹ்ரா எல் மன்சூரி (Ezzahra El Mansouri) எந்த நாட்டின் முதல் பெண் பிரதமர்?",
+   "qe": "Ezzahra El Mansouri is the first woman Prime Minister of which country?",
+   "o": [
+    "மொராக்கோ",
+    "அல்ஜீரியா",
+    "எகிப்து",
+    "ஜோர்டான்"
+   ],
+   "oe": [
+    "Morocco",
+    "Algeria",
+    "Egypt",
+    "Jordan"
+   ],
+   "a": 0,
+   "x": "எஸ்ஸஹ்ரா எல் மன்சூரி மொராக்கோவின் முதல் பெண் பிரதமர்.",
+   "xe": "Ezzahra El Mansouri is Morocco's first woman Prime Minister.",
+   "src": "CA",
+   "ca": 1,
+   "d": "October 2026",
+   "ref": "TNPSC Thervupettagam monthly summary, October 2026"
+  },
+  {
+   "id": "CA-202610-64",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "இந்திய விமானப்படையின் 29-ஆவது தளபதியாகப் பொறுப்பேற்றவர் யார்?",
+   "qe": "Who became the 29th Chief of the Indian Air Force?",
+   "o": [
+    "ஏர் சீஃப் மார்ஷல் ஏ. பி. சிங்",
+    "ஏர் சீஃப் மார்ஷல் வி. ஆர். சௌதரி",
+    "ஏர் சீஃப் மார்ஷல் ஆர். கே. எஸ். பதௌரியா",
+    "ஏர் மார்ஷல் அசுதோஷ் தீட்சித்"
+   ],
+   "oe": [
+    "Air Chief Marshal A. P. Singh",
+    "Air Chief Marshal V. R. Chaudhari",
+    "Air Chief Marshal R. K. S. Bhadauria",
+    "Air Marshal Ashutosh Dixit"
+   ],
+   "a": 3,
+   "x": "ஏர் மார்ஷல் அசுதோஷ் தீட்சித் இந்திய விமானப்படையின் 29-ஆவது தளபதி.",
+   "xe": "Air Marshal Ashutosh Dixit is the 29th Chief of the Indian Air Force.",
+   "src": "CA",
+   "ca": 1,
+   "d": "October 2026",
+   "ref": "TNPSC Thervupettagam monthly summary, October 2026"
+  },
+  {
+   "id": "CA-202610-65",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "2026 ஆம் ஆண்டு SASTRA-ராமானுஜன் விருது பெற்ற ஸ்டான்ஃபோர்டு பல்கலைக்கழகக் கணிதவியலாளர் யார்?",
+   "qe": "Which Stanford University mathematician won the SASTRA-Ramanujan Award in 2026?",
+   "o": [
+    "மகேஷ் காக்டே",
+    "அசோக் சென்",
+    "சாரா பெலூஸ் (Sarah Peluse)",
+    "பிரான்சிஸ் ஹால்சன்"
+   ],
+   "oe": [
+    "Mahesh Kakde",
+    "Ashoke Sen",
+    "Sarah Peluse",
+    "Francis Halzen"
+   ],
+   "a": 2,
+   "x": "ஸ்டான்ஃபோர்டு பல்கலைக்கழகக் கணிதவியலாளர் சாரா பெலூஸ் SASTRA-ராமானுஜன் விருது பெற்றார்.",
+   "xe": "Stanford University mathematician Sarah Peluse won the SASTRA-Ramanujan Award.",
+   "src": "CA",
+   "ca": 1,
+   "d": "October 2026",
+   "ref": "TNPSC Thervupettagam monthly summary, October 2026"
+  },
+  {
+   "id": "CA-202610-66",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "இயற்கணித எண் கோட்பாட்டில் (algebraic number theory) ஆற்றிய பங்களிப்புக்காகப் பேராசிரியர் மகேஷ் காக்டே 2026 இல் பெற்ற பரிசு எது?",
+   "qe": "Which 2026 prize did Professor Mahesh Kakde win for his contributions to algebraic number theory?",
+   "o": [
+    "ஆஸ்கர் க்ளைன் பதக்கம்",
+    "ராமானுஜன் பரிசு",
+    "யூரோஃபிசிக்ஸ் பரிசு",
+    "சகாரோவ் பரிசு"
+   ],
+   "oe": [
+    "Oskar Klein Medal",
+    "Ramanujan Prize",
+    "Europhysics Prize",
+    "Sakharov Prize"
+   ],
+   "a": 1,
+   "x": "பேராசிரியர் மகேஷ் காக்டே இயற்கணித எண் கோட்பாட்டுப் பங்களிப்புக்காக ராமானுஜன் பரிசு 2026 பெற்றார்.",
+   "xe": "Professor Mahesh Kakde won the Ramanujan Prize 2026 for contributions to algebraic number theory.",
+   "src": "CA",
+   "ca": 1,
+   "d": "October 2026",
+   "ref": "TNPSC Thervupettagam monthly summary, October 2026"
+  },
+  {
+   "id": "CA-202610-67",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "கார்ல் டெய்செரோத், பீட்டர் ஹெகமான், ஜார்ஜ் நாகல் ஆகியோருக்கு 2026 ஆம் ஆண்டு நோபல் பரிசு எந்தத் துறையில் வழங்கப்பட்டது?",
+   "qe": "In which field did Karl Deisseroth, Peter Hegemann and Georg Nagel win the 2026 Nobel Prize?",
+   "o": [
+    "மருத்துவம்",
+    "இயற்பியல்",
+    "வேதியியல்",
+    "பொருளாதாரம்"
+   ],
+   "oe": [
+    "Medicine",
+    "Physics",
+    "Chemistry",
+    "Economics"
+   ],
+   "a": 0,
+   "x": "ஒளியால் இயங்கும் அயனி வழிகள் (light-gated ion channels) மற்றும் ஆப்டோஜெனெடிக்ஸ் குறித்த கண்டுபிடிப்புகளுக்காக மருத்துவத்துக்கான நோபல் பரிசு வழங்கப்பட்டது.",
+   "xe": "They won the Nobel Medicine Prize for discoveries on light-gated ion channels and optogenetics.",
+   "src": "CA",
+   "ca": 1,
+   "d": "October 2026",
+   "ref": "TNPSC Thervupettagam monthly summary, October 2026"
+  },
+  {
+   "id": "CA-202610-68",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "IceCube நியூட்ரினோ ஆய்வகத்துக்கான பங்களிப்புக்காக 2026 ஆம் ஆண்டு இயற்பியலுக்கான நோபல் பரிசு பெற்றவர் யார்?",
+   "qe": "Who won the Nobel Prize in Physics 2026 for contributions to the IceCube neutrino observatory?",
+   "o": [
+    "ஹென்றி பி. ககன் (Henri B. Kagan)",
+    "ராபர்ட் இ. ஹால் (Robert E. Hall)",
+    "கார்ல் டெய்செரோத் (Karl Deisseroth)",
+    "பிரான்சிஸ் ஹால்சன் (Francis Halzen)"
+   ],
+   "oe": [
+    "Henri B. Kagan",
+    "Robert E. Hall",
+    "Karl Deisseroth",
+    "Francis Halzen"
+   ],
+   "a": 3,
+   "x": "IceCube நியூட்ரினோ ஆய்வகத்துக்கான பங்களிப்புக்காகப் பிரான்சிஸ் ஹால்சன் இயற்பியல் நோபல் பரிசு பெற்றார்.",
+   "xe": "Francis Halzen won the Physics Nobel for contributions to the IceCube neutrino observatory.",
+   "src": "CA",
+   "ca": 1,
+   "d": "October 2026",
+   "ref": "TNPSC Thervupettagam monthly summary, October 2026"
+  },
+  {
+   "id": "CA-202610-69",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "2026 நோபல் பரிசுகள் குறித்த கூற்றுகளில் சரியானவை எவை?\n(i) வேதியியலுக்கான நோபல் பரிசு ஹென்றி பி. ககன் மற்றும் கென்சோ சோய் ஆகியோருக்கு வழங்கப்பட்டது.\n(ii) பொருளாதாரத்துக்கான நோபல் பரிசு ராபர்ட் இ. ஹால் மற்றும் மைக்கேல் வுட்ஃபோர்டு ஆகியோருக்கு வழங்கப்பட்டது.",
+   "qe": "Which of the following statements about the 2026 Nobel Prizes are correct?\n(i) The Nobel Prize in Chemistry went to Henri B. Kagan and Kenso Soai.\n(ii) The Nobel Prize in Economics went to Robert E. Hall and Michael Woodford.",
+   "o": [
+    "(i) மட்டும்",
+    "(ii) மட்டும்",
+    "(i) மற்றும் (ii) இரண்டும்",
+    "(i), (ii) இரண்டும் அல்ல"
+   ],
+   "oe": [
+    "(i) only",
+    "(ii) only",
+    "Both (i) and (ii)",
+    "Neither (i) nor (ii)"
+   ],
+   "a": 2,
+   "x": "இரண்டும் சரி. பொருளாதாரப் பரிசு, பேரியல் பொருளாதார நிலைப்படுத்தலின் நுண்பொருளாதார அடிப்படைகளுக்காக வழங்கப்பட்டது.",
+   "xe": "Both are correct. The Economics prize was for the microeconomic foundations of macroeconomic stabilisation.",
+   "src": "CA",
+   "ca": 1,
+   "d": "October 2026",
+   "ref": "TNPSC Thervupettagam monthly summary, October 2026"
+  },
+  {
+   "id": "CA-202610-70",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "2026 ஆம் ஆண்டு இலக்கியத்துக்கான நோபல் பரிசு பெற்ற கனடிய எழுத்தாளர் யார்?",
+   "qe": "Which Canadian author won the Nobel Prize in Literature 2026?",
+   "o": [
+    "மார்கரெட் அட்வுட் (Margaret Atwood)",
+    "ஆன் கார்சன் (Anne Carson)",
+    "ஹருகி முரகாமி (Haruki Murakami)",
+    "சல்மான் ருஷ்டி (Salman Rushdie)"
+   ],
+   "oe": [
+    "Margaret Atwood",
+    "Anne Carson",
+    "Haruki Murakami",
+    "Salman Rushdie"
+   ],
+   "a": 1,
+   "x": "கனடிய எழுத்தாளர் ஆன் கார்சன் 2026 இலக்கிய நோபல் பரிசு பெற்றார்.",
+   "xe": "Canadian author Anne Carson won the 2026 Nobel Prize in Literature.",
+   "src": "CA",
+   "ca": 1,
+   "d": "October 2026",
+   "ref": "TNPSC Thervupettagam monthly summary, October 2026"
+  },
+  {
+   "id": "CA-202610-71",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "டாக்டர் பூபென் ஹசாரிகா தேசிய விருது 2026 பெற்ற இந்தியப் பின்னணிப் பாடகி யார்?",
+   "qe": "Which Indian playback singer received the Dr. Bhupen Hazarika National Award 2026?",
+   "o": [
+    "உஷா மங்கேஷ்கர்",
+    "ஆஷா போஸ்லே",
+    "கே. எஸ். சித்ரா",
+    "ஷ்ரேயா கோஷல்"
+   ],
+   "oe": [
+    "Usha Mangeshkar",
+    "Asha Bhosle",
+    "K. S. Chithra",
+    "Shreya Ghoshal"
+   ],
+   "a": 0,
+   "x": "இந்தியப் பின்னணிப் பாடகி உஷா மங்கேஷ்கர் டாக்டர் பூபென் ஹசாரிகா தேசிய விருது 2026 பெற்றார்.",
+   "xe": "Indian playback singer Usha Mangeshkar received the Dr. Bhupen Hazarika National Award 2026.",
+   "src": "CA",
+   "ca": 1,
+   "d": "October 2026",
+   "ref": "TNPSC Thervupettagam monthly summary, October 2026"
+  },
+  {
+   "id": "CA-202610-72",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "விளையாட்டுக்கான 2026 ‘Princess of Asturias’ விருதைப் பெற்ற முதல் கால்பந்து வீரர் யார்?",
+   "qe": "Who became the first footballer to win the Princess of Asturias Award for Sports (2026)?",
+   "o": [
+    "கிறிஸ்டியானோ ரொனால்டோ",
+    "கிலியன் எம்பாப்பே",
+    "லூகா மோட்ரிச்",
+    "லியோனல் மெஸ்ஸி"
+   ],
+   "oe": [
+    "Cristiano Ronaldo",
+    "Kylian Mbappé",
+    "Luka Modrić",
+    "Lionel Messi"
+   ],
+   "a": 3,
+   "x": "லியோனல் மெஸ்ஸி இந்த விருதைப் பெற்ற முதல் கால்பந்து வீரர்.",
+   "xe": "Lionel Messi is the first footballer to win this award.",
+   "src": "CA",
+   "ca": 1,
+   "d": "October 2026",
+   "ref": "TNPSC Thervupettagam monthly summary, October 2026"
+  },
+  {
+   "id": "CA-202610-73",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "2026 ஆஸ்கர் க்ளைன் பதக்கம் (Oskar Klein Medal) பெற்ற முதல் இந்திய இயற்பியலாளர் யார்?",
+   "qe": "Who became the first Indian physicist to receive the Oskar Klein Medal (2026)?",
+   "o": [
+    "மகேஷ் காக்டே",
+    "அஜய் குமார் சூத்",
+    "அசோக் சென்",
+    "ஜி. சதீஷ் ரெட்டி"
+   ],
+   "oe": [
+    "Mahesh Kakde",
+    "Ajay Kumar Sood",
+    "Ashoke Sen",
+    "G. Satheesh Reddy"
+   ],
+   "a": 2,
+   "x": "அசோக் சென் ஆஸ்கர் க்ளைன் பதக்கம் பெற்ற முதல் இந்திய இயற்பியலாளர்.",
+   "xe": "Ashoke Sen is the first Indian physicist to receive the Oskar Klein Medal.",
+   "src": "CA",
+   "ca": 1,
+   "d": "October 2026",
+   "ref": "TNPSC Thervupettagam monthly summary, October 2026"
+  },
+  {
+   "id": "CA-202610-74",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "2032 இல் இந்தியா முதன்முறையாக நடத்தவுள்ள UCI சாலை மிதிவண்டி உலக சாம்பியன்ஷிப் போட்டியை நடத்தத் தேர்வான நகரம் எது?",
+   "qe": "Which city was selected to host the UCI Road World Championships in 2032, the first time India will host it?",
+   "o": [
+    "பெங்களூரு",
+    "புனே",
+    "ஹைதராபாத்",
+    "அகமதாபாத்"
+   ],
+   "oe": [
+    "Bengaluru",
+    "Pune",
+    "Hyderabad",
+    "Ahmedabad"
+   ],
+   "a": 1,
+   "x": "இந்தியா 2032 இல் முதன்முறையாக UCI சாலை உலக சாம்பியன்ஷிப்பை நடத்துகிறது; நடத்தும் நகரம் மகாராஷ்டிராவின் புனே.",
+   "xe": "India will host the UCI Road World Championships for the first time in 2032, with Pune, Maharashtra as the host city.",
+   "src": "CA",
+   "ca": 1,
+   "d": "October 2026",
+   "ref": "TNPSC Thervupettagam monthly summary, October 2026"
+  },
+  {
+   "id": "CA-202610-75",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "“Scale Without Boundaries” என்ற கருப்பொருளில் புது தில்லியில் நடைபெற்ற நிகழ்வு எது?",
+   "qe": "Which event was held in New Delhi under the theme “Scale Without Boundaries”?",
+   "o": [
+    "10-ஆவது இந்திய மொபைல் காங்கிரஸ் (IMC) 2026",
+    "3-ஆவது பன்னாட்டு பாரத் 6G கருத்தரங்கு 2026",
+    "12-ஆவது BRICS நாடாளுமன்ற மன்றம்",
+    "சாகர்மந்தன்: The Great Oceans Dialogue"
+   ],
+   "oe": [
+    "10th India Mobile Congress (IMC) 2026",
+    "3rd International Bharat 6G Symposium 2026",
+    "12th BRICS Parliamentary Forum",
+    "Sagarmanthan: The Great Oceans Dialogue"
+   ],
+   "a": 0,
+   "x": "10-ஆவது இந்திய மொபைல் காங்கிரஸ் 2026 “Scale Without Boundaries” என்ற கருப்பொருளில் புது தில்லியில் நடைபெற்றது.",
+   "xe": "The 10th India Mobile Congress 2026 was held in New Delhi under the theme “Scale Without Boundaries”.",
+   "src": "CA",
+   "ca": 1,
+   "d": "October 2026",
+   "ref": "TNPSC Thervupettagam monthly summary, October 2026"
+  },
+  {
+   "id": "CA-202610-76",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "“From Crisis to Resilience: Innovating for Health” என்ற கருப்பொருளில் உலக சுகாதார உச்சி மாநாடு 2026 எங்கு நடைபெற்றது?",
+   "qe": "Where was the World Health Summit 2026 held under the theme “From Crisis to Resilience: Innovating for Health”?",
+   "o": [
+    "ஜெனீவா, சுவிட்சர்லாந்து",
+    "பாரிஸ், பிரான்ஸ்",
+    "வியன்னா, ஆஸ்திரியா",
+    "பெர்லின், ஜெர்மனி"
+   ],
+   "oe": [
+    "Geneva, Switzerland",
+    "Paris, France",
+    "Vienna, Austria",
+    "Berlin, Germany"
+   ],
+   "a": 3,
+   "x": "உலக சுகாதார உச்சி மாநாடு 2026 ஜெர்மனியின் பெர்லினில் நடைபெற்றது.",
+   "xe": "The World Health Summit 2026 was held in Berlin, Germany.",
+   "src": "CA",
+   "ca": 1,
+   "d": "October 2026",
+   "ref": "TNPSC Thervupettagam monthly summary, October 2026"
+  },
+  {
+   "id": "CA-202610-77",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "ஷாங்காய் ஒத்துழைப்பு அமைப்பின் (SCO) அரசுத் தலைவர்கள் குழுவின் 25-ஆவது கூட்டம் எங்கு நடைபெற்றது?",
+   "qe": "Where was the 25th Shanghai Cooperation Organisation (SCO) Council of Heads of Government meeting held?",
+   "o": [
+    "அஸ்தானா, கஜகஸ்தான்",
+    "பிஷ்கெக், கிர்கிஸ்தான்",
+    "துஷான்பே, தஜிகிஸ்தான்",
+    "தாஷ்கண்ட், உஸ்பெகிஸ்தான்"
+   ],
+   "oe": [
+    "Astana, Kazakhstan",
+    "Bishkek, Kyrgyzstan",
+    "Dushanbe, Tajikistan",
+    "Tashkent, Uzbekistan"
+   ],
+   "a": 2,
+   "x": "SCO அரசுத் தலைவர்கள் குழுவின் 25-ஆவது கூட்டம் தஜிகிஸ்தானின் துஷான்பேயில் நடைபெற்றது.",
+   "xe": "The 25th SCO Council of Heads of Government meeting was held in Dushanbe, Tajikistan.",
+   "src": "CA",
+   "ca": 1,
+   "d": "October 2026",
+   "ref": "TNPSC Thervupettagam monthly summary, October 2026"
+  },
+  {
+   "id": "CA-202610-78",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "உயிரியல் பன்முகத்தன்மை உடன்படிக்கையின் (CBD) 17-ஆவது உறுப்பு நாடுகள் மாநாடு (COP17) எங்கு தொடங்கியது?",
+   "qe": "Where did the 17th Conference of the Parties (COP17) to the Convention on Biological Diversity (CBD) begin?",
+   "o": [
+    "பாகு, அஜர்பைஜான்",
+    "யெரெவான், ஆர்மீனியா",
+    "திபிலிசி, ஜார்ஜியா",
+    "நைரோபி, கென்யா"
+   ],
+   "oe": [
+    "Baku, Azerbaijan",
+    "Yerevan, Armenia",
+    "Tbilisi, Georgia",
+    "Nairobi, Kenya"
+   ],
+   "a": 1,
+   "x": "CBD COP17 ஆர்மீனியாவின் யெரெவானில் தொடங்கியது.",
+   "xe": "CBD COP17 began in Yerevan, Armenia.",
+   "src": "CA",
+   "ca": 1,
+   "d": "October 2026",
+   "ref": "TNPSC Thervupettagam monthly summary, October 2026"
+  },
+  {
+   "id": "CA-202610-79",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "பின்வரும் கூற்றுகளில் சரியானவை எவை?\n(i) ஆசியாவில் தொடர்பு மற்றும் நம்பிக்கை வளர்ப்பு நடவடிக்கைகள் மாநாட்டின் (CICA) 7-ஆவது உச்சி மாநாடு அஜர்பைஜானின் பாகுவில் நடைபெற்றது.\n(ii) 13-ஆவது ASEAN பாதுகாப்பு அமைச்சர்கள் கூட்டம்-பிளஸ் இந்தோனேசியாவின் ஜகார்த்தாவில் நடைபெற்றது.",
+   "qe": "Which of the following statements are correct?\n(i) The 7th Summit of the Conference on Interaction and Confidence Building Measures in Asia (CICA) was held in Baku, Azerbaijan.\n(ii) The 13th ASEAN Defence Ministers' Meeting-Plus was held in Jakarta, Indonesia.",
+   "o": [
+    "(i) மட்டும்",
+    "(ii) மட்டும்",
+    "(i) மற்றும் (ii) இரண்டும்",
+    "(i), (ii) இரண்டும் அல்ல"
+   ],
+   "oe": [
+    "(i) only",
+    "(ii) only",
+    "Both (i) and (ii)",
+    "Neither (i) nor (ii)"
+   ],
+   "a": 0,
+   "x": "13-ஆவது ASEAN பாதுகாப்பு அமைச்சர்கள் கூட்டம்-பிளஸ் பிலிப்பைன்ஸின் செபு மாகாணம் லாபு-லாபு நகரில் நடைபெற்றது; ஜகார்த்தாவில் அல்ல.",
+   "xe": "The 13th ADMM-Plus was held in Lapu-Lapu City, Cebu, Philippines, not in Jakarta.",
+   "src": "CA",
+   "ca": 1,
+   "d": "October 2026",
+   "ref": "TNPSC Thervupettagam monthly summary, October 2026"
+  },
+  {
+   "id": "CA-202610-80",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "பின்வரும் கூற்றுகளில் சரியானவை எவை?\n(i) 12-ஆவது BRICS நாடாளுமன்ற மன்றம் புது தில்லியில் நடைபெற்றது.\n(ii) இந்தியா நடத்தும் 7-ஆவது Agrivoltaics World Conference 2026, உலகளாவிய தெற்கில் (Global South) முதன்முறையாக நடைபெறும் மாநாடு ஆகும்.",
+   "qe": "Which of the following statements are correct?\n(i) The 12th BRICS Parliamentary Forum was held in New Delhi.\n(ii) The 7th Agrivoltaics World Conference 2026, hosted by India, is the first to be held in the Global South.",
+   "o": [
+    "(i) மட்டும்",
+    "(ii) மட்டும்",
+    "(i), (ii) இரண்டும் அல்ல",
+    "(i) மற்றும் (ii) இரண்டும்"
+   ],
+   "oe": [
+    "(i) only",
+    "(ii) only",
+    "Neither (i) nor (ii)",
+    "Both (i) and (ii)"
+   ],
+   "a": 3,
+   "x": "இரண்டும் சரி. BRICS நாடாளுமன்ற மன்றத்தின் கருப்பொருள்: “Fostering Parliaments for People-Centric Development”. Agrivoltaics மாநாடு புது தில்லியில் நடைபெறுகிறது.",
+   "xe": "Both are correct. The BRICS forum's theme was “Fostering Parliaments for People-Centric Development”. The Agrivoltaics conference is in New Delhi.",
+   "src": "CA",
+   "ca": 1,
+   "d": "October 2026",
+   "ref": "TNPSC Thervupettagam monthly summary, October 2026"
+  },
+  {
+   "id": "CA-202610-81",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "‘KAZIND-2026’ இராணுவப் பயிற்சி இந்தியாவுக்கும் எந்த நாட்டுக்கும் இடையே நடைபெற்றது?",
+   "qe": "Exercise KAZIND-2026 was held between India and which country?",
+   "o": [
+    "கிர்கிஸ்தான்",
+    "உஸ்பெகிஸ்தான்",
+    "கஜகஸ்தான்",
+    "மங்கோலியா"
+   ],
+   "oe": [
+    "Kyrgyzstan",
+    "Uzbekistan",
+    "Kazakhstan",
+    "Mongolia"
+   ],
+   "a": 2,
+   "x": "KAZIND-2026 இந்தியா–கஜகஸ்தான் இடையேயான பயிற்சி; கஜகஸ்தானில் நடைபெற்றது.",
+   "xe": "KAZIND-2026 is an India–Kazakhstan exercise, held in Kazakhstan.",
+   "src": "CA",
+   "ca": 1,
+   "d": "October 2026",
+   "ref": "TNPSC Thervupettagam monthly summary, October 2026"
+  },
+  {
+   "id": "CA-202610-82",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "உத்தராகண்டில் நடைபெற்ற ‘Mountain Guardian 2026’ இராணுவப் பயிற்சியில் இந்தியாவுடன் பங்கேற்ற நாடு எது?",
+   "qe": "Which country took part with India in the military exercise Mountain Guardian 2026, held in Uttarakhand?",
+   "o": [
+    "ஓமன்",
+    "ஐக்கிய அரபு அமீரகம் (UAE)",
+    "சவூதி அரேபியா",
+    "நேபாளம்"
+   ],
+   "oe": [
+    "Oman",
+    "United Arab Emirates (UAE)",
+    "Saudi Arabia",
+    "Nepal"
+   ],
+   "a": 1,
+   "x": "Mountain Guardian 2026 இந்தியா–UAE இடையேயான இராணுவப் பயிற்சி; உத்தராகண்டில் நடைபெற்றது.",
+   "xe": "Mountain Guardian 2026 is an India–UAE military exercise, held in Uttarakhand.",
+   "src": "CA",
+   "ca": 1,
+   "d": "October 2026",
+   "ref": "TNPSC Thervupettagam monthly summary, October 2026"
+  },
+  {
+   "id": "CA-202610-83",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "விசாகப்பட்டினத்தில் நடைபெற்ற 33-ஆவது ‘SIMBEX’ கடற்படைப் பயிற்சி இந்தியாவுக்கும் எந்த நாட்டுக்கும் இடையிலானது?",
+   "qe": "The 33rd SIMBEX maritime exercise, held at Visakhapatnam, is between India and which country?",
+   "o": [
+    "சிங்கப்பூர்",
+    "இலங்கை",
+    "இந்தோனேசியா",
+    "தாய்லாந்து"
+   ],
+   "oe": [
+    "Singapore",
+    "Sri Lanka",
+    "Indonesia",
+    "Thailand"
+   ],
+   "a": 0,
+   "x": "SIMBEX சிங்கப்பூர்–இந்தியா இடையேயான கடற்படைப் பயிற்சி; 33-ஆவது பதிப்பு விசாகப்பட்டினத்தில் நடைபெற்றது.",
+   "xe": "SIMBEX is a Singapore–India maritime exercise; the 33rd edition was held at Visakhapatnam.",
+   "src": "CA",
+   "ca": 1,
+   "d": "October 2026",
+   "ref": "TNPSC Thervupettagam monthly summary, October 2026"
+  },
+  {
+   "id": "CA-202610-84",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "பாதுகாப்புப் பயிற்சிகள் குறித்த கூற்றுகளில் சரியானவை எவை?\n(i) ‘KONKAN 2026’ இந்தியா மற்றும் பிரான்ஸ் கடற்படைகளுக்கு இடையேயான பயிற்சி.\n(ii) 12-ஆவது தேசிய கடல்சார் தேடுதல் மற்றும் மீட்புப் பயிற்சியை (SAREX-2026) இந்தியக் கடலோரக் காவல்படை ஒடிசாவில் நடத்தியது.",
+   "qe": "Which of the following statements about defence exercises are correct?\n(i) Exercise KONKAN 2026 is between the navies of India and France.\n(ii) The 12th National Maritime Search and Rescue Exercise (SAREX-2026) was conducted by the Indian Coast Guard in Odisha.",
+   "o": [
+    "(i) மட்டும்",
+    "(i) மற்றும் (ii) இரண்டும்",
+    "(i), (ii) இரண்டும் அல்ல",
+    "(ii) மட்டும்"
+   ],
+   "oe": [
+    "(i) only",
+    "Both (i) and (ii)",
+    "Neither (i) nor (ii)",
+    "(ii) only"
+   ],
+   "a": 3,
+   "x": "KONKAN 2026 இந்தியா–ஐக்கிய இராச்சியம் (UK) கடற்படைகளுக்கு இடையேயான பயிற்சி; பிரான்ஸ் அல்ல. எனவே (ii) மட்டும் சரி.",
+   "xe": "Exercise KONKAN 2026 is between the navies of India and the UK, not France. So only (ii) is correct.",
+   "src": "CA",
+   "ca": 1,
+   "d": "October 2026",
+   "ref": "TNPSC Thervupettagam monthly summary, October 2026"
+  },
+  {
+   "id": "CA-202610-85",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "இந்தியா நோனா கப்ரிந்தாஷ்விலி கோப்பையைத் தக்கவைத்த 46-ஆவது சதுரங்க ஒலிம்பியாட் எங்கு நடைபெற்றது?",
+   "qe": "Where was the 46th Chess Olympiad, at which India retained the Nona Gaprindashvili Trophy, held?",
+   "o": [
+    "புடாபெஸ்ட், ஹங்கேரி",
+    "பாகு, அஜர்பைஜான்",
+    "சமர்கண்ட், உஸ்பெகிஸ்தான்",
+    "அஸ்தானா, கஜகஸ்தான்"
+   ],
+   "oe": [
+    "Budapest, Hungary",
+    "Baku, Azerbaijan",
+    "Samarkand, Uzbekistan",
+    "Astana, Kazakhstan"
+   ],
+   "a": 2,
+   "x": "46-ஆவது சதுரங்க ஒலிம்பியாட் உஸ்பெகிஸ்தானின் சமர்கண்டில் நடைபெற்றது.",
+   "xe": "The 46th Chess Olympiad was held in Samarkand, Uzbekistan.",
+   "src": "CA",
+   "ca": 1,
+   "d": "October 2026",
+   "ref": "TNPSC Thervupettagam monthly summary, October 2026"
+  },
+  {
+   "id": "CA-202610-86",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "46-ஆவது சதுரங்க ஒலிம்பியாடில் ஒட்டுமொத்தமாகச் சிறந்த நாடாக முடித்ததற்காக இந்தியா தக்கவைத்த கோப்பை எது?",
+   "qe": "Which trophy did India retain at the 46th Chess Olympiad after finishing as the best overall nation?",
+   "o": [
+    "ஹாமில்டன்-ரஸ்ஸல் கோப்பை",
+    "நோனா கப்ரிந்தாஷ்விலி கோப்பை",
+    "வேரா மென்சிக் கோப்பை",
+    "தாமஸ் கோப்பை"
+   ],
+   "oe": [
+    "Hamilton-Russell Cup",
+    "Nona Gaprindashvili Trophy",
+    "Vera Menchik Cup",
+    "Thomas Cup"
+   ],
+   "a": 1,
+   "x": "ஒட்டுமொத்தமாகச் சிறந்த நாடாக முடித்த இந்தியா நோனா கப்ரிந்தாஷ்விலி கோப்பையைத் தக்கவைத்தது.",
+   "xe": "India retained the Nona Gaprindashvili Trophy after finishing as the best overall nation.",
+   "src": "CA",
+   "ca": 1,
+   "d": "October 2026",
+   "ref": "TNPSC Thervupettagam monthly summary, October 2026"
+  },
+  {
+   "id": "CA-202610-87",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "20-ஆவது ஆசிய விளையாட்டுப் போட்டிகள் 2026 எங்கு நடைபெற்றன?",
+   "qe": "Where were the 20th Asian Games 2026 held?",
+   "o": [
+    "ஐச்சி-நகோயா, ஜப்பான்",
+    "ஹாங்சோ, சீனா",
+    "தோஹா, கத்தார்",
+    "ரியாத், சவூதி அரேபியா"
+   ],
+   "oe": [
+    "Aichi-Nagoya, Japan",
+    "Hangzhou, China",
+    "Doha, Qatar",
+    "Riyadh, Saudi Arabia"
+   ],
+   "a": 0,
+   "x": "20-ஆவது ஆசிய விளையாட்டுப் போட்டிகள் ஜப்பானின் ஐச்சி-நகோயாவில் நடைபெற்றன.",
+   "xe": "The 20th Asian Games were held in Aichi-Nagoya, Japan.",
+   "src": "CA",
+   "ca": 1,
+   "d": "October 2026",
+   "ref": "TNPSC Thervupettagam monthly summary, October 2026"
+  },
+  {
+   "id": "CA-202610-88",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "20-ஆவது ஆசிய விளையாட்டுப் போட்டிகளில் இந்தியாவின் செயல்பாடு குறித்த கூற்றுகளில் சரியானவை எவை?\n(i) இந்தியா பதக்கப் பட்டியலில் 3-ஆவது இடம் பெற்றது.\n(ii) இந்தியா 24 தங்கம் உட்பட மொத்தம் 85 பதக்கங்கள் வென்றது.",
+   "qe": "Which of the following statements about India's performance at the 20th Asian Games are correct?\n(i) India finished 3rd in the medal table.\n(ii) India won 85 medals in all, including 24 gold.",
+   "o": [
+    "(i) மட்டும்",
+    "(i) மற்றும் (ii) இரண்டும்",
+    "(i), (ii) இரண்டும் அல்ல",
+    "(ii) மட்டும்"
+   ],
+   "oe": [
+    "(i) only",
+    "Both (i) and (ii)",
+    "Neither (i) nor (ii)",
+    "(ii) only"
+   ],
+   "a": 3,
+   "x": "இந்தியா 4-ஆவது இடம் பெற்றது; 3-ஆவது அல்ல. பதக்கங்கள்: 24 தங்கம், 29 வெள்ளி, 32 வெண்கலம் – மொத்தம் 85.",
+   "xe": "India finished 4th, not 3rd. Medals: 24 gold, 29 silver and 32 bronze, 85 in all.",
+   "src": "CA",
+   "ca": 1,
+   "d": "October 2026",
+   "ref": "TNPSC Thervupettagam monthly summary, October 2026"
+  },
+  {
+   "id": "CA-202610-89",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "இந்தியா முதன்முறையாக நடத்தவுள்ள 2029 சீனியர் உலகப் பளுதூக்குதல் சாம்பியன்ஷிப் போட்டி எந்த நகரில் நடைபெறும்?",
+   "qe": "Which city will host the 2029 Senior World Weightlifting Championships, the first time India hosts the senior edition?",
+   "o": [
+    "புனே",
+    "புவனேஸ்வர்",
+    "அகமதாபாத்",
+    "புது தில்லி"
+   ],
+   "oe": [
+    "Pune",
+    "Bhubaneswar",
+    "Ahmedabad",
+    "New Delhi"
+   ],
+   "a": 2,
+   "x": "2029 சீனியர் உலகப் பளுதூக்குதல் சாம்பியன்ஷிப் அகமதாபாத்தில் நடைபெறும்; சீனியர் பிரிவை இந்தியா நடத்துவது இதுவே முதல் முறை.",
+   "xe": "Ahmedabad will host the 2029 Senior World Weightlifting Championships, the first time India hosts the senior edition.",
+   "src": "CA",
+   "ca": 1,
+   "d": "October 2026",
+   "ref": "TNPSC Thervupettagam monthly summary, October 2026"
+  },
+  {
+   "id": "CA-202610-90",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "“The Age of Longevity: Rethinking Systems for Longer Lives” என்பது 2026 இல் எந்த நாளின் கருப்பொருள்?",
+   "qe": "“The Age of Longevity: Rethinking Systems for Longer Lives” is the 2026 theme of which day?",
+   "o": [
+    "உலக வாழ்விட நாள் (அக்டோபர் 5)",
+    "பன்னாட்டு முதியோர் நாள் (அக்டோபர் 1)",
+    "உலக மனநல நாள் (அக்டோபர் 10)",
+    "உலக உணவு நாள் (அக்டோபர் 16)"
+   ],
+   "oe": [
+    "World Habitat Day (5 October)",
+    "International Day of Older Persons (1 October)",
+    "World Mental Health Day (10 October)",
+    "World Food Day (16 October)"
+   ],
+   "a": 1,
+   "x": "பன்னாட்டு முதியோர் நாள் அக்டோபர் 1 அன்று கடைப்பிடிக்கப்படுகிறது.",
+   "xe": "The International Day of Older Persons is observed on 1 October.",
+   "src": "CA",
+   "ca": 1,
+   "d": "1 October 2026",
+   "ref": "TNPSC Thervupettagam monthly summary, October 2026"
+  },
+  {
+   "id": "CA-202610-91",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "2026 ஆம் ஆண்டு உலக வாழ்விட நாளின் (அக்டோபர் 5) கருப்பொருள் என்ன?",
+   "qe": "What was the theme of World Habitat Day (5 October) in 2026?",
+   "o": [
+    "Adequate Housing for All",
+    "Unique and United",
+    "Rocket Revolution",
+    "Together, We End Polio"
+   ],
+   "oe": [
+    "Adequate Housing for All",
+    "Unique and United",
+    "Rocket Revolution",
+    "Together, We End Polio"
+   ],
+   "a": 0,
+   "x": "உலக வாழ்விட நாள் 2026 கருப்பொருள்: “Adequate Housing for All”.",
+   "xe": "The World Habitat Day 2026 theme was “Adequate Housing for All”.",
+   "src": "CA",
+   "ca": 1,
+   "d": "5 October 2026",
+   "ref": "TNPSC Thervupettagam monthly summary, October 2026"
+  },
+  {
+   "id": "CA-202610-92",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "உலக ஆசிரியர் நாள் (World Teachers' Day) எந்த நாளில் கடைப்பிடிக்கப்படுகிறது?",
+   "qe": "On which date is World Teachers' Day observed?",
+   "o": [
+    "செப்டம்பர் 5",
+    "அக்டோபர் 15",
+    "நவம்பர் 14",
+    "அக்டோபர் 5"
+   ],
+   "oe": [
+    "5 September",
+    "15 October",
+    "14 November",
+    "5 October"
+   ],
+   "a": 3,
+   "x": "உலக ஆசிரியர் நாள் அக்டோபர் 5. (இந்தியாவில் ஆசிரியர் நாள் செப்டம்பர் 5.)",
+   "xe": "World Teachers' Day is on 5 October. (Teachers' Day in India is on 5 September.)",
+   "src": "CA",
+   "ca": 1,
+   "d": "5 October 2026",
+   "ref": "TNPSC Thervupettagam monthly summary, October 2026"
+  },
+  {
+   "id": "CA-202610-93",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "அக்டோபர் மாத முக்கிய நாட்கள் குறித்த கூற்றுகளில் சரியானவை எவை?\n(i) உலக அஞ்சல் நாள் அக்டோபர் 9 அன்று கடைப்பிடிக்கப்படுகிறது.\n(ii) உலக உணவு நாள் அக்டோபர் 16 அன்று கடைப்பிடிக்கப்படுகிறது.",
+   "qe": "Which of the following statements about important days in October are correct?\n(i) World Post Day is observed on 9 October.\n(ii) World Food Day is observed on 16 October.",
+   "o": [
+    "(i) மட்டும்",
+    "(ii) மட்டும்",
+    "(i) மற்றும் (ii) இரண்டும்",
+    "(i), (ii) இரண்டும் அல்ல"
+   ],
+   "oe": [
+    "(i) only",
+    "(ii) only",
+    "Both (i) and (ii)",
+    "Neither (i) nor (ii)"
+   ],
+   "a": 2,
+   "x": "இரண்டும் சரி. 2026 உலக உணவு நாள் கருப்பொருள்: “Innovate today. Nourish tomorrow”.",
+   "xe": "Both are correct. The World Food Day 2026 theme was “Innovate today. Nourish tomorrow”.",
+   "src": "CA",
+   "ca": 1,
+   "d": "October 2026",
+   "ref": "TNPSC Thervupettagam monthly summary, October 2026"
+  },
+  {
+   "id": "CA-202610-94",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "பின்வரும் கூற்றுகளில் சரியானவை எவை?\n(i) ஐக்கிய நாடுகள் நாள் அக்டோபர் 24 அன்று கடைப்பிடிக்கப்படுகிறது.\n(ii) உலகப் புள்ளியியல் நாள் அக்டோபர் 23 அன்று கடைப்பிடிக்கப்படுகிறது.",
+   "qe": "Which of the following statements are correct?\n(i) United Nations Day is observed on 24 October.\n(ii) World Statistics Day is observed on 23 October.",
+   "o": [
+    "(ii) மட்டும்",
+    "(i) மட்டும்",
+    "(i) மற்றும் (ii) இரண்டும்",
+    "(i), (ii) இரண்டும் அல்ல"
+   ],
+   "oe": [
+    "(ii) only",
+    "(i) only",
+    "Both (i) and (ii)",
+    "Neither (i) nor (ii)"
+   ],
+   "a": 1,
+   "x": "உலகப் புள்ளியியல் நாள் அக்டோபர் 20. அக்டோபர் 23 பன்னாட்டு பனிச்சிறுத்தை நாள். எனவே (i) மட்டும் சரி.",
+   "xe": "World Statistics Day is on 20 October. 23 October is the International Day of the Snow Leopard. So only (i) is correct.",
+   "src": "CA",
+   "ca": 1,
+   "d": "October 2026",
+   "ref": "TNPSC Thervupettagam monthly summary, October 2026"
+  },
+  {
+   "id": "CA-202610-95",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "“Ek Bharat Shreshtha Bharat” என்ற கருப்பொருளுடன் தேசிய ஒற்றுமை நாள் எந்த நாளில் கடைப்பிடிக்கப்பட்டது?",
+   "qe": "On which date was National Unity Day observed, with the theme “Ek Bharat Shreshtha Bharat”?",
+   "o": [
+    "அக்டோபர் 31",
+    "அக்டோபர் 27",
+    "அக்டோபர் 2",
+    "அக்டோபர் 24"
+   ],
+   "oe": [
+    "31 October",
+    "27 October",
+    "2 October",
+    "24 October"
+   ],
+   "a": 0,
+   "x": "தேசிய ஒற்றுமை நாள் அக்டோபர் 31; இது சர்தார் வல்லபாய் படேலின் பிறந்த நாள்.",
+   "xe": "National Unity Day is on 31 October, the birth anniversary of Sardar Vallabhbhai Patel.",
+   "src": "CA",
+   "ca": 1,
+   "d": "31 October 2026",
+   "ref": "TNPSC Thervupettagam monthly summary, October 2026"
+  },
+  {
+   "id": "CA-202610-96",
+   "s": "G",
+   "u": "7",
+   "t": "நடப்பு நிகழ்வுகள்",
+   "te": "Current affairs",
+   "q": "பின்வரும் கூற்றுகளில் சரியானவை எவை?\n(i) இந்தியக் காலாட்படை நாள் அக்டோபர் 27 அன்று கடைப்பிடிக்கப்படுகிறது.\n(ii) ஊழல் கண்காணிப்பு விழிப்புணர்வு வாரம் 2026-இன் கருப்பொருள் “Probity for Prosperity”.",
+   "qe": "Which of the following statements are correct?\n(i) Indian Infantry Day is observed on 27 October.\n(ii) The theme of Vigilance Awareness Week 2026 is “Probity for Prosperity”.",
+   "o": [
+    "(i) மட்டும்",
+    "(ii) மட்டும்",
+    "(i), (ii) இரண்டும் அல்ல",
+    "(i) மற்றும் (ii) இரண்டும்"
+   ],
+   "oe": [
+    "(i) only",
+    "(ii) only",
+    "Neither (i) nor (ii)",
+    "Both (i) and (ii)"
+   ],
+   "a": 3,
+   "x": "இரண்டும் சரி. ஊழல் கண்காணிப்பு விழிப்புணர்வு வாரம் அக்டோபர் 26 முதல் நவம்பர் 1 வரை கடைப்பிடிக்கப்பட்டது.",
+   "xe": "Both are correct. Vigilance Awareness Week was observed from 26 October to 1 November.",
+   "src": "CA",
+   "ca": 1,
+   "d": "October 2026",
+   "ref": "TNPSC Thervupettagam monthly summary, October 2026"
+  }
+ ]
+}
