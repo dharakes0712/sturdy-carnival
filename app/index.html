@@ -337,6 +337,32 @@ button:disabled { cursor: default; }
 }
 @media (max-width: 760px) { .shell { max-width: 100vw; overflow-x: hidden; } .side, .side nav, .main { min-width: 0; max-width: 100%; } .side { box-sizing: border-box; } }
 
+/* ---- Year tree ---- */
+.tree-wrap { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(250px, 1fr); gap: 18px; align-items: start; margin-top: 10px; }
+.tree-scroll { max-height: 560px; overflow-y: auto; border-radius: 18px; background: linear-gradient(#E6F1F5 0%, #EEF4EA 55%, #EDE7D3 100%); border: 1px solid var(--line); }
+.tree-scroll svg { display: block; width: 100%; height: auto; }
+.trunk { fill: none; stroke: #8B5E3C; stroke-width: 17; stroke-linecap: round; stroke-dasharray: 100; stroke-dashoffset: 95; transition: stroke-dashoffset .9s ease; }
+.tb { fill: none; stroke: #8B5E3C; stroke-width: 7; stroke-linecap: round; stroke-dasharray: 100; stroke-dashoffset: 100; transition: stroke-dashoffset .55s ease .35s; }
+.tnode.on .tb { stroke-dashoffset: 0; }
+.tleaf { opacity: 0; transform: scale(.3); transform-box: fill-box; transform-origin: center; transition: opacity .3s ease .8s, transform .5s cubic-bezier(.2,1.5,.4,1) .8s; }
+.tnode.on .tleaf { opacity: 1; transform: none; }
+.pill { fill: #2E6B5E; transition: fill .3s; } .tnode.now .pill { fill: #B07A1F; }
+.tyear { fill: #fff; font-size: 19px; font-weight: 700; font-family: inherit; }
+.tlabel { font-size: 16px; font-weight: 600; fill: #26322D; opacity: 0; transition: opacity .4s ease 1.05s; font-family: inherit; }
+.tnode.on .tlabel { opacity: 1; } .tnode.now .tlabel { fill: #7A5A12; }
+.tcrown { opacity: 0; transform: scale(.4); transform-box: fill-box; transform-origin: center bottom; transition: opacity .4s ease .7s, transform .7s cubic-bezier(.2,1.4,.4,1) .7s; }
+.tcrown.on { opacity: 1; transform: none; }
+.tree-side { position: sticky; top: 16px; display: grid; gap: 12px; padding: 18px 20px; border-radius: 18px; background: var(--card); border: 1px solid var(--line); }
+.tree-year { font-size: 40px; font-weight: 700; color: var(--orange); line-height: 1.15; }
+.tree-text { min-height: 150px; } .tree-c { font-size: 20px; line-height: 1.7; } .tree-text .sub { font-size: 15px; color: var(--muted); margin-top: 8px; line-height: 1.55; }
+.tree-ctl { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; } .tree-ctl .primary { margin-left: auto; }
+@media (max-width: 900px) { .tree-wrap { grid-template-columns: 1fr; } .tree-side { position: static; order: -1; } .tree-scroll { max-height: 420px; } .tree-text { min-height: 0; } }
+@media (prefers-reduced-motion: reduce) { .trunk, .tb, .tleaf, .tlabel, .tcrown, .pill { transition: none !important; } }
+@media (min-width: 901px) { .tree-wrap { grid-template-columns: minmax(0, 1fr) minmax(280px, 1fr); } }
+.tlabel { paint-order: stroke; stroke: #EEF4EA; stroke-width: 5px; stroke-linejoin: round; }
+.tree-scroll { max-height: 600px; } .tlabel { font-size: 15px; } .tyear { font-size: 20px; }
+@media (max-width: 900px) { .tree-scroll { max-height: 360px; } .tree-side { order: 0; } }
+
 </style>
 </head>
 <body>
@@ -465,7 +491,7 @@ window.NOTES = {
 </script>
 <script>
 /* guides.js — picture guides for Tamil and General Studies, in the order of the syllabus units.
-   kind: how the picture is drawn — 'cards' (boxes), 'timeline' (years on a line), 'bands' (layers, bottom first), 'row' (circles in a line).
+   kind: how the picture is drawn — 'cards' (boxes), 'tree' (a tree that grows one branch per year), 'timeline' (years on a line), 'bands' (layers, bottom first), 'row' (circles in a line).
    items: one step of the animation each. l = label [tamil, english], v = second line (optional), y = year (timeline), r = size (row), c = sentence shown under the picture.
    points: lines to remember. trick: one memory aid. note: key of a table in data/notes.js shown under the guide. */
 window.GUIDES = [
@@ -524,7 +550,7 @@ window.GUIDES = [
     points: [['காற்றில் நைட்ரஜன் 78%, ஆக்சிஜன் 21%.', 'Air is 78% nitrogen and 21% oxygen.'], ['ஓசோன் படலம் புற ஊதாக் கதிர்களைத் தடுக்கிறது.', 'The ozone layer blocks ultraviolet rays.']],
     trick: ['கீழிருந்து மேலே: அடி – படை – இடை – வெப்ப – வெளி.', 'From the ground up: Tropo – Strato – Meso – Thermo – Exo.'] },
 
-  { id: 'freedom', s: 'G', u: '3', en: 'Freedom movement in eight dates', ta: 'விடுதலைப் போராட்டம் – எட்டு ஆண்டுகள்', kind: 'timeline',
+  { id: 'freedom', s: 'G', u: '3', en: 'Freedom movement in eight dates', ta: 'விடுதலைப் போராட்டம் – எட்டு ஆண்டுகள்', kind: 'tree',
     intro: ['இந்த எட்டு ஆண்டுகளும் வரிசையும் தெரிந்தால் பல காலவரிசை வினாக்களுக்கு விடை கிடைக்கும்.', 'Knowing these eight years and their order answers many chronological-order questions.'],
     items: [
       { y: '1857', l: ['பெரும் புரட்சி', 'Great Revolt'], c: ['1857: முதல் இந்திய விடுதலைப் போர் (சிப்பாய்ப் புரட்சி).', '1857: the Great Revolt, the first war of independence.'] },
@@ -585,7 +611,7 @@ window.GUIDES = [
     points: [['73-ஆவது திருத்தம் (1992) ஊராட்சிகளுக்கு; 74-ஆவது திருத்தம் (1992) நகராட்சிகளுக்கு.', 'The 73rd Amendment (1992) is for panchayats; the 74th (1992) is for municipalities.'], ['ஏப்ரல் 24 – தேசிய பஞ்சாயத்து ராஜ் தினம்.', '24 April is National Panchayati Raj Day.'], ['நகர்ப்புறம்: பேரூராட்சி, நகராட்சி, மாநகராட்சி.', 'Urban side: town panchayat, municipality, corporation.']],
     trick: ['73 – ஊர், 74 – நகர்.', '73 – village, 74 – town.'] },
 
-  { id: 'tnmovement', s: 'G', u: '6', en: 'Social justice movement in Tamil Nadu', ta: 'தமிழ்நாட்டில் சமூகநீதி இயக்கம்', kind: 'timeline',
+  { id: 'tnmovement', s: 'G', u: '6', en: 'Social justice movement in Tamil Nadu', ta: 'தமிழ்நாட்டில் சமூகநீதி இயக்கம்', kind: 'tree',
     intro: ['தமிழ்நாட்டின் சமூகநீதி வரலாறு இந்த ஏழு ஆண்டுகளில் அடங்கும்.', 'The history of social justice in Tamil Nadu fits into these seven years.'],
     items: [
       { y: '1916', l: ['நீதிக்கட்சி', 'Justice Party'], c: ['1916: தென்னிந்திய நல உரிமைச் சங்கம் (நீதிக்கட்சி) தொடங்கப்பட்டது.', '1916: the South Indian Liberal Federation (Justice Party) was founded.'] },
@@ -694,6 +720,80 @@ window.GUIDES = [
     ],
     points: [['ஒவ்வொரு அதிகாரத்திலும் 10 குறள்கள்: 133 × 10 = 1330.', 'Each chapter has 10 couplets: 133 × 10 = 1330.']],
     trick: ['38 – 70 – 25.', '38 – 70 – 25.'] }
+  ,
+  // ---------------- Year-by-year trees ----------------
+  { id: 'europeans', s: 'G', u: '3', en: 'Europeans arrive in India', ta: 'ஐரோப்பியர் வருகை', kind: 'tree',
+    intro: ['வணிகத்திற்காக வந்த ஐரோப்பியர் எப்படி ஆட்சியாளர்களானார்கள் என்பதை ஆண்டு வாரியாகப் பார்ப்போம்.', 'Year by year: how Europeans who came to trade became rulers.'],
+    items: [
+      { y: '1498', l: ['வாஸ்கோடகாமா', 'Vasco da Gama'], c: ['1498: போர்த்துகீசிய மாலுமி வாஸ்கோடகாமா கள்ளிக்கோட்டையை (கோழிக்கோடு) அடைந்தார்.', '1498: the Portuguese sailor Vasco da Gama reached Calicut.'] },
+      { y: '1600', l: ['ஆங்கிலக் கிழக்கிந்திய கம்பெனி', 'English Company'], c: ['1600 டிசம்பர் 31: அரசி எலிசபெத் ஆங்கிலக் கிழக்கிந்திய கம்பெனிக்கு உரிமைப் பட்டயம் வழங்கினார்.', '31 December 1600: Queen Elizabeth gave a charter to the English East India Company.'] },
+      { y: '1602', l: ['டச்சு கம்பெனி', 'Dutch Company'], c: ['1602: டச்சு ஐக்கிய கிழக்கிந்திய கம்பெனி உருவானது.', '1602: the Dutch United East India Company was formed.'] },
+      { y: '1616', l: ['டேனிஷ் கம்பெனி', 'Danish Company'], c: ['1616: டேனிஷ் கிழக்கிந்திய கம்பெனி உருவானது. 1620-இல் தரங்கம்பாடியில் (தமிழ்நாடு) குடியேற்றம் அமைத்தனர்.', '1616: the Danish East India Company was formed. In 1620 they settled at Tranquebar (Tarangambadi), Tamil Nadu.'] },
+      { y: '1639', l: ['மதராஸ்', 'Madras'], c: ['1639: ஆங்கிலேய வணிகர் பிரான்சிஸ் டே நிலம் பெற்றார்; அங்கே புனித ஜார்ஜ் கோட்டை கட்டப்பட்டது.', '1639: the English merchant Francis Day got the land where Fort St. George was built in Madras.'] },
+      { y: '1664', l: ['பிரெஞ்சு கம்பெனி', 'French Company'], c: ['1664: பிரெஞ்சு கிழக்கிந்திய கம்பெனியை அமைச்சர் கோல்பெர் உருவாக்கினார்.', '1664: the French East India Company was formed by the minister Colbert.'] },
+      { y: '1757', l: ['பிளாசிப் போர்', 'Battle of Plassey'], c: ['1757: பிளாசிப் போர். இந்தியாவில் ஆங்கிலேயர் ஆட்சிக்கு அடித்தளம்.', '1757: the Battle of Plassey, the foundation of British rule in India.'] },
+      { y: '1764', l: ['பக்சார் போர்', 'Battle of Buxar'], c: ['1764: பக்சார் போர். கம்பெனி வலிமையான ஆட்சி சக்தியானது.', '1764: the Battle of Buxar made the Company a ruling power.'] }
+    ],
+    points: [['வந்த வரிசை: போர்த்துகீசியர், டச்சுக்காரர், ஆங்கிலேயர், டேனியர், பிரெஞ்சுக்காரர்.', 'Order of arrival: Portuguese, Dutch, English, Danes, French.'], ['தரங்கம்பாடி – டேனியர். புதுச்சேரி – பிரெஞ்சுக்காரர். புனித ஜார்ஜ் கோட்டை – ஆங்கிலேயர்.', 'Tranquebar – Danes. Pondicherry – French. Fort St. George – English.']],
+    trick: ['"போ – ட – ஆ – டே – பி": போர்த்துகீசியர், டச்சு, ஆங்கிலேயர், டேனியர், பிரெஞ்சு.', 'P – D – E – D – F: Portuguese, Dutch, English, Danes, French.'] },
+
+  { id: 'tnrevolts', s: 'G', u: '6', en: 'Early revolts against the British in Tamil Nadu', ta: 'தமிழ்நாட்டில் ஆங்கிலேயருக்கு எதிரான தொடக்ககாலக் கிளர்ச்சிகள்', kind: 'tree',
+    intro: ['1857-க்கு முன்பே தமிழ்நாட்டில் ஆங்கிலேயரை எதிர்த்தவர்கள்: ஆண்டு வாரியாக.', 'Those who fought the British in Tamil Nadu before 1857, year by year.'],
+    items: [
+      { y: '1755', l: ['பூலித்தேவர்', 'Puli Thevar'], c: ['1755–1767: நெற்கட்டும்செவல் பாளையக்காரர் பூலித்தேவரின் கிளர்ச்சி.', '1755–1767: the revolt of Puli Thevar, palayakkarar of Nerkattumseval.'] },
+      { y: '1780', l: ['வேலுநாச்சியார்', 'Velunachiyar'], c: ['1780: சிவகங்கை அரசி வேலுநாச்சியார் ஆங்கிலேயரை எதிர்த்துப் போரிட்டார்; குயிலி ஆயுதக் கிடங்கைத் தகர்த்தார்.', '1780: Velunachiyar, queen of Sivaganga, fought the British; Kuyili destroyed their arsenal.'] },
+      { y: '1799', l: ['கட்டபொம்மன்', 'Kattabomman'], c: ['1799 அக்டோபர் 16: வீரபாண்டிய கட்டபொம்மன் கயத்தாறில் தூக்கிலிடப்பட்டார்.', '16 October 1799: Veerapandya Kattabomman was hanged at Kayathar.'] },
+      { y: '1801', l: ['மருது சகோதரர்கள்', 'Marudhu brothers'], c: ['1801 ஜூன்: மருது பாண்டியர் திருச்சிராப்பள்ளிப் பிரகடனத்தை வெளியிட்டனர். 1801 அக்டோபர் 24 அன்று தூக்கிலிடப்பட்டனர்.', 'June 1801: the Marudhu Pandyars issued the Tiruchirappalli Proclamation. They were hanged on 24 October 1801.'] },
+      { y: '1805', l: ['தீரன் சின்னமலை', 'Dheeran Chinnamalai'], c: ['1805 ஜூலை: கொங்கு நாட்டின் தீரன் சின்னமலை தூக்கிலிடப்பட்டார்.', 'July 1805: Dheeran Chinnamalai of Kongu country was hanged.'] },
+      { y: '1806', l: ['வேலூர்ப் புரட்சி', 'Vellore Revolt'], c: ['1806 ஜூலை 10: வேலூர்க் கோட்டையில் சிப்பாய்கள் கிளர்ச்சி செய்தனர்.', '10 July 1806: the sepoys rose in revolt at Vellore Fort.'] }
+    ],
+    points: [['திருச்சிராப்பள்ளிப் பிரகடனம் (1801) – மருது சகோதரர்கள்.', 'The Tiruchirappalli Proclamation (1801) – the Marudhu brothers.'], ['வேலூர்ப் புரட்சி 1806; பெரும் புரட்சி 1857-க்கு 51 ஆண்டுகள் முன்பு.', 'The Vellore Revolt of 1806 came 51 years before the Great Revolt of 1857.']],
+    trick: ['பூ – வே – க – ம – தீ – வேலூர்: 1755, 1780, 1799, 1801, 1805, 1806.', 'Puli – Velu – Katta – Marudhu – Dheeran – Vellore: 1755, 1780, 1799, 1801, 1805, 1806.'] },
+
+  { id: 'britishacts', s: 'G', u: '4', en: 'British Acts that led to the Constitution', ta: 'அரசியலமைப்புக்கு வழிவகுத்த ஆங்கிலேயர் சட்டங்கள்', kind: 'tree',
+    intro: ['இந்திய அரசியலமைப்பின் வேர்கள் ஆங்கிலேயர் காலச் சட்டங்களில் உள்ளன. ஒவ்வொரு சட்டமும் ஒரு கிளை.', 'The roots of the Constitution lie in the Acts of the British period. Each Act is one branch.'],
+    items: [
+      { y: '1773', l: ['ஒழுங்குமுறைச் சட்டம்', 'Regulating Act'], c: ['1773: ஒழுங்குமுறைச் சட்டம். கல்கத்தாவில் உச்ச நீதிமன்றம்; வங்காள கவர்னர் ஜெனரல் பதவி.', '1773: the Regulating Act. A Supreme Court at Calcutta and the post of Governor-General of Bengal.'] },
+      { y: '1784', l: ['பிட் இந்தியச் சட்டம்', "Pitt's India Act"], c: ['1784: பிட் இந்தியச் சட்டம். கட்டுப்பாட்டு வாரியம் அமைக்கப்பட்டது.', "1784: Pitt's India Act set up the Board of Control."] },
+      { y: '1833', l: ['பட்டயச் சட்டம்', 'Charter Act'], c: ['1833: பட்டயச் சட்டம். வங்காள கவர்னர் ஜெனரல் "இந்திய கவர்னர் ஜெனரல்" ஆனார்.', '1833: the Charter Act. The Governor-General of Bengal became Governor-General of India.'] },
+      { y: '1858', l: ['இந்திய அரசுச் சட்டம்', 'Govt. of India Act'], c: ['1858: கம்பெனி ஆட்சி முடிந்தது; ஆட்சி பிரிட்டிஷ் அரசியிடம் சென்றது. கவர்னர் ஜெனரல் "வைசிராய்" ஆனார்.', '1858: Company rule ended and the Crown took over. The Governor-General became the Viceroy.'] },
+      { y: '1909', l: ['மின்டோ–மார்லி', 'Minto–Morley'], c: ['1909: மின்டோ–மார்லி சீர்திருத்தம். முஸ்லிம்களுக்குத் தனித் தொகுதிகள்.', '1909: the Minto–Morley reforms brought separate electorates for Muslims.'] },
+      { y: '1919', l: ['மாண்டேகு–செம்ஸ்போர்டு', 'Montagu–Chelmsford'], c: ['1919: மாண்டேகு–செம்ஸ்போர்டு சீர்திருத்தம். மாகாணங்களில் இரட்டை ஆட்சி.', '1919: the Montagu–Chelmsford reforms brought dyarchy in the provinces.'] },
+      { y: '1935', l: ['இந்திய அரசுச் சட்டம்', 'Govt. of India Act'], c: ['1935: இந்திய அரசுச் சட்டம். மாகாண சுயாட்சி; கூட்டாட்சி அமைப்பு முன்மொழிவு.', '1935: the Government of India Act gave provincial autonomy and proposed a federation.'] },
+      { y: '1947', l: ['இந்திய விடுதலைச் சட்டம்', 'Independence Act'], c: ['1947: இந்திய விடுதலைச் சட்டம். இந்தியா, பாகிஸ்தான் என இரு நாடுகள்.', '1947: the Indian Independence Act created India and Pakistan.'] }
+    ],
+    points: [['இரட்டை ஆட்சி – 1919. மாகாண சுயாட்சி – 1935. தனித் தொகுதிகள் – 1909.', 'Dyarchy – 1919. Provincial autonomy – 1935. Separate electorates – 1909.'], ['அரசியலமைப்பின் பெரும்பகுதி 1935 சட்டத்தை அடிப்படையாகக் கொண்டது.', 'Much of the Constitution is based on the 1935 Act.']],
+    trick: ['73 – 84 – 33 – 58 – 09 – 19 – 35 – 47.', '73 – 84 – 33 – 58 – 09 – 19 – 35 – 47.'] },
+
+  { id: 'constmaking', s: 'G', u: '4', en: 'Making of the Constitution', ta: 'அரசியலமைப்பு உருவான வரலாறு', kind: 'tree',
+    intro: ['அரசியல் நிர்ணய சபையின் முதல் கூட்டம் முதல் அரசியலமைப்பு நடைமுறைக்கு வந்த நாள் வரை.', 'From the first meeting of the Constituent Assembly to the day the Constitution came into force.'],
+    items: [
+      { y: '9 டிச. 1946', ye: '9 Dec 1946', l: ['முதல் கூட்டம்', 'First meeting'], c: ['1946 டிசம்பர் 9: அரசியல் நிர்ணய சபையின் முதல் கூட்டம். தற்காலிகத் தலைவர் சச்சிதானந்த சின்கா.', '9 December 1946: the Constituent Assembly met for the first time. Temporary president: Sachchidananda Sinha.'] },
+      { y: '11 டிச. 1946', ye: '11 Dec 1946', l: ['இராஜேந்திர பிரசாத்', 'Rajendra Prasad'], c: ['1946 டிசம்பர் 11: டாக்டர் இராஜேந்திர பிரசாத் சபையின் தலைவராகத் தேர்ந்தெடுக்கப்பட்டார்.', '11 December 1946: Dr. Rajendra Prasad was elected President of the Assembly.'] },
+      { y: '13 டிச. 1946', ye: '13 Dec 1946', l: ['குறிக்கோள் தீர்மானம்', 'Objectives Resolution'], c: ['1946 டிசம்பர் 13: நேரு குறிக்கோள் தீர்மானத்தை முன்மொழிந்தார். இதுவே பின்னர் முகவுரையானது.', '13 December 1946: Nehru moved the Objectives Resolution, which later became the Preamble.'] },
+      { y: '29 ஆக. 1947', ye: '29 Aug 1947', l: ['வரைவுக் குழு', 'Drafting Committee'], c: ['1947 ஆகஸ்ட் 29: டாக்டர் பி. ஆர். அம்பேத்கர் தலைமையில் வரைவுக் குழு அமைக்கப்பட்டது.', '29 August 1947: the Drafting Committee was set up under Dr. B. R. Ambedkar.'] },
+      { y: '26 நவ. 1949', ye: '26 Nov 1949', l: ['ஏற்றுக்கொள்ளப்பட்டது', 'Adopted'], c: ['1949 நவம்பர் 26: அரசியலமைப்பு ஏற்றுக்கொள்ளப்பட்டது. இந்நாள் அரசியலமைப்பு தினம்.', '26 November 1949: the Constitution was adopted. This day is Constitution Day.'] },
+      { y: '26 ஜன. 1950', ye: '26 Jan 1950', l: ['நடைமுறைக்கு வந்தது', 'Came into force'], c: ['1950 ஜனவரி 26: அரசியலமைப்பு நடைமுறைக்கு வந்தது. இந்நாள் குடியரசு தினம்.', '26 January 1950: the Constitution came into force. This day is Republic Day.'] }
+    ],
+    points: [['அரசியலமைப்பை உருவாக்க 2 ஆண்டுகள் 11 மாதங்கள் 18 நாட்கள் ஆயின.', 'Making the Constitution took 2 years, 11 months and 18 days.'], ['"இந்திய அரசியலமைப்பின் தந்தை" – டாக்டர் பி. ஆர். அம்பேத்கர்.', '"Father of the Indian Constitution" – Dr. B. R. Ambedkar.']],
+    trick: ['9 – 11 – 13 (டிசம்பர் 1946): கூட்டம், தலைவர், தீர்மானம்.', '9 – 11 – 13 (December 1946): meeting, president, resolution.'] },
+
+  { id: 'amendments', s: 'G', u: '4', en: 'Important amendments, year by year', ta: 'முக்கிய அரசியலமைப்புத் திருத்தங்கள் – ஆண்டு வாரியாக', kind: 'tree',
+    intro: ['அடிக்கடி கேட்கப்படும் அரசியலமைப்புத் திருத்தங்கள், அவை வந்த ஆண்டு வரிசையில்.', 'The amendments asked most often, in the order of their years.'],
+    items: [
+      { y: '1951', l: ['1-ஆவது திருத்தம்', '1st Amendment'], c: ['1951: 1-ஆவது திருத்தம். ஒன்பதாவது அட்டவணை சேர்க்கப்பட்டது.', '1951: the 1st Amendment added the Ninth Schedule.'] },
+      { y: '1956', l: ['7-ஆவது திருத்தம்', '7th Amendment'], c: ['1956: 7-ஆவது திருத்தம். மொழிவாரியாக மாநிலங்கள் மறுசீரமைப்பு.', '1956: the 7th Amendment reorganised the states on the basis of language.'] },
+      { y: '1976', l: ['42-ஆவது திருத்தம்', '42nd Amendment'], c: ['1976: 42-ஆவது திருத்தம் ("சிறிய அரசியலமைப்பு"). முகவுரையில் சமதர்ம, சமயச்சார்பற்ற, ஒருமைப்பாடு சொற்கள்; அடிப்படைக் கடமைகள்.', '1976: the 42nd Amendment (the "mini-Constitution") added socialist, secular and integrity to the Preamble, and the Fundamental Duties.'] },
+      { y: '1978', l: ['44-ஆவது திருத்தம்', '44th Amendment'], c: ['1978: 44-ஆவது திருத்தம். சொத்துரிமை அடிப்படை உரிமைப் பட்டியலிலிருந்து நீக்கப்பட்டது.', '1978: the 44th Amendment removed the right to property from the Fundamental Rights.'] },
+      { y: '1985', l: ['52-ஆவது திருத்தம்', '52nd Amendment'], c: ['1985: 52-ஆவது திருத்தம். கட்சித் தாவல் தடைச் சட்டம்; பத்தாவது அட்டவணை.', '1985: the 52nd Amendment brought the anti-defection law and the Tenth Schedule.'] },
+      { y: '1988', l: ['61-ஆவது திருத்தம்', '61st Amendment'], c: ['1988: 61-ஆவது திருத்தம். வாக்களிக்கும் வயது 21-இலிருந்து 18 ஆகக் குறைக்கப்பட்டது.', '1988: the 61st Amendment lowered the voting age from 21 to 18.'] },
+      { y: '1992', l: ['73, 74-ஆவது திருத்தங்கள்', '73rd and 74th'], c: ['1992: 73-ஆவது திருத்தம் ஊராட்சிகளுக்கு; 74-ஆவது திருத்தம் நகராட்சிகளுக்கு.', '1992: the 73rd Amendment for panchayats and the 74th for municipalities.'] },
+      { y: '2002', l: ['86-ஆவது திருத்தம்', '86th Amendment'], c: ['2002: 86-ஆவது திருத்தம். 6 முதல் 14 வயது வரை கல்வி அடிப்படை உரிமை (உறுப்பு 21A).', '2002: the 86th Amendment made education for ages 6 to 14 a fundamental right (Article 21A).'] },
+      { y: '2016', l: ['101-ஆவது திருத்தம்', '101st Amendment'], c: ['2016: 101-ஆவது திருத்தம். சரக்கு மற்றும் சேவை வரி (GST).', '2016: the 101st Amendment brought the Goods and Services Tax (GST).'] },
+      { y: '2019', l: ['103-ஆவது திருத்தம்', '103rd Amendment'], c: ['2019: 103-ஆவது திருத்தம். பொருளாதாரத்தில் நலிந்த பிரிவினருக்கு 10% இட ஒதுக்கீடு.', '2019: the 103rd Amendment gave 10% reservation to the economically weaker sections.'] }
+    ],
+    points: [['அரசியலமைப்புத் திருத்த முறை உறுப்பு 368-இல் உள்ளது.', 'The procedure for amendment is in Article 368.'], ['அடிப்படைக் கடமைகள் 42-ஆவது திருத்தத்தால் சேர்க்கப்பட்டன; 86-ஆவது திருத்தம் 11-ஆவது கடமையைச் சேர்த்தது.', 'The Fundamental Duties were added by the 42nd Amendment; the 86th added the 11th duty.']],
+    trick: ['42 – சேர்த்தது (சொற்கள், கடமைகள்). 44 – நீக்கியது (சொத்துரிமை).', '42 adds (words and duties). 44 removes (property).'] }
 ];
 
 </script>
@@ -3162,11 +3262,57 @@ window.STUDY = [{"id":"eco6-1","sub":"eco","subject":"Economics","subject_ta":"�
     ];
   }
 
+  // ---------- Year tree: a tree that grows one branch for each year; the oldest year is the lowest branch ----------
+  function esc(t) { return String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
+  function treePlayer(g, lang) {
+    var n = g.items.length, GAP = 112, W = 470, CX = 235, Hh = 160 + n * GAP, base = Hh - 34, top = 56, k = 0, timer = null, en = lang === 'en';
+    function by(i) { return base - 70 - i * GAP; }
+    var svg = '<svg viewBox="0 0 ' + W + ' ' + Hh + '" role="img" aria-label="' + esc(en ? g.en : g.ta) + '">' +
+      '<ellipse cx="' + CX + '" cy="' + (base + 6) + '" rx="170" ry="18" fill="#CDBE8F"/><ellipse cx="' + CX + '" cy="' + (base + 2) + '" rx="120" ry="11" fill="#B9A66F"/>' +
+      '<path class="trunk" pathLength="100" d="M' + CX + ' ' + base + ' C ' + (CX - 12) + ' ' + (base - (base - top) * 0.33) + ', ' + (CX + 12) + ' ' + (base - (base - top) * 0.66) + ', ' + CX + ' ' + top + '"/>';
+    g.items.forEach(function (it, i) {
+      var y = by(i), d = i % 2 ? 1 : -1, ex = CX + d * 128, ey = y - 30, yr = en && it.ye ? it.ye : it.y, pw = Math.max(84, String(yr).length * 11.5 + 28), lab = en ? it.l[1] : it.l[0];
+      var fitw = lab.length * 9.5 > 170 ? ' textLength="170" lengthAdjust="spacingAndGlyphs"' : '';
+      svg += '<g class="tnode" data-i="' + i + '">' +
+        '<path class="tb" pathLength="100" d="M' + CX + ' ' + (y + 24) + ' Q ' + (CX + d * 46) + ' ' + (y + 14) + ', ' + (ex - d * 20) + ' ' + ey + '"/>' +
+        '<g class="tleaf"><ellipse cx="' + (CX + d * 40) + '" cy="' + (y - 6) + '" rx="15" ry="8" fill="#7FB89F" transform="rotate(' + (d * -32) + ' ' + (CX + d * 40) + ' ' + (y - 6) + ')"/>' +
+        '<ellipse cx="' + (CX + d * 34) + '" cy="' + (y + 34) + '" rx="13" ry="7" fill="#9CCBB4" transform="rotate(' + (d * 28) + ' ' + (CX + d * 34) + ' ' + (y + 34) + ')"/>' +
+        '<rect class="pill" x="' + (ex - pw / 2) + '" y="' + (ey - 22) + '" width="' + pw + '" height="44" rx="22"/>' +
+        '<text class="tyear" x="' + ex + '" y="' + (ey + 7) + '" text-anchor="middle">' + esc(yr) + '</text></g>' +
+        '<text class="tlabel" x="' + ex + '" y="' + (ey + 46) + '" text-anchor="middle"' + fitw + '>' + esc(lab) + '</text></g>';
+    });
+    svg += '<g class="tcrown"><circle cx="' + CX + '" cy="' + (top - 6) + '" r="30" fill="#5FA588"/><circle cx="' + (CX - 28) + '" cy="' + (top + 12) + '" r="22" fill="#7FB89F"/><circle cx="' + (CX + 28) + '" cy="' + (top + 12) + '" r="22" fill="#7FB89F"/><circle cx="' + CX + '" cy="' + (top + 18) + '" r="20" fill="#9CCBB4"/></g></svg>';
+    var scroll = el('div', { class: 'tree-scroll' }); scroll.innerHTML = svg;
+    var year = el('div', { class: 'tree-year' }), text = el('div', { class: 'tree-text' }), count = el('div', { class: 'st-count' });
+    var back = el('button', { type: 'button', class: 'btn', onclick: function () { stop(); go(k - 1); }, text: 'Back' });
+    var play = el('button', { type: 'button', class: 'btn', onclick: function () { if (timer) stop(); else { if (k >= n) go(0); timer = setInterval(function () { if (k >= n) stop(); else go(k + 1); }, 2600); play.textContent = 'Pause'; go(k + 1); } }, text: 'Watch it grow' });
+    var next = el('button', { type: 'button', class: 'btn primary big', onclick: function () { stop(); go(k + 1); }, text: 'Next' });
+    function stop() { clearInterval(timer); timer = null; play.textContent = 'Watch it grow'; }
+    var gl = null;
+    function glide(to, now) { clearInterval(gl); if (now) { scroll.scrollTop = to; return; } var from = scroll.scrollTop, t = 0; gl = setInterval(function () { t++; var p = Math.min(1, t / 24); scroll.scrollTop = from + (to - from) * (1 - Math.pow(1 - p, 3)); if (p >= 1) clearInterval(gl); }, 16); }
+    function go(to) {
+      if (to < 0 || to > n) return; k = to;
+      var root = scroll.firstChild, reach = k === 0 ? 5 : k === n ? 100 : Math.min(98, (base - (by(k - 1) - 6)) / (base - top) * 100);
+      root.querySelector('.trunk').style.strokeDashoffset = String(100 - reach);
+      Array.prototype.forEach.call(root.querySelectorAll('.tnode'), function (nd, i) { nd.classList.toggle('on', i < k); nd.classList.toggle('now', i === k - 1); });
+      root.querySelector('.tcrown').classList.toggle('on', k === n);
+      var it = k ? g.items[k - 1] : null;
+      year.textContent = it ? (en && it.ye ? it.ye : it.y) : (en ? 'Start' : 'தொடக்கம்');
+      text.innerHTML = ''; one(it ? it.c : g.intro, 'tree-c').forEach(function (x) { text.appendChild(x); });
+      count.textContent = k + ' of ' + n; back.disabled = k === 0; next.disabled = k === n;
+      var px = scroll.scrollHeight / Hh, want = (k ? by(k - 1) : base) * px - scroll.clientHeight * 0.55;
+      glide(Math.max(0, Math.min(want, scroll.scrollHeight - scroll.clientHeight)), !k);
+    }
+    var box = el('div', { class: 'tree-wrap' }, [scroll, el('div', { class: 'tree-side' }, [year, text, el('div', { class: 'tree-ctl' }, [back, play, next]), count])]);
+    setTimeout(function () { go(0); }, 0);
+    return box;
+  }
+
   // ---------- Study guides: a picture, a few lines to remember, then practice on that unit ----------
   function guides() {
     var S = C.state(), lang = S.lang || 'both', all = window.GUIDES || [];
     var g = all.filter(function (x) { return x.id === view.guide; })[0] || all[0];
-    var list = el('nav', { class: 'types', 'aria-label': 'Guides' }, [['T', 'Tamil'], ['G', 'General Studies']].reduce(function (acc, sec) {
+    var list = el('nav', { class: 'types wide', 'aria-label': 'Guides' }, [['T', 'Tamil'], ['G', 'General Studies']].reduce(function (acc, sec) {
       acc.push(el('div', { class: 'types-head', text: sec[1] }));
       all.filter(function (x) { return x.s === sec[0]; }).forEach(function (x) {
         acc.push(el('button', { type: 'button', class: 'type' + (x.id === g.id ? ' on' : ''), 'aria-current': x.id === g.id ? 'true' : null, onclick: function () { go('guides', { guide: x.id }); } },
@@ -3175,7 +3321,7 @@ window.STUDY = [{"id":"eco6-1","sub":"eco","subject":"Economics","subject_ta":"�
       return acc;
     }, []).concat([el('div', { class: 'types-head', text: 'Maths' }),
       el('button', { type: 'button', class: 'type', onclick: function () { go('lessons'); } }, [el('span', { class: 'type-en', text: 'All 18 maths lessons' })])]));
-    var stage = el('div', { class: 'viz' }); MATHS_VIZ.mountGuide(stage, g, lang);
+    var stage; if (g.kind === 'tree') stage = treePlayer(g, lang); else { stage = el('div', { class: 'viz' }); MATHS_VIZ.mountGuide(stage, g, lang); }
     var unit = TAX.sections[g.s].units[g.u], N = g.note && window.NOTES ? NOTES[g.note] : null, has = C.pool(g.s, g.u).length;
     var page = el('section', { class: 'lesson' }, [
       el('div', { class: 'lesson-head' }, [el('h2', { class: 'lesson-title', text: g.en }), el('div', { class: 'lesson-ta', lang: 'ta', text: g.ta })]),
@@ -3192,7 +3338,8 @@ window.STUDY = [{"id":"eco6-1","sub":"eco","subject":"Economics","subject_ta":"�
     ]);
     return [
       el('div', { class: 'head' }, [el('div', null, [el('h1', { class: 'page-title', text: 'Study guides' }), el('div', { class: 'muted', text: 'Learn a topic with a picture first, then practise it.' })]), examPill()]),
-      el('div', { class: 'row top' }, [list, page])
+      (function () { var d = fold('All ' + all.length + ' guides: choose another', [list]); if (!view.guide) d.setAttribute('open', ''); return d; })(),
+      page
     ];
   }
 
