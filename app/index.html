@@ -363,6 +363,23 @@ button:disabled { cursor: default; }
 .tree-scroll { max-height: 600px; } .tlabel { font-size: 15px; } .tyear { font-size: 20px; }
 @media (max-width: 900px) { .tree-scroll { max-height: 360px; } .tree-side { order: 0; } }
 
+/* ---- Ask the guide ---- */
+.ask-log { display: grid; gap: 12px; margin-bottom: 14px; }
+.ask-q { justify-self: end; max-width: 80%; padding: 10px 16px; border-radius: 16px 16px 4px 16px; background: var(--blue); color: #fff; font-size: 19px; }
+.ask-a { justify-self: start; max-width: 92%; padding: 14px 18px; border-radius: 16px 16px 16px 4px; background: #F4FAF7; border: 1px solid #CFE2DA; display: grid; gap: 10px; }
+.ask-text { font-size: 20px; line-height: 1.7; white-space: pre-wrap; }
+.ask-wait { color: var(--muted); }
+.ask-from { font-size: 14px; font-weight: 700; color: var(--blue-d); }
+.ask-hit { padding: 10px 14px; border-radius: 12px; background: #fff; border: 1px solid var(--line); }
+.ask-hit-t { font-weight: 600; } .ask-hit-w { font-size: 14px; color: var(--muted); } .ask-hit-x { font-size: 17px; line-height: 1.65; margin-top: 6px; }
+.ask-row { display: flex; gap: 10px; align-items: stretch; flex-wrap: wrap; }
+.ask-box, .ask-key { flex: 1 1 260px; min-height: 52px; padding: 12px 14px; border: 2px solid var(--line); border-radius: 12px; font: inherit; font-size: 19px; background: #fff; color: var(--ink); resize: vertical; }
+.ask-box:focus, .ask-key:focus { outline: none; border-color: var(--blue); }
+.ask-try { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.chip { min-height: 40px; padding: 0 14px; border-radius: 999px; border: 1px solid var(--line); background: #fff; font: inherit; font-size: 16px; cursor: pointer; }
+.chip:hover { border-color: var(--blue); }
+.linkbtn { border: 0; background: none; padding: 6px 0 0; color: var(--blue-d); font: inherit; font-size: 15px; text-decoration: underline; cursor: pointer; }
+
 </style>
 </head>
 <body>
@@ -2651,6 +2668,116 @@ window.STUDY = [{"id":"eco6-1","sub":"eco","subject":"Economics","subject_ta":"�
 
 </script>
 <script>
+// Ask the guide: finds the parts of this app's own study material that match a question,
+// and (when a Claude API key is saved on this computer) asks Claude to answer from those parts only.
+// The key is kept in this browser's storage under its own name. It is never written into the app file or a backup.
+(function () {
+  'use strict';
+  var C = window.Core, KEY = 'g4practice.askkey', API = 'https://api.anthropic.com/v1/messages';
+  var CFG = (window.TAX && window.TAX.ask) || {};
+  var MODEL = CFG.model || 'claude-opus-5-5';
+  var STOP = {}; 'the a an is are was were of in on at to for and or what which who whom when where why how does do did tell me about explain please with from by this that it as be can i you my'.split(' ').forEach(function (w) { STOP[w] = 1; });
+  var index = null, size = -1;
+
+  function flat(x, out) {   // every piece of text inside a lesson object, in order
+    if (x == null) return out;
+    if (typeof x === 'string' || typeof x === 'number') { out.push(String(x)); return out; }
+    if (Array.isArray(x)) { x.forEach(function (y) { flat(y, out); }); return out; }
+    if (typeof x === 'object') Object.keys(x).forEach(function (k) { flat(x[k], out); });
+    return out;
+  }
+  function add(title, where, parts, go) {
+    var text = flat(parts, []).join(' ').replace(/\s+/g, ' ').trim();
+    if (text.length > 20) index.push({ t: title, w: where, x: text, low: text.toLowerCase(), go: go });
+  }
+  function build() {
+    index = []; size = C.BANK.length;
+    (window.STUDY || []).forEach(function (L) {
+      var t = L.ta + ' / ' + L.en, w = 'Study material: ' + L.subject + ', class ' + L.cls, go = ['study', { study: L.id }];
+      add(t, w, [L.hook], go);
+      for (var i = 0; i < L.story.length; i += 3) add(t, w, L.story.slice(i, i + 3).map(function (p) { return [p.ta, p.en, p.key]; }), go);
+      (L.boxes || []).forEach(function (b) { add(t, w, b, go); });
+      if (L.table) add(t, w, L.table, go);
+      add(t, w, [L.remember, L.trick], go);
+    });
+    (window.GUIDES || []).forEach(function (g) {
+      var t = g.ta + ' / ' + g.en, go = ['guides', { guide: g.id }];
+      add(t, 'Picture guide', [g.intro, g.points, g.trick, g.note], go);
+      for (var i = 0; i < g.items.length; i += 4) add(t, 'Picture guide', g.items.slice(i, i + 4), go);
+    });
+    Object.keys(window.NOTES || {}).forEach(function (k) { var n = window.NOTES[k]; add((n.ta || '') + ' / ' + n.title, 'Revision note', n, null); });
+    Object.keys(window.MATHS_LESSONS || {}).forEach(function (k) {
+      var T = window.MATHS_GEN && window.MATHS_GEN.TYPE_BY_ID[k];
+      add(T ? (T.ta || '') + ' / ' + T.en : k, 'Maths lesson', window.MATHS_LESSONS[k], ['lessons', { lesson: k }]);
+    });
+    C.BANK.forEach(function (q) {
+      if (q.src === 'GEN' || !q.o) return;
+      add(q.te || q.t || 'Question', 'Practice question', ['Q:', q.q, q.qe, 'Answer:', q.o[q.a], q.oe ? q.oe[q.a] : '', q.x, q.xe], null);
+    });
+  }
+  function words(s) {
+    var out = [], seen = {};
+    s.toLowerCase().split(/[^a-z0-9஀-௿]+/).forEach(function (w) {
+      if (w.length < 2 || STOP[w]) return;
+      if (/[஀-௿]/.test(w) && w.length > 6) w = w.slice(0, 6);   // Tamil words change their endings; match on the stem
+      else if (w.length > 5 && /s$/.test(w)) w = w.slice(0, -1);
+      if (!seen[w]) { seen[w] = 1; out.push(w); }
+    });
+    return out;
+  }
+  function search(question, n) {
+    if (!index || size !== C.BANK.length) build();
+    var ws = words(question); if (!ws.length) return [];
+    var hits = ws.map(function () { return []; });
+    index.forEach(function (p, i) { ws.forEach(function (w, j) { if (p.low.indexOf(w) >= 0) hits[j].push(i); }); });
+    var score = {};
+    hits.forEach(function (list) {
+      if (!list.length) return; var wgt = Math.log(1 + index.length / list.length);   // a rare word counts for more
+      list.forEach(function (i) { score[i] = (score[i] || 0) + wgt; });
+    });
+    return Object.keys(score).map(function (i) { var p = index[i]; return { p: p, s: score[i] * (p.w === 'Practice question' ? 0.8 : 1) / (1 + p.x.length / 4000) }; })
+      .sort(function (a, b) { return b.s - a.s; }).slice(0, n || 10).map(function (r) { return r.p; });
+  }
+
+  function key() { try { return localStorage.getItem(KEY) || ''; } catch (e) { return ''; } }
+  function setKey(k) { try { if (k) localStorage.setItem(KEY, k); else localStorage.removeItem(KEY); } catch (e) { } }
+
+  var SYSTEM = [
+    'You are the study guide inside "Group 4 Practice", a study app used by one person: a woman in Tamil Nadu preparing for the TNPSC Group 4 exam. She reads Tamil well and reads simple English.',
+    'With each question you receive passages taken from the app\'s own study material (textbook lessons, picture guides, revision notes, maths lessons, and practice questions with their answers). Answer from those passages only. The app is her single trusted source, so an answer that mixes in facts from elsewhere could contradict what she is revising.',
+    'If the passages do not contain the answer, say plainly that this is not in her study material yet, and name the closest topic the passages do cover so she knows where to look. Do not fill the gap from general knowledge.',
+    'Write the answer in simple Tamil first, then the same answer in one or two short English sentences. Keep it short: the fact she asked for, then at most one line that helps her remember it. For a maths question, show the steps one per line.',
+    'End with one line that starts with "Source:" and names the lesson or guide titles you used.',
+    'Plain text only: no markdown symbols, no tables.'
+  ].join('\n\n');
+
+  // history: [{role, content}] of earlier turns (plain text). done(err, text)
+  function ask(question, passages, history, done) {
+    var k = key(); if (!k) { done('nokey'); return; }
+    var ctx = passages.map(function (p, i) { return '<passage n="' + (i + 1) + '" from="' + p.w + '" title="' + p.t.replace(/"/g, "'") + '">\n' + p.x + '\n</passage>'; }).join('\n');
+    var msgs = (history || []).slice(-6).concat([{ role: 'user', content: 'Passages from the app:\n' + (ctx || '(nothing matched)') + '\n\nHer question: ' + question }]);
+    var body = { model: MODEL, max_tokens: 16000, system: SYSTEM, messages: msgs, output_config: { effort: CFG.effort || 'low' } };
+    var headers = { 'content-type': 'application/json', 'x-api-key': k, 'anthropic-version': '2026-10-21', 'anthropic-dangerous-direct-browser-access': 'true' };
+    if (/^claude-(opus-5|fable-5|sonnet-5-5)/.test(MODEL)) { body.fallbacks = 'default'; headers['anthropic-beta'] = 'server-side-fallback-2026-07-01'; }   // a declined request is re-run on another model
+    fetch(API, { method: 'POST', headers: headers, body: JSON.stringify(body) }).then(function (r) {
+      return r.json().then(function (j) { return { status: r.status, j: j }; }, function () { return { status: r.status, j: {} }; });
+    }).then(function (r) {
+      if (r.status === 401 || r.status === 403) return done('The key was not accepted. Check it in "Set up the guide" below.');
+      if (r.status === 429) return done('Too many questions in a short time. Wait a minute and ask again.');
+      if (r.status === 400) return done('The guide could not read this request: ' + ((r.j.error && r.j.error.message) || 'unknown reason'));
+      if (r.status >= 500) return done('The answer service is busy. Try again in a minute.');
+      if (r.status !== 200) return done('Could not get an answer (code ' + r.status + ').');
+      if (r.j.stop_reason === 'refusal') return done('The guide could not answer this question.');
+      var text = (r.j.content || []).filter(function (b) { return b.type === 'text'; }).map(function (b) { return b.text; }).join('\n').trim();
+      done(text ? null : 'The guide returned an empty answer. Ask again.', text);
+    }).catch(function () { done('No internet connection, or the answer service could not be reached.'); });
+  }
+
+  window.ASK = { search: search, ask: ask, key: key, setKey: setKey, model: MODEL };
+})();
+
+</script>
+<script>
 /* quiz.js — the question screen: one question at a time, answer, explanation, "why wrong", next. */
 (function () {
   'use strict';
@@ -3026,7 +3153,7 @@ window.STUDY = [{"id":"eco6-1","sub":"eco","subject":"Economics","subject_ta":"�
 (function () {
   'use strict';
   var C = window.Core, el = C.el;
-  var NAV = [['today', 'Today'], ['practice', 'Practice questions'], ['study', 'Study material'], ['guides', 'Picture guides'], ['lessons', 'Maths lessons'], ['mistakes', 'Mistakes'], ['tests', 'Subject tests'], ['mock', 'Mock test'], ['progress', 'Progress']];
+  var NAV = [['today', 'Today'], ['ask', 'Ask the guide'], ['practice', 'Practice questions'], ['study', 'Study material'], ['guides', 'Picture guides'], ['lessons', 'Maths lessons'], ['mistakes', 'Mistakes'], ['tests', 'Subject tests'], ['mock', 'Mock test'], ['progress', 'Progress']];
   var WHY = { dk: 'I didn\'t know it', cf: 'I got confused', cl: 'Careless mistake', tm: 'Ran out of time' };
   var view = { name: 'today', sec: 'G', lesson: 'simp', note: '', guide: '', study: '' };
 
@@ -3055,7 +3182,7 @@ window.STUDY = [{"id":"eco6-1","sub":"eco","subject":"Economics","subject_ta":"�
     var langSel = el('select', { id: 'lang', onchange: function (e) { S.lang = e.target.value; C.save(); } }, [['both', 'Tamil + English'], ['ta', 'Tamil only'], ['en', 'English where available']].map(function (o) {
       return el('option', { value: o[0], selected: S.lang === o[0] }, [o[1]]);
     }));
-    var body = ({ today: today, practice: practice, study: study, guides: guides, lessons: lessons, tests: tests, mistakes: mistakes, mock: mock, progress: progress })[view.name]();
+    var body = ({ ask: ask, today: today, practice: practice, study: study, guides: guides, lessons: lessons, tests: tests, mistakes: mistakes, mock: mock, progress: progress })[view.name]();
     app.innerHTML = '';
     app.appendChild(el('div', { class: 'shell' }, [
       el('aside', { class: 'side' }, [
@@ -3259,6 +3386,60 @@ window.STUDY = [{"id":"eco6-1","sub":"eco","subject":"Economics","subject_ta":"�
     return [
       el('div', { class: 'head' }, [el('div', null, [el('h1', { class: 'page-title', text: 'Maths lessons' }), el('div', { class: 'muted', text: 'Watch the picture, remember one rule, then practise.' })]), examPill()]),
       el('div', { class: 'row top' }, [list, lesson])
+    ];
+  }
+
+  // ---------- Ask the guide: a question box that answers from this app's own lessons ----------
+  var chat = [];   // this visit's questions and answers: {q, hits, a, err, wait}
+  function ask() {
+    var has = !!ASK.key();
+    var box = el('textarea', { class: 'ask-box', rows: '2', 'aria-label': 'Your question', placeholder: 'உங்கள் கேள்வியை இங்கே எழுதுங்கள் / Type your question here' });
+    var log = el('div', { class: 'ask-log', 'aria-live': 'polite' });
+    function open(p) { return p.go ? el('button', { type: 'button', class: 'linkbtn', onclick: function () { go(p.go[0], p.go[1]); }, text: 'Open this lesson' }) : null; }
+    function paint() {
+      log.innerHTML = '';
+      chat.forEach(function (c) {
+        log.appendChild(el('div', { class: 'ask-q', text: c.q }));
+        var a = el('div', { class: 'ask-a' });
+        if (c.wait) a.appendChild(el('div', { class: 'ask-wait', text: 'Looking in your lessons…' }));
+        if (c.a) a.appendChild(el('div', { class: 'ask-text', text: c.a }));
+        if (c.err) a.appendChild(el('div', { class: 'warn', text: c.err }));
+        if (!c.wait && !c.hits.length && !c.a) a.appendChild(el('div', { class: 'muted', text: 'Nothing in your study material matches this. Try other words, or the Tamil word for it.' }));
+        if (c.hits.length) {
+          var list = c.hits.slice(0, c.a ? 3 : 5).map(function (p) {
+            return el('div', { class: 'ask-hit' }, [el('div', { class: 'ask-hit-t', text: p.t }), el('div', { class: 'ask-hit-w', text: p.w }),
+              c.a ? null : el('div', { class: 'ask-hit-x', text: p.x.length > 420 ? p.x.slice(0, 420) + '…' : p.x }), open(p)]);
+          });
+          if (c.a) { var d = fold('Where this came from', list); a.appendChild(d); }
+          else if (!c.wait) { a.appendChild(el('div', { class: 'ask-from', text: 'From your study material' })); list.forEach(function (x) { a.appendChild(x); }); }
+        }
+        log.appendChild(a);
+      });
+      var qs = log.querySelectorAll('.ask-q'); if (qs.length > 1) qs[qs.length - 1].scrollIntoView({ block: 'start' });
+    }
+    function send() {
+      var q = box.value.trim(); if (!q) return;
+      var c = { q: q, hits: ASK.search(q, 10), wait: has }; chat.push(c); box.value = ''; paint();
+      if (!has) return;
+      var hist = []; chat.slice(0, -1).forEach(function (o) { if (o.a) { hist.push({ role: 'user', content: o.q }); hist.push({ role: 'assistant', content: o.a }); } });
+      ASK.ask(q, c.hits, hist, function (err, text) { c.wait = false; if (err) c.err = err; else c.a = text; if (view.name === 'ask') paint(); });
+    }
+    box.onkeydown = function (e) { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); send(); } };
+    var keyIn = el('input', { type: 'password', class: 'ask-key', 'aria-label': 'Claude API key', placeholder: 'sk-ant-…', autocomplete: 'off' });
+    var setup = fold(has ? 'Set up the guide (full answers are on)' : 'Set up the guide (turn on full answers)', [
+      el('p', { class: 'muted', text: has ? 'A key is saved on this computer. The guide writes a full answer from your lessons.' : 'Without a key the guide shows the matching parts of your lessons. With a Claude API key it writes a full answer from them. The key is saved only in this browser on this computer.' }),
+      el('div', { class: 'ask-row' }, [keyIn,
+        el('button', { type: 'button', class: 'btn', onclick: function () { var k = keyIn.value.trim(); if (k) { ASK.setKey(k); render(); } }, text: 'Save key' }),
+        has ? el('button', { type: 'button', class: 'btn', onclick: function () { ASK.setKey(''); render(); }, text: 'Remove key' }) : null])
+    ]);
+    setTimeout(paint, 0);
+    return [
+      el('div', { class: 'head' }, [el('div', null, [el('h1', { class: 'page-title', text: 'Ask the guide' }), el('div', { class: 'muted', text: 'Ask about anything in your lessons, guides and practice questions. Answers come only from this app.' })]), examPill()]),
+      card('', [log, el('div', { class: 'ask-row' }, [box, el('button', { type: 'button', class: 'btn primary big', onclick: send, text: 'Ask' })]),
+        chat.length ? null : el('div', { class: 'ask-try' }, ['பண்டமாற்று முறை என்றால் என்ன?', 'GST எப்போது வந்தது?', 'Who was hanged at Kayathar?', '73-ஆவது திருத்தம்'].map(function (t) {
+          return el('button', { type: 'button', class: 'chip', onclick: function () { box.value = t; send(); }, text: t });
+        }))]),
+      setup
     ];
   }
 
