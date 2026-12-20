@@ -1042,9 +1042,11 @@ window.STUDY = [{"id":"eco6-1","sub":"eco","subject":"Economics","subject_ta":"�
     { id: 'prob', en: 'Probability', ta: 'நிகழ்தகவு' },
     { id: 'survey', en: 'Land area from measurements', ta: 'நில அளவை – பரப்பளவு' },
     { id: 'code', en: 'Letter coding', ta: 'எழுத்துக் குறியீடு' },
-    { id: 'seat', en: 'Seating order', ta: 'அமர்வு வரிசை' }
+    { id: 'seat', en: 'Seating order', ta: 'அமர்வு வரிசை' },
+    { id: 'alg', en: 'Numbers and algebra', ta: 'எண்கள் – இயற்கணிதம்' },
+    { id: 'logic', en: 'Directions, relations, dice', ta: 'திசை, உறவு, பகடை' }
   ];
-  var REASON = { series: 1, code: 1, seat: 1 };   // types that belong to the Reasoning unit
+  var REASON = { series: 1, code: 1, seat: 1, logic: 1 };   // types that belong to the Reasoning unit
   var TYPE_BY_ID = {}; TYPES.forEach(function (t) { TYPE_BY_ID[t.id] = t; });
 
   var G = {};
@@ -2313,6 +2315,390 @@ window.STUDY = [{"id":"eco6-1","sub":"eco","subject":"Economics","subject_ta":"�
       'If the distance is d: d/' + x + ' + d/' + y + ' = ' + T + '.\nd = ' + T + ' × ' + x + ' × ' + y + ' ÷ (' + x + ' + ' + y + ') = ' + d + ' km.');
   });
 
+  // ================= Second batch from the real papers: algebra, series, mensuration, coding, reasoning =================
+  G.alg = []; G.logic = [];
+  F.deg = function (v) { return [f(v) + '°', f(v) + '°']; };
+
+  // ---- Simplification: more identities ----
+  add('simp', function (v) {   // G4 2016 Q145
+    var b10 = ri(1, 30), a10 = b10 + 10, a = dn(a10 / 10), b = dn(b10 / 10), ans = (2 * b10 + 10) / 10;
+    var e = '(' + a + ' × ' + a + ' + 2 × ' + a + ' × ' + b + ' + ' + b + ' × ' + b + ') ÷ (' + a + ' × ' + a + ' − ' + b + ' × ' + b + ')';
+    return build('simp', v, 'மதிப்பு காண்க: ' + e + ' = ?', 'Find the value: ' + e + ' = ?',
+      ans, [1, a10 / 10, ans + 1, ans * 2, ans + 0.5], F.num,
+      'மேலே (a + b)², கீழே a² − b² = (a + b)(a − b).\nவிடை = (a + b) ÷ (a − b) = ' + dn(ans) + ' ÷ 1 = ' + dn(ans) + '.',
+      'The top is (a + b)² and the bottom is a² − b² = (a + b)(a − b).\nAnswer = (a + b) ÷ (a − b) = ' + dn(ans) + ' ÷ 1 = ' + dn(ans) + '.', true);
+  });
+  add('simp', function (v) {   // VAO 2016 Q176
+    var S = pick([1, 2, 3]), b100 = ri(1, 40), b = (b100 / 100).toFixed(2), a = ((S * 100 - b100) / 100).toFixed(2), ans = S * S * S;
+    var e = a + ' × ' + a + ' × ' + a + ' + 3 × ' + a + ' × ' + a + ' × ' + b + ' + 3 × ' + a + ' × ' + b + ' × ' + b + ' + ' + b + ' × ' + b + ' × ' + b;
+    return build('simp', v, 'மதிப்பு காண்க: ' + e + ' = ?', 'Find the value: ' + e + ' = ?',
+      ans, [S === 1 ? 2 : S, 3 * S, S === 2 ? 6 : 4, ans + 1, ans + 2], F.num,
+      'இது a³ + 3a²b + 3ab² + b³ = (a + b)³.\na + b = ' + a + ' + ' + b + ' = ' + S + '. விடை = ' + S + '³ = ' + ans + '.',
+      'This is a³ + 3a²b + 3ab² + b³ = (a + b)³.\na + b = ' + a + ' + ' + b + ' = ' + S + '. Answer = ' + S + '³ = ' + ans + '.', true);
+  });
+
+  // ---- Numbers and algebra ----
+  add('alg', function (v) {   // G4 2025 Q148
+    var n = ri(8, 30), L = 2 * n - 1, ans = n * n;
+    return build('alg', v, 'கூடுதல் காண்க: 1 + 3 + 5 + … + ' + L, 'Find the sum: 1 + 3 + 5 + … + ' + L,
+      ans, [L * n, ans + n, ans - n, n * (n + 1) / 2], F.num,
+      'உறுப்புகளின் எண்ணிக்கை n = (' + L + ' + 1) ÷ 2 = ' + n + '.\nமுதல் n ஒற்றை எண்களின் கூடுதல் = n² = ' + n + '² = ' + ans + '.',
+      'Number of terms n = (' + L + ' + 1) ÷ 2 = ' + n + '.\nSum of the first n odd numbers = n² = ' + n + '² = ' + ans + '.');
+  });
+  add('alg', function (v) {   // G4 2024 Q190, 2019 Q199
+    var K = ri(5, 24), ans = K * (K + 1) / 2, X = ans * ans;
+    return build('alg', v, '1³ + 2³ + 3³ + … + K³ = ' + X + ' எனில், 1 + 2 + 3 + … + K-இன் மதிப்பு என்ன?', 'If 1³ + 2³ + 3³ + … + K³ = ' + X + ', what is the value of 1 + 2 + 3 + … + K?',
+      ans, [K, ans + K, ans - K, ans * 2, ans + 1], F.num,
+      'கனங்களின் கூடுதல் = (எண்களின் கூடுதல்)².\nஎனவே விடை = √' + X + ' = ' + ans + '.',
+      'Sum of cubes = (sum of the numbers)².\nSo the answer = √' + X + ' = ' + ans + '.');
+  });
+  add('alg', function (v) {   // G4 2018 Q170
+    var n = ri(5, 12), S = n * (n + 1) * (2 * n + 1) / 6, ans = 4 * S;
+    return build('alg', v, '1² + 2² + 3² + … + ' + n + '² = ' + S + ' எனில், 2² + 4² + 6² + … + ' + 2 * n + '²-இன் மதிப்பு என்ன?', 'If 1² + 2² + 3² + … + ' + n + '² = ' + S + ', what is the value of 2² + 4² + 6² + … + ' + 2 * n + '²?',
+      ans, [2 * S, S + 4, 8 * S, ans + S], F.num,
+      'ஒவ்வொரு உறுப்பும் (2k)² = 4 × k².\nஎனவே விடை = 4 × ' + S + ' = ' + f(ans) + '.',
+      'Each term is (2k)² = 4 × k².\nSo the answer = 4 × ' + S + ' = ' + f(ans) + '.');
+  });
+  add('alg', function (v) {   // G4 2016 Q144
+    var t, c, a, b, d;
+    do { t = ri(2, 12); c = ri(2, 6); a = ri(c + 1, 9); b = ri(1, Math.max(1, t - 1)); d = (a * (t - b) - c * t) / c; } while (d % 1 || d < 1 || b >= t);
+    return build('alg', v, a + '(t − ' + b + ') = ' + c + '(t + ' + d + ') எனில், t = ?', 'If ' + a + '(t − ' + b + ') = ' + c + '(t + ' + d + '), then t = ?',
+      t, [t + 1, t + 2, t - 1, t + 3], F.num,
+      'அடைப்பை விரி: ' + a + 't − ' + a * b + ' = ' + c + 't + ' + c * d + '.\n' + (a - c) + 't = ' + (a * b + c * d) + ', t = ' + t + '.',
+      'Open the brackets: ' + a + 't − ' + a * b + ' = ' + c + 't + ' + c * d + '.\n' + (a - c) + 't = ' + (a * b + c * d) + ', t = ' + t + '.');
+  });
+  add('alg', function (v) {   // G4 2016 Q191
+    var fr2 = pick([[2, 3], [3, 4], [7, 12], [5, 6], [3, 5]]), b = ri(2, 4), x = ri(2, 5), a = ri(2, Math.min(6, b * x - 1)), c = b * x - a, B = '(' + fr2[0] + '/' + fr2[1] + ')';
+    return build('alg', v, B + '^−' + a + ' × ' + B + '^' + b + 'x = ' + B + '^' + c + ' எனில், x-இன் மதிப்பு என்ன?', 'If ' + B + '^−' + a + ' × ' + B + '^' + b + 'x = ' + B + '^' + c + ', what is the value of x?',
+      x, [x + 1, x + 2, x - 1, x + 3], F.num,
+      'அடிமானம் ஒன்றே என்பதால் அடுக்குகளைக் கூட்டு: −' + a + ' + ' + b + 'x = ' + c + '.\n' + b + 'x = ' + (c + a) + ', x = ' + x + '.',
+      'The base is the same, so add the powers: −' + a + ' + ' + b + 'x = ' + c + '.\n' + b + 'x = ' + (c + a) + ', x = ' + x + '.');
+  });
+  add('alg', function (v) {   // G4 2018 Q124
+    var k = ri(2, 9), ans = k * k * k + 3 * k;
+    return build('alg', v, 'y − 1/y = ' + k + ' எனில், y³ − 1/y³-இன் மதிப்பு என்ன?', 'If y − 1/y = ' + k + ', what is the value of y³ − 1/y³?',
+      ans, [k * k * k, k * k * k - 3 * k, 3 * k, ans + k], F.num,
+      'சூத்திரம்: y³ − 1/y³ = (y − 1/y)³ + 3(y − 1/y).\n= ' + k + '³ + 3 × ' + k + ' = ' + k * k * k + ' + ' + 3 * k + ' = ' + ans + '.',
+      'Rule: y³ − 1/y³ = (y − 1/y)³ + 3(y − 1/y).\n= ' + k + '³ + 3 × ' + k + ' = ' + k * k * k + ' + ' + 3 * k + ' = ' + ans + '.');
+  });
+  add('alg', function (v) {   // G4 2012 Q38
+    var m = ri(20, 300), S = 3 * m;
+    return build('alg', v, 'அடுத்தடுத்த 3 முழு எண்களின் கூடுதல் ' + S + '. அவற்றில் மிகப்பெரிய எண் எது?', 'The sum of 3 consecutive integers is ' + S + '. What is the largest of them?',
+      m + 1, [m, m - 1, m + 2, m + 3], F.num,
+      'நடு எண் = ' + S + ' ÷ 3 = ' + m + '.\nஎண்கள் ' + (m - 1) + ', ' + m + ', ' + (m + 1) + '. மிகப்பெரியது ' + (m + 1) + '.',
+      'Middle number = ' + S + ' ÷ 3 = ' + m + '.\nThe numbers are ' + (m - 1) + ', ' + m + ', ' + (m + 1) + '. The largest is ' + (m + 1) + '.');
+  });
+  add('alg', function (v) {   // G4 2012 Q53
+    var p, q, r;
+    do { p = ri(2, 12); q = ri(2, 9); r = ri(2, 30); } while ((q * r) % p || q * r <= r);
+    var dv = q * r, qt = dv / p, ans = dv * qt + r;
+    return build('alg', v, 'ஒரு வகுத்தல் கணக்கில் வகுத்தி ஈவின் ' + p + ' மடங்கு, மீதியின் ' + q + ' மடங்கு. மீதி ' + r + ' எனில், வகுபடு எண் என்ன?', 'In a division sum, the divisor is ' + p + ' times the quotient and ' + q + ' times the remainder. If the remainder is ' + r + ', what is the dividend?',
+      ans, [dv * qt, dv + qt + r, ans + dv, ans - r - 1], F.num,
+      'வகுத்தி = ' + q + ' × ' + r + ' = ' + dv + '. ஈவு = ' + dv + ' ÷ ' + p + ' = ' + qt + '.\nவகுபடு எண் = வகுத்தி × ஈவு + மீதி = ' + dv + ' × ' + qt + ' + ' + r + ' = ' + f(ans) + '.',
+      'Divisor = ' + q + ' × ' + r + ' = ' + dv + '. Quotient = ' + dv + ' ÷ ' + p + ' = ' + qt + '.\nDividend = divisor × quotient + remainder = ' + dv + ' × ' + qt + ' + ' + r + ' = ' + f(ans) + '.');
+  });
+  add('alg', function (v) {   // G4 2016 Q142
+    var x1 = ri(2, 9), x2 = ri(3, 9), C = x2 * x2 - x1, x3 = ri(4, 20), B = x3 * x3 - x2, e = '√(' + B + ' + √(' + C + ' + √' + x1 * x1 + '))';
+    return build('alg', v, 'மதிப்பு காண்க: ' + e, 'Find the value: ' + e,
+      x3, [x3 + 1, x3 - 1, x3 + 2, x2], F.num,
+      'உள்ளிருந்து தொடங்கு: √' + x1 * x1 + ' = ' + x1 + '.\n√(' + C + ' + ' + x1 + ') = √' + x2 * x2 + ' = ' + x2 + '.\n√(' + B + ' + ' + x2 + ') = √' + x3 * x3 + ' = ' + x3 + '.',
+      'Start from the inside: √' + x1 * x1 + ' = ' + x1 + '.\n√(' + C + ' + ' + x1 + ') = √' + x2 * x2 + ' = ' + x2 + '.\n√(' + B + ' + ' + x2 + ') = √' + x3 * x3 + ' = ' + x3 + '.');
+  });
+  add('alg', function (v) {   // like G4 2024 Q141
+    var k = ri(3, 12), a = k * (k - 1), e = '√(' + a + ' + √(' + a + ' + √(' + a + ' + …)))';
+    return build('alg', v, 'மதிப்பு காண்க: ' + e, 'Find the value: ' + e,
+      k, [k - 1, k + 1, k + 2, k - 2], F.num,
+      'மதிப்பு x எனில், x = √(' + a + ' + x), எனவே x² − x = ' + a + '.\n' + k + ' × ' + (k - 1) + ' = ' + a + ', எனவே x = ' + k + '. (அடுத்தடுத்த இரு எண்களின் பெருக்கல் ' + a + '; பெரியது விடை.)',
+      'If the value is x, then x = √(' + a + ' + x), so x² − x = ' + a + '.\n' + k + ' × ' + (k - 1) + ' = ' + a + ', so x = ' + k + '. (Two next-door numbers multiply to ' + a + '; the bigger one is the answer.)');
+  });
+  add('alg', function (v) {   // G4 2019 Q141
+    var ab; do { ab = ri(10, 98); } while (ab % 11 === 0 || ab % 10 === 0);
+    return buildText('alg', v, '0.' + ab + ab + ab + '… (' + ab + ' என்ற இலக்கங்கள் முடிவின்றித் தொடர்கின்றன) என்பதைப் பின்னமாக எழுதுக.', 'Write 0.' + ab + ab + ab + '… (the digits ' + ab + ' repeat for ever) as a fraction.',
+      fr(ab, 99), [fr(ab, 100), fr(ab, 90), fr(ab, 999), fr(ab + 1, 99), fr(ab, 9)],
+      'இரண்டு இலக்கங்கள் தொடர்ந்து வந்தால் 99-ஆல் வகு.\n' + ab + '/99 = ' + frac(ab, 99) + '. (ஓர் இலக்கம் என்றால் 9, மூன்று என்றால் 999.)',
+      'When two digits repeat, divide by 99.\n' + ab + '/99 = ' + frac(ab, 99) + '. (One digit: 9. Three digits: 999.)');
+  });
+  add('alg', function (v) {   // VAO 2016 Q174
+    var n = pick([10, 20, 25, 40, 50, 100]);
+    return buildText('alg', v, 'மதிப்பு காண்க: (1 − 1/3)(1 − 1/4)(1 − 1/5) … (1 − 1/' + n + ')', 'Find the value: (1 − 1/3)(1 − 1/4)(1 − 1/5) … (1 − 1/' + n + ')',
+      fr(2, n), [fr(1, n), fr(3, n), fr(n - 1, n), fr(2, n + 1), fr(1, 3)],
+      'ஒவ்வொன்றையும் எழுது: 2/3 × 3/4 × 4/5 × … × ' + (n - 1) + '/' + n + '.\nநடுவில் உள்ளவை அடிபடும். மீதி = 2/' + n + ' = ' + frac(2, n) + '.',
+      'Write each one: 2/3 × 3/4 × 4/5 × … × ' + (n - 1) + '/' + n + '.\nThe middle numbers cancel. What is left = 2/' + n + ' = ' + frac(2, n) + '.');
+  });
+  add('alg', function (v) {   // like G4 2016 Q146
+    var a = ri(3, 20), b = ri(3, 20), c = a + b, ans = 3 * a * b * c;
+    return build('alg', v, 'மதிப்பு காண்க: ' + c + '³ − ' + a + '³ − ' + b + '³', 'Find the value: ' + c + '³ − ' + a + '³ − ' + b + '³',
+      ans, [a * b * c, ans + c, ans - a * b, 3 * a * b], F.num,
+      c + ' = ' + a + ' + ' + b + ' என்பதைக் கவனி.\n(a + b)³ − a³ − b³ = 3ab(a + b) = 3 × ' + a + ' × ' + b + ' × ' + c + ' = ' + f(ans) + '.',
+      'Notice that ' + c + ' = ' + a + ' + ' + b + '.\n(a + b)³ − a³ − b³ = 3ab(a + b) = 3 × ' + a + ' × ' + b + ' × ' + c + ' = ' + f(ans) + '.');
+  });
+  add('alg', function (v) {   // G4 2018 Q169
+    var x = ri(4, 40) * 3, S = 11 * x / 3;
+    return build('alg', v, 'மூன்று எண்களின் கூடுதல் ' + S + '. முதல் எண் இரண்டாம் எண்ணின் இரு மடங்கு; மூன்றாம் எண் முதல் எண்ணில் மூன்றில் ஒரு பங்கு. இரண்டாம் எண் எது?', 'The sum of three numbers is ' + S + '. The first is twice the second, and the third is one-third of the first. What is the second number?',
+      x, [2 * x, 2 * x / 3, x + 3, x + 6, x - 3], F.num,
+      'இரண்டாம் எண் x எனில், முதல் 2x, மூன்றாம் 2x/3.\n2x + x + 2x/3 = 11x/3 = ' + S + ', எனவே x = ' + S + ' × 3 ÷ 11 = ' + x + '.',
+      'If the second is x, the first is 2x and the third is 2x/3.\n2x + x + 2x/3 = 11x/3 = ' + S + ', so x = ' + S + ' × 3 ÷ 11 = ' + x + '.');
+  });
+
+  // ---- Number series ----
+  add('series', function (v) {   // G4 2024 Q137
+    var s = [ri(1, 4)]; for (var i = 2; i <= 5; i++) s.push(s[s.length - 1] * i);
+    var ans = s[4] * 6;
+    return build('series', v, 'தொடரின் அடுத்த எண் எது? ' + s.join(', ') + ', ?', 'What is the next number in the series? ' + s.join(', ') + ', ?',
+      ans, [s[4] * 5, s[4] + (s[4] - s[3]), ans + s[0], s[4] * 2], F.num,
+      'ஒவ்வொரு முறையும் × 2, × 3, × 4, × 5 எனப் பெருகுகிறது.\nஅடுத்தது = ' + s[4] + ' × 6 = ' + ans + '.',
+      'Each step multiplies by 2, then 3, then 4, then 5.\nNext = ' + s[4] + ' × 6 = ' + ans + '.');
+  });
+  add('series', function (v) {   // G4 2024 Q191
+    var d = ri(1, 3), s = [ri(2, 9)]; for (var i = 0; i < 4; i++) s.push(s[s.length - 1] + d * Math.pow(2, i));
+    var ans = s[4] + 16 * d;
+    return build('series', v, 'தொடரின் அடுத்த எண் எது? ' + s.join(', ') + ', ?', 'What is the next number in the series? ' + s.join(', ') + ', ?',
+      ans, [s[4] + 8 * d, s[4] * 2, ans + 1, ans + d + 1], F.num,
+      'வித்தியாசங்கள்: ' + d + ', ' + 2 * d + ', ' + 4 * d + ', ' + 8 * d + ' (ஒவ்வொரு முறையும் இரு மடங்கு).\nஅடுத்த வித்தியாசம் ' + 16 * d + '. விடை = ' + s[4] + ' + ' + 16 * d + ' = ' + ans + '.',
+      'Differences: ' + d + ', ' + 2 * d + ', ' + 4 * d + ', ' + 8 * d + ' (doubling each time).\nNext difference is ' + 16 * d + '. Answer = ' + s[4] + ' + ' + 16 * d + ' = ' + ans + '.');
+  });
+  add('series', function (v) {   // G4 2022 Q174
+    var P = [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31], i = ri(0, 6), w = P.slice(i, i + 5), ans = w[3] * w[3];
+    return build('series', v, 'விடுபட்ட எண் எது? ' + w[0] * w[0] + ', ' + w[1] * w[1] + ', ' + w[2] * w[2] + ', ?, ' + w[4] * w[4], 'Find the missing number: ' + w[0] * w[0] + ', ' + w[1] * w[1] + ', ' + w[2] * w[2] + ', ?, ' + w[4] * w[4],
+      ans, [(w[3] - 1) * (w[3] - 1), (w[3] + 1) * (w[3] + 1), ans + 2, ans - 4], F.num,
+      'இவை பகா எண்களின் வர்க்கங்கள்: ' + w[0] + '², ' + w[1] + '², ' + w[2] + '², ?, ' + w[4] + '².\nவிடுபட்ட பகா எண் ' + w[3] + '. விடை = ' + w[3] + '² = ' + ans + '.',
+      'These are squares of prime numbers: ' + w[0] + '², ' + w[1] + '², ' + w[2] + '², ?, ' + w[4] + '².\nThe missing prime is ' + w[3] + '. Answer = ' + w[3] + '² = ' + ans + '.');
+  });
+  add('series', function (v) {   // G4 2016 Q147
+    var n = ri(1, 4), s = [n, n * n * n, n + 1, Math.pow(n + 1, 3), n + 2, Math.pow(n + 2, 3), n + 3], ans = Math.pow(n + 3, 3);
+    return build('series', v, 'தொடரின் அடுத்த எண் எது? ' + s.join(', ') + ', ?', 'What is the next number in the series? ' + s.join(', ') + ', ?',
+      ans, [(n + 3) * (n + 3), n + 4, ans + 1, Math.pow(n + 4, 3)], F.num,
+      'இரண்டு தொடர்கள் கலந்துள்ளன: எண், அதன் கனம்.\n' + (n + 3) + '-க்கு அடுத்தது ' + (n + 3) + '³ = ' + ans + '.',
+      'Two series are mixed: a number, then its cube.\nAfter ' + (n + 3) + ' comes ' + (n + 3) + '³ = ' + ans + '.');
+  });
+  add('series', function (v) {   // like G4 2022 Q130
+    var a = ri(2, 30), d = ri(2, 9), b = a + 3 * d;
+    return build('series', v, a + ', p, q, ' + b + ' ஆகியவை கூட்டுத்தொடர் வரிசையில் உள்ளன எனில், p + q-இன் மதிப்பு என்ன?', 'If ' + a + ', p, q, ' + b + ' are in arithmetic progression, what is the value of p + q?',
+      a + b, [(a + b) / 2, a + b + d, a + b - d, b - a], F.num,
+      'கூட்டுத்தொடரில் நடு இரு உறுப்புகளின் கூடுதல் = முதல் + கடைசி.\np + q = ' + a + ' + ' + b + ' = ' + (a + b) + '. (p = ' + (a + d) + ', q = ' + (a + 2 * d) + ')',
+      'In an arithmetic progression the two middle terms add up to first + last.\np + q = ' + a + ' + ' + b + ' = ' + (a + b) + '. (p = ' + (a + d) + ', q = ' + (a + 2 * d) + ')');
+  });
+  add('series', function (v) {   // G4 2018 Q118, 2019 Q197
+    var a = ri(2, 5), r = pick([2, 3]), n = ri(5, 7), ans = a * Math.pow(r, n - 1);
+    return build('series', v, a + ', ' + a * r + ', ' + a * r * r + ', … என்ற பெருக்குத்தொடரின் ' + n + '-ஆவது உறுப்பு எது?', 'What is term number ' + n + ' of the geometric progression ' + a + ', ' + a * r + ', ' + a * r * r + ', …?',
+      ans, [ans * r, ans / r, a * r * n, ans + a], F.num,
+      'பொது விகிதம் r = ' + a * r + ' ÷ ' + a + ' = ' + r + '.\nn-ஆவது உறுப்பு = a × r^(n−1) = ' + a + ' × ' + r + '^' + (n - 1) + ' = ' + f(ans) + '.',
+      'Common ratio r = ' + a * r + ' ÷ ' + a + ' = ' + r + '.\nTerm n = a × r^(n−1) = ' + a + ' × ' + r + '^' + (n - 1) + ' = ' + f(ans) + '.');
+  });
+  add('series', function (v) {   // G4 2025 Q150
+    var s, c, pairs;
+    do { s = []; for (var i = 0; i < 13; i++) s.push(ri(1, 9)); c = 0; pairs = []; for (i = 0; i < 12; i++) if (Math.abs(s[i] - s[i + 1]) === 2) { c++; pairs.push('(' + s[i] + ', ' + s[i + 1] + ')'); } } while (c < 1 || c > 5);
+    return build('series', v, s.join(' ') + ' என்ற வரிசையில், அடுத்தடுத்த இரு எண்களின் வித்தியாசம் 2 ஆக இருக்கும் இணைகள் எத்தனை?', 'In the sequence ' + s.join(' ') + ', how many pairs of neighbouring numbers have a difference of 2?',
+      c, [c + 1, c + 2, c - 1, c + 3], F.num,
+      'ஒவ்வொரு அடுத்தடுத்த இணையையும் பார்: ' + pairs.join(', ') + '.\nமொத்தம் ' + c + '.',
+      'Look at each neighbouring pair: ' + pairs.join(', ') + '.\nTotal ' + c + '.');
+  });
+
+  // ---- Average and statistics ----
+  add('stat', function (v) {   // G4 2025 Q195, 2019 Q137
+    var n = ri(5, 30), A = ri(40, 80), y = ri(30, 70), k = pick([1, 2, 3]), x = y + n * k, ans = A + k;
+    return build('stat', v, n + ' மாணவர்களின் சராசரி மதிப்பெண் ' + A + '. பின்னர், ' + x + ' என்ற மதிப்பெண் தவறுதலாக ' + y + ' எனப் பதியப்பட்டது கண்டுபிடிக்கப்பட்டது. சரியான சராசரி என்ன?', 'The average mark of ' + n + ' students is ' + A + '. Later it was found that a mark of ' + x + ' was wrongly entered as ' + y + '. What is the correct average?',
+      ans, [A - k, A + x - y, ans + 1, ans + 2, A], F.num,
+      'தவறால் கூடுதல் குறைந்தது = ' + x + ' − ' + y + ' = ' + (x - y) + '.\nசராசரி உயர்வு = ' + (x - y) + ' ÷ ' + n + ' = ' + k + '. சரியான சராசரி = ' + A + ' + ' + k + ' = ' + ans + '.',
+      'The total was short by ' + x + ' − ' + y + ' = ' + (x - y) + '.\nRise in average = ' + (x - y) + ' ÷ ' + n + ' = ' + k + '. Correct average = ' + A + ' + ' + k + ' = ' + ans + '.');
+  });
+  add('stat', function (v) {   // G4 2016 Q139
+    var n = ri(5, 40), A = ri(35, 95), ans = n * A;
+    return build('stat', v, n + ' குழந்தைகளின் சராசரி மதிப்பெண் ' + A + '. அவர்களின் மொத்த மதிப்பெண் என்ன?', 'The average mark of ' + n + ' children is ' + A + '. What is their total mark?',
+      ans, [n + A, ans + n, ans - A, ans + 10], F.num,
+      'மொத்தம் = சராசரி × எண்ணிக்கை = ' + A + ' × ' + n + ' = ' + f(ans) + '.',
+      'Total = average × number = ' + A + ' × ' + n + ' = ' + f(ans) + '.');
+  });
+  add('stat', function (v) {   // G4 2019 Q189
+    var M, c, ans; do { M = pick([20, 25, 40, 50, 75, 80, 100, 150, 200]); c = pick([4, 5, 8, 10, 12, 20, 30, 40]); ans = M * c / 100; } while (ans % 1);
+    return build('stat', v, 'ஒரு தரவின் சராசரி ' + M + ', மாறுபாட்டுக் கெழு ' + c + '. அதன் திட்டவிலக்கம் என்ன?', 'The mean of some data is ' + M + ' and the coefficient of variation is ' + c + '. What is the standard deviation?',
+      ans, [M / c === ans ? ans + 3 : Math.round(M / c), ans + 1, ans + 2, ans * 2, ans + 5], F.num,
+      'மாறுபாட்டுக் கெழு = திட்டவிலக்கம் ÷ சராசரி × 100.\nதிட்டவிலக்கம் = ' + c + ' × ' + M + ' ÷ 100 = ' + ans + '.',
+      'Coefficient of variation = standard deviation ÷ mean × 100.\nStandard deviation = ' + c + ' × ' + M + ' ÷ 100 = ' + ans + '.');
+  });
+  add('stat', function (v) {   // VAO 2016 Q169
+    var m, A, B, I, S;
+    do { m = pick([4, 6, 8]); A = ri(10, 40) * 100; B = ri(10, 40) * 100; I = ri(20, 60) * 100; S = 12 * I - m * A - (12 - m) * B; } while (S < 1000 || A === B);
+    return build('stat', v, 'ஒருவர் ஓர் ஆண்டின் முதல் ' + m + ' மாதங்களில் சராசரியாக மாதம் ₹' + f(A) + '-உம், அடுத்த ' + (12 - m) + ' மாதங்களில் மாதம் ₹' + f(B) + '-உம் செலவு செய்கிறார். அந்த ஆண்டில் ₹' + f(S) + ' சேமித்தால், அவரது மாத வருமானம் என்ன?', 'A man spends ₹' + f(A) + ' a month on average for the first ' + m + ' months of a year and ₹' + f(B) + ' a month for the next ' + (12 - m) + ' months. If he saves ₹' + f(S) + ' in that year, what is his monthly income?',
+      I, [(m * A + (12 - m) * B) / 12, I + 500, I - 500, I + 1000, I + 200], F.rs,
+      'ஆண்டுச் செலவு = ' + m + ' × ' + f(A) + ' + ' + (12 - m) + ' × ' + f(B) + ' = ₹' + f(m * A + (12 - m) * B) + '.\nஆண்டு வருமானம் = செலவு + சேமிப்பு = ₹' + f(12 * I) + '. மாத வருமானம் = ' + f(12 * I) + ' ÷ 12 = ₹' + f(I) + '.',
+      'Spending in the year = ' + m + ' × ' + f(A) + ' + ' + (12 - m) + ' × ' + f(B) + ' = ₹' + f(m * A + (12 - m) * B) + '.\nIncome in the year = spending + savings = ₹' + f(12 * I) + '. Monthly income = ' + f(12 * I) + ' ÷ 12 = ₹' + f(I) + '.');
+  });
+
+  // ---- Area ----
+  add('area', function (v) {   // G4 2022 Q175
+    var t = pick([[3, 4, 5], [5, 12, 13], [8, 15, 17], [7, 24, 25]]), k = ri(1, 3), a = t[0] * k, o = t[1] * k, d = t[2] * k, ans = a * o;
+    return build('area', v, 'ஒரு செவ்வகத்தின் ஒரு பக்கம் ' + a + ' செ.மீ, மூலைவிட்டம் ' + d + ' செ.மீ. அதன் பரப்பளவு என்ன?', 'One side of a rectangle is ' + a + ' cm and its diagonal is ' + d + ' cm. What is its area?',
+      ans, [a * d, ans / 2, 2 * (a + o), ans + a], F.sqcm,
+      'மற்றொரு பக்கம் = √(' + d + '² − ' + a + '²) = √' + (d * d - a * a) + ' = ' + o + ' செ.மீ.\nபரப்பளவு = ' + a + ' × ' + o + ' = ' + ans + ' ச.செ.மீ.',
+      'Other side = √(' + d + '² − ' + a + '²) = √' + (d * d - a * a) + ' = ' + o + ' cm.\nArea = ' + a + ' × ' + o + ' = ' + ans + ' sq. cm.');
+  });
+  add('area', function (v) {   // G4 2016 Q189
+    var k, h, A; do { k = ri(2, 5); h = ri(2, 10); A = k * h * h / 2; } while (A % 1);
+    return build('area', v, 'ஒரு முக்கோணத்தின் அடிப்பக்கம் அதன் உயரத்தின் ' + k + ' மடங்கு. பரப்பளவு ' + A + ' ச.மீ எனில், அடிப்பக்கத்தின் நீளம் என்ன?', 'The base of a triangle is ' + k + ' times its height and its area is ' + A + ' sq. m. What is the length of the base?',
+      k * h, [h, k * h * 2, k * h + k, k * h + 2], F.m,
+      'உயரம் h எனில், அடிப்பக்கம் ' + k + 'h. பரப்பளவு = ½ × ' + k + 'h × h = ' + A + '.\nh² = ' + h * h + ', h = ' + h + '. அடிப்பக்கம் = ' + k + ' × ' + h + ' = ' + k * h + ' மீ.',
+      'If the height is h, the base is ' + k + 'h. Area = ½ × ' + k + 'h × h = ' + A + '.\nh² = ' + h * h + ', h = ' + h + '. Base = ' + k + ' × ' + h + ' = ' + k * h + ' m.');
+  });
+  add('area', function (v) {   // G4 2019 Q139
+    var r = pick([7, 14, 21, 35]), C = 44 * r / 7, N = 25 * ri(1, 8), D = N * C / 100;
+    return build('area', v, 'ஒரு வண்டிச் சக்கரத்தின் ஆரம் ' + r + ' செ.மீ. ' + D + ' மீ தொலைவு செல்ல அது எத்தனை முறை சுற்றும்? (π = 22/7)', 'The radius of a cart wheel is ' + r + ' cm. How many turns does it make in going ' + D + ' m? (π = 22/7)',
+      N, [N * 2, N / 5, N + 10, N + 25, N + 5], F.num,
+      'ஒரு சுற்றில் செல்லும் தொலைவு = சுற்றளவு = 2 × 22/7 × ' + r + ' = ' + C + ' செ.மீ.\n' + D + ' மீ = ' + D * 100 + ' செ.மீ. சுற்றுகள் = ' + D * 100 + ' ÷ ' + C + ' = ' + N + '.',
+      'Distance in one turn = circumference = 2 × 22/7 × ' + r + ' = ' + C + ' cm.\n' + D + ' m = ' + D * 100 + ' cm. Turns = ' + D * 100 + ' ÷ ' + C + ' = ' + N + '.');
+  });
+  add('area', function (v) {   // G4 2016 Q148
+    var a, b, c, x; do { a = ri(1, 8) * 5; b = ri(1, 8) * 5; c = ri(1, 8) * 5; x = (180 + a + b - c) / 3; } while (x % 1 || x - a < 10 || x - b < 10 || a === b);
+    return build('area', v, 'ஒரு முக்கோணத்தின் மூன்று கோணங்கள் x − ' + a + '°, x − ' + b + '°, x + ' + c + '°. x-இன் மதிப்பு என்ன?', 'The three angles of a triangle are x − ' + a + '°, x − ' + b + '° and x + ' + c + '°. What is the value of x?',
+      x, [60, x + 5, x - 5, x + 10, x + 15], F.deg,
+      'மூன்று கோணங்களின் கூடுதல் 180°.\n3x − ' + a + ' − ' + b + ' + ' + c + ' = 180, எனவே 3x = ' + (180 + a + b - c) + ', x = ' + x + '°.',
+      'The three angles add up to 180°.\n3x − ' + a + ' − ' + b + ' + ' + c + ' = 180, so 3x = ' + (180 + a + b - c) + ' and x = ' + x + '°.');
+  });
+  add('area', function (v) {   // G4 2022 Q123
+    var k = ri(2, 5), c = ri(1, 5), n = pick([10, 20, 30]), ans = (k * n + c) * (k * n - c);
+    return build('area', v, 'ஒரு செவ்வகத்தின் நீளம் (' + k + 'x + ' + c + ') அலகுகள், அகலம் (' + k + 'x − ' + c + ') அலகுகள். x = ' + n + ' எனில், அதன் பரப்பளவு என்ன?', 'The length of a rectangle is (' + k + 'x + ' + c + ') units and its breadth is (' + k + 'x − ' + c + ') units. What is its area when x = ' + n + '?',
+      ans, [k * n * k * n, ans + c * c * 2, 4 * k * n, ans - 10], F.num,
+      'பரப்பளவு = (' + k + 'x + ' + c + ')(' + k + 'x − ' + c + ') = (' + k + 'x)² − ' + c + '².\n= ' + k * n + '² − ' + c * c + ' = ' + f(k * n * k * n) + ' − ' + c * c + ' = ' + f(ans) + ' ச.அலகுகள்.',
+      'Area = (' + k + 'x + ' + c + ')(' + k + 'x − ' + c + ') = (' + k + 'x)² − ' + c + '².\n= ' + k * n + '² − ' + c * c + ' = ' + f(k * n * k * n) + ' − ' + c * c + ' = ' + f(ans) + ' sq. units.');
+  });
+
+  // ---- Volume ----
+  add('vol', function (v) {   // G4 2024 Q143
+    var h = ri(3, 12), A = ri(5, 60) * 10, ans = A * h;
+    return build('vol', v, 'உயரம் ' + h + ' செ.மீ, அடிப்பரப்பு ' + A + ' ச.செ.மீ உள்ள ஓர் உருளையின் கன அளவு என்ன?', 'What is the volume of a cylinder of height ' + h + ' cm and base area ' + A + ' sq. cm?',
+      ans, [ans / 2, A + h, ans * 2, ans + A], F.cucm,
+      'கன அளவு = அடிப்பரப்பு × உயரம் = ' + A + ' × ' + h + ' = ' + f(ans) + ' க.செ.மீ. (π தேவையில்லை; அடிப்பரப்பு ஏற்கனவே கொடுக்கப்பட்டுள்ளது.)',
+      'Volume = base area × height = ' + A + ' × ' + h + ' = ' + f(ans) + ' cu. cm. (No π is needed; the base area is already given.)');
+  });
+  add('vol', function (v) {   // VAO 2016 Q173
+    var h = ri(3, 15), A = ri(4, 40) * 3, ans = A * h / 3;
+    return build('vol', v, 'ஒரு கூம்பின் உயரம் ' + h + ' செ.மீ, அடிப்பரப்பு ' + A + ' ச.செ.மீ. அதன் கன அளவு என்ன?', 'The height of a cone is ' + h + ' cm and its base area is ' + A + ' sq. cm. What is its volume?',
+      ans, [A * h, ans * 2, ans + A, ans + h], F.cucm,
+      'கூம்பின் கன அளவு = ⅓ × அடிப்பரப்பு × உயரம்.\n= ⅓ × ' + A + ' × ' + h + ' = ' + f(ans) + ' க.செ.மீ.',
+      'Volume of a cone = ⅓ × base area × height.\n= ⅓ × ' + A + ' × ' + h + ' = ' + f(ans) + ' cu. cm.');
+  });
+  add('vol', function (v) {   // G4 2024 Q147
+    var t = pick([[6, 3, 2, 7], [2, 2, 1, 3], [7, 4, 4, 9], [9, 6, 2, 11], [12, 4, 3, 13], [12, 9, 8, 17]]), k = ri(1, 3), l = t[0] * k, b = t[1] * k, h = t[2] * k, ans = t[3] * k;
+    return build('vol', v, 'நீளம் ' + l + ' மீ, அகலம் ' + b + ' மீ, உயரம் ' + h + ' மீ உள்ள ஓர் அறையில் வைக்கக்கூடிய மிக நீளமான கம்பியின் நீளம் என்ன?', 'What is the length of the longest rod that can be kept in a room ' + l + ' m long, ' + b + ' m wide and ' + h + ' m high?',
+      ans, [l + b + h, ans + 1, ans + 2, ans - 1 === l ? ans + 3 : ans - 1, l], F.m,
+      'மிக நீளமான கம்பி = அறையின் மூலைவிட்டம் = √(நீ² + அ² + உ²).\n= √(' + l * l + ' + ' + b * b + ' + ' + h * h + ') = √' + ans * ans + ' = ' + ans + ' மீ.',
+      'Longest rod = the diagonal of the room = √(l² + b² + h²).\n= √(' + l * l + ' + ' + b * b + ' + ' + h * h + ') = √' + ans * ans + ' = ' + ans + ' m.');
+  });
+  add('vol', function (v) {   // G4 2016 Q197
+    var b = ri(4, 12), h = ri(4, 12), l = ri(8, 30), V = l * b * h;
+    return build('vol', v, 'ஒரு கனச்செவ்வகத்தின் அகலம் ' + b + ' செ.மீ, உயரம் ' + h + ' செ.மீ, கன அளவு ' + f(V) + ' க.செ.மீ. அதன் நீளம் என்ன?', 'The breadth, height and volume of a cuboid are ' + b + ' cm, ' + h + ' cm and ' + f(V) + ' cu. cm. What is its length?',
+      l, [l + 2, l + 4, l - 2, l + 1], F.cm,
+      'நீளம் = கன அளவு ÷ (அகலம் × உயரம்) = ' + f(V) + ' ÷ (' + b + ' × ' + h + ') = ' + f(V) + ' ÷ ' + b * h + ' = ' + l + ' செ.மீ.',
+      'Length = volume ÷ (breadth × height) = ' + f(V) + ' ÷ (' + b + ' × ' + h + ') = ' + f(V) + ' ÷ ' + b * h + ' = ' + l + ' cm.');
+  });
+  add('vol', function (v) {   // G4 2019 Q192
+    var a = ri(2, 15), T = 6 * a * a;
+    return build('vol', v, 'ஒரு கனச்சதுரத்தின் மொத்தப் புறப்பரப்பு ' + f(T) + ' ச.செ.மீ. அதன் பக்க நீளம் என்ன?', 'The total surface area of a cube is ' + f(T) + ' sq. cm. What is the length of its side?',
+      a, [a + 1, a + 2, a * 2, a - 1], F.cm,
+      '6a² = ' + f(T) + ', எனவே a² = ' + a * a + ', a = ' + a + ' செ.மீ.',
+      '6a² = ' + f(T) + ', so a² = ' + a * a + ' and a = ' + a + ' cm.');
+  });
+  add('vol', function (v) {   // VAO 2016 Q114
+    var a = ri(2, 12), T = 6 * a * a, ans = a * a * a;
+    return build('vol', v, 'ஒரு கனச்சதுரத்தின் மொத்தப் புறப்பரப்பு ' + f(T) + ' ச.செ.மீ. அதன் கன அளவு என்ன?', 'The total surface area of a cube is ' + f(T) + ' sq. cm. What is its volume?',
+      ans, [a * a === ans ? ans + 5 : a * a, T / 2 === ans ? ans + 7 : T / 2, ans + a * a, ans + a, ans * 2], F.cucm,
+      '6a² = ' + f(T) + ', எனவே a² = ' + a * a + ', a = ' + a + '.\nகன அளவு = a³ = ' + f(ans) + ' க.செ.மீ.',
+      '6a² = ' + f(T) + ', so a² = ' + a * a + ' and a = ' + a + '.\nVolume = a³ = ' + f(ans) + ' cu. cm.');
+  });
+
+  // ---- Coding ----
+  var W3 = ['SUN', 'CAT', 'PEN', 'CUP', 'BAG', 'HEN', 'MAP', 'BOX', 'JAR', 'KEY', 'DOG', 'NET'], W4 = ['ROAD', 'SWAN', 'BIRD', 'FISH', 'LAMP', 'GOLD', 'MILK', 'RAIN', 'STAR', 'WIND'];
+  function backVal(w) { return w.split('').reduce(function (s, c) { return s + 91 - c.charCodeAt(0); }, 0); }
+  add('code', function (v) {   // G4 2025 Q197
+    var a = pick(W3), b = pick(W3); while (b === a) b = pick(W3);
+    var ans = backVal(b), parts = b.split('').map(function (c) { return c + ' = ' + (91 - c.charCodeAt(0)); });
+    return build('code', v, 'எழுத்துகள் பின்னிருந்து எண்ணப்படுகின்றன (A = 26, B = 25, … Z = 1). ' + a + ' = ' + backVal(a) + ' எனில், ' + b + ' = ?', 'The letters are numbered backwards (A = 26, B = 25, … Z = 1) and ' + a + ' = ' + backVal(a) + ', then ' + b + ' = ?',
+      ans, [b.split('').reduce(function (s, c) { return s + c.charCodeAt(0) - 64; }, 0), ans + 1, ans - 2, ans + 5, ans + 3], F.num,
+      'பின்னிருந்து மதிப்பு = 27 − வழக்கமான இடம்.\n' + parts.join(', ') + '.\nகூடுதல் = ' + ans + '.',
+      'Backward value = 27 − the usual place.\n' + parts.join(', ') + '.\nSum = ' + ans + '.');
+  });
+  add('code', function (v) {   // VAO 2016 Q178
+    var a = pick(W4), b = pick(W4), k = ri(1, 4); while (b === a) b = pick(W4);
+    var ans = shiftWord(b, k);
+    return buildText('code', v, a + ' என்பது ' + shiftWord(a, k) + ' எனக் குறிக்கப்பட்டால், ' + b + ' எவ்வாறு குறிக்கப்படும்?', 'If ' + a + ' is coded as ' + shiftWord(a, k) + ', then ' + b + ' is coded as ?',
+      tx(ans), [tx(shiftWord(b, k + 1)), tx(shiftWord(b, -k)), tx(shiftWord(b, k - 1 || 5)), tx(rev(ans))],
+      a + ' → ' + shiftWord(a, k) + ': ஒவ்வொரு எழுத்தும் ' + k + ' இடம் முன்னோக்கி நகர்ந்துள்ளது (' + a.charAt(0) + '→' + shiftWord(a.charAt(0), k) + ').\nஅதேபோல் ' + b + ' → ' + ans + '.',
+      a + ' → ' + shiftWord(a, k) + ': each letter moves ' + k + ' places forward (' + a.charAt(0) + '→' + shiftWord(a.charAt(0), k) + ').\nIn the same way ' + b + ' → ' + ans + '.');
+  });
+  add('code', function (v) {   // VAO 2016 Q109
+    var L = shuffle('BCDFGHJKLMNPRSTVW'.split('')).slice(0, 5), D = shuffle([1, 2, 3, 4, 5, 6, 7, 8, 9]).slice(0, 5), m = {}; L.forEach(function (c, i) { m[c] = D[i]; });
+    var w1 = L[0] + L[1] + L[2] + L[3], w2 = L[3] + L[4] + L[2], t = pick([L[3] + L[2] + L[4], L[2] + L[4] + L[3], L[4] + L[3] + L[2], L[2] + L[3] + L[4]]);
+    var cd = function (w) { return w.split('').map(function (c) { return m[c]; }).join(''); }, ans = cd(t);
+    return buildText('code', v, w1 + ' = ' + cd(w1) + ', ' + w2 + ' = ' + cd(w2) + ' எனில், ' + t + ' = ?', 'If ' + w1 + ' = ' + cd(w1) + ' and ' + w2 + ' = ' + cd(w2) + ', then ' + t + ' = ?',
+      tx(ans), [tx(cd(w2)), tx(rev(ans)), tx(cd(t.charAt(1) + t.charAt(0) + t.charAt(2))), tx(cd(t.charAt(0) + t.charAt(2) + t.charAt(1))), tx(cd(L[0] + t.slice(1)))],
+      'ஒவ்வொரு எழுத்துக்கும் ஓர் இலக்கம்: ' + w2.split('').map(function (c) { return c + ' = ' + m[c]; }).join(', ') + '.\n' + t + ' = ' + ans + '.',
+      'Each letter stands for one digit: ' + w2.split('').map(function (c) { return c + ' = ' + m[c]; }).join(', ') + '.\n' + t + ' = ' + ans + '.');
+  });
+
+  // ---- Directions, calendar, relations, dice ----
+  var DIRS = [['வடக்கு', 'North'], ['கிழக்கு', 'East'], ['தெற்கு', 'South'], ['மேற்கு', 'West']];
+  var DAYS = [['ஞாயிறு', 'Sunday'], ['திங்கள்', 'Monday'], ['செவ்வாய்', 'Tuesday'], ['புதன்', 'Wednesday'], ['வியாழன்', 'Thursday'], ['வெள்ளி', 'Friday'], ['சனி', 'Saturday']];
+  add('logic', function (v) {
+    var d0 = ri(0, 3), t1 = pick([1, -1]), t2 = pick([1, -1]), a = ri(2, 9), b = ri(2, 9), c = ri(2, 9), d1 = (d0 + t1 + 4) % 4, d2 = (d1 + t2 + 4) % 4;
+    var tt = function (t) { return t === 1 ? 'வலப்பக்கம்' : 'இடப்பக்கம்'; }, te = function (t) { return t === 1 ? 'right' : 'left'; };
+    return buildText('logic', v, 'ஒருவர் ' + DIRS[d0][0] + ' நோக்கி ' + a + ' கி.மீ நடந்து, ' + tt(t1) + ' திரும்பி ' + b + ' கி.மீ நடந்து, பின்னர் ' + tt(t2) + ' திரும்பி ' + c + ' கி.மீ நடக்கிறார். இப்போது அவர் எந்தத் திசையை நோக்கி இருக்கிறார்?', 'A man walks ' + a + ' km ' + DIRS[d0][1].toLowerCase() + ', turns ' + te(t1) + ' and walks ' + b + ' km, then turns ' + te(t2) + ' and walks ' + c + ' km. Which direction is he facing now?',
+      DIRS[d2], [DIRS[(d2 + 1) % 4], DIRS[(d2 + 2) % 4], DIRS[(d2 + 3) % 4]],
+      'வலப்பக்கம் = கடிகாரத் திசை (வடக்கு → கிழக்கு → தெற்கு → மேற்கு). இடப்பக்கம் = எதிர்த் திசை.\n' + DIRS[d0][0] + ' → ' + DIRS[d1][0] + ' → ' + DIRS[d2][0] + '. தொலைவுகள் திசையை மாற்றாது.',
+      'Right = clockwise (North → East → South → West). Left = the other way.\n' + DIRS[d0][1] + ' → ' + DIRS[d1][1] + ' → ' + DIRS[d2][1] + '. The distances do not change the direction.');
+  });
+  add('logic', function (v) {
+    var t = pick([[3, 4, 5], [5, 12, 13], [8, 15, 17], [6, 8, 10]]), k = ri(1, 3), a = t[0] * k, b = t[1] * k, ans = t[2] * k, d0 = ri(0, 3), tn = pick([1, -1]);
+    return build('logic', v, 'ஒருவர் ' + DIRS[d0][0] + ' நோக்கி ' + a + ' கி.மீ நடந்து, ' + (tn === 1 ? 'வலப்பக்கம்' : 'இடப்பக்கம்') + ' திரும்பி ' + b + ' கி.மீ நடக்கிறார். தொடங்கிய இடத்திலிருந்து அவர் எவ்வளவு தொலைவில் இருக்கிறார்?', 'A man walks ' + a + ' km ' + DIRS[d0][1].toLowerCase() + ', then turns ' + (tn === 1 ? 'right' : 'left') + ' and walks ' + b + ' km. How far is he from the starting point?',
+      ans, [a + b, b - a === ans ? ans + 3 : b - a, ans + 1, ans + 2, ans - 1], F.km,
+      'இரண்டு நடைகளும் செங்கோணத்தில் உள்ளன. நேர்த் தொலைவு = கர்ணம்.\n√(' + a + '² + ' + b + '²) = √' + ans * ans + ' = ' + ans + ' கி.மீ. (' + a + ' + ' + b + ' என்பது தவறு.)',
+      'The two walks are at a right angle. The straight distance is the hypotenuse.\n√(' + a + '² + ' + b + '²) = √' + ans * ans + ' = ' + ans + ' km. (' + a + ' + ' + b + ' is wrong.)');
+  });
+  add('logic', function (v) {   // G4 2022 Q125
+    var d0 = ri(0, 6), N = ri(10, 100), back = pick([true, false]); while (N % 7 === 0) N++;
+    var r = N % 7, ans = ((d0 + (back ? -r : r)) % 7 + 7) % 7;
+    return buildText('logic', v, 'இன்று ' + DAYS[d0][0] + 'க்கிழமை. ' + N + ' நாட்களுக்கு ' + (back ? 'முன் என்ன கிழமை?' : 'பிறகு என்ன கிழமை?'), 'Today is ' + DAYS[d0][1] + '. What day of the week ' + (back ? 'was it ' + N + ' days ago?' : 'will it be after ' + N + ' days?'),
+      DAYS[ans], [DAYS[(ans + 1) % 7], DAYS[(ans + 6) % 7], DAYS[d0], DAYS[(ans + 2) % 7], DAYS[(ans + 5) % 7]],
+      N + ' ÷ 7 = ஈவு ' + Math.floor(N / 7) + ', மீதி ' + r + '. முழு வாரங்கள் கிழமையை மாற்றாது.\n' + DAYS[d0][0] + 'இலிருந்து ' + r + ' நாள் ' + (back ? 'பின்னோக்கி' : 'முன்னோக்கி') + ' = ' + DAYS[ans][0] + '.',
+      N + ' ÷ 7 = ' + Math.floor(N / 7) + ' weeks, remainder ' + r + '. Full weeks do not change the day.\n' + r + ' days ' + (back ? 'back' : 'forward') + ' from ' + DAYS[d0][1] + ' = ' + DAYS[ans][1] + '.');
+  });
+  var MEN = [['ராமன்', 'Raman', 'ராமனின்', 'ராமனுக்கு'], ['குமார்', 'Kumar', 'குமாரின்', 'குமாருக்கு'], ['முருகன்', 'Murugan', 'முருகனின்', 'முருகனுக்கு'], ['சேகர்', 'Sekar', 'சேகரின்', 'சேகருக்கு'], ['அருண்', 'Arun', 'அருணின்', 'அருணுக்கு'], ['பாலு', 'Balu', 'பாலுவின்', 'பாலுவுக்கு']];
+  var WOMEN = [['ராணி', 'Rani', 'ராணியின்', 'ராணிக்கு'], ['கமலா', 'Kamala', 'கமலாவின்', 'கமலாவுக்கு'], ['லதா', 'Latha', 'லதாவின்', 'லதாவுக்கு'], ['மீனா', 'Meena', 'மீனாவின்', 'மீனாவுக்கு'], ['சுதா', 'Sudha', 'சுதாவின்', 'சுதாவுக்கு'], ['தேவி', 'Devi', 'தேவியின்', 'தேவிக்கு']];
+  var RELW = { father: 'தந்தை', mother: 'தாய்', sister: 'சகோதரி', brother: 'சகோதரன்', wife: 'மனைவி', husband: 'கணவர்', son: 'மகன்', daughter: 'மகள்' };
+  var RELA = { gf: ['தாத்தா', 'Grandfather'], gm: ['பாட்டி', 'Grandmother'], aunt: ['அத்தை', 'Aunt'], uncle: ['மாமா', 'Uncle'], dil: ['மருமகள்', 'Daughter-in-law'], sil: ['மருமகன்', 'Son-in-law'], gd: ['பேத்தி', 'Granddaughter'], gs: ['பேரன்', 'Grandson'],
+    f: ['தந்தை', 'Father'], m: ['தாய்', 'Mother'], b: ['சகோதரன்', 'Brother'], s: ['சகோதரி', 'Sister'], d: ['மகள்', 'Daughter'], so: ['மகன்', 'Son'] };
+  var BLOOD = [   // [subject, relation, object] twice, then who is asked about whom, the answer, three wrong answers, the rule in Tamil and English
+    ['M1', 'father', 'F1', 'F1', 'mother', 'M2', 'M1', 'M2', 'gf', ['f', 'uncle', 'b'], 'தாயின் தந்தை = தாத்தா', 'Mother\'s father = grandfather'],
+    ['F1', 'sister', 'M1', 'M1', 'father', 'F2', 'F1', 'F2', 'aunt', ['m', 'gm', 's'], 'தந்தையின் சகோதரி = அத்தை', 'Father\'s sister = aunt'],
+    ['M1', 'brother', 'F1', 'F1', 'mother', 'M2', 'M1', 'M2', 'uncle', ['f', 'gf', 'b'], 'தாயின் சகோதரன் = மாமா', 'Mother\'s brother = uncle'],
+    ['F1', 'wife', 'M1', 'M1', 'son', 'M2', 'F1', 'M2', 'dil', ['d', 's', 'gd'], 'மகனின் மனைவி = மருமகள்', 'Son\'s wife = daughter-in-law'],
+    ['M1', 'son', 'M2', 'F1', 'daughter', 'M1', 'F1', 'M2', 'gd', ['d', 'dil', 's'], 'மகனின் மகள் = பேத்தி', 'Son\'s daughter = granddaughter'],
+    ['M1', 'husband', 'F1', 'F1', 'daughter', 'F2', 'M1', 'F2', 'sil', ['so', 'b', 'gs'], 'மகளின் கணவர் = மருமகன்', 'Daughter\'s husband = son-in-law'],
+    ['F1', 'mother', 'M1', 'M1', 'father', 'F2', 'F1', 'F2', 'gm', ['m', 'aunt', 's'], 'தந்தையின் தாய் = பாட்டி', 'Father\'s mother = grandmother'],
+    ['M1', 'son', 'F1', 'M2', 'son', 'M1', 'M2', 'F1', 'gs', ['so', 'b', 'sil'], 'மகனின் மகன் = பேரன்', 'Son\'s son = grandson']
+  ];
+  add('logic', function (v) {   // G4 2024 Q193
+    var t = pick(BLOOD), m = shuffle(MEN.slice()), w = shuffle(WOMEN.slice()), P = { M1: m[0], M2: m[1], F1: w[0], F2: w[1] };
+    var fta = function (a, r, b) { return P[a][0] + ' ' + P[b][2] + ' ' + RELW[r] + '.'; }, fen = function (a, r, b) { return P[a][1] + ' is the ' + r + ' of ' + P[b][1] + '.'; };
+    return buildText('logic', v, fta(t[0], t[1], t[2]) + ' ' + fta(t[3], t[4], t[5]) + ' ' + P[t[6]][0] + ' ' + P[t[7]][3] + ' என்ன உறவு?', fen(t[0], t[1], t[2]) + ' ' + fen(t[3], t[4], t[5]) + ' How is ' + P[t[6]][1] + ' related to ' + P[t[7]][1] + '?',
+      RELA[t[8]], t[9].map(function (k) { return RELA[k]; }),
+      'சிறிய குடும்ப மரம் வரைந்து பார்.\n' + t[10] + '. எனவே விடை: ' + RELA[t[8]][0] + '.',
+      'Draw a small family tree.\n' + t[11] + '. So the answer is ' + RELA[t[8]][1].toLowerCase() + '.');
+  });
+  add('logic', function (v) {   // G4 2025 Q151
+    var s = shuffle([1, 2, 3, 4, 5, 6]), T = s[0], O = s[1];
+    return build('logic', v, 'ஒரே பகடையின் இரண்டு நிலைகள் கொடுக்கப்பட்டுள்ளன. நிலை 1: மேலே ' + T + '; பக்கங்களில் ' + s[2] + ', ' + s[4] + '. நிலை 2: மேலே ' + T + '; பக்கங்களில் ' + s[3] + ', ' + s[5] + '. ' + T + '-க்கு எதிர்ப் பக்கத்தில் உள்ள எண் எது?', 'Two positions of the same die are given. Position 1: top ' + T + '; sides ' + s[2] + ' and ' + s[4] + '. Position 2: top ' + T + '; sides ' + s[3] + ' and ' + s[5] + '. Which number is on the face opposite ' + T + '?',
+      O, [s[2], s[4], s[3], s[5]], F.num,
+      T + '-க்குப் பக்கத்தில் தெரிபவை: ' + s[2] + ', ' + s[4] + ', ' + s[3] + ', ' + s[5] + ' (நான்கு அண்டைப் பக்கங்கள்).\nஒரு பக்கத்துடன் சேர்ந்து தெரியும் எண் அதற்கு எதிரில் இருக்க முடியாது. மீதமுள்ள ' + O + ' தான் எதிரில் உள்ளது.',
+      'The faces seen next to ' + T + ' are ' + s[2] + ', ' + s[4] + ', ' + s[3] + ' and ' + s[5] + ' (its four neighbours).\nA number seen together with a face cannot be opposite it. The one left, ' + O + ', is opposite.');
+  });
+  add('logic', function (v) {   // G4 2022 Q173
+    var s = shuffle([1, 2, 3, 4, 5, 6]), X = s[0], Y = s[1], c1 = s[2], c2 = s[4];
+    return build('logic', v, 'ஒரே பகடையின் இரண்டு நிலைகள் கொடுக்கப்பட்டுள்ளன. நிலை 1: மேலே ' + c1 + '; பக்கங்களில் ' + X + ', ' + c2 + '. நிலை 2: மேலே ' + c2 + '; பக்கங்களில் ' + c1 + ', ' + Y + '. ' + X + '-க்கு எதிர்ப் பக்கத்தில் உள்ள எண் எது?', 'Two positions of the same die are given. Position 1: top ' + c1 + '; sides ' + X + ' and ' + c2 + '. Position 2: top ' + c2 + '; sides ' + c1 + ' and ' + Y + '. Which number is on the face opposite ' + X + '?',
+      Y, [c1, c2, s[3], s[5]], F.num,
+      'இரண்டு நிலைகளிலும் ' + c1 + ', ' + c2 + ' பொதுவாக உள்ளன.\nஇரண்டு எண்கள் பொதுவாக இருந்தால், மீதமுள்ள இரண்டும் எதிரெதிர்: ' + X + ' ↔ ' + Y + '.',
+      c1 + ' and ' + c2 + ' are in both positions.\nWhen two numbers are common, the other two are opposite each other: ' + X + ' ↔ ' + Y + '.');
+  });
+
   function gen(type, variant) {
     var list = G[type];
     if (!list) throw new Error('unknown maths type ' + type);
@@ -2791,6 +3177,27 @@ window.STUDY = [{"id":"eco6-1","sub":"eco","subject":"Economics","subject_ta":"�
       ans: ['விடை: C', 'Answer: C']
     },
     mistake: ['தலையிலேயே கணக்கிடுவது. எப்போதும் கோடுகள் வரைந்து நிரப்பு.', 'Doing it in the head. Always draw the blanks and fill them.']
+  };
+
+  L.alg = {
+    story: ['தேர்வில் சில கணக்குகள் பெரிய பெருக்கல் போலத் தெரியும். ஆனால் ஒரு சூத்திரம் தெரிந்தால் பத்து விநாடியில் முடியும்.', 'Some exam sums look like long multiplication. With the right rule they take ten seconds.'],
+    words: [['ஒற்றை எண்கள்', 'Odd numbers', '1, 3, 5, 7, …', '1, 3, 5, 7, …'], ['கனம்', 'Cube', 'ஓர் எண்ணை மூன்று முறை பெருக்குவது: 2³ = 8.', 'A number multiplied three times: 2³ = 8.'], ['அடுக்கு', 'Power', 'அடிமானம் ஒன்றே என்றால், பெருக்கும்போது அடுக்குகளைக் கூட்டு.', 'With the same base, add the powers when you multiply.']],
+    formulas: [['முதல் n ஒற்றை எண்களின் கூடுதல் = n²', 'Sum of the first n odd numbers = n²'], ['1³ + 2³ + … + n³ = (1 + 2 + … + n)²', '1³ + 2³ + … + n³ = (1 + 2 + … + n)²'], ['1² + 2² + … + n² = n(n + 1)(2n + 1) ÷ 6', '1² + 2² + … + n² = n(n + 1)(2n + 1) ÷ 6'], ['(a + b)³ − a³ − b³ = 3ab(a + b)', '(a + b)³ − a³ − b³ = 3ab(a + b)'], ['வகுபடு எண் = வகுத்தி × ஈவு + மீதி', 'Dividend = divisor × quotient + remainder'], ['0.ababab… = ab ÷ 99', '0.ababab… = ab ÷ 99']],
+    tip: ['வர்க்கமூலத்திற்குள் வர்க்கமூலம் இருந்தால், உள்ளிருந்து வெளியே செல்.', 'When a square root sits inside another, work from the inside out.'],
+    ex: { q: ['கூடுதல் காண்க: 1 + 3 + 5 + … + 55', 'Find the sum: 1 + 3 + 5 + … + 55'],
+      steps: [['எத்தனை உறுப்புகள் என்று கண்டுபிடி', 'Find how many terms there are', 'n = (55 + 1) ÷ 2 = 28', 'n = (55 + 1) ÷ 2 = 28'], ['சூத்திரத்தைப் பயன்படுத்து', 'Use the rule', 'கூடுதல் = n² = 28²', 'Sum = n² = 28²'], ['கணக்கிடு', 'Work it out', '28 × 28 = 784', '28 × 28 = 784']],
+      ans: ['விடை: 784', 'Answer: 784'] },
+    mistake: ['கடைசி எண்ணையே n என்று எடுப்பது (55² என்று கணக்கிடுவது). n என்பது உறுப்புகளின் எண்ணிக்கை: 28.', 'Taking the last number as n (working out 55²). n is the number of terms: 28.']
+  };
+  L.logic = {
+    story: ['இவை கணக்கு அல்ல; படம் வரைந்தால் விடை தெரியும் கேள்விகள்: திசை, கிழமை, உறவு முறை, பகடை.', 'These are not sums. They are questions you answer by drawing a small picture: directions, days, family relations and dice.'],
+    words: [['வலப்பக்கம் திரும்புதல்', 'Turn right', 'கடிகாரத் திசையில் அடுத்த திசை: வடக்கு → கிழக்கு → தெற்கு → மேற்கு.', 'The next direction clockwise: North → East → South → West.'], ['இடப்பக்கம் திரும்புதல்', 'Turn left', 'கடிகாரத்திற்கு எதிர்த் திசை: வடக்கு → மேற்கு → தெற்கு → கிழக்கு.', 'The other way round: North → West → South → East.'], ['எதிர்ப் பக்கம்', 'Opposite face', 'பகடையில் ஒரே நேரத்தில் பார்க்க முடியாத இரு பக்கங்கள்.', 'Two faces of a die that can never be seen together.']],
+    formulas: [['கிழமை: நாட்களை 7-ஆல் வகு; மீதியை மட்டும் எண்ணு', 'Day of the week: divide the days by 7 and count only the remainder'], ['திசை: தொலைவு திசையை மாற்றாது; திருப்பங்களை மட்டும் பார்', 'Direction: distances do not change it; look only at the turns'], ['நேர்த் தொலைவு = √(a² + b²)', 'Straight distance = √(a² + b²)'], ['பகடை: சேர்ந்து தெரியும் எண்கள் எதிரெதிர் அல்ல', 'Dice: numbers seen together are not opposite'], ['பகடை: இரு நிலைகளில் இரண்டு எண்கள் பொது என்றால், மீதி இரண்டும் எதிரெதிர்', 'Dice: if two numbers are common to both positions, the other two are opposite'], ['உறவு: தாயின் சகோதரன் = மாமா; தந்தையின் சகோதரி = அத்தை; மகனின் மனைவி = மருமகள்', 'Relations: mother\'s brother = uncle; father\'s sister = aunt; son\'s wife = daughter-in-law']],
+    tip: ['உறவுக் கேள்வியில் ஒவ்வொரு வாக்கியத்தையும் படித்ததும் ஒரு கோடு வரை.', 'In a relation question, draw one line for each sentence as you read it.'],
+    ex: { q: ['இன்று திங்கள்கிழமை. 75 நாட்களுக்கு முன் என்ன கிழமை?', 'Today is Monday. What day of the week was it 75 days ago?'],
+      steps: [['75-ஐ 7-ஆல் வகு', 'Divide 75 by 7', '75 = 7 × 10 + 5; மீதி 5', '75 = 7 × 10 + 5; remainder 5'], ['முழு வாரங்களை விட்டுவிடு', 'Drop the full weeks', '10 வாரங்கள் கிழமையை மாற்றாது', '10 weeks do not change the day'], ['திங்களிலிருந்து 5 நாள் பின்னோக்கி எண்ணு', 'Count 5 days back from Monday', 'ஞாயிறு, சனி, வெள்ளி, வியாழன், புதன்', 'Sunday, Saturday, Friday, Thursday, Wednesday']],
+      ans: ['விடை: புதன்கிழமை', 'Answer: Wednesday'] },
+    mistake: ['"முன்" என்ற கேள்விக்கு முன்னோக்கி எண்ணுவது. முன் என்றால் பின்னோக்கி, பிறகு என்றால் முன்னோக்கி.', 'Counting forward when the question says "ago". Ago means count back; after means count forward.']
   };
 
   if (typeof module !== 'undefined' && module.exports) module.exports = L;
