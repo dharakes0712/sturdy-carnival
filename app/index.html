@@ -998,13 +998,13 @@ window.STUDY = [{"id":"eco6-1","sub":"eco","subject":"Economics","subject_ta":"�
   };
 
   /* Build the four options from the correct value and some typical wrong values. */
-  function build(type, variant, qta, qen, correct, wrongs, fmt, xta, xen) {
+  function build(type, variant, qta, qen, correct, wrongs, fmt, xta, xen, dec) {
     var seen = {}; seen[correct] = 1; var ws = [];
     wrongs.forEach(function (w) {
       if (typeof w !== 'number' || !isFinite(w)) return;
       w = Math.round(w * 100) / 100;
       if (w <= 0 || seen[w]) return;
-      if (correct % 1 === 0 && w % 1 !== 0) return;   // no decimal options beside a whole-number answer
+      if (!dec && correct % 1 === 0 && w % 1 !== 0) return;   // no decimal options beside a whole-number answer
       seen[w] = 1; ws.push(w);
     });
     var step = Math.max(1, Math.round(Math.abs(correct) / 10));
@@ -1648,6 +1648,372 @@ window.STUDY = [{"id":"eco6-1","sub":"eco","subject":"Economics","subject_ta":"�
         'பரப்பளவு = ½ × அடிக்கோடு × செங்குத்து\n= ½ × ' + L + ' × ' + h + ' = ' + f(ans) + ' ச.மீ.', 'Area = ½ × base line × perpendicular\n= ½ × ' + L + ' × ' + h + ' = ' + f(ans) + ' sq. m.');
     }
   ];
+
+  // ================= More exam patterns (added 20 Dec 2026, from real Group 4 papers) =================
+  function add(type, fn) { var v = G[type].length; G[type].push(function () { return fn(v); }); }
+  function dn(v) { return String(Math.round(v * 10) / 10); }
+
+  // ---- Simplification: identities with decimals ----
+  add('simp', function (v) {
+    var a10 = ri(11, 25), b10 = ri(1, 9), a = dn(a10 / 10), b = dn(b10 / 10), ans = (a10 - b10) / 10;
+    var e = '(' + a + ' × ' + a + ' × ' + a + ' − ' + b + ' × ' + b + ' × ' + b + ') ÷ (' + a + ' × ' + a + ' + ' + a + ' × ' + b + ' + ' + b + ' × ' + b + ')';
+    return build('simp', v, 'மதிப்பு காண்க: ' + e + ' = ?', 'Find the value: ' + e + ' = ?',
+      ans, [a10 / 10, b10 / 10, (a10 + b10) / 10, ans + 1], F.num,
+      'a = ' + a + ', b = ' + b + ' எனக் கொள்க. மேலே a³ − b³, கீழே a² + ab + b².\nமுற்றொருமை: a³ − b³ = (a − b)(a² + ab + b²).\nஎனவே விடை = a − b = ' + a + ' − ' + b + ' = ' + dn(ans) + '. பெருக்கத் தேவையில்லை.',
+      'Take a = ' + a + ' and b = ' + b + '. The top is a³ − b³ and the bottom is a² + ab + b².\nIdentity: a³ − b³ = (a − b)(a² + ab + b²).\nSo the answer = a − b = ' + a + ' − ' + b + ' = ' + dn(ans) + '. No multiplying is needed.', true);
+  });
+  add('simp', function (v) {
+    var a10 = ri(11, 25), b10 = ri(1, 9), a = dn(a10 / 10), b = dn(b10 / 10), ans = (a10 + b10) / 10;
+    var e = '(' + a + ' × ' + a + ' × ' + a + ' + ' + b + ' × ' + b + ' × ' + b + ') ÷ (' + a + ' × ' + a + ' − ' + a + ' × ' + b + ' + ' + b + ' × ' + b + ')';
+    return build('simp', v, 'மதிப்பு காண்க: ' + e + ' = ?', 'Find the value: ' + e + ' = ?',
+      ans, [a10 / 10, (a10 - b10) / 10, b10 / 10, ans + 1], F.num,
+      'a = ' + a + ', b = ' + b + ' எனக் கொள்க. மேலே a³ + b³, கீழே a² − ab + b².\nமுற்றொருமை: a³ + b³ = (a + b)(a² − ab + b²).\nஎனவே விடை = a + b = ' + a + ' + ' + b + ' = ' + dn(ans) + '.',
+      'Take a = ' + a + ' and b = ' + b + '. The top is a³ + b³ and the bottom is a² − ab + b².\nIdentity: a³ + b³ = (a + b)(a² − ab + b²).\nSo the answer = a + b = ' + a + ' + ' + b + ' = ' + dn(ans) + '.', true);
+  });
+  add('simp', function (v) {
+    var b10 = ri(5, 45), a10 = b10 + ri(5, 50), a = dn(a10 / 10), b = dn(b10 / 10), ans = (a10 + b10) / 10;
+    var e = '(' + a + ' × ' + a + ' − ' + b + ' × ' + b + ') ÷ (' + a + ' − ' + b + ')';
+    return build('simp', v, 'மதிப்பு காண்க: ' + e + ' = ?', 'Find the value: ' + e + ' = ?',
+      ans, [(a10 - b10) / 10, a10 / 10, ans + 1, ans + 0.5], F.num,
+      'a = ' + a + ', b = ' + b + '. மேலே a² − b², கீழே a − b.\nமுற்றொருமை: a² − b² = (a + b)(a − b).\nஎனவே விடை = a + b = ' + dn(ans) + '.',
+      'a = ' + a + ', b = ' + b + '. The top is a² − b² and the bottom is a − b.\nIdentity: a² − b² = (a + b)(a − b).\nSo the answer = a + b = ' + dn(ans) + '.', true);
+  });
+
+  // ---- Percentage ----
+  add('pct', function (v) {
+    var x = pick([10, 20, 30, 40, 50]), ans = x * x / 100;
+    return build('pct', v, 'ஓர் எண் ' + x + '% அதிகரிக்கப்பட்டு, பின்னர் ' + x + '% குறைக்கப்படுகிறது. மொத்தத்தில் எத்தனை சதவீதம் குறைகிறது?', 'A number is increased by ' + x + '% and then decreased by ' + x + '%. By what percent does it fall in the end?',
+      ans, [x, 2 * x, ans + 1, ans + 5], F.pct,
+      'எண் 100 எனக் கொள்க. ' + x + '% அதிகரித்தால் ' + (100 + x) + '.\n' + (100 + x) + '-இல் ' + x + '% = ' + (100 + x) * x / 100 + '. குறைத்தால் ' + (100 - ans) + '.\nகுறைவு = ' + ans + '%. சுருக்கு வழி: x²/100 = ' + x + '²/100 = ' + ans + '%.',
+      'Take the number as 100. After a ' + x + '% rise it is ' + (100 + x) + '.\n' + x + '% of ' + (100 + x) + ' = ' + (100 + x) * x / 100 + '. After the fall it is ' + (100 - ans) + '.\nFall = ' + ans + '%. Shortcut: x²/100 = ' + x + '²/100 = ' + ans + '%.');
+  });
+  add('pct', function (v) {
+    var p = pick([35, 40, 50]), N = ri(2, 8) * 100, pass = N * p / 100, k = ri(1, 6) * 5, g = pass - k;
+    return build('pct', v, 'ஒரு தேர்வில் தேர்ச்சி பெற ' + p + '% மதிப்பெண் தேவை. ' + g + ' மதிப்பெண் பெற்ற ஒரு மாணவர் ' + k + ' மதிப்பெண் குறைவால் தோல்வியடைந்தார். மொத்த மதிப்பெண் என்ன?', 'The pass mark in an exam is ' + p + '%. A student who got ' + g + ' marks failed by ' + k + ' marks. What is the maximum mark?',
+      N, [pass, N + 100, N - 50, N + 50], F.num,
+      'தேர்ச்சி மதிப்பெண் = ' + g + ' + ' + k + ' = ' + pass + '.\nஇது மொத்தத்தின் ' + p + '%. மொத்தம் = ' + pass + ' × 100 ÷ ' + p + ' = ' + f(N) + '.',
+      'Pass mark = ' + g + ' + ' + k + ' = ' + pass + '.\nThis is ' + p + '% of the total. Total = ' + pass + ' × 100 ÷ ' + p + ' = ' + f(N) + '.');
+  });
+  add('pct', function (v) {
+    var x = pick([25, 100, 150, 300, 400]), ans = x * 100 / (100 + x);
+    return build('pct', v, 'சர்க்கரையின் விலை ' + x + '% உயர்கிறது. செலவு மாறாமல் இருக்க, பயன்பாட்டை எத்தனை சதவீதம் குறைக்க வேண்டும்?', 'The price of sugar rises by ' + x + '%. By what percent must the use be cut so that the spending stays the same?',
+      ans, [x, ans + 5, ans - 5, ans + 10], F.pct,
+      'சூத்திரம்: குறைப்பு % = x ÷ (100 + x) × 100.\n= ' + x + ' ÷ ' + (100 + x) + ' × 100 = ' + ans + '%.',
+      'Rule: cut % = x ÷ (100 + x) × 100.\n= ' + x + ' ÷ ' + (100 + x) + ' × 100 = ' + ans + '%.');
+  });
+
+  // ---- Ratio ----
+  add('ratio', function (v) {
+    var r = pick([[1, 2, 3], [2, 3, 4], [2, 3, 5], [3, 4, 5], [1, 3, 4], [4, 5, 6]]), x = ri(2, 12) * 50, N = (r[0] + r[1] + r[2]) * x, ans = r[2] * x;
+    return build('ratio', v, '₹' + f(N) + ' என்பது A, B, C ஆகியோருக்கு ' + r.join(' : ') + ' என்ற விகிதத்தில் பிரிக்கப்படுகிறது. C-யின் பங்கு எவ்வளவு?', '₹' + f(N) + ' is shared among A, B and C in the ratio ' + r.join(' : ') + '. How much does C get?',
+      ans, [r[0] * x, r[1] * x, N / 3, ans + x], F.rs,
+      'மொத்தப் பங்குகள் = ' + r.join(' + ') + ' = ' + (r[0] + r[1] + r[2]) + '.\nஒரு பங்கு = ' + f(N) + ' ÷ ' + (r[0] + r[1] + r[2]) + ' = ₹' + f(x) + '.\nC = ' + r[2] + ' × ' + f(x) + ' = ₹' + f(ans) + '.',
+      'Total parts = ' + r.join(' + ') + ' = ' + (r[0] + r[1] + r[2]) + '.\nOne part = ' + f(N) + ' ÷ ' + (r[0] + r[1] + r[2]) + ' = ₹' + f(x) + '.\nC = ' + r[2] + ' × ' + f(x) + ' = ₹' + f(ans) + '.');
+  });
+  add('ratio', function (v) {
+    var r = pick([[2, 3], [3, 4], [4, 5], [5, 3], [7, 5], [3, 2]]), x = ri(4, 30), B = r[0] * x, ans = r[1] * x;
+    return build('ratio', v, 'ஒரு பள்ளியில் மாணவர்களுக்கும் மாணவியருக்கும் உள்ள விகிதம் ' + r[0] + ' : ' + r[1] + '. மாணவர்கள் ' + B + ' பேர் எனில், மாணவியர் எத்தனை பேர்?', 'In a school the ratio of boys to girls is ' + r[0] + ' : ' + r[1] + '. If there are ' + B + ' boys, how many girls are there?',
+      ans, [B + ans, x, ans + x, ans + r[1]], F.num,
+      'மாணவர்கள் ' + r[0] + ' பங்கு = ' + B + '. ஒரு பங்கு = ' + B + ' ÷ ' + r[0] + ' = ' + x + '.\nமாணவியர் = ' + r[1] + ' × ' + x + ' = ' + ans + '.',
+      'Boys are ' + r[0] + ' parts = ' + B + '. One part = ' + B + ' ÷ ' + r[0] + ' = ' + x + '.\nGirls = ' + r[1] + ' × ' + x + ' = ' + ans + '.');
+  });
+  add('ratio', function (v) {
+    var k = pick([1, 2, 3]), m = ri(1, 4), n = ri(m + 1, 7), a = k * m * m, b = k * n * n, ans = k * m * n;
+    return build('ratio', v, a + ', ' + b + ' ஆகியவற்றின் இடை விகிதசமன் (mean proportional) என்ன?', 'What is the mean proportional between ' + a + ' and ' + b + '?',
+      ans, [(a + b) / 2, a * b, ans + k, ans + 1], F.num,
+      'இடை விகிதசமன் = √(a × b).\n= √(' + a + ' × ' + b + ') = √' + a * b + ' = ' + ans + '.',
+      'Mean proportional = √(a × b).\n= √(' + a + ' × ' + b + ') = √' + a * b + ' = ' + ans + '.');
+  });
+
+  // ---- HCF and LCM ----
+  add('hcf', function (v) {
+    var g = ri(6, 20), r = ri(1, g - 1), m = ri(2, 6), n = ri(m + 1, 9); while (gcd(m, n) !== 1) n++;
+    var a = g * m + r, b = g * n + r;
+    return build('hcf', v, a + ', ' + b + ' ஆகிய எண்களை வகுக்கும்போது ஒவ்வொரு முறையும் ' + r + ' மீதி தரும் மிகப்பெரிய எண் எது?', 'What is the largest number that divides ' + a + ' and ' + b + ' and leaves a remainder of ' + r + ' each time?',
+      g, [gcd(a, b), g + r, g - 1, g + 2, g * 2], F.num,
+      'முதலில் மீதியைக் கழி: ' + a + ' − ' + r + ' = ' + (a - r) + ', ' + b + ' − ' + r + ' = ' + (b - r) + '.\nவிடை = ' + (a - r) + ', ' + (b - r) + ' ஆகியவற்றின் மீ.பொ.வ = ' + g + '.',
+      'First take away the remainder: ' + a + ' − ' + r + ' = ' + (a - r) + ', ' + b + ' − ' + r + ' = ' + (b - r) + '.\nAnswer = HCF of ' + (a - r) + ' and ' + (b - r) + ' = ' + g + '.');
+  });
+  add('hcf', function (v) {
+    var t = pick([[4, 6, 8], [3, 4, 5], [6, 8, 12], [5, 6, 10], [4, 5, 6], [6, 9, 12], [8, 10, 12]]), L = lcm(lcm(t[0], t[1]), t[2]), r = ri(1, 3), ans = L + r;
+    return build('hcf', v, t[0] + ', ' + t[1] + ', ' + t[2] + ' ஆகிய எண்களால் வகுக்கும்போது ஒவ்வொரு முறையும் ' + r + ' மீதி தரும் மிகச்சிறிய எண் எது?', 'What is the smallest number that leaves a remainder of ' + r + ' when divided by ' + t[0] + ', ' + t[1] + ' and ' + t[2] + '?',
+      ans, [L, L - r, ans + L, ans + 1], F.num,
+      t.join(', ') + ' ஆகியவற்றின் மீ.சி.ம = ' + L + '.\nமீதியைக் கூட்டு: ' + L + ' + ' + r + ' = ' + ans + '.',
+      'LCM of ' + t.join(', ') + ' = ' + L + '.\nAdd the remainder: ' + L + ' + ' + r + ' = ' + ans + '.');
+  });
+  add('hcf', function (v) {
+    var r = pick([[2, 3], [3, 4], [3, 5], [4, 5], [5, 7], [2, 5]]), g = ri(3, 15), ans = g * r[0] * r[1];
+    return build('hcf', v, 'இரண்டு எண்களின் விகிதம் ' + r[0] + ' : ' + r[1] + '. அவற்றின் மீ.பொ.வ ' + g + ' எனில், மீ.சி.ம என்ன?', 'Two numbers are in the ratio ' + r[0] + ' : ' + r[1] + ' and their HCF is ' + g + '. What is their LCM?',
+      ans, [g * r[0], g * r[1], g * (r[0] + r[1]), ans + g], F.num,
+      'எண்கள் = ' + r[0] + ' × ' + g + ' = ' + g * r[0] + ', ' + r[1] + ' × ' + g + ' = ' + g * r[1] + '.\nமீ.சி.ம = ' + g + ' × ' + r[0] + ' × ' + r[1] + ' = ' + ans + '.',
+      'The numbers are ' + r[0] + ' × ' + g + ' = ' + g * r[0] + ' and ' + r[1] + ' × ' + g + ' = ' + g * r[1] + '.\nLCM = ' + g + ' × ' + r[0] + ' × ' + r[1] + ' = ' + ans + '.');
+  });
+
+  // ---- Simple interest ----
+  add('si', function (v) {
+    var N = pick([4, 5, 8, 10, 20, 25]), ans = 100 / N;
+    return build('si', v, 'தனிவட்டியில் ஒரு தொகை ' + N + ' ஆண்டுகளில் இரு மடங்காகிறது. ஆண்டு வட்டி வீதம் என்ன?', 'A sum of money doubles itself in ' + N + ' years at simple interest. What is the rate of interest per year?',
+      ans, [N, ans * 2, ans + 2, ans + 5], F.pct,
+      'இரு மடங்கு என்றால் வட்டி = அசல்.\nஎனவே ' + N + ' ஆண்டுகளில் 100% வட்டி. ஓர் ஆண்டுக்கு = 100 ÷ ' + N + ' = ' + ans + '%.',
+      'Doubling means the interest equals the principal.\nSo the interest is 100% in ' + N + ' years. For one year = 100 ÷ ' + N + ' = ' + ans + '%.');
+  });
+  add('si', function (v) {
+    var P = ri(2, 40) * 500, R = pick([4, 5, 6, 8, 10, 12]), N = ri(2, 5), I = P * R * N / 100;
+    return build('si', v, 'ஒரு தொகைக்கு ' + R + '% ஆண்டு வட்டி வீதத்தில் ' + N + ' ஆண்டுகளுக்குத் தனிவட்டி ₹' + f(I) + ' கிடைத்தது. அசல் எவ்வளவு?', 'A sum earns ₹' + f(I) + ' as simple interest at ' + R + '% per year in ' + N + ' years. What is the sum?',
+      P, [I * 100 / R, P + I, P + 500, P - 500, P + 1000], F.rs,
+      'அசல் = வட்டி × 100 ÷ (வீதம் × ஆண்டுகள்).\n= ' + f(I) + ' × 100 ÷ (' + R + ' × ' + N + ') = ₹' + f(P) + '.',
+      'Principal = interest × 100 ÷ (rate × years).\n= ' + f(I) + ' × 100 ÷ (' + R + ' × ' + N + ') = ₹' + f(P) + '.');
+  });
+
+  // ---- Compound interest: growth and fall ----
+  add('ci', function (v) {
+    var P = ri(1, 10) * 2000, r = pick([5, 10, 20]), ans = P * (100 + r) * (100 + r) / 10000;
+    return build('ci', v, 'ஒரு கிராமத்தின் மக்கள்தொகை ' + f(P) + '. அது ஆண்டுக்கு ' + r + '% அதிகரிக்கிறது. 2 ஆண்டுகளுக்குப் பிறகு மக்கள்தொகை என்ன?', 'The population of a village is ' + f(P) + '. It grows by ' + r + '% every year. What will it be after 2 years?',
+      ans, [P + P * 2 * r / 100, P * (100 + r) / 100, ans + P / 100], F.num,
+      'முதல் ஆண்டு: ' + f(P) + ' + ' + r + '% = ' + f(P * (100 + r) / 100) + '.\nஇரண்டாம் ஆண்டு: ' + f(P * (100 + r) / 100) + ' + ' + r + '% = ' + f(ans) + '.\nகவனிக்க: இரண்டாம் ஆண்டு சதவீதம் புதிய எண்ணின் மீது.',
+      'Year 1: ' + f(P) + ' + ' + r + '% = ' + f(P * (100 + r) / 100) + '.\nYear 2: ' + f(P * (100 + r) / 100) + ' + ' + r + '% = ' + f(ans) + '.\nNote: the second year\'s percent is on the new number.');
+  });
+  add('ci', function (v) {
+    var P = ri(1, 10) * 10000, r = pick([10, 20]), ans = P * (100 - r) * (100 - r) / 10000;
+    return build('ci', v, 'ஓர் இயந்திரத்தின் மதிப்பு ₹' + f(P) + '. அதன் மதிப்பு ஆண்டுக்கு ' + r + '% குறைகிறது. 2 ஆண்டுகளுக்குப் பிறகு அதன் மதிப்பு என்ன?', 'A machine is worth ₹' + f(P) + '. Its value falls by ' + r + '% every year. What will it be worth after 2 years?',
+      ans, [P - P * 2 * r / 100, P * (100 - r) / 100, ans + P / 100], F.rs,
+      'முதல் ஆண்டு: ' + f(P) + ' − ' + r + '% = ' + f(P * (100 - r) / 100) + '.\nஇரண்டாம் ஆண்டு: ' + f(P * (100 - r) / 100) + ' − ' + r + '% = ₹' + f(ans) + '.',
+      'Year 1: ' + f(P) + ' − ' + r + '% = ' + f(P * (100 - r) / 100) + '.\nYear 2: ' + f(P * (100 - r) / 100) + ' − ' + r + '% = ₹' + f(ans) + '.');
+  });
+
+  // ---- Profit and loss: marked price and discount ----
+  add('pl', function (v) {
+    var M = ri(2, 40) * 100, d = pick([5, 10, 15, 20, 25, 30]), SP = M - M * d / 100;
+    return build('pl', v, '₹' + f(M) + ' எனக் குறிக்கப்பட்ட ஒரு பொருள் ₹' + f(SP) + '-க்கு விற்கப்படுகிறது. தள்ளுபடி சதவீதம் என்ன?', 'An article marked at ₹' + f(M) + ' is sold for ₹' + f(SP) + '. What is the percentage of discount?',
+      d, [Math.round((M - SP) / SP * 100), d + 5, d + 2, d + 1], F.pct,
+      'தள்ளுபடி = ' + f(M) + ' − ' + f(SP) + ' = ₹' + f(M - SP) + '.\nதள்ளுபடி % = ' + f(M - SP) + ' ÷ ' + f(M) + ' × 100 = ' + d + '%.\nகவனிக்க: குறித்த விலையால் வகுக்க வேண்டும்.',
+      'Discount = ' + f(M) + ' − ' + f(SP) + ' = ₹' + f(M - SP) + '.\nDiscount % = ' + f(M - SP) + ' ÷ ' + f(M) + ' × 100 = ' + d + '%.\nNote: divide by the marked price.');
+  });
+  add('pl', function (v) {
+    var M = ri(2, 40) * 100, d = pick([5, 10, 15, 20, 25, 30]), SP = M - M * d / 100;
+    return build('pl', v, 'ஒரு பொருளின் குறித்த விலை ₹' + f(M) + '. ' + d + '% தள்ளுபடி அளிக்கப்பட்டால், விற்பனை விலை என்ன?', 'The marked price of an article is ₹' + f(M) + '. If a discount of ' + d + '% is given, what is the selling price?',
+      SP, [M * d / 100, M + M * d / 100, M - d, SP + 10], F.rs,
+      'தள்ளுபடி = ' + f(M) + '-இல் ' + d + '% = ₹' + f(M * d / 100) + '.\nவிற்பனை விலை = ' + f(M) + ' − ' + f(M * d / 100) + ' = ₹' + f(SP) + '.',
+      'Discount = ' + d + '% of ' + f(M) + ' = ₹' + f(M * d / 100) + '.\nSelling price = ' + f(M) + ' − ' + f(M * d / 100) + ' = ₹' + f(SP) + '.');
+  });
+  add('pl', function (v) {
+    var t = pick([[20, 10], [40, 10], [50, 20], [50, 10], [40, 20]]), m = t[0], d = t[1], ans = (100 + m) * (100 - d) / 100 - 100;
+    return build('pl', v, 'ஒரு கடைக்காரர் பொருளின் விலையை அடக்க விலையை விட ' + m + '% அதிகமாகக் குறிக்கிறார். பின்னர் ' + d + '% தள்ளுபடி தருகிறார். அவரது இலாப சதவீதம் என்ன?', 'A shopkeeper marks an article ' + m + '% above its cost price and then gives a discount of ' + d + '%. What is his profit percentage?',
+      ans, [m - d, m + d, ans + 2, ans + 4], F.pct,
+      'அடக்க விலை 100 எனக் கொள்க. குறித்த விலை = ' + (100 + m) + '.\nதள்ளுபடி = ' + (100 + m) + '-இல் ' + d + '% = ' + (100 + m) * d / 100 + '. விற்ற விலை = ' + (100 + ans) + '.\nஇலாபம் = ' + ans + '%. (' + m + ' − ' + d + ' = ' + (m - d) + ' என்பது தவறு.)',
+      'Take the cost price as 100. Marked price = ' + (100 + m) + '.\nDiscount = ' + d + '% of ' + (100 + m) + ' = ' + (100 + m) * d / 100 + '. Selling price = ' + (100 + ans) + '.\nProfit = ' + ans + '%. (' + m + ' − ' + d + ' = ' + (m - d) + ' is the common wrong answer.)');
+  });
+
+  // ---- Age problems: the patterns of the real papers ----
+  add('age', function (v) {
+    var fr2, p, q, M, son, n;
+    do { fr2 = pick([[2, 5], [1, 3], [3, 8], [1, 4], [3, 7], [2, 7]]); p = fr2[0]; q = fr2[1]; M = q * ri(3, 9); son = M * p / q; n = M - 2 * son; } while (M < 28 || M > 60 || n < 2);
+    return build('age', v, 'ஒருவரின் தற்போதைய வயது அவர் தாயின் வயதில் ' + p + '/' + q + ' பங்கு. ' + n + ' ஆண்டுகளுக்குப் பிறகு அவர் வயது தாயின் வயதில் 1/2 பங்காக இருக்கும். தாயின் தற்போதைய வயது என்ன?', 'A person\'s present age is ' + p + '/' + q + ' of his mother\'s age. After ' + n + ' years he will be 1/2 of his mother\'s age. How old is the mother now?',
+      M, [M + 2, M + 5, M + 8, M - 3], F.age,
+      'தாயின் வயது M எனில், அவர் வயது ' + p + 'M/' + q + '.\n' + n + ' ஆண்டுகளுக்குப் பிறகு: ' + p + 'M/' + q + ' + ' + n + ' = (M + ' + n + ') ÷ 2.\nஇருபுறமும் ' + 2 * q + '-ஆல் பெருக்க: ' + 2 * p + 'M + ' + 2 * q * n + ' = ' + q + 'M + ' + q * n + ', எனவே M = ' + M + '.\nசரிபார்: இப்போது ' + son + ', ' + M + '. பிறகு ' + (son + n) + ', ' + (M + n) + ' (பாதி).',
+      'Let the mother be M; he is ' + p + 'M/' + q + '.\nAfter ' + n + ' years: ' + p + 'M/' + q + ' + ' + n + ' = (M + ' + n + ') ÷ 2.\nMultiply both sides by ' + 2 * q + ': ' + 2 * p + 'M + ' + 2 * q * n + ' = ' + q + 'M + ' + q * n + ', so M = ' + M + '.\nCheck: now ' + son + ' and ' + M + '. Later ' + (son + n) + ' and ' + (M + n) + ' (half).');
+  });
+  add('age', function (v) {
+    var k = ri(3, 6), y = ri(3, 8), n = ri(2, 6), d = (k - 1) * y, ans = y + n;
+    return build('age', v, 'தாயின் வயது மகளின் வயதை விட ' + d + ' அதிகம். ' + n + ' ஆண்டுகளுக்கு முன் தாயின் வயது மகளின் வயதைப் போல் ' + k + ' மடங்கு. மகளின் தற்போதைய வயது என்ன?', 'A mother is ' + d + ' years older than her daughter. ' + n + ' years ago she was ' + k + ' times as old as her daughter was then. How old is the daughter now?',
+      ans, [y, k * y + n, ans + 3, ans + n, ans + 7], F.age,
+      'வயது வித்தியாசம் எப்போதும் ' + d + ' தான்.\n' + n + ' ஆண்டுகளுக்கு முன் மகள் y, தாய் ' + k + 'y. வித்தியாசம்: ' + k + 'y − y = ' + d + ', எனவே y = ' + d + ' ÷ ' + (k - 1) + ' = ' + y + '.\nமகளின் தற்போதைய வயது = ' + y + ' + ' + n + ' = ' + ans + '.',
+      'The age difference is always ' + d + '.\n' + n + ' years ago the daughter was y and the mother ' + k + 'y. Difference: ' + k + 'y − y = ' + d + ', so y = ' + d + ' ÷ ' + (k - 1) + ' = ' + y + '.\nDaughter now = ' + y + ' + ' + n + ' = ' + ans + '.');
+  });
+  add('age', function (v) {
+    var c, g1, g2, D, A, B, n;
+    do { c = pick([[1, 2, 2, 3], [2, 3, 3, 4], [3, 4, 4, 5], [4, 5, 5, 6], [1, 2, 3, 5], [3, 5, 5, 7], [2, 3, 4, 5], [1, 3, 1, 2], [3, 5, 2, 3]]); g1 = c[1] - c[0]; g2 = c[3] - c[2]; D = lcm(g1, g2) * ri(2, 8); A = c[0] * D / g1; B = c[1] * D / g1; n = c[2] * D / g2 - A; } while (n < 2 || n > 15 || A < 6 || B > 60);
+    return build('age', v, 'அருண், பாலு ஆகியோரின் தற்போதைய வயதுகளின் விகிதம் ' + c[0] + ' : ' + c[1] + '. ' + n + ' ஆண்டுகளுக்குப் பிறகு அது ' + c[2] + ' : ' + c[3] + ' ஆகும். அருணின் தற்போதைய வயது என்ன?', 'The present ages of Arun and Balu are in the ratio ' + c[0] + ' : ' + c[1] + '. After ' + n + ' years the ratio will be ' + c[2] + ' : ' + c[3] + '. What is Arun\'s present age?',
+      A, [B, A + n, D, A + 2, A + 5], F.age,
+      'வயதுகள் ' + c[0] + 'x, ' + c[1] + 'x.\n(' + c[0] + 'x + ' + n + ') : (' + c[1] + 'x + ' + n + ') = ' + c[2] + ' : ' + c[3] + '.\nகுறுக்குப் பெருக்கல்: ' + c[3] + '(' + c[0] + 'x + ' + n + ') = ' + c[2] + '(' + c[1] + 'x + ' + n + '), எனவே x = ' + D / g1 + '.\nஅருண் = ' + c[0] + ' × ' + D / g1 + ' = ' + A + '. சரிபார்: பிறகு ' + (A + n) + ' : ' + (B + n) + '.',
+      'The ages are ' + c[0] + 'x and ' + c[1] + 'x.\n(' + c[0] + 'x + ' + n + ') : (' + c[1] + 'x + ' + n + ') = ' + c[2] + ' : ' + c[3] + '.\nCross-multiply: ' + c[3] + '(' + c[0] + 'x + ' + n + ') = ' + c[2] + '(' + c[1] + 'x + ' + n + '), so x = ' + D / g1 + '.\nArun = ' + c[0] + ' × ' + D / g1 + ' = ' + A + '. Check: later ' + (A + n) + ' : ' + (B + n) + '.');
+  });
+  add('age', function (v) {
+    var k = ri(3, 7), y = ri(3, 9), n = ri(2, 8), S = (k + 1) * y + 2 * n, ans = y + n;
+    return build('age', v, 'தந்தை, மகன் ஆகியோரின் தற்போதைய வயதுகளின் கூடுதல் ' + S + '. ' + n + ' ஆண்டுகளுக்கு முன் தந்தையின் வயது மகனின் வயதைப் போல் ' + k + ' மடங்கு. மகனின் தற்போதைய வயது என்ன?', 'The sum of the present ages of a father and his son is ' + S + '. ' + n + ' years ago the father was ' + k + ' times as old as the son. What is the son\'s present age?',
+      ans, [y, k * y + n, ans + 2, ans + 4, ans + 6], F.age,
+      n + ' ஆண்டுகளுக்கு முன் கூடுதல் = ' + S + ' − ' + 2 * n + ' = ' + (S - 2 * n) + ' (இருவருக்கும் ' + n + ' குறையும்).\nஅப்போது மகன் y, தந்தை ' + k + 'y: ' + (k + 1) + 'y = ' + (S - 2 * n) + ', y = ' + y + '.\nமகனின் தற்போதைய வயது = ' + y + ' + ' + n + ' = ' + ans + '.',
+      n + ' years ago the sum was ' + S + ' − ' + 2 * n + ' = ' + (S - 2 * n) + ' (both were ' + n + ' years younger).\nThen the son was y and the father ' + k + 'y: ' + (k + 1) + 'y = ' + (S - 2 * n) + ', y = ' + y + '.\nSon now = ' + y + ' + ' + n + ' = ' + ans + '.');
+  });
+
+  // ---- Time and work ----
+  add('tw', function (v) {
+    var d = ri(2, 12) * 2, ans = d * 3 / 2;
+    return build('tw', v, 'A என்பவர் B-யை விட இரு மடங்கு வேகமாக வேலை செய்வார். இருவரும் சேர்ந்து ஒரு வேலையை ' + d + ' நாட்களில் முடிப்பர். A மட்டும் எத்தனை நாட்களில் முடிப்பார்?', 'A works twice as fast as B. Together they finish a job in ' + d + ' days. In how many days can A alone finish it?',
+      ans, [d * 3, d * 2, d / 2, ans + 2], F.days,
+      'A ஒரு நாளில் 2 பங்கு, B 1 பங்கு: சேர்ந்து 3 பங்கு.\nமொத்த வேலை = 3 × ' + d + ' = ' + 3 * d + ' பங்கு.\nA மட்டும் = ' + 3 * d + ' ÷ 2 = ' + ans + ' நாட்கள்.',
+      'In a day A does 2 parts and B does 1 part: 3 parts together.\nWhole job = 3 × ' + d + ' = ' + 3 * d + ' parts.\nA alone = ' + 3 * d + ' ÷ 2 = ' + ans + ' days.');
+  });
+  add('tw', function (v) {
+    var t = pick([[6, 12], [4, 12], [10, 15], [6, 10], [12, 20], [3, 6], [8, 24], [12, 18], [10, 35]]), a = t[0], b = t[1], ans = a * b / (b - a);
+    return build('tw', v, 'ஒரு குழாய் ஒரு தொட்டியை ' + a + ' மணி நேரத்தில் நிரப்பும். மற்றொரு குழாய் நிரம்பிய தொட்டியை ' + b + ' மணி நேரத்தில் காலி செய்யும். இரண்டும் திறந்திருந்தால், தொட்டி எத்தனை மணி நேரத்தில் நிரம்பும்?', 'One pipe fills a tank in ' + a + ' hours. Another pipe empties the full tank in ' + b + ' hours. If both are open, in how many hours will the tank be full?',
+      ans, [a * b / (a + b), b - a, a + b, ans + 2], F.hours,
+      'ஒரு மணி நேரத்தில் நிரம்புவது = 1/' + a + ' − 1/' + b + ' = ' + (b - a) + '/' + a * b + '.\nநேரம் = ' + a * b + ' ÷ ' + (b - a) + ' = ' + ans + ' மணி. (காலி செய்வதால் கழிக்க வேண்டும்.)',
+      'Filled in one hour = 1/' + a + ' − 1/' + b + ' = ' + (b - a) + '/' + a * b + '.\nTime = ' + a * b + ' ÷ ' + (b - a) + ' = ' + ans + ' hours. (Subtract, because the second pipe empties.)');
+  });
+  add('tw', function (v) {
+    var t = pick([[10, 15], [12, 18], [6, 9], [8, 12], [10, 20], [12, 24], [15, 20], [6, 12]]), a = t[0], b = t[1], W = (a + b) * ri(2, 20) * 10, ans = W * b / (a + b);
+    return build('tw', v, 'A ஒரு வேலையை ' + a + ' நாட்களிலும் B ' + b + ' நாட்களிலும் முடிப்பர். இருவரும் சேர்ந்து வேலையை முடித்து ₹' + f(W) + ' கூலி பெற்றனர். A-யின் பங்கு எவ்வளவு?', 'A can do a job in ' + a + ' days and B in ' + b + ' days. They do it together and are paid ₹' + f(W) + '. What is A\'s share?',
+      ans, [W * a / (a + b), W / 2, ans + 100, ans - 50], F.rs,
+      'கூலி வேலையின் விகிதத்தில்: A : B = 1/' + a + ' : 1/' + b + ' = ' + b + ' : ' + a + '.\nA-யின் பங்கு = ' + f(W) + ' × ' + b + ' ÷ ' + (a + b) + ' = ₹' + f(ans) + '. (குறைந்த நாள் எடுப்பவருக்கு அதிகக் கூலி.)',
+      'Pay is shared by work done: A : B = 1/' + a + ' : 1/' + b + ' = ' + b + ' : ' + a + '.\nA\'s share = ' + f(W) + ' × ' + b + ' ÷ ' + (a + b) + ' = ₹' + f(ans) + '. (The faster worker gets more.)');
+  });
+
+  // ---- Area ----
+  add('area', function (v) {
+    var l = ri(12, 60), b = ri(8, l - 2), c = pick([5, 8, 10, 12, 15, 20]), ans = 2 * (l + b) * c;
+    return build('area', v, 'நீளம் ' + l + ' மீ, அகலம் ' + b + ' மீ உள்ள ஒரு செவ்வக நிலத்தைச் சுற்றி வேலி அமைக்க மீட்டருக்கு ₹' + c + ' வீதம் எவ்வளவு செலவாகும்?', 'A rectangular field is ' + l + ' m long and ' + b + ' m wide. What is the cost of fencing it at ₹' + c + ' per metre?',
+      ans, [l * b * c, (l + b) * c, ans + 100, ans - 50], F.rs,
+      'வேலி என்பது சுற்றளவு: 2 × (' + l + ' + ' + b + ') = ' + 2 * (l + b) + ' மீ.\nசெலவு = ' + 2 * (l + b) + ' × ' + c + ' = ₹' + f(ans) + '.',
+      'Fencing goes round the edge (perimeter): 2 × (' + l + ' + ' + b + ') = ' + 2 * (l + b) + ' m.\nCost = ' + 2 * (l + b) + ' × ' + c + ' = ₹' + f(ans) + '.');
+  });
+  add('area', function (v) {
+    var d = ri(2, 15) * 2, ans = d * d / 2;
+    return build('area', v, 'ஒரு சதுரத்தின் மூலைவிட்டம் ' + d + ' செ.மீ. அதன் பரப்பளவு என்ன?', 'The diagonal of a square is ' + d + ' cm. What is its area?',
+      ans, [d * d, d * d / 4, d * 4, ans + d], F.sqcm,
+      'சதுரத்தின் பரப்பளவு = மூலைவிட்டம்² ÷ 2.\n= ' + d + ' × ' + d + ' ÷ 2 = ' + f(ans) + ' ச.செ.மீ.',
+      'Area of a square = diagonal² ÷ 2.\n= ' + d + ' × ' + d + ' ÷ 2 = ' + f(ans) + ' sq. cm.');
+  });
+  add('area', function (v) {
+    var t = pick([[3, 4, 5], [5, 12, 13], [8, 15, 17], [7, 24, 25]]), k = ri(1, 4), a = t[0] * k, b = t[1] * k, ans = t[2] * k;
+    return build('area', v, 'ஒரு செங்கோண முக்கோணத்தில் செங்கோணத்தை உருவாக்கும் பக்கங்கள் ' + a + ' செ.மீ, ' + b + ' செ.மீ. கர்ணத்தின் நீளம் என்ன?', 'In a right-angled triangle the two sides that make the right angle are ' + a + ' cm and ' + b + ' cm. What is the length of the hypotenuse?',
+      ans, [a + b, b + 1 === ans ? b + 2 : b + 1, ans + 2, ans + k + 2], F.cm,
+      'பிதாகரஸ் தேற்றம்: கர்ணம்² = ' + a + '² + ' + b + '² = ' + a * a + ' + ' + b * b + ' = ' + ans * ans + '.\nகர்ணம் = √' + ans * ans + ' = ' + ans + ' செ.மீ.',
+      'Pythagoras: hypotenuse² = ' + a + '² + ' + b + '² = ' + a * a + ' + ' + b * b + ' = ' + ans * ans + '.\nHypotenuse = √' + ans * ans + ' = ' + ans + ' cm.');
+  });
+  add('area', function (v) {
+    var r = pick([7, 14, 21, 28, 35, 42]), C = 2 * 22 * r / 7;
+    return build('area', v, 'ஒரு வட்டத்தின் சுற்றளவு ' + C + ' செ.மீ. அதன் ஆரம் என்ன? (π = 22/7)', 'The circumference of a circle is ' + C + ' cm. What is its radius? (π = 22/7)',
+      r, [2 * r, r + 7, r / 7, r + 3], F.cm,
+      'சுற்றளவு = 2πr, எனவே r = சுற்றளவு × 7 ÷ 44.\n= ' + C + ' × 7 ÷ 44 = ' + r + ' செ.மீ.',
+      'Circumference = 2πr, so r = circumference × 7 ÷ 44.\n= ' + C + ' × 7 ÷ 44 = ' + r + ' cm.');
+  });
+
+  // ---- Volume and surface area ----
+  add('vol', function (v) {
+    var a = ri(2, 15), ans = 6 * a * a;
+    return build('vol', v, 'பக்கம் ' + a + ' செ.மீ உள்ள ஒரு கனச்சதுரத்தின் மொத்தப் புறப்பரப்பு என்ன?', 'What is the total surface area of a cube of side ' + a + ' cm?',
+      ans, [a * a * a === ans ? ans + a : a * a * a, 4 * a * a, a * a, ans + a], F.sqcm,
+      'கனச்சதுரத்திற்கு 6 முகங்கள்; ஒவ்வொன்றும் ' + a + ' × ' + a + ' = ' + a * a + '.\nமொத்தப் புறப்பரப்பு = 6 × ' + a * a + ' = ' + f(ans) + ' ச.செ.மீ.',
+      'A cube has 6 faces; each is ' + a + ' × ' + a + ' = ' + a * a + '.\nTotal surface area = 6 × ' + a * a + ' = ' + f(ans) + ' sq. cm.');
+  });
+  add('vol', function (v) {
+    var r = pick([7, 14, 21]), h = ri(1, 8) * 3, ans = 22 * r * r * h / 21;
+    return build('vol', v, 'ஆரம் ' + r + ' செ.மீ, உயரம் ' + h + ' செ.மீ உள்ள ஒரு கூம்பின் கன அளவு என்ன? (π = 22/7)', 'What is the volume of a cone of radius ' + r + ' cm and height ' + h + ' cm? (π = 22/7)',
+      ans, [ans * 3, ans / 2, ans + r * r], F.cucm,
+      'கூம்பின் கன அளவு = ⅓ × π × r² × h.\n= ⅓ × 22/7 × ' + r + ' × ' + r + ' × ' + h + ' = ' + f(ans) + ' க.செ.மீ. (உருளையின் மூன்றில் ஒரு பங்கு.)',
+      'Volume of a cone = ⅓ × π × r² × h.\n= ⅓ × 22/7 × ' + r + ' × ' + r + ' × ' + h + ' = ' + f(ans) + ' cu. cm. (One third of the cylinder.)');
+  });
+  add('vol', function (v) {
+    var r = pick([7, 14, 21]), h = ri(5, 30), ans = 2 * 22 * r * h / 7;
+    return build('vol', v, 'ஆரம் ' + r + ' செ.மீ, உயரம் ' + h + ' செ.மீ உள்ள ஓர் உருளையின் வளைபரப்பு என்ன? (π = 22/7)', 'What is the curved surface area of a cylinder of radius ' + r + ' cm and height ' + h + ' cm? (π = 22/7)',
+      ans, [22 * r * r * h / 7, ans / 2, ans + r * h], F.sqcm,
+      'உருளையின் வளைபரப்பு = 2 × π × r × h.\n= 2 × 22/7 × ' + r + ' × ' + h + ' = ' + f(ans) + ' ச.செ.மீ.',
+      'Curved surface area of a cylinder = 2 × π × r × h.\n= 2 × 22/7 × ' + r + ' × ' + h + ' = ' + f(ans) + ' sq. cm.');
+  });
+
+  // ---- Number series ----
+  add('series', function (v) {
+    var n = ri(1, 5), s = [n, n + 1, n + 2, n + 3].map(function (x) { return x * x * x; }), ans = Math.pow(n + 4, 3);
+    return build('series', v, 'தொடரின் அடுத்த எண் எது? ' + s.join(', ') + ', ?', 'What is the next number in the series? ' + s.join(', ') + ', ?',
+      ans, [s[3] + (s[3] - s[2]), (n + 4) * (n + 4), ans + 1, ans - (n + 4)], F.num,
+      'இவை கன எண்கள்: ' + [n, n + 1, n + 2, n + 3].map(function (x) { return x + '³'; }).join(', ') + '.\nஅடுத்தது ' + (n + 4) + '³ = ' + ans + '.',
+      'These are cubes: ' + [n, n + 1, n + 2, n + 3].map(function (x) { return x + '³'; }).join(', ') + '.\nNext is ' + (n + 4) + '³ = ' + ans + '.');
+  });
+  add('series', function (v) {
+    var n = ri(1, 6), s = [n, n + 1, n + 2, n + 3].map(function (x) { return x * (x + 1); }), ans = (n + 4) * (n + 5);
+    return build('series', v, 'தொடரின் அடுத்த எண் எது? ' + s.join(', ') + ', ?', 'What is the next number in the series? ' + s.join(', ') + ', ?',
+      ans, [s[3] + (s[3] - s[2]), ans + 2, ans - 1, ans + 4], F.num,
+      'வித்தியாசங்கள்: ' + (s[1] - s[0]) + ', ' + (s[2] - s[1]) + ', ' + (s[3] - s[2]) + ' (ஒவ்வொரு முறையும் 2 கூடுகிறது).\nஅடுத்த வித்தியாசம் ' + (s[3] - s[2] + 2) + '. விடை = ' + s[3] + ' + ' + (s[3] - s[2] + 2) + ' = ' + ans + '.',
+      'Differences: ' + (s[1] - s[0]) + ', ' + (s[2] - s[1]) + ', ' + (s[3] - s[2]) + ' (2 more each time).\nNext difference is ' + (s[3] - s[2] + 2) + '. Answer = ' + s[3] + ' + ' + (s[3] - s[2] + 2) + ' = ' + ans + '.');
+  });
+  add('series', function (v) {
+    var a = ri(1, 5), b = ri(a + 1, 9), s = [a, b]; while (s.length < 5) s.push(s[s.length - 1] + s[s.length - 2]);
+    var ans = s[4] + s[3];
+    return build('series', v, 'தொடரின் அடுத்த எண் எது? ' + s.join(', ') + ', ?', 'What is the next number in the series? ' + s.join(', ') + ', ?',
+      ans, [s[4] + (s[4] - s[3]), s[4] * 2, ans + 1, ans + a], F.num,
+      'ஒவ்வொரு எண்ணும் முந்தைய இரண்டு எண்களின் கூடுதல்: ' + s[0] + ' + ' + s[1] + ' = ' + s[2] + ', ' + s[1] + ' + ' + s[2] + ' = ' + s[3] + '.\nஅடுத்தது = ' + s[3] + ' + ' + s[4] + ' = ' + ans + '.',
+      'Each number is the sum of the two before it: ' + s[0] + ' + ' + s[1] + ' = ' + s[2] + ', ' + s[1] + ' + ' + s[2] + ' = ' + s[3] + '.\nNext = ' + s[3] + ' + ' + s[4] + ' = ' + ans + '.');
+  });
+
+  // ---- Average ----
+  add('stat', function (v) {
+    var n = ri(4, 9), A = ri(10, 40), B = A + ri(1, 4), ans = (n + 1) * B - n * A;
+    return build('stat', v, n + ' எண்களின் சராசரி ' + A + '. மேலும் ஓர் எண்ணைச் சேர்த்தால் சராசரி ' + B + ' ஆகிறது. சேர்க்கப்பட்ட எண் எது?', 'The average of ' + n + ' numbers is ' + A + '. When one more number is added, the average becomes ' + B + '. What is the number added?',
+      ans, [B, A + B, ans - n, ans + n, ans + 1], F.num,
+      'பழைய கூடுதல் = ' + n + ' × ' + A + ' = ' + n * A + '.\nபுதிய கூடுதல் = ' + (n + 1) + ' × ' + B + ' = ' + (n + 1) * B + '.\nசேர்க்கப்பட்ட எண் = ' + (n + 1) * B + ' − ' + n * A + ' = ' + ans + '.',
+      'Old total = ' + n + ' × ' + A + ' = ' + n * A + '.\nNew total = ' + (n + 1) + ' × ' + B + ' = ' + (n + 1) * B + '.\nNumber added = ' + (n + 1) * B + ' − ' + n * A + ' = ' + ans + '.');
+  });
+  add('stat', function (v) {
+    var n = ri(4, 30) * 2 + 1, ans = (n + 1) / 2;
+    return build('stat', v, 'முதல் ' + n + ' இயல் எண்களின் சராசரி என்ன?', 'What is the average of the first ' + n + ' natural numbers?',
+      ans, [n, ans + 1, ans - 1, n - 1], F.num,
+      'முதல் n இயல் எண்களின் சராசரி = (n + 1) ÷ 2.\n= (' + n + ' + 1) ÷ 2 = ' + ans + '.',
+      'Average of the first n natural numbers = (n + 1) ÷ 2.\n= (' + n + ' + 1) ÷ 2 = ' + ans + '.');
+  });
+  add('stat', function (v) {
+    var a = ri(5, 40), b = ri(5, 40), c = ri(5, 40), x = ri(5, 40), S = a + b + c + x; while (S % 4) { x++; S++; }
+    var M = S / 4;
+    return build('stat', v, a + ', ' + b + ', ' + c + ' மற்றும் x ஆகிய நான்கு எண்களின் சராசரி ' + M + ' எனில், x-இன் மதிப்பு என்ன?', 'The average of the four numbers ' + a + ', ' + b + ', ' + c + ' and x is ' + M + '. What is the value of x?',
+      x, [M, S, x + 4, x + 2, x + 1], F.num,
+      'நான்கு எண்களின் கூடுதல் = 4 × ' + M + ' = ' + S + '.\nx = ' + S + ' − (' + a + ' + ' + b + ' + ' + c + ') = ' + S + ' − ' + (a + b + c) + ' = ' + x + '.',
+      'Total of the four numbers = 4 × ' + M + ' = ' + S + '.\nx = ' + S + ' − (' + a + ' + ' + b + ' + ' + c + ') = ' + S + ' − ' + (a + b + c) + ' = ' + x + '.');
+  });
+
+  // ---- Speed ----
+  add('speed', function (v) {
+    var k = ri(1, 7), s = 18 * k, ans = 5 * k;
+    return build('speed', v, 'மணிக்கு ' + s + ' கி.மீ வேகம் என்பது விநாடிக்கு எத்தனை மீட்டர்?', 'A speed of ' + s + ' km per hour is how many metres per second?',
+      ans, [s * 18 / 5, s / 2, ans + 5, ans + 2], F.num,
+      'கி.மீ/மணி → மீ/விநாடி: 5/18-ஆல் பெருக்கு.\n' + s + ' × 5 ÷ 18 = ' + ans + ' மீ/விநாடி.',
+      'km per hour → m per second: multiply by 5/18.\n' + s + ' × 5 ÷ 18 = ' + ans + ' m per second.');
+  });
+  add('speed', function (v) {
+    var sp = pick([10, 15, 20, 25, 30]), t = ri(12, 40), L = ri(8, 25) * 10, P = sp * t - L; while (P < 50) { t += 5; P = sp * t - L; }
+    return build('speed', v, L + ' மீ நீளமுள்ள ஒரு ரயில் ' + P + ' மீ நீளமுள்ள நடைமேடையை விநாடிக்கு ' + sp + ' மீ வேகத்தில் கடக்க எத்தனை விநாடிகள் ஆகும்?', 'A train ' + L + ' m long crosses a platform ' + P + ' m long at ' + sp + ' m per second. How many seconds does it take?',
+      t, [Math.round(P / sp) === t ? t + 3 : Math.round(P / sp), t + 2, t + 5, t - 2], F.secs,
+      'கடக்க வேண்டிய தொலைவு = ரயில் + நடைமேடை = ' + L + ' + ' + P + ' = ' + (L + P) + ' மீ.\nநேரம் = ' + (L + P) + ' ÷ ' + sp + ' = ' + t + ' விநாடிகள்.',
+      'Distance to cover = train + platform = ' + L + ' + ' + P + ' = ' + (L + P) + ' m.\nTime = ' + (L + P) + ' ÷ ' + sp + ' = ' + t + ' seconds.');
+  });
+  add('speed', function (v) {
+    var t = pick([[40, 60], [30, 60], [20, 30], [60, 90], [12, 24], [10, 15], [45, 90], [24, 40]]), x = t[0], y = t[1], ans = 2 * x * y / (x + y);
+    return build('speed', v, 'ஒருவர் ஓர் ஊருக்கு மணிக்கு ' + x + ' கி.மீ வேகத்தில் சென்று, அதே வழியில் மணிக்கு ' + y + ' கி.மீ வேகத்தில் திரும்புகிறார். முழுப் பயணத்தின் சராசரி வேகம் என்ன?', 'A man goes to a town at ' + x + ' km per hour and comes back the same way at ' + y + ' km per hour. What is his average speed for the whole trip?',
+      ans, [(x + y) / 2, ans + 2, ans - 2, ans + 4], F.kmph,
+      'தொலைவு சமம் என்றால்: சராசரி வேகம் = 2xy ÷ (x + y).\n= 2 × ' + x + ' × ' + y + ' ÷ ' + (x + y) + ' = ' + ans + '. ((' + x + ' + ' + y + ') ÷ 2 = ' + (x + y) / 2 + ' என்பது தவறு.)',
+      'For equal distances: average speed = 2xy ÷ (x + y).\n= 2 × ' + x + ' × ' + y + ' ÷ ' + (x + y) + ' = ' + ans + '. ((' + x + ' + ' + y + ') ÷ 2 = ' + (x + y) / 2 + ' is the common wrong answer.)');
+  });
+  add('speed', function (v) {
+    var s = ri(1, 5), b = s + ri(4, 15), t = ri(2, 6), d = (b + s) * t;
+    return build('speed', v, 'ஒரு படகின் வேகம் அசையா நீரில் மணிக்கு ' + b + ' கி.மீ. ஆற்றின் நீரோட்ட வேகம் மணிக்கு ' + s + ' கி.மீ. நீரோட்டத் திசையில் ' + d + ' கி.மீ செல்ல எத்தனை மணி நேரம் ஆகும்?', 'A boat goes at ' + b + ' km per hour in still water. The river flows at ' + s + ' km per hour. How many hours does the boat take to go ' + d + ' km with the flow?',
+      t, [t + 1, t + 2, t + 3, t + 4], F.hours,
+      'நீரோட்டத் திசையில் வேகம் = ' + b + ' + ' + s + ' = ' + (b + s) + ' கி.மீ/மணி.\nநேரம் = ' + d + ' ÷ ' + (b + s) + ' = ' + t + ' மணி. (எதிர்த் திசை என்றால் கழிக்க வேண்டும்.)',
+      'Speed with the flow = ' + b + ' + ' + s + ' = ' + (b + s) + ' km per hour.\nTime = ' + d + ' ÷ ' + (b + s) + ' = ' + t + ' hours. (Against the flow, subtract.)');
+  });
+
+  // ---- Probability: coins and cards ----
+  add('prob', function (v) {
+    var e = pick([['சரியாக ஒரு தலை', 'exactly one head', 2, 'HT, TH'], ['இரண்டு தலைகள்', 'two heads', 1, 'HH'], ['குறைந்தது ஒரு தலை', 'at least one head', 3, 'HH, HT, TH'], ['தலை இல்லாமல்', 'no head', 1, 'TT']]);
+    return buildText('prob', v, 'இரண்டு நாணயங்கள் ஒரே நேரத்தில் சுண்டப்படுகின்றன. ' + e[0] + ' கிடைப்பதற்கான நிகழ்தகவு என்ன?', 'Two coins are tossed together. What is the probability of getting ' + e[1] + '?',
+      fr(e[2], 4), fracWrongs(e[2], 4, [fr(1, 2), fr(1, 4), fr(3, 4), fr(1, 3), fr(2, 3)]),
+      'மொத்த விளைவுகள் 4: HH, HT, TH, TT.\nசாதகமானவை: ' + e[3] + ' (' + e[2] + ').\nநிகழ்தகவு = ' + e[2] + '/4 = ' + frac(e[2], 4) + '.',
+      'There are 4 outcomes: HH, HT, TH, TT.\nFavourable: ' + e[3] + ' (' + e[2] + ').\nProbability = ' + e[2] + '/4 = ' + frac(e[2], 4) + '.');
+  });
+  add('prob', function (v) {
+    var e = pick([['ஒரு ராஜா (king)', 'a king', 4], ['ஒரு ஹார்ட் (heart)', 'a heart', 13], ['ஒரு சிவப்புச் சீட்டு', 'a red card', 26], ['ஓர் ஏஸ் (ace)', 'an ace', 4], ['ஒரு முகச் சீட்டு (ராஜா, ராணி அல்லது ஜாக்)', 'a face card (king, queen or jack)', 12]]);
+    return buildText('prob', v, '52 சீட்டுகள் கொண்ட ஒரு சீட்டுக்கட்டிலிருந்து ஒரு சீட்டு எடுக்கப்படுகிறது. அது ' + e[0] + ' ஆக இருப்பதற்கான நிகழ்தகவு என்ன?', 'One card is drawn from a pack of 52 cards. What is the probability that it is ' + e[1] + '?',
+      fr(e[2], 52), fracWrongs(e[2], 52, [fr(1, 52), fr(1, 13), fr(1, 4), fr(3, 13), fr(1, 2), fr(1, 26)]),
+      'மொத்தச் சீட்டுகள் 52. சாதகமானவை ' + e[2] + '.\nநிகழ்தகவு = ' + e[2] + '/52 = ' + frac(e[2], 52) + '.\nநினைவில்: 4 வகை × 13 சீட்டு; சிவப்பு 26; ஒவ்வொரு வகையிலும் ராஜா, ராணி, ஜாக்.',
+      'Total cards 52. Favourable ' + e[2] + '.\nProbability = ' + e[2] + '/52 = ' + frac(e[2], 52) + '.\nRemember: 4 suits × 13 cards; 26 red; each suit has a king, a queen and a jack.');
+  });
+
+  // ---- Letter coding: opposite letters ----
+  add('code', function (v) {
+    var w = pick(WORDS), opp = function (s) { return s.split('').map(function (c) { return String.fromCharCode(155 - c.charCodeAt(0)); }).join(''); }, ans = opp(w);
+    return buildText('code', v, 'ஒரு குறியீட்டில் ஒவ்வொரு எழுத்தும் அதன் எதிர் எழுத்தாக எழுதப்படுகிறது (A ↔ Z, B ↔ Y, C ↔ X). ' + w + ' எவ்வாறு எழுதப்படும்?', 'In a code each letter is replaced by its opposite letter (A ↔ Z, B ↔ Y, C ↔ X). How is ' + w + ' written?',
+      tx(ans), [tx(rev(ans)), tx(shiftWord(ans, 1)), tx(shiftWord(ans, -1)), tx(rev(w))],
+      'எதிர் எழுத்து: எழுத்தின் இடம் + எதிர் எழுத்தின் இடம் = 27.\n' + w.split('').map(function (c) { return c + '→' + opp(c); }).join(', ') + '.\nவிடை: ' + ans + '.',
+      'Opposite letter: the place of a letter + the place of its opposite = 27.\n' + w.split('').map(function (c) { return c + '→' + opp(c); }).join(', ') + '.\nAnswer: ' + ans + '.');
+  });
 
   function gen(type, variant) {
     var list = G[type];
