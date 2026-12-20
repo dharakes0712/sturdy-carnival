@@ -248,6 +248,7 @@ button:disabled { cursor: default; }
 .fold[open] > summary { color: var(--blue-d); }
 .tip { color: var(--ink2); }
 .types-head { padding: 12px 12px 4px; font-size: 14px; font-weight: 600; color: var(--muted); }
+.sub-row { display: block; padding-left: 22px; color: var(--muted); }
 
 </style>
 </head>
@@ -606,6 +607,42 @@ window.GUIDES = [
     points: [['ஒவ்வொரு அதிகாரத்திலும் 10 குறள்கள்: 133 × 10 = 1330.', 'Each chapter has 10 couplets: 133 × 10 = 1330.']],
     trick: ['38 – 70 – 25.', '38 – 70 – 25.'] }
 ];
+
+</script>
+<script>
+/* topics.js — lessons inside a unit. Each question carries a loose topic tag (te or t); the first rule
+   whose pattern matches the tag decides the lesson. The last rule of a unit has no pattern and takes the rest.
+   Key: section + unit. */
+window.TOPICS = {
+  G4: [
+    { id: 'fed', en: 'Centre–State relations and federalism', re: /Centre-State|Federalism|Finance Commission|Territories|Reorganisation/i },
+    { id: 'jud', en: 'Judiciary', re: /Judic|Court|Lok Adalat/i },
+    { id: 'loc', en: 'Local government (Panchayati Raj)', re: /Local|உள்ளாட்சி|Panchayat/i },
+    { id: 'ele', en: 'Elections, parties and public life', re: /Election|Part(y|ies)|Corruption|Vigilance|Human Rights|Information|Consumer|Public Life|ideology/i },
+    { id: 'wel', en: 'Welfare schemes', re: /Welfare|Schemes/i },
+    { id: 'rts', en: 'Rights, duties and directive principles', re: /Rights|Duties|Directive|DPSP|அடிப்படை|நெறிமுறை|Article 21|Article 32|Writs|Education|கல்வி|Liberty/i },
+    { id: 'uni', en: 'Union government: President, Prime Minister, Parliament', re: /Union|ஒன்றிய|Lok Sabha|President|Prime Minister|Attorney|Emergency|Executive/i },
+    { id: 'sta', en: 'State government', re: /State|மாநில|Governor/i },
+    { id: 'con', en: 'The Constitution: making, Preamble, citizenship, amendments' }
+  ],
+  G5: [
+    { id: 'bnk', en: 'Banking, taxes and the budget', re: /Bank|Tax|GST|வரி|RBI|Currency|Budget|Finance|Jan Dhan/i },
+    { id: 'pln', en: 'Five-year plans and NITI Aayog', re: /திட்ட|Plan|NITI|நிதி ஆயோக்|NDC|வளர்ச்சி மன்றம்/i },
+    { id: 'agr', en: 'Agriculture and industry', re: /Agricult|Industr|Public sector|Electricity|entrepreneur/i },
+    { id: 'tnw', en: 'Tamil Nadu development and welfare schemes', re: /Welfare|Scheme|Swachh|Tamil Nadu|Education|child labour|Consumer/i },
+    { id: 'eco', en: 'Indian economy: basics, income, population, poverty' }
+  ],
+  T1: [
+    { id: 'let', en: 'Letters and similar-sounding words', re: /ல-ள|ல ள|ன ண|ர ற|Similar|எழுத்து வேறுபாடு|குறில்|இன எழுத்|இனவெழுத்|சுட்டெழுத்|வினா எழுத்|எழுத்துகள்|ஆய்த|வல்லினம்$|மெல்லினம்$|இடையினம்|Alapedai|Articulation|Consonant clusters|Kutriyalugaram|numerals/i },
+    { id: 'san', en: 'Joining, splitting and spelling errors', re: /பிழை|Sandhi|சந்தி|புணர்ச்சி|உடம்படுமெய்|மிகுதல்|Splitting|பிரிப்பு|joining/i },
+    { id: 'sen', en: 'Sentence types', re: /Sentence|speech|voice|Causative|questions|Vazhu/i },
+    { id: 'pro', en: 'Prosody and figures of speech', re: /Prosody|அணி|Figures|வெண்பா|Metonymy|Simile|Metaphor|Porul|Puram/i },
+    { id: 'vrb', en: 'Root words and verb forms', re: /Root|வேர்ச்சொல்|வினை|எச்சம்|ெச்சம்|participle|verb/i },
+    { id: 'use', en: 'Usage: loan words, spoken and written forms, place-name short forms', re: /அயற்சொற்கள்|வழக்கு|மரூ|கலைச்சொல்/i },
+    { id: 'nou', en: 'Nouns, case, number and compounds', re: /noun|பெயர்|வேற்றுமை|Case|ஒருமை|தொகை|Thogai|compound|உரிச்சொல்|இடைச்சொல்|words/i },
+    { id: 'gen', en: 'General grammar notes' }
+  ]
+};
 
 </script>
 <script>
@@ -2331,6 +2368,19 @@ window.GUIDES = [
     if (out.length < n) out = out.concat(spare.sort(function (a, b) { return qScore(a) - qScore(b); }).slice(0, n - out.length));
     return opts.keepOrder ? out : shuffle(out);
   }
+  /* Lessons inside a unit (data/topics.js): which lesson a question belongs to, the lessons with their counts, and a pick from one. */
+  function topicOf(q) {
+    var list = (window.TOPICS || {})[q.s + q.u]; if (!list) return '';
+    var tag = q.te || q.t || '';
+    for (var i = 0; i < list.length; i++) if (!list[i].re || list[i].re.test(tag)) return list[i].id;
+    return '';
+  }
+  function topics(sec, unit) {
+    var list = (window.TOPICS || {})[sec + unit] || [], n = {};
+    pool(sec, unit).forEach(function (q) { var t = topicOf(q); n[t] = (n[t] || 0) + 1; });
+    return list.map(function (t) { return { id: t.id, en: t.en, n: n[t.id] || 0 }; });
+  }
+  function pickTopic(sec, unit, id, n) { return shuffle(pool(sec, unit).filter(function (q) { return topicOf(q) === id; }).sort(function (a, b) { return qScore(a) - qScore(b); }).slice(0, n)); }
   function pickUnit(sec, unit, n) { return shuffle(pool(sec, unit).sort(function (a, b) { return qScore(a) - qScore(b); }).slice(0, n)); }
 
   function weakTypes(k) {                     // maths types with the lowest accuracy so far
@@ -2401,7 +2451,7 @@ window.GUIDES = [
     el: el, shuffle: shuffle, today: today, dayNum: dayNum, dayFromNum: dayFromNum, niceDay: niceDay, daysToExam: daysToExam, pct: pct,
     BANK: BANK, BY_ID: BY_ID, addQuestions: addQuestions, planSize: planSize, planUntouched: planUntouched, newPlan: newPlan, reviseWindow: reviseWindow, lastWeek: lastWeek, state: function () { return S; }, load: load, save: save, reset: reset, replaceState: replaceState, canSave: function () { return canSave; },
     record: record, addMistake: addMistake, reviewedRight: reviewedRight, setWhy: setWhy, boxKey: boxKey, boxQuestion: boxQuestion, dueKeys: dueKeys, flagQuestion: flagQuestion,
-    pool: pool, pickSection: pickSection, pickUnit: pickUnit, mathsSet: mathsSet, share: share, ensurePlan: ensurePlan, resolve: resolve, totals: totals, doneToday: doneToday
+    pool: pool, pickSection: pickSection, pickUnit: pickUnit, topics: topics, pickTopic: pickTopic, topicOf: topicOf, mathsSet: mathsSet, share: share, ensurePlan: ensurePlan, resolve: resolve, totals: totals, doneToday: doneToday
   };
 })();
 
@@ -2588,10 +2638,10 @@ window.GUIDES = [
   'use strict';
   var C = window.Core, el = C.el, timer = null, onExit = null;
 
-  function build() {
+  /* One section of the paper (Tamil 100 or General Studies 75), split by the exam weight of each unit. */
+  function part(s) {
     var items = [];
-    // Tamil 100 and General Studies 75, split by the exam weight of each unit
-    ['T', 'G'].forEach(function (s) {
+    [s].forEach(function (s) {
       var units = TAX.sections[s].units, w = {};
       Object.keys(units).forEach(function (u) { if (u !== '0' && C.pool(s, u).length) w[u] = units[u].w; });
       var want = C.share(TAX.sections[s].exam, w), got = [];
@@ -2602,7 +2652,10 @@ window.GUIDES = [
       }
       items = items.concat(got);
     });
-    // Maths 25: 15 aptitude (10 made by code + 5 from the bank), 10 reasoning (4 series by code + 6 from the bank)
+    return items;
+  }
+  // Maths 25: 15 aptitude (10 made by code + 5 from the bank), 10 reasoning (4 series by code + 6 from the bank)
+  function mathsPart() {
     var types = MATHS_GEN.TYPES.map(function (t) { return t.id; }).filter(function (t) { return t !== 'series'; });
     var m = [];
     C.shuffle(types.slice()).slice(0, 10).forEach(function (t) { m.push(MATHS_GEN.gen(t)); });
@@ -2610,8 +2663,15 @@ window.GUIDES = [
     for (var i = 0; i < 4; i++) m.push(MATHS_GEN.gen('series'));
     m = m.concat(C.pickUnit('M', '2', 6));
     while (m.length < 25) m.push(MATHS_GEN.gen(types[m.length % types.length]));
-    return items.concat(m.slice(0, 25));
+    return m.slice(0, 25);
   }
+  /* Maths questions of one unit only ('1' aptitude, '2' reasoning): two in five from the bank, the rest made by code. */
+  function mathsUnit(u, n) {
+    var ids = MATHS_GEN.TYPES.map(function (t) { return t.id; }), out = C.pickUnit('M', u, Math.round(n * 0.4)), tries = 0;
+    while (out.length < n && tries++ < 400) { var q = MATHS_GEN.gen(ids[Math.floor(Math.random() * ids.length)]); if (q.u === u) out.push(q); }
+    return C.shuffle(out);
+  }
+  function build() { return part('T').concat(part('G'), mathsPart()); }
 
   /* Real past papers held in the bank: every question that carries a year, grouped by exam. */
   function paperKey(q) { return (q.paper || 'TNPSC Group 4') + ' ' + q.y; }
@@ -2628,9 +2688,10 @@ window.GUIDES = [
       .sort(function (a, b) { return rank[a.s] - rank[b.s] || qNum(a) - qNum(b); });
   }
 
-  function start(exitFn, paper) {
-    var S = C.state(), items = paper ? buildPaper(paper) : build();
-    S.mock = { start: Date.now(), paper: paper ? paper.name : '', items: items.map(function (q) { return q.src === 'GEN' ? q : q.id; }), ans: items.map(function () { return -1; }), t: items.map(function () { return 0; }), at: Date.now(), cur: 0 };
+  /* custom = { name, items, minutes }: a subject test, shorter than the full paper. */
+  function start(exitFn, paper, custom) {
+    var S = C.state(), rank = { T: 0, G: 1, M: 2 }, items = custom ? custom.items.slice().sort(function (a, b) { return rank[a.s] - rank[b.s]; }) : paper ? buildPaper(paper) : build();
+    S.mock = { start: Date.now(), paper: paper ? paper.name : '', sub: custom ? custom.name : '', minutes: custom ? custom.minutes : TAX.exam.minutes, items: items.map(function (q) { return q.src === 'GEN' ? q : q.id; }), ans: items.map(function () { return -1; }), t: items.map(function () { return 0; }), at: Date.now(), cur: 0 };
     C.save(); resume(exitFn);
   }
   /* Time spent on each question: added to the open question whenever she moves, pauses or submits. */
@@ -2638,7 +2699,7 @@ window.GUIDES = [
   function goTo(k) { var m = C.state().mock; lap(); m.cur = k; C.save(); render(); }
   function resume(exitFn) { onExit = exitFn; var m = C.state().mock; if (m) m.at = Date.now(); render(); tick(); clearInterval(timer); timer = setInterval(tick, 1000); }
   function leave() { lap(); var m = C.state().mock; if (m) m.at = 0; C.save(); clearInterval(timer); timer = null; if (onExit) onExit(); }
-  function left() { var m = C.state().mock; return m ? TAX.exam.minutes * 60 - Math.floor((Date.now() - m.start) / 1000) : 0; }
+  function left() { var m = C.state().mock; return m ? (m.minutes || TAX.exam.minutes) * 60 - Math.floor((Date.now() - m.start) / 1000) : 0; }
   function fmt(s) { s = Math.max(0, s); var h = Math.floor(s / 3600), m = Math.floor(s % 3600 / 60), x = s % 60; return h + ':' + (m < 10 ? '0' : '') + m + ':' + (x < 10 ? '0' : '') + x; }
   function tick() {
     var m = C.state().mock; if (!m) { clearInterval(timer); return; }
@@ -2703,25 +2764,28 @@ window.GUIDES = [
     var blank = m.ans.filter(function (a) { return a < 0; }).length;
     if (!auto && !window.confirm(blank ? 'You have ' + blank + ' unanswered questions. Submit the test now?' : 'Submit the test now?')) return;
     lap(); clearInterval(timer); timer = null;
-    var res = { T: 0, G: 0, M: 0 }, cnt = { T: 0, G: 0, M: 0 }, secs = { T: 0, G: 0, M: 0 }, wrong = [];
+    var res = { T: 0, G: 0, M: 0 }, cnt = { T: 0, G: 0, M: 0 }, secs = { T: 0, G: 0, M: 0 }, wrong = [], topics = {};
     m.items.forEach(function (it, i) {
       var q = C.resolve(it); if (!q) return;
       var ok = m.ans[i] === q.a;
       cnt[q.s]++; secs[q.s] += (m.t && m.t[i]) || 0;
+      var tk = q.s + q.u, tp = topics[tk] || (topics[tk] = { name: (TAX.sections[q.s].units[q.u] || {}).en || 'Other', ok: 0, n: 0 }); tp.n++; if (ok) tp.ok++;
       if (m.ans[i] >= 0) C.record(q, ok);
       if (ok) res[q.s]++; else { if (m.ans[i] >= 0) C.addMistake(q); wrong.push({ q: q, chosen: m.ans[i], n: i + 1 }); }
     });
-    var total = res.T + res.G + res.M, mins = Math.min(TAX.exam.minutes, Math.round((Date.now() - m.start) / 60000));
+    var total = res.T + res.G + res.M, mins = Math.min(m.minutes || TAX.exam.minutes, Math.round((Date.now() - m.start) / 60000));
     var n = cnt.T + cnt.G + cnt.M;
-    S.mocks.push({ day: C.today(), T: res.T, G: res.G, M: res.M, total: total, n: n, paper: m.paper || '', mins: mins, blank: blank });
+    S.mocks.push({ day: C.today(), T: res.T, G: res.G, M: res.M, total: total, n: n, paper: m.paper || '', sub: m.sub || '', mins: mins, blank: blank });
     S.mock = null; C.save();
-    result(res, cnt, total, mins, blank, wrong, auto, secs);
+    result(res, cnt, total, mins, blank, wrong, auto, secs, m.sub || '', topics);
   }
 
-  function result(res, cnt, total, mins, blank, wrong, auto, secs) {
+  function result(res, cnt, total, mins, blank, wrong, auto, secs, sub, topics) {
     var app = document.getElementById('app'), shown = 0, n = cnt.T + cnt.G + cnt.M;
     var goalAll = Math.round(TAX.exam.goal * n / TAX.exam.questions);
-    var rows = TAX.examOrder.map(function (s) {
+    var title = sub ? sub + ' test' : 'Mock test';
+    var trows = Object.keys(topics || {}).sort().map(function (k) { var t = topics[k], p = C.pct(t.ok, t.n); return el('tr', null, [el('th', { scope: 'row', text: t.name }), el('td', { text: t.ok + ' of ' + t.n }), el('td', { class: p >= 85 ? 'ok' : 'low', text: p + '%' })]); });
+    var rows = TAX.examOrder.filter(function (s) { return cnt[s] > 0; }).map(function (s) {
       var sec = TAX.sections[s], goal = Math.round(sec.goal * cnt[s] / sec.exam);   // goal scaled to the questions in this test
       var avg = cnt[s] ? Math.round(secs[s] / cnt[s]) : 0;
       return el('tr', null, [el('th', { scope: 'row', text: sec.en }), el('td', { text: res[s] + ' of ' + cnt[s] }), el('td', { text: String(goal) }), el('td', { class: avg > 54 ? 'low' : '', text: avg + ' sec' }),
@@ -2742,7 +2806,7 @@ window.GUIDES = [
     more.addEventListener('click', addTen);
     app.innerHTML = '';
     app.appendChild(el('div', { class: 'focus' }, [el('main', { class: 'qmain' }, [
-      el('h1', { class: 'page-title', text: auto ? 'Time is up. Mock test result' : 'Mock test result' }),
+      el('h1', { class: 'page-title', text: auto ? 'Time is up. ' + title + ' result' : title + ' result' }),
       el('div', { class: 'score-card' }, [
         el('div', { class: 'score-big', text: total + ' of ' + n + ' correct' }),
         el('div', { class: 'muted', text: (total * 1.5) + ' of ' + (n * 1.5) + ' marks · ' + mins + ' minutes used · ' + blank + ' left blank · goal ' + goalAll })
@@ -2750,6 +2814,7 @@ window.GUIDES = [
       el('section', { class: 'card' }, [el('h2', { text: 'Score by section' }),
         el('div', { class: 'muted', text: 'The real paper allows 54 seconds a question on average.' }),
         el('table', { class: 'tbl' }, [el('thead', null, [el('tr', null, [el('th', { scope: 'col', text: 'Section' }), el('th', { scope: 'col', text: 'Correct' }), el('th', { scope: 'col', text: 'Goal' }), el('th', { scope: 'col', text: 'Time per question' }), el('th', { scope: 'col', text: 'Result' })])]), el('tbody', null, rows)])]),
+      trows.length > 1 ? el('section', { class: 'card' }, [el('h2', { text: 'Score by topic' }), el('table', { class: 'tbl' }, [el('thead', null, [el('tr', null, [el('th', { scope: 'col', text: 'Topic' }), el('th', { scope: 'col', text: 'Correct' }), el('th', { scope: 'col', text: 'Accuracy' })])]), el('tbody', null, trows)])]) : null,
       blank ? el('section', { class: 'card warm' }, [el('h2', { text: blank + ' left blank' }), el('div', { class: 'note', text: 'In the exam hall never leave a bubble empty. If you cannot work it out, guess one of A to D: a wrong answer loses nothing. Shade (E) only if you truly will not guess. An empty bubble can lose marks.' })]) : null,
       wrong.length ? el('section', { class: 'card warm' }, [el('h2', { text: 'Wrong and blank answers (' + wrong.length + ')' }), el('div', { class: 'hint', text: 'Wrong answers are saved in Mistakes. Blank ones are not.' }), listBox, more]) : null,
       el('div', { class: 'qfoot' }, [el('span'), el('button', { type: 'button', class: 'btn primary big', onclick: leave, text: 'Back to the app' })])
@@ -2758,7 +2823,7 @@ window.GUIDES = [
     window.scrollTo(0, 0);
   }
 
-  window.Mock = { start: start, resume: resume, build: build, papers: papers, active: function () { return !!timer; } };
+  window.Mock = { start: start, resume: resume, build: build, part: part, mathsPart: mathsPart, mathsUnit: mathsUnit, left: left, papers: papers, active: function () { return !!timer; } };
 })();
 
 </script>
@@ -2767,7 +2832,7 @@ window.GUIDES = [
 (function () {
   'use strict';
   var C = window.Core, el = C.el;
-  var NAV = [['today', 'Today'], ['practice', 'Practice questions'], ['guides', 'Study guides'], ['lessons', 'Maths lessons'], ['mistakes', 'Mistakes'], ['mock', 'Mock test'], ['progress', 'Progress']];
+  var NAV = [['today', 'Today'], ['practice', 'Practice questions'], ['guides', 'Study guides'], ['lessons', 'Maths lessons'], ['mistakes', 'Mistakes'], ['tests', 'Subject tests'], ['mock', 'Mock test'], ['progress', 'Progress']];
   var WHY = { dk: 'I didn\'t know it', cf: 'I got confused', cl: 'Careless mistake', tm: 'Ran out of time' };
   var view = { name: 'today', sec: 'G', lesson: 'simp', note: '', guide: '' };
 
@@ -2796,7 +2861,7 @@ window.GUIDES = [
     var langSel = el('select', { id: 'lang', onchange: function (e) { S.lang = e.target.value; C.save(); } }, [['both', 'Tamil + English'], ['ta', 'Tamil only'], ['en', 'English where available']].map(function (o) {
       return el('option', { value: o[0], selected: S.lang === o[0] }, [o[1]]);
     }));
-    var body = ({ today: today, practice: practice, guides: guides, lessons: lessons, mistakes: mistakes, mock: mock, progress: progress })[view.name]();
+    var body = ({ today: today, practice: practice, guides: guides, lessons: lessons, tests: tests, mistakes: mistakes, mock: mock, progress: progress })[view.name]();
     app.innerHTML = '';
     app.appendChild(el('div', { class: 'shell' }, [
       el('aside', { class: 'side' }, [
@@ -3064,15 +3129,53 @@ window.GUIDES = [
     ];
   }
 
+  // ---------- Subject tests: a timed test of one subject, at the exam pace of 54 seconds a question ----------
+  function tests() {
+    var S = C.state(), busy = !!S.mock, back = function () { go('tests'); };
+    function mins(n) { return Math.max(5, Math.round(n * TAX.exam.minutes / TAX.exam.questions)); }
+    function last(name) { var m = S.mocks.filter(function (x) { return x.sub === name; }).pop(); return m ? m.total + ' of ' + m.n + ' (' + C.niceDay(m.day) + ')' : 'Not taken'; }
+    function row(name, n, make) {
+      return [name, n + ' questions', mins(n) + ' minutes', last(name),
+        el('button', { type: 'button', class: 'btn small', disabled: busy || n < 5, onclick: function () { Mock.start(back, null, { name: name, items: make(), minutes: mins(n) }); }, text: 'Start' })];
+    }
+    function group(s) {
+      var sec = TAX.sections[s], rows = [];
+      if (s === 'M') rows.push(row('Maths: whole section', 25, Mock.mathsPart));
+      else rows.push(row(sec.en + ': whole section', sec.exam, function () { return Mock.part(s); }));
+      Object.keys(sec.units).sort().forEach(function (u) {
+        if (u === '0') return;
+        var have = C.pool(s, u).length, n = s === 'M' ? (u === '1' ? 15 : 10) : Math.min(25, have);
+        if (s !== 'M' && have < 5) return;
+        rows.push(row(sec.units[u].en, n, s === 'M' ? function () { return Mock.mathsUnit(u, n); } : function () { return C.pickUnit(s, u, n); }));
+        C.topics(s, u).forEach(function (t) {                 // lessons inside the unit
+          if (t.n < 8) return; var k = Math.min(15, t.n);
+          var r = row(sec.units[u].en + ': ' + t.en, k, function () { return C.pickTopic(s, u, t.id, k); });
+          r[0] = el('span', { class: 'sub-row', text: t.en }); rows.push(r);
+        });
+      });
+      return card('', [el('h2', { text: sec.en }), table(['Test', 'Size', 'Time', 'Last score', ''], rows, 'units')]);
+    }
+    var hist = S.mocks.filter(function (m) { return m.sub; }).reverse().map(function (m) { return [C.niceDay(m.day), m.sub, m.total + ' of ' + m.n, C.pct(m.total, m.n) + '%', m.mins + ' min']; });
+    var left = busy ? Math.max(0, Mock.left()) : 0;
+    return [
+      el('div', { class: 'head' }, [el('div', null, [el('h1', { class: 'page-title', text: 'Subject tests' }), el('div', { class: 'muted', text: 'Test one subject at a time, with the exam clock. Answers are shown after you submit.' })]), examPill()]),
+      busy ? card('warm', [el('h2', { text: 'A test is running' }), el('div', { class: 'try' }, [
+        el('button', { type: 'button', class: 'btn primary big', onclick: function () { Mock.resume(back); }, text: left > 0 ? 'Resume test (' + Math.floor(left / 60) + ' minutes left)' : 'Finish and see result' }),
+        el('button', { type: 'button', class: 'btn quiet', onclick: function () { if (window.confirm('Discard this unfinished test?')) { S.mock = null; C.save(); go('tests'); } }, text: 'Discard this test' })])]) : null,
+      group('T'), group('G'), group('M'),
+      card('', [el('h2', { text: 'Past subject tests' }), hist.length ? table(['Date', 'Test', 'Score', 'Accuracy', 'Time used'], hist, 'nums') : el('div', { class: 'muted', text: 'No subject test taken yet.' })])
+    ];
+  }
+
   // ---------- Mock test ----------
   function mock() {
     var S = C.state();
-    var hist = S.mocks.slice().reverse().map(function (m) { return [C.niceDay(m.day), m.paper ? m.paper + ' paper' : 'Mixed mock', m.total + ' of ' + (m.n || 200), String(m.T), String(m.G), String(m.M), m.mins + ' min']; });
+    var hist = S.mocks.filter(function (m) { return !m.sub; }).reverse().map(function (m) { return [C.niceDay(m.day), m.paper ? m.paper + ' paper' : 'Mixed mock', m.total + ' of ' + (m.n || 200), String(m.T), String(m.G), String(m.M), m.mins + ' min']; });
     var papers = Mock.papers().map(function (p) {
       return [p.name, p.n + ' of 200', p.official ? 'Checked with the official key' : 'Partly checked',
         el('button', { type: 'button', class: 'btn small', disabled: !!S.mock, onclick: function () { Mock.start(function () { go('mock'); }, p); }, text: 'Start this paper' })];
     });
-    var left = S.mock ? Math.max(0, TAX.exam.minutes * 60 - Math.floor((Date.now() - S.mock.start) / 1000)) : 0;
+    var left = S.mock ? Math.max(0, Mock.left()) : 0;
     return [
       el('div', { class: 'head' }, [el('div', null, [el('h1', { class: 'page-title', text: 'Mock test' }), el('div', { class: 'muted', text: 'A full paper in the real exam pattern.' })]), examPill()]),
       card('', [
