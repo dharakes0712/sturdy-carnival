@@ -360,7 +360,7 @@ button:disabled { cursor: default; }
 @media (prefers-reduced-motion: reduce) { .trunk, .tb, .tleaf, .tlabel, .tcrown, .pill { transition: none !important; } }
 @media (min-width: 901px) { .tree-wrap { grid-template-columns: minmax(0, 1fr) minmax(280px, 1fr); } }
 .tlabel { paint-order: stroke; stroke: #EEF4EA; stroke-width: 5px; stroke-linejoin: round; }
-.tree-scroll { max-height: 600px; } .tlabel { font-size: 15px; } .tyear { font-size: 20px; }
+.tree-scroll { max-height: 440px; } .tlabel { font-size: 15px; } .tyear { font-size: 20px; }
 @media (max-width: 900px) { .tree-scroll { max-height: 360px; } .tree-side { order: 0; } }
 
 /* ---- Ask the guide ---- */
@@ -376,8 +376,8 @@ button:disabled { cursor: default; }
 .ask-box, .ask-key { flex: 1 1 260px; min-height: 52px; padding: 12px 14px; border: 2px solid var(--line); border-radius: 12px; font: inherit; font-size: 19px; background: #fff; color: var(--ink); resize: vertical; }
 .ask-box:focus, .ask-key:focus { outline: none; border-color: var(--blue); }
 .ask-try { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
-.chip { min-height: 40px; padding: 0 14px; border-radius: 999px; border: 1px solid var(--line); background: #fff; font: inherit; font-size: 16px; cursor: pointer; }
-.chip:hover { border-color: var(--blue); }
+.ask-try .chip { min-height: 44px; padding: 0 14px; border-radius: 999px; border: 1px solid var(--line); background: #fff; font: inherit; font-size: 16px; cursor: pointer; }
+.ask-try .chip:hover { border-color: var(--blue); }
 .linkbtn { border: 0; background: none; padding: 6px 0 0; color: var(--blue-d); font: inherit; font-size: 15px; text-decoration: underline; cursor: pointer; }
 
 /* ---- Thirukkural ---- */
@@ -398,6 +398,30 @@ button:disabled { cursor: default; }
 @media (max-width: 760px) { .k-word { font-size: 25px; } .k-stage { padding: 14px; } }
 @media (prefers-reduced-motion: reduce) { .k-word, .k-mean { animation: none !important; opacity: 1; } }
 .k-mean-ta { font-size: 21px; line-height: 1.7; color: var(--ink); } .k-mean-en { font-size: 16px; color: var(--muted); margin-top: 6px; }
+
+/* ---- Design review, 20 Dec: one reading page per lesson, clearer hierarchy, consistent controls ---- */
+.main:has(.lesson) > .head .muted { display: none; }
+.main:has(.lesson) .page-title { font-size: 20px; color: var(--muted); }
+.lesson-title { font-size: 32px; }
+.card h3 { font-size: 21px; font-weight: 700; color: var(--ink); }
+.f-ta { font-weight: 400; color: var(--ink); }
+.lesson { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 32px 40px; gap: 32px; }
+.lesson > .card:not(.warm) { background: none; border: 0; padding: 0; }
+.lesson.mag .formula { background: none; border-radius: 0; border-left: 4px solid var(--blue-t); padding: 4px 0 4px 16px; }
+.mag-list .mb-l { font-size: 18px; line-height: 1.7; } .mag-list .sub { font-size: 15px; }
+.mag-boxes { grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); } .mag-box.tone2 { background: var(--card); }
+.st-ctl .btn, .tree-ctl .btn, .try .btn { min-height: 52px; padding: 0 28px; font-size: 18px; }
+.st-ctl .btn:disabled, .tree-ctl .btn:disabled { visibility: hidden; }
+.linkbtn { align-self: flex-start; min-height: 44px; padding: 0; font-size: 16px; }
+.st-char svg, .st-icon { animation-iteration-count: 2; } .st-panel.student .qmark { animation-iteration-count: 3; }
+.btn, .opt, .nav, .type, .tab, .chip { transition: background-color .15s, border-color .15s, color .15s; }
+.btn:active:not(:disabled), .opt:active:not(:disabled) { transform: translateY(1px); }
+.st-opt.right { border-color: var(--blue); background: var(--blue-l); } .st-opt.wrong { border-color: var(--orange); background: var(--warm); }
+.st-note.good { color: var(--blue-d); } .st-note.bad { color: var(--brown-d); } .st-qhead { color: var(--brown); font-size: 15px; }
+@media (min-width: 761px) { .side { position: sticky; top: 0; height: 100vh; overflow-y: auto; align-self: flex-start; box-sizing: border-box; } }
+@media (max-width: 760px) { .side-foot .feed { display: none; } .side nav .nav { min-height: 44px; } .qhead { position: static; } .ctx { display: none; } .lesson { padding: 18px 14px; gap: 22px; } }
+@media (max-width: 600px) { .st-panel { grid-template-columns: 1fr; gap: 8px; } .st-char svg { width: 72px; } .st-scene { display: none; } .st-bubble::before { display: none; } .card { padding: 18px 16px; } .formula { padding: 10px 14px; } }
+.st-mark { margin-left: auto; padding-left: 12px; font-size: 14px; color: var(--blue-d); white-space: nowrap; }
 
 </style>
 </head>
@@ -2962,7 +2986,7 @@ window.KURAL = {"adh":[{"n":1,"ta":"கடவுள் வாழ்த்து"
       el('header', { class: 'qhead' }, [
         el('div', { class: 'qhead-row' }, [
           el('button', { type: 'button', class: 'btn ghost', onclick: exit, text: 'Save and exit' }),
-          el('div', { class: 'ctx', text: (cur.o.title && sectionLabel(q).indexOf(cur.o.title) !== 0 ? cur.o.title + ' · ' : '') + sectionLabel(q) }),
+          el('div', { class: 'ctx', text: (cur.o.title && sectionLabel(q).indexOf(cur.o.title) < 0 ? cur.o.title + ' · ' : '') + sectionLabel(q) }),
           el('div', { class: 'count' }, [el('span', { id: 'qtime', class: 'qtime', text: '0:00 · exam pace ' + mmss(PACE) }), el('span', { text: 'Question ' + (cur.pos + 1) + ' of ' + n })])
         ]),
         el('div', { class: 'bar' }, [el('div', { class: 'fill', style: 'width:' + Math.round(cur.pos / n * 100) + '%' })])
@@ -3470,7 +3494,7 @@ window.KURAL = {"adh":[{"n":1,"ta":"கடவுள் வாழ்த்து"
     var S = C.state(), id = view.lesson, T = MATHS_GEN.TYPE_BY_ID[id], L = MATHS_LESSONS[id], lang = S.lang || 'both';
     var list = el('nav', { class: 'types', 'aria-label': 'Problem types' }, MATHS_GEN.TYPES.map(function (t) {
       var a = S.gen[t.id];
-      return el('button', { type: 'button', class: 'type' + (t.id === id ? ' on' : ''), 'aria-current': t.id === id ? 'true' : null, onclick: function () { go('lessons', { lesson: t.id }); } }, [
+      return el('button', { type: 'button', class: 'type' + (t.id === id ? ' on' : ''), 'aria-current': t.id === id ? 'true' : null, onclick: function () { go('lessons', { lesson: t.id, lessonPicked: 1 }); } }, [
         el('span', { class: 'type-en', text: lang === 'ta' ? t.ta : t.en }),
         a && a[0] ? el('span', { class: 'type-acc', text: C.pct(a[1], a[0]) + '% right' }) : null
       ]);
@@ -3502,7 +3526,8 @@ window.KURAL = {"adh":[{"n":1,"ta":"கடவுள் வாழ்த்து"
     ]);
     return [
       el('div', { class: 'head' }, [el('div', null, [el('h1', { class: 'page-title', text: 'Maths lessons' }), el('div', { class: 'muted', text: 'Watch the picture, remember one rule, then practise.' })]), examPill()]),
-      el('div', { class: 'row top' }, [list, lesson])
+      (function () { list.className = 'types wide'; var d = fold('All ' + MATHS_GEN.TYPES.length + ' maths lessons: choose another', [list]); if (!view.lessonPicked) d.setAttribute('open', ''); return d; })(),
+      lesson
     ];
   }
 
@@ -3678,7 +3703,7 @@ window.KURAL = {"adh":[{"n":1,"ta":"கடவுள் வாழ்த்து"
       ])]) : null
     ]);
     return [
-      el('div', { class: 'head' }, [el('div', null, [el('h1', { class: 'page-title', text: 'Study guides' }), el('div', { class: 'muted', text: 'Learn a topic with a picture first, then practise it.' })]), examPill()]),
+      el('div', { class: 'head' }, [el('div', null, [el('h1', { class: 'page-title', text: 'Picture guides' }), el('div', { class: 'muted', text: 'Learn a topic with a picture first, then practise it.' })]), examPill()]),
       (function () { var d = fold('All ' + all.length + ' guides: choose another', [list]); if (!view.guide) d.setAttribute('open', ''); return d; })(),
       page
     ];
@@ -3714,7 +3739,7 @@ window.KURAL = {"adh":[{"n":1,"ta":"கடவுள் வாழ்த்து"
         return el('button', { type: 'button', class: 'st-opt', onclick: function () {
           if (done[k]) return; done[k] = 1; var ok = j === q.a;
           C.record(q, ok); if (!ok) C.addMistake(q); C.save();
-          Array.prototype.forEach.call(opts.children, function (b, i) { b.disabled = true; if (i === q.a) b.classList.add('right'); else if (i === j) b.classList.add('wrong'); });
+          Array.prototype.forEach.call(opts.children, function (b, i) { b.disabled = true; if (i === q.a) { b.classList.add('right'); b.appendChild(el('strong', { class: 'st-mark', text: '✓ Correct answer' })); } else if (i === j) b.classList.add('wrong'); });
           note.className = 'st-note ' + (ok ? 'good' : 'bad'); note.textContent = '';
           note.appendChild(el('strong', { text: ok ? 'Correct. ' : 'Not quite. ' })); Quiz.textNodes(q.x, q.xe, 'st-x').forEach(function (n) { note.appendChild(n); });
           next.disabled = false; next.textContent = 'Next'; next.focus({ preventScroll: true });
