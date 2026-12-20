@@ -37,3 +37,10 @@ No warranty. Cross-check doubtful answers with the Samacheer Kalvi textbooks and
 ## Study material lessons
 
 The lessons in `data/study.js` are written in our own words from the Social Science textbooks for classes 6 to 10 published by the Tamil Nadu State Council of Educational Research and Training (SCERT). No textbook pictures are used; the small pictures in the lessons are emoji drawn by the reader's device.
+
+## Thirukkural
+
+- Kural text: Thiruvalluvar, public domain.
+- Chapter structure (paal, iyal, adhikaram), English prose meaning and the machine-readable text: github.com/tk120404/thirukkural, Apache-2.0.
+- Tamil meaning: M. Karunanidhi's commentary (திருக்குறள் கலைஞர் உரை); his works were nationalised by the Government of Tamil Nadu in 2024 (as listed on tamil.wiki, not checked against the government order).
+- The commentaries of Mu. Varadarajan and Solomon Pappaiah in that dataset are still in copyright and are not used.
