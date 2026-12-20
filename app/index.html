@@ -2015,6 +2015,304 @@ window.STUDY = [{"id":"eco6-1","sub":"eco","subject":"Economics","subject_ta":"�
       'Opposite letter: the place of a letter + the place of its opposite = 27.\n' + w.split('').map(function (c) { return c + '→' + opp(c); }).join(', ') + '.\nAnswer: ' + ans + '.');
   });
 
+  // ================= Patterns found by reading all 176 maths questions of the eight real papers (20 Dec 2026) =================
+  function rt(a, b) { var g = gcd(a, b), s = (a / g) + ' : ' + (b / g); return [s, s]; }
+
+  // ---- Time and work ----
+  add('tw', function (v) {   // G4 2025 Q140
+    var p, a, b, t, r;
+    do { p = pick([[20, 40], [10, 15], [12, 24], [15, 30], [20, 30], [12, 18], [10, 20], [30, 60], [24, 40]]); a = p[0]; b = p[1]; t = ri(2, 12); r = a - t * (a + b) / b; } while (r % 1 !== 0 || r < 1);
+    return build('tw', v, 'P ஒரு வேலையை ' + a + ' நாட்களிலும் Q ' + b + ' நாட்களிலும் முடிப்பர். இருவரும் சேர்ந்து தொடங்கினர். சில நாட்களுக்குப் பிறகு Q சென்றுவிட்டார். மீதி வேலையை P ' + r + ' நாட்களில் முடித்தார். எத்தனை நாட்களுக்குப் பிறகு Q சென்றார்?', 'P can do a job in ' + a + ' days and Q in ' + b + ' days. They start together. After some days Q leaves, and P finishes the rest in ' + r + ' days. After how many days did Q leave?',
+      t, [r === t ? t + 3 : r, t + 1, t + 2, t - 1], F.days,
+      'P தனியே ' + r + ' நாளில் செய்தது = ' + r + '/' + a + '. மீதி = ' + (a - r) + '/' + a + '.\nஇருவரும் ஒரு நாளில் = 1/' + a + ' + 1/' + b + ' = ' + frac(a + b, a * b) + '.\nநாட்கள் = ' + (a - r) + '/' + a + ' ÷ ' + frac(a + b, a * b) + ' = ' + t + '.',
+      'P alone did ' + r + '/' + a + ' in the last ' + r + ' days. The rest was ' + (a - r) + '/' + a + '.\nTogether in one day = 1/' + a + ' + 1/' + b + ' = ' + frac(a + b, a * b) + '.\nDays = ' + (a - r) + '/' + a + ' ÷ ' + frac(a + b, a * b) + ' = ' + t + '.');
+  });
+  add('tw', function (v) {   // G4 2016 Q192, 2019 Q144
+    var m1, d1, m2, d2, k, L1, L2;
+    do { m1 = ri(4, 24); d1 = ri(3, 12); m2 = ri(4, 30); d2 = ri(3, 12); k = pick([1, 2, 3]); L1 = m1 * d1 * k / 2; L2 = m2 * d2 * k / 2; } while (L1 % 1 || L2 % 1 || m1 === m2 || L1 === L2);
+    return build('tw', v, m1 + ' பேர் ' + d1 + ' நாட்களில் ' + L1 + ' மீ நீளச் சுவர் கட்டுவர். அதே போன்ற சுவரை ' + m2 + ' பேர் ' + d2 + ' நாட்களில் எத்தனை மீட்டர் கட்டுவர்?', m1 + ' men build a wall ' + L1 + ' m long in ' + d1 + ' days. What length of the same wall can ' + m2 + ' men build in ' + d2 + ' days?',
+      L2, [L1 * m2 / m1, L1 * d2 / d1, L2 + 10, L2 + 5, L2 - 5], F.m,
+      'ஒருவர் ஒரு நாளில் = ' + L1 + ' ÷ (' + m1 + ' × ' + d1 + ') = ' + k / 2 + ' மீ.\n' + m2 + ' பேர் ' + d2 + ' நாளில் = ' + k / 2 + ' × ' + m2 + ' × ' + d2 + ' = ' + L2 + ' மீ.',
+      'One man in one day = ' + L1 + ' ÷ (' + m1 + ' × ' + d1 + ') = ' + k / 2 + ' m.\n' + m2 + ' men in ' + d2 + ' days = ' + k / 2 + ' × ' + m2 + ' × ' + d2 + ' = ' + L2 + ' m.');
+  });
+  add('tw', function (v) {   // G4 2022 Q181
+    var fr2 = pick([[2, 5], [2, 7], [3, 5], [3, 8], [2, 3], [3, 4], [4, 9]]), p = fr2[0], q = fr2[1], d = p * ri(1, 5), ans = d * q / p;
+    return build('tw', v, 'ஒருவர் ஒரு வேலையின் ' + p + '/' + q + ' பங்கை ' + d + ' நாட்களில் முடிக்கிறார். முழு வேலையை எத்தனை நாட்களில் முடிப்பார்?', 'A man does ' + p + '/' + q + ' of a job in ' + d + ' days. In how many days will he do the whole job?',
+      ans, [d * p, d + q, ans + 2, ans + 1, ans - 1], F.days,
+      'நாட்கள் = ' + d + ' ÷ (' + p + '/' + q + ') = ' + d + ' × ' + q + ' ÷ ' + p + ' = ' + ans + '.',
+      'Days = ' + d + ' ÷ (' + p + '/' + q + ') = ' + d + ' × ' + q + ' ÷ ' + p + ' = ' + ans + '.');
+  });
+
+  // ---- Simple interest ----
+  add('si', function (v) {   // G4 2025 Q142, 2019 Q145
+    var P, R, m, I;
+    do { P = ri(2, 40) * 1000; R = pick([4, 5, 6, 8, 10, 12, 15]); m = pick([3, 4, 6, 8, 9, 18]); I = P * R * m / 1200; } while (I % 1);
+    return build('si', v, '₹' + f(P) + '-க்கு ' + m + ' மாதங்களுக்கு ஆண்டுக்கு ' + R + '% வீதம் தனிவட்டி எவ்வளவு?', 'Find the simple interest on ₹' + f(P) + ' for ' + m + ' months at ' + R + '% per year.',
+      I, [P * R * m / 100, P * R / 100, I + 100, I + 50, I * 2], F.rs,
+      'மாதங்களை ஆண்டாக்கு: ' + m + ' மாதம் = ' + m + '/12 ஆண்டு.\nவட்டி = ' + f(P) + ' × ' + R + ' × ' + m + ' ÷ (100 × 12) = ₹' + f(I) + '.',
+      'Change months to years: ' + m + ' months = ' + m + '/12 year.\nInterest = ' + f(P) + ' × ' + R + ' × ' + m + ' ÷ (100 × 12) = ₹' + f(I) + '.');
+  });
+  add('si', function (v) {   // G4 2018 Q120
+    var k, R, ans;
+    do { k = pick([2, 3, 4, 5]); R = pick([4, 5, 8, 10, 20, 25]); ans = (k - 1) * 100 / R; } while (ans % 1);
+    return build('si', v, 'ஒரு தொகை ஆண்டுக்கு ' + R + '% தனிவட்டியில் ' + k + ' மடங்காக எத்தனை ஆண்டுகள் ஆகும்?', 'In how many years will a sum become ' + k + ' times itself at ' + R + '% simple interest per year?',
+      ans, [k * 100 / R, 100 / R, ans + 5, ans + 2, ans + 10], F.years,
+      k + ' மடங்கு என்றால் வட்டி = அசலின் ' + (k - 1) + ' மடங்கு = ' + (k - 1) * 100 + '%.\nஆண்டுகள் = ' + (k - 1) * 100 + ' ÷ ' + R + ' = ' + ans + '.',
+      k + ' times means the interest is ' + (k - 1) + ' times the principal = ' + (k - 1) * 100 + '%.\nYears = ' + (k - 1) * 100 + ' ÷ ' + R + ' = ' + ans + '.');
+  });
+  add('si', function (v) {   // G4 2024 Q197
+    var P = ri(2, 40) * 500, r1 = ri(3, 8), r2 = r1 + ri(1, 4), ans = P * (r2 - r1) / 100;
+    return build('si', v, 'விக்னேஷ் ₹' + f(P) + '-ஐ ஆண்டுக்கு ' + r1 + '% தனிவட்டிக்குக் கடன் வாங்கி, அதே பணத்தை ஆண்டுக்கு ' + r2 + '% வட்டிக்குக் கொடுத்தார். ஓர் ஆண்டில் அவருக்குக் கிடைக்கும் இலாபம் எவ்வளவு?', 'Vignesh borrowed ₹' + f(P) + ' at ' + r1 + '% simple interest per year and lent the same money at ' + r2 + '% per year. What is his gain in one year?',
+      ans, [P * r2 / 100, P * r1 / 100, ans * 2, ans + 50], F.rs,
+      'வட்டி வீத வித்தியாசம் = ' + r2 + ' − ' + r1 + ' = ' + (r2 - r1) + '%.\nஇலாபம் = ' + f(P) + '-இல் ' + (r2 - r1) + '% = ₹' + f(ans) + '.',
+      'Difference in rate = ' + r2 + ' − ' + r1 + ' = ' + (r2 - r1) + '%.\nGain = ' + (r2 - r1) + '% of ' + f(P) + ' = ₹' + f(ans) + '.');
+  });
+
+  // ---- Compound interest, 3 years ----
+  add('ci', function (v) {   // G4 2024 Q195
+    var P = ri(1, 20) * 1000, r = pick([10, 20]), D = P * r * r * (300 + r) / 1000000;
+    return build('ci', v, '₹' + f(P) + '-க்கு ஆண்டுக்கு ' + r + '% வீதம் 3 ஆண்டுகளுக்குக் கூட்டுவட்டிக்கும் தனிவட்டிக்கும் உள்ள வித்தியாசம் என்ன?', 'What is the difference between the compound interest and the simple interest on ₹' + f(P) + ' at ' + r + '% per year for 3 years?',
+      D, [P * r * r / 10000, D * 2, D + 100, D + 10], F.rs,
+      '3 ஆண்டு வித்தியாசம் = P × (r/100)² × (3 + r/100).\n= ' + f(P) + ' × ' + r * r / 10000 + ' × ' + (3 + r / 100) + ' = ₹' + f(D) + '. (2 ஆண்டு என்றால் P × (r/100)² மட்டும்.)',
+      'Difference for 3 years = P × (r/100)² × (3 + r/100).\n= ' + f(P) + ' × ' + r * r / 10000 + ' × ' + (3 + r / 100) + ' = ₹' + f(D) + '. (For 2 years it is only P × (r/100)².)');
+  });
+  add('ci', function (v) {   // G4 2022 Q121
+    var P = ri(1, 20) * 1000, r = pick([10, 20]), D = P * r * r * (300 + r) / 1000000;
+    return build('ci', v, 'ஒரு தொகைக்கு 3 ஆண்டுகளுக்கு ஆண்டுக்கு ' + r + '% வீதம் கூட்டுவட்டிக்கும் தனிவட்டிக்கும் உள்ள வித்தியாசம் ₹' + f(D) + '. அசல் எவ்வளவு?', 'The difference between the compound interest and the simple interest on a sum for 3 years at ' + r + '% per year is ₹' + f(D) + '. Find the sum.',
+      P, [D * 10000 / (r * r), P + 1000, P + 2000, P - 500, P + 500], F.rs,
+      'வித்தியாசம் = P × (r/100)² × (3 + r/100) = P × ' + r * r / 10000 + ' × ' + (3 + r / 100) + '.\nP = ' + f(D) + ' ÷ ' + r * r * (300 + r) / 1000000 + ' = ₹' + f(P) + '.',
+      'Difference = P × (r/100)² × (3 + r/100) = P × ' + r * r / 10000 + ' × ' + (3 + r / 100) + '.\nP = ' + f(D) + ' ÷ ' + r * r * (300 + r) / 1000000 + ' = ₹' + f(P) + '.');
+  });
+  add('ci', function (v) {   // G4 2022 Q132
+    var r = pick([10, 20]), n = pick([2, 4, 5, 6, 8]), x = r * n, P = ri(1, 20) * 1000, CI = P * (Math.pow(100 + r, 3) - 1000000) / 1000000;
+    return build('ci', v, 'ஒரு தொகை தனிவட்டியில் ' + n + ' ஆண்டுகளில் ' + x + '% அதிகரிக்கிறது. அதே வீதத்தில் ₹' + f(P) + '-க்கு 3 ஆண்டுகளுக்குக் கூட்டுவட்டி எவ்வளவு?', 'A sum grows by ' + x + '% in ' + n + ' years at simple interest. What is the compound interest on ₹' + f(P) + ' for 3 years at the same rate?',
+      CI, [P * 3 * r / 100, P * x / 100, CI + 100, CI + P / 100], F.rs,
+      'வட்டி வீதம் = ' + x + ' ÷ ' + n + ' = ' + r + '%.\n3 ஆண்டுகளில் தொகை = ' + f(P) + ' × ' + (1 + r / 100) + '³ = ₹' + f(P + CI) + '.\nகூட்டுவட்டி = ' + f(P + CI) + ' − ' + f(P) + ' = ₹' + f(CI) + '.',
+      'Rate = ' + x + ' ÷ ' + n + ' = ' + r + '%.\nAmount after 3 years = ' + f(P) + ' × ' + (1 + r / 100) + '³ = ₹' + f(P + CI) + '.\nCompound interest = ' + f(P + CI) + ' − ' + f(P) + ' = ₹' + f(CI) + '.');
+  });
+
+  // ---- Ratio ----
+  add('ratio', function (v) {   // G4 2025 Q143, VAO 2016 Q172
+    var p, q, r, s;
+    do { p = ri(2, 7); q = ri(2, 7); r = ri(2, 7); s = ri(2, 7); } while (p === q || r === s || q * s === p * r);
+    return buildText('ratio', v, 'a : b = ' + p + ' : ' + q + ', b : c = ' + r + ' : ' + s + ' எனில், c : a என்ன?', 'If a : b = ' + p + ' : ' + q + ' and b : c = ' + r + ' : ' + s + ', what is c : a?',
+      rt(q * s, p * r), [rt(p * r, q * s), rt(s, p), rt(p, s), rt(q, r), rt(r * s, p * q), rt(q * s + 1, p * r)],
+      'b-ஐச் சமமாக்கு: a : b : c = ' + p * r + ' : ' + q * r + ' : ' + q * s + '.\nc : a = ' + q * s + ' : ' + p * r + ' = ' + rt(q * s, p * r)[0] + '. (கேட்டது c : a; a : c அல்ல.)',
+      'Make b the same: a : b : c = ' + p * r + ' : ' + q * r + ' : ' + q * s + '.\nc : a = ' + q * s + ' : ' + p * r + ' = ' + rt(q * s, p * r)[0] + '. (It asks c : a, not a : c.)');
+  });
+  add('ratio', function (v) {   // G4 2025 Q190
+    var t = pick([[2, 3, 4], [3, 4, 6], [2, 3, 6], [3, 4, 5], [2, 4, 5], [4, 5, 6], [2, 5, 10], [3, 5, 6]]), L = lcm(lcm(t[0], t[1]), t[2]), ans = L / t[0] + L / t[1] + L / t[2];
+    return build('ratio', v, 'ஒருவர் தம் பேனாக்களை மூன்று நண்பர்களுக்கு 1/' + t[0] + ' : 1/' + t[1] + ' : 1/' + t[2] + ' என்ற விகிதத்தில் பிரித்துக் கொடுக்கிறார். அவரிடம் குறைந்தது எத்தனை பேனாக்கள் இருக்க வேண்டும்?', 'A man shares his pens among three friends in the ratio 1/' + t[0] + ' : 1/' + t[1] + ' : 1/' + t[2] + '. What is the smallest number of pens he must have?',
+      ans, [L, t[0] + t[1] + t[2], ans + L, ans + 1, ans - 1], F.num,
+      t.join(', ') + ' ஆகியவற்றின் மீ.சி.ம = ' + L + '. ஒவ்வொன்றையும் ' + L + '-ஆல் பெருக்கு: ' + L / t[0] + ' : ' + L / t[1] + ' : ' + L / t[2] + '.\nகுறைந்தபட்சம் = ' + L / t[0] + ' + ' + L / t[1] + ' + ' + L / t[2] + ' = ' + ans + '.',
+      'LCM of ' + t.join(', ') + ' = ' + L + '. Multiply each by ' + L + ': ' + L / t[0] + ' : ' + L / t[1] + ' : ' + L / t[2] + '.\nSmallest total = ' + L / t[0] + ' + ' + L / t[1] + ' + ' + L / t[2] + ' = ' + ans + '.');
+  });
+  add('ratio', function (v) {   // G4 2024 Q138
+    var t = pick([[2, 1], [3, 1], [3, 2], [4, 3], [5, 3], [4, 1], [5, 2]]), x = t[0], y = t[1], n = x * x - y * y, d = x * x + y * y;
+    return buildText('ratio', v, 'x : y = ' + x + ' : ' + y + ' எனில், (x² − y²) : (x² + y²) என்ன?', 'If x : y = ' + x + ' : ' + y + ', what is (x² − y²) : (x² + y²)?',
+      rt(n, d), [rt(d, n), rt(x - y, x + y), rt(x * x, y * y), rt(n, d + 1), rt(n + 1, d)],
+      'x = ' + x + ', y = ' + y + ' என வை.\nx² − y² = ' + x * x + ' − ' + y * y + ' = ' + n + '. x² + y² = ' + d + '.\nவிகிதம் = ' + rt(n, d)[0] + '.',
+      'Take x = ' + x + ' and y = ' + y + '.\nx² − y² = ' + x * x + ' − ' + y * y + ' = ' + n + '. x² + y² = ' + d + '.\nRatio = ' + rt(n, d)[0] + '.');
+  });
+  add('ratio', function (v) {   // G4 2018 Q176
+    var p, q, r;
+    do { p = ri(1, 9); q = ri(1, 9); r = ri(2, 9); } while ((p + q) % r !== 0 || p === q);
+    var ans = (p + q + r) / r;
+    return build('ratio', v, 'a/' + p + ' = b/' + q + ' = c/' + r + ' எனில், (a + b + c)/c-இன் மதிப்பு என்ன?', 'If a/' + p + ' = b/' + q + ' = c/' + r + ', what is the value of (a + b + c)/c?',
+      ans, [p + q + r, ans + 1, ans + 2, r], F.num,
+      'a = ' + p + 'k, b = ' + q + 'k, c = ' + r + 'k என வை.\n(a + b + c)/c = ' + (p + q + r) + 'k ÷ ' + r + 'k = ' + ans + '.',
+      'Take a = ' + p + 'k, b = ' + q + 'k, c = ' + r + 'k.\n(a + b + c)/c = ' + (p + q + r) + 'k ÷ ' + r + 'k = ' + ans + '.');
+  });
+  add('ratio', function (v) {   // G4 2018 Q177
+    var pool = shuffle([[1, 2], [2, 3], [3, 4], [3, 5], [4, 5], [4, 7], [5, 8], [5, 6], [2, 5], [3, 7], [5, 7], [7, 9]]).slice(0, 4);
+    var best = pool.slice().sort(function (x, y) { return y[0] / y[1] - x[0] / x[1]; }), tx2 = function (r) { var s = r[0] + ' : ' + r[1]; return [s, s]; };
+    var list = pool.map(function (r) { return r[0] + ' : ' + r[1]; }).join(', '), work = pool.map(function (r) { return r[0] + '/' + r[1] + ' = ' + (Math.round(r[0] / r[1] * 1000) / 1000); }).join(', ');
+    return buildText('ratio', v, 'பின்வருவனவற்றில் மிகப்பெரிய விகிதம் எது? ' + list, 'Which of these is the biggest ratio? ' + list,
+      tx2(best[0]), [tx2(best[1]), tx2(best[2]), tx2(best[3])],
+      'ஒவ்வொன்றையும் தசமமாக்கு: ' + work + '.\nமிகப்பெரியது ' + best[0][0] + ' : ' + best[0][1] + '.',
+      'Change each to a decimal: ' + work + '.\nThe biggest is ' + best[0][0] + ' : ' + best[0][1] + '.');
+  });
+  add('ratio', function (v) {   // VAO 2016 Q112
+    var x = pick([5, 10, 15, 20, 25, 30, 40]), y = pick([5, 10, 15, 20, 25, 30, 40]); while (y === x) y = pick([5, 10, 15, 20, 25, 30, 40]);
+    return buildText('ratio', v, 'இரண்டு எண்கள் மூன்றாவது எண்ணை விட முறையே ' + x + '%, ' + y + '% குறைவு. முதல் எண்ணுக்கும் இரண்டாம் எண்ணுக்கும் உள்ள விகிதம் என்ன?', 'Two numbers are ' + x + '% and ' + y + '% less than a third number. What is the ratio of the first number to the second?',
+      rt(100 - x, 100 - y), [rt(100 - y, 100 - x), rt(x, y), rt(y, x), rt(100 + x, 100 + y), rt(100 - x, 100)],
+      'மூன்றாவது எண் 100 என வை. முதல் எண் = ' + (100 - x) + ', இரண்டாம் எண் = ' + (100 - y) + '.\nவிகிதம் = ' + (100 - x) + ' : ' + (100 - y) + ' = ' + rt(100 - x, 100 - y)[0] + '.',
+      'Take the third number as 100. First = ' + (100 - x) + ', second = ' + (100 - y) + '.\nRatio = ' + (100 - x) + ' : ' + (100 - y) + ' = ' + rt(100 - x, 100 - y)[0] + '.');
+  });
+  add('ratio', function (v) {   // G4 2025 Q191
+    var a = ri(2, 9), b = ri(2, 9), m = ri(2, 9); while (b === a) b = ri(2, 9);
+    var x = a * m, d = b * m;
+    return build('ratio', v, a + ', ' + b + ', x, ' + d + ' ஆகியவை அதே வரிசையில் விகிதசமத்தில் உள்ளன எனில், x-இன் மதிப்பு என்ன?', 'If ' + a + ', ' + b + ', x and ' + d + ' are in proportion in that order, what is the value of x?',
+      x, [b * d / a === x ? x + 3 : Math.round(b * d / a), x + 2, x + a, x + 1], F.num,
+      a + ' : ' + b + ' = x : ' + d + '.\nx = ' + a + ' × ' + d + ' ÷ ' + b + ' = ' + x + '.',
+      a + ' : ' + b + ' = x : ' + d + '.\nx = ' + a + ' × ' + d + ' ÷ ' + b + ' = ' + x + '.');
+  });
+
+  // ---- HCF and LCM ----
+  add('hcf', function (v) {   // G4 2024 Q189
+    var g = pick([10, 12, 15, 20, 24, 25, 30, 40, 60]), m = ri(2, 6), n = ri(m + 1, 9); while (gcd(m, n) !== 1) n++;
+    return build('hcf', v, 'ஒரு வியாபாரியிடம் இரண்டு வகை எண்ணெய் ' + g * m + ' லிட்டரும் ' + g * n + ' லிட்டரும் உள்ளன. இரண்டையும் சம அளவுள்ள டின்களில் மீதியின்றி நிரப்ப, ஒரு டின்னின் அதிகபட்ச அளவு என்ன?', 'A trader has two kinds of oil, ' + g * m + ' litres and ' + g * n + ' litres. He wants to fill both into cans of equal size with nothing left over. What is the largest size of a can?',
+      g, [g * m * n, g / 2, g * 2, g + 5, g + 10], F.litre,
+      '"அதிகபட்ச சம அளவு" என்றால் மீ.பொ.வ.\n' + g * m + ', ' + g * n + ' ஆகியவற்றின் மீ.பொ.வ = ' + g + ' லிட்டர்.',
+      '"Largest equal size" means HCF.\nHCF of ' + g * m + ' and ' + g * n + ' = ' + g + ' litres.');
+  });
+  add('hcf', function (v) {   // G4 2022 Q126
+    var t = pick([[3, 5, 8], [4, 6, 9], [5, 6, 8], [6, 8, 10], [4, 5, 6], [8, 9, 12], [5, 8, 12]]), L = lcm(lcm(t[0], t[1]), t[2]), r = ri(1, 2), ans = Math.floor((9999 - r) / L) * L + r;
+    return build('hcf', v, t[0] + ', ' + t[1] + ', ' + t[2] + ' ஆகியவற்றால் வகுக்கும்போது ஒவ்வொரு முறையும் ' + r + ' மீதி தரும் மிகப்பெரிய 4 இலக்க எண் எது?', 'What is the greatest 4-digit number that leaves a remainder of ' + r + ' when divided by ' + t[0] + ', ' + t[1] + ' and ' + t[2] + '?',
+      ans, [ans - r, ans - L, 9999 - r, ans - 2 * L], F.num,
+      'மீ.சி.ம = ' + L + '. 9999 ÷ ' + L + ' = ஈவு ' + Math.floor(9999 / L) + ', மீதி ' + 9999 % L + '.\n' + L + '-இன் மிகப்பெரிய 4 இலக்க மடங்குடன் (மீதி சேர்த்தும் 4 இலக்கம் இருக்க) ' + r + ' கூட்டு: ' + f(ans - r) + ' + ' + r + ' = ' + f(ans) + '.',
+      'LCM = ' + L + '. 9999 ÷ ' + L + ' gives quotient ' + Math.floor(9999 / L) + ', remainder ' + 9999 % L + '.\nTake the largest multiple of ' + L + ' that still fits and add ' + r + ': ' + f(ans - r) + ' + ' + r + ' = ' + f(ans) + '.');
+  });
+  add('hcf', function (v) {   // G4 2019 Q142
+    var t, L, A, B, c;
+    do { t = pick([[6, 8, 9], [4, 6, 10], [3, 4, 5], [6, 8, 12], [4, 5, 6], [5, 6, 9]]); L = lcm(lcm(t[0], t[1]), t[2]); A = ri(1, 6) * 100; B = A + pick([100, 200, 300]); c = Math.floor((B - 1) / L) - Math.floor(A / L); } while (c < 1 || c > 6);
+    return build('hcf', v, A + '-க்கும் ' + B + '-க்கும் இடையில் ' + t[0] + ', ' + t[1] + ', ' + t[2] + ' ஆகிய மூன்றாலும் மீதியின்றி வகுபடும் எண்கள் எத்தனை?', 'How many numbers between ' + A + ' and ' + B + ' are exactly divisible by ' + t[0] + ', ' + t[1] + ' and ' + t[2] + '?',
+      c, [c + 1, c + 2, c + 3, c - 1], F.num,
+      'மூன்றாலும் வகுபட, மீ.சி.ம ' + L + '-ஆல் வகுபட வேண்டும்.\n' + A + '–' + B + ' இடையில் ' + L + '-இன் மடங்குகள்: ' + c + '.',
+      'To be divisible by all three, a number must be a multiple of their LCM, ' + L + '.\nMultiples of ' + L + ' between ' + A + ' and ' + B + ': ' + c + '.');
+  });
+  add('hcf', function (v) {   // VAO 2016 Q115
+    var g = ri(2, 9), m = ri(1, 5), n = ri(m + 1, 9); while (gcd(m, n) !== 1) n++;
+    var L = g * m * n, S = g * (m + n), ans = g * (n - m);
+    return build('hcf', v, 'இரண்டு எண்களின் மீ.சி.ம ' + L + ', மீ.பொ.வ ' + g + '. அவற்றின் கூடுதல் ' + S + ' எனில், அவற்றின் வித்தியாசம் என்ன?', 'The LCM of two numbers is ' + L + ' and their HCF is ' + g + '. If their sum is ' + S + ', what is their difference?',
+      ans, [ans + g, ans + 2 * g, S - g, ans + 1, ans + 3], F.num,
+      'எண்கள் ' + g + 'a, ' + g + 'b. a × b = ' + L + ' ÷ ' + g + ' = ' + m * n + ', a + b = ' + S + ' ÷ ' + g + ' = ' + (m + n) + '.\nஎனவே a = ' + m + ', b = ' + n + '. எண்கள் ' + g * m + ', ' + g * n + '. வித்தியாசம் = ' + ans + '.',
+      'The numbers are ' + g + 'a and ' + g + 'b. a × b = ' + L + ' ÷ ' + g + ' = ' + m * n + ', a + b = ' + S + ' ÷ ' + g + ' = ' + (m + n) + '.\nSo a = ' + m + ', b = ' + n + '. The numbers are ' + g * m + ' and ' + g * n + '. Difference = ' + ans + '.');
+  });
+  add('hcf', function (v) {   // G4 2025 Q192
+    var g, m, n, k, x, c;
+    do { g = ri(6, 30); m = ri(2, 6); n = ri(m + 1, 9); k = ri(2, 25); x = ri(2, 9); c = k * x - g; } while (gcd(m, n) !== 1 || c < 1);
+    return build('hcf', v, g * m + ', ' + g * n + ' ஆகியவற்றின் மீ.பொ.வ-ஐ ' + k + 'x − ' + c + ' என எழுதினால், x-இன் மதிப்பு என்ன?', 'If the HCF of ' + g * m + ' and ' + g * n + ' is written as ' + k + 'x − ' + c + ', what is the value of x?',
+      x, [x + 1, x + 2, x - 1, x + 3], F.num,
+      'மீ.பொ.வ = ' + g + '.\n' + k + 'x − ' + c + ' = ' + g + ', எனவே ' + k + 'x = ' + (g + c) + ', x = ' + x + '.',
+      'HCF = ' + g + '.\n' + k + 'x − ' + c + ' = ' + g + ', so ' + k + 'x = ' + (g + c) + ' and x = ' + x + '.');
+  });
+  add('hcf', function (v) {   // G4 2018 Q123
+    var g = pick([5, 6, 10, 12, 15]), t = pick([[2, 3, 4], [2, 3, 5], [3, 4, 6], [6, 10, 15], [2, 5, 6], [3, 5, 6]]), a = g * t[0], b = g * t[1], c = g * t[2], L = lcm(lcm(a, b), c), G = gcd(gcd(a, b), c);
+    var tx2 = function (x, y) { var s = x + ', ' + y; return [s, s]; };
+    return buildText('hcf', v, a + ', ' + b + ', ' + c + ' ஆகியவற்றின் மீ.பொ.வ, மீ.சி.ம முறையே என்ன?', 'What are the HCF and the LCM of ' + a + ', ' + b + ' and ' + c + ', in that order?',
+      tx2(G, L), [tx2(L, G), tx2(G, L * 2), tx2(G * 2, L), tx2(G, L / 2), tx2(G + 5, L)],
+      'மீ.பொ.வ = மூன்றையும் வகுக்கும் மிகப்பெரிய எண் = ' + G + '.\nமீ.சி.ம = மூன்றாலும் வகுபடும் மிகச்சிறிய எண் = ' + L + '.',
+      'HCF = the largest number that divides all three = ' + G + '.\nLCM = the smallest number all three divide = ' + L + '.');
+  });
+
+  // ---- Percentage ----
+  add('pct', function (v) {   // G4 2025 Q146
+    var N, x; do { N = pick([40, 50, 60, 80, 120, 150, 200]); x = pick([10, 20, 25, 30, 40]); } while ((N * x) % 100);
+    var ans = N - N * x / 100;
+    return build('pct', v, 'ஒரு வகுப்பில் ' + N + ' மாணவர்கள் உள்ளனர். ஒரு நாள் ' + x + '% பேர் வரவில்லை. வந்தவர்கள் எத்தனை பேர்?', 'A class has ' + N + ' students. One day ' + x + '% were absent. How many were present?',
+      ans, [N * x / 100, N - x, ans + 5, ans - 5], F.num,
+      'வந்தவர்கள் = 100 − ' + x + ' = ' + (100 - x) + '%.\n' + N + '-இல் ' + (100 - x) + '% = ' + ans + '. (வராதவர் எண்ணிக்கை ' + N * x / 100 + ' என்பது விடை அல்ல.)',
+      'Present = 100 − ' + x + ' = ' + (100 - x) + '%.\n' + (100 - x) + '% of ' + N + ' = ' + ans + '. (The number absent, ' + N * x / 100 + ', is not the answer.)');
+  });
+  add('pct', function (v) {   // G4 2024 Q199
+    var d, pc, bad; do { d = ri(2, 10); pc = pick([5, 10, 15, 20, 25, 30]); bad = 12 * d * pc / 100; } while (bad % 1);
+    var good = 12 * d - bad;
+    return build('pct', v, 'கயல் ' + d + ' டஜன் முட்டைகள் வாங்கினார். அவற்றில் ' + good + ' நல்லவை. கெட்ட முட்டைகளின் சதவீதம் என்ன?', 'Kayal bought ' + d + ' dozen eggs. ' + good + ' of them were good. What percent were bad?',
+      pc, [100 - pc, pc + 5, pc + 10, Math.round(bad / good * 100) === pc ? pc + 2 : Math.round(bad / good * 100)], F.pct,
+      'மொத்தம் = ' + d + ' × 12 = ' + 12 * d + '. கெட்டவை = ' + 12 * d + ' − ' + good + ' = ' + bad + '.\nசதவீதம் = ' + bad + ' ÷ ' + 12 * d + ' × 100 = ' + pc + '%.',
+      'Total = ' + d + ' × 12 = ' + 12 * d + '. Bad = ' + 12 * d + ' − ' + good + ' = ' + bad + '.\nPercent = ' + bad + ' ÷ ' + 12 * d + ' × 100 = ' + pc + '%.');
+  });
+  add('pct', function (v) {   // G4 2025 Q147
+    var t, x, y, fail; do { t = pick([[5, 3], [3, 2], [3, 1], [2, 3], [7, 3], [4, 1], [1, 1]]); x = ri(2, 15) * 2; y = ri(2, 15) * 2; fail = (t[0] * x + t[1] * y) / (t[0] + t[1]); } while (fail % 1 || x === y);
+    var ans = 100 - fail;
+    return build('pct', v, 'ஒரு வகுப்பில் மாணவர், மாணவியர் விகிதம் ' + t[0] + ' : ' + t[1] + '. ஒரு தேர்வில் மாணவர்களில் ' + x + '%, மாணவியரில் ' + y + '% தோல்வியடைந்தனர். தேர்ச்சி பெற்றவர்களின் சதவீதம் என்ன?', 'In a class the ratio of boys to girls is ' + t[0] + ' : ' + t[1] + '. In an exam ' + x + '% of the boys and ' + y + '% of the girls failed. What percent of the students passed?',
+      ans, [fail, 100 - (x + y) / 2 === ans ? ans + 3 : 100 - (x + y) / 2, 100 - x - y, ans + 1, ans - 2], F.pct,
+      'மாணவர் ' + t[0] * 100 + ', மாணவியர் ' + t[1] * 100 + ' என வை. தோல்வி = ' + t[0] * x + ' + ' + t[1] * y + ' = ' + (t[0] * x + t[1] * y) + '.\nதோல்வி % = ' + (t[0] * x + t[1] * y) + ' ÷ ' + (t[0] + t[1]) * 100 + ' × 100 = ' + fail + '%. தேர்ச்சி = ' + ans + '%.',
+      'Take ' + t[0] * 100 + ' boys and ' + t[1] * 100 + ' girls. Failed = ' + t[0] * x + ' + ' + t[1] * y + ' = ' + (t[0] * x + t[1] * y) + '.\nFail % = ' + (t[0] * x + t[1] * y) + ' ÷ ' + (t[0] + t[1]) * 100 + ' × 100 = ' + fail + '%. Pass = ' + ans + '%.');
+  });
+  add('pct', function (v) {   // G4 2016 Q143
+    var A = ri(5, 40) * 10000, pc = pick([10, 20, 25, 30, 40]), B = A * (100 - pc) / 100;
+    return build('pct', v, 'ஒரு வீட்டின் விலை ₹' + f(A) + '-இலிருந்து ₹' + f(B) + ' ஆகக் குறைந்தது. குறைவு சதவீதம் என்ன?', 'The price of a house falls from ₹' + f(A) + ' to ₹' + f(B) + '. What is the percentage of decrease?',
+      pc, [Math.round((A - B) / B * 100), pc + 5, pc + 10, 100 - pc], F.pct,
+      'குறைவு = ₹' + f(A - B) + '.\nசதவீதம் = ' + f(A - B) + ' ÷ ' + f(A) + ' × 100 = ' + pc + '%. (பழைய விலையால் வகுக்க வேண்டும்.)',
+      'Fall = ₹' + f(A - B) + '.\nPercent = ' + f(A - B) + ' ÷ ' + f(A) + ' × 100 = ' + pc + '%. (Divide by the old price.)');
+  });
+  add('pct', function (v) {   // G4 2024 Q139
+    var x = pick([5, 10, 20, 25]), s = ri(2, 20) * 5, ans = s * 100 / x;
+    return build('pct', v, 'குமரன் ஒரு மழைக்கோட்டை ' + x + '% தள்ளுபடியில் வாங்கி ₹' + s + ' சேமித்தார். அதன் அசல் விலை என்ன?', 'Kumaran bought a raincoat at a ' + x + '% discount and saved ₹' + s + '. What was its original price?',
+      ans, [ans - s, s * x, ans + s, ans + 25], F.rs,
+      'அசல் விலையின் ' + x + '% = ₹' + s + '.\nஅசல் விலை = ' + s + ' × 100 ÷ ' + x + ' = ₹' + f(ans) + '.',
+      x + '% of the original price = ₹' + s + '.\nOriginal price = ' + s + ' × 100 ÷ ' + x + ' = ₹' + f(ans) + '.');
+  });
+
+  // ---- Probability: two dice, choosing two ----
+  add('prob', function (v) {   // G4 2022 Q124, 2025 Q200
+    var e = pick([['s', ri(3, 11)], ['d', 0], ['p', pick([4, 6, 12])]]), c = 0, list = [];
+    for (var i = 1; i <= 6; i++) for (var j = 1; j <= 6; j++) if (e[0] === 's' ? i + j === e[1] : e[0] === 'd' ? i === j : i * j === e[1]) { c++; list.push('(' + i + ',' + j + ')'); }
+    var ta = e[0] === 's' ? 'கூடுதல் ' + e[1] + ' ஆக' : e[0] === 'd' ? 'இரண்டிலும் ஒரே எண்' : 'பெருக்கற்பலன் ' + e[1] + ' ஆக', en = e[0] === 's' ? 'a sum of ' + e[1] : e[0] === 'd' ? 'the same number on both' : 'a product of ' + e[1];
+    return buildText('prob', v, 'இரண்டு பகடைகள் ஒரே நேரத்தில் உருட்டப்படுகின்றன. ' + ta + ' கிடைப்பதற்கான நிகழ்தகவு என்ன?', 'Two dice are rolled together. What is the probability of getting ' + en + '?',
+      fr(c, 36), fracWrongs(c, 36, [fr(c, 12), fr(1, 6), fr(c + 1, 36), fr(1, 36), fr(c, 6)]),
+      'மொத்த விளைவுகள் = 6 × 6 = 36.\nசாதகமானவை: ' + list.join(' ') + ' = ' + c + '.\nநிகழ்தகவு = ' + c + '/36 = ' + frac(c, 36) + '.',
+      'Total outcomes = 6 × 6 = 36.\nFavourable: ' + list.join(' ') + ' = ' + c + '.\nProbability = ' + c + '/36 = ' + frac(c, 36) + '.');
+  });
+  add('prob', function (v) {   // G4 2012 Q39
+    var m = ri(3, 6), w = ri(3, 6), tot = (m + w) * (m + w - 1) / 2;
+    return buildText('prob', v, m + ' ஆண்களும் ' + w + ' பெண்களும் உள்ள குழுவிலிருந்து இருவர் சமவாய்ப்பு முறையில் தேர்ந்தெடுக்கப்படுகின்றனர். ஒருவர் ஆண், மற்றவர் பெண்ணாக இருப்பதற்கான நிகழ்தகவு என்ன?', 'Two persons are chosen at random from a group of ' + m + ' men and ' + w + ' women. What is the probability that one is a man and the other is a woman?',
+      fr(m * w, tot), fracWrongs(m * w, tot, [fr(1, 2), fr(m, m + w), fr(m * w, (m + w) * (m + w)), fr(1, 4)]),
+      'இருவரைத் தேர்வு செய்யும் வழிகள் = ' + (m + w) + ' × ' + (m + w - 1) + ' ÷ 2 = ' + tot + '.\nஓர் ஆண், ஒரு பெண் = ' + m + ' × ' + w + ' = ' + m * w + '.\nநிகழ்தகவு = ' + m * w + '/' + tot + ' = ' + frac(m * w, tot) + '.',
+      'Ways to choose two = ' + (m + w) + ' × ' + (m + w - 1) + ' ÷ 2 = ' + tot + '.\nOne man and one woman = ' + m + ' × ' + w + ' = ' + m * w + '.\nProbability = ' + m * w + '/' + tot + ' = ' + frac(m * w, tot) + '.');
+  });
+  add('prob', function (v) {   // G4 2012 Q40
+    var r = ri(2, 6), b = ri(2, 6), g = ri(2, 6), n = r + b + g, tot = n * (n - 1) / 2;
+    return buildText('prob', v, 'ஒரு பெட்டியில் ' + r + ' சிவப்பு, ' + b + ' நீலம், ' + g + ' பச்சைப் பந்துகள் உள்ளன. இரண்டு பந்துகள் சமவாய்ப்பு முறையில் எடுக்கப்படுகின்றன. ஒன்று நீலம், மற்றொன்று பச்சையாக இருப்பதற்கான நிகழ்தகவு என்ன?', 'A box has ' + r + ' red, ' + b + ' blue and ' + g + ' green balls. Two balls are drawn at random. What is the probability that one is blue and the other is green?',
+      fr(b * g, tot), fracWrongs(b * g, tot, [fr(b + g, n), fr(b * g, n * n), fr(1, 3), fr(b, n)]),
+      'இரண்டு பந்துகளை எடுக்கும் வழிகள் = ' + n + ' × ' + (n - 1) + ' ÷ 2 = ' + tot + '.\nஒரு நீலம், ஒரு பச்சை = ' + b + ' × ' + g + ' = ' + b * g + '.\nநிகழ்தகவு = ' + b * g + '/' + tot + ' = ' + frac(b * g, tot) + '.',
+      'Ways to draw two balls = ' + n + ' × ' + (n - 1) + ' ÷ 2 = ' + tot + '.\nOne blue and one green = ' + b + ' × ' + g + ' = ' + b * g + '.\nProbability = ' + b * g + '/' + tot + ' = ' + frac(b * g, tot) + '.');
+  });
+
+  // ---- Profit and loss ----
+  add('pl', function (v) {   // G4 2016 Q199
+    var T = ri(6, 40) * 100, R = ri(1, 5) * 100, C = T - R, pc = pick([5, 10, 20, 25]), loss = pick([true, false]), S = T * (100 + (loss ? -pc : pc)) / 100;
+    return build('pl', v, 'ஒருவர் பழைய மிதிவண்டியை ₹' + f(C) + '-க்கு வாங்கி, பழுது பார்க்க ₹' + f(R) + ' செலவு செய்து, ₹' + f(S) + '-க்கு விற்றார். அவரது ' + (loss ? 'நட்ட' : 'இலாப') + ' சதவீதம் என்ன?', 'A man bought an old bicycle for ₹' + f(C) + ', spent ₹' + f(R) + ' on repairs and sold it for ₹' + f(S) + '. What is his ' + (loss ? 'loss' : 'profit') + ' percentage?',
+      pc, [Math.round(Math.abs(S - C) / C * 100) === pc ? pc + 3 : Math.round(Math.abs(S - C) / C * 100), pc + 5, pc + 10, pc + 2, pc + 1], F.pct,
+      'மொத்த அடக்க விலை = ' + f(C) + ' + ' + f(R) + ' = ₹' + f(T) + ' (பழுதுச் செலவையும் சேர்க்க வேண்டும்).\n' + (loss ? 'நட்டம்' : 'இலாபம்') + ' = ₹' + f(Math.abs(S - T)) + '. சதவீதம் = ' + f(Math.abs(S - T)) + ' ÷ ' + f(T) + ' × 100 = ' + pc + '%.',
+      'Total cost = ' + f(C) + ' + ' + f(R) + ' = ₹' + f(T) + ' (add the repair cost).\n' + (loss ? 'Loss' : 'Profit') + ' = ₹' + f(Math.abs(S - T)) + '. Percent = ' + f(Math.abs(S - T)) + ' ÷ ' + f(T) + ' × 100 = ' + pc + '%.');
+  });
+  add('pl', function (v) {   // VAO 2016 Q113
+    var CP = ri(10, 200) * 100, pc = pick([4, 5, 8, 10, 12, 15, 20]), SP = CP * (100 - pc) / 100;
+    return build('pl', v, 'ராமன் ஒரு சலவை இயந்திரத்தை ₹' + f(CP) + '-க்கு வாங்கி ' + pc + '% நட்டத்தில் விற்றார். விற்ற விலை என்ன?', 'Raman bought a washing machine for ₹' + f(CP) + ' and sold it at a loss of ' + pc + '%. What was the selling price?',
+      SP, [CP * pc / 100, CP * (100 + pc) / 100, SP + 100, SP - 100], F.rs,
+      'நட்டம் = ' + f(CP) + '-இல் ' + pc + '% = ₹' + f(CP * pc / 100) + '.\nவிற்ற விலை = ' + f(CP) + ' − ' + f(CP * pc / 100) + ' = ₹' + f(SP) + '.',
+      'Loss = ' + pc + '% of ' + f(CP) + ' = ₹' + f(CP * pc / 100) + '.\nSelling price = ' + f(CP) + ' − ' + f(CP * pc / 100) + ' = ₹' + f(SP) + '.');
+  });
+
+  // ---- Age ----
+  add('age', function (v) {   // G4 2018 Q172
+    var k1, k2, n, s;
+    do { k1 = ri(2, 3); k2 = ri(k1 + 1, 6); n = ri(2, 15); s = n * (k2 - 1) / (k2 - k1); } while (s % 1 || k1 * s > 70 || s - n < 2);
+    var ans = k1 * s;
+    return build('age', v, 'தந்தையின் தற்போதைய வயது மகனின் வயதைப் போல் ' + k1 + ' மடங்கு. ' + n + ' ஆண்டுகளுக்கு முன் தந்தையின் வயது மகனின் வயதைப் போல் ' + k2 + ' மடங்கு. தந்தையின் தற்போதைய வயது என்ன?', 'A father is now ' + k1 + ' times as old as his son. ' + n + ' years ago he was ' + k2 + ' times as old as his son. What is the father\'s present age?',
+      ans, [s, ans - n, ans + k1, ans + 2 * k1, ans + 4], F.age,
+      'மகன் x, தந்தை ' + k1 + 'x.\n' + n + ' ஆண்டுகளுக்கு முன்: ' + k1 + 'x − ' + n + ' = ' + k2 + '(x − ' + n + '), எனவே x = ' + s + '.\nதந்தை = ' + k1 + ' × ' + s + ' = ' + ans + '. சரிபார்: அப்போது ' + (ans - n) + ', ' + (s - n) + '.',
+      'Son x, father ' + k1 + 'x.\n' + n + ' years ago: ' + k1 + 'x − ' + n + ' = ' + k2 + '(x − ' + n + '), so x = ' + s + '.\nFather = ' + k1 + ' × ' + s + ' = ' + ans + '. Check: then they were ' + (ans - n) + ' and ' + (s - n) + '.');
+  });
+  add('age', function (v) {   // G4 2019 Q140
+    var k1, k2, n, s;
+    do { k1 = ri(4, 7); k2 = ri(2, k1 - 1); n = ri(2, 12); s = n * (k2 - 1) / (k1 - k2); } while (s % 1 || s < 2 || k1 * s > 60 || k1 * s < 24);
+    return build('age', v, 'சரண் தம் மகன் சங்கரின் வயதைப் போல் ' + k1 + ' மடங்கு வயதுடையவர். ' + n + ' ஆண்டுகளுக்குப் பிறகு அவர் வயது மகனின் வயதைப் போல் ' + k2 + ' மடங்கு ஆகும். சங்கரின் தற்போதைய வயது என்ன?', 'Saran is ' + k1 + ' times as old as his son Sankar. After ' + n + ' years he will be ' + k2 + ' times as old as his son. What is Sankar\'s present age?',
+      s, [k1 * s, s + n, s + 2, s + 1, s + 3], F.age,
+      'சங்கர் x, சரண் ' + k1 + 'x.\n' + n + ' ஆண்டுகளுக்குப் பிறகு: ' + k1 + 'x + ' + n + ' = ' + k2 + '(x + ' + n + '), எனவே x = ' + s + '.\nசரிபார்: பிறகு ' + (k1 * s + n) + ', ' + (s + n) + '.',
+      'Sankar x, Saran ' + k1 + 'x.\nAfter ' + n + ' years: ' + k1 + 'x + ' + n + ' = ' + k2 + '(x + ' + n + '), so x = ' + s + '.\nCheck: later they are ' + (k1 * s + n) + ' and ' + (s + n) + '.');
+  });
+  add('age', function (v) {   // G4 2019 Q190
+    var t, x, n, A, B;
+    do { t = pick([[2, 3], [3, 4], [4, 7], [3, 5], [1, 2], [5, 7], [4, 5]]); x = ri(2, 8); n = ri(2, 10); A = t[0] * x + n; B = t[1] * x + n; } while (A * t[1] === B * t[0] || B > 60);
+    return buildText('age', v, 'ரீனா, உஷா ஆகியோரின் தற்போதைய வயதுகள் முறையே ' + A + ', ' + B + '. ' + n + ' ஆண்டுகளுக்கு முன் ரீனாவின் வயதுக்கும் உஷாவின் வயதுக்கும் இருந்த விகிதம் என்ன?', 'The present ages of Reena and Usha are ' + A + ' and ' + B + ' years. What was the ratio of Reena\'s age to Usha\'s age ' + n + ' years ago?',
+      rt(A - n, B - n), [rt(A, B), rt(B - n, A - n), rt(A + n, B + n), rt(t[0] + 1, t[1] + 1), rt(t[0], t[1] + 1)],
+      n + ' ஆண்டுகளுக்கு முன்: ரீனா ' + A + ' − ' + n + ' = ' + (A - n) + ', உஷா ' + B + ' − ' + n + ' = ' + (B - n) + '.\nவிகிதம் = ' + (A - n) + ' : ' + (B - n) + ' = ' + rt(A - n, B - n)[0] + '.',
+      n + ' years ago: Reena ' + A + ' − ' + n + ' = ' + (A - n) + ', Usha ' + B + ' − ' + n + ' = ' + (B - n) + '.\nRatio = ' + (A - n) + ' : ' + (B - n) + ' = ' + rt(A - n, B - n)[0] + '.');
+  });
+
+  // ---- Speed ----
+  add('speed', function (v) {   // G4 2018 Q167
+    var t = pick([[3, 2], [4, 3], [6, 4], [5, 4], [10, 15], [20, 30], [40, 60], [12, 8], [6, 3]]), x = t[0], y = t[1], d = lcm(x, y) * ri(1, 4), T = d / x + d / y;
+    return build('speed', v, 'ஒரு மாணவர் வீட்டிலிருந்து பள்ளிக்கு மணிக்கு ' + x + ' கி.மீ வேகத்தில் சென்று, மணிக்கு ' + y + ' கி.மீ வேகத்தில் திரும்புகிறார். போக வர மொத்தம் ' + T + ' மணி நேரம் ஆனால், வீட்டுக்கும் பள்ளிக்கும் உள்ள தொலைவு என்ன?', 'A student goes from home to school at ' + x + ' km per hour and comes back at ' + y + ' km per hour. If the two trips take ' + T + ' hours in all, how far is the school from home?',
+      d, [T * (x + y) / 2 === d ? d + 3 : Math.round(T * (x + y) / 2), d * 2, d + x, d + 1, d + 2], F.km,
+      'தொலைவு d எனில்: d/' + x + ' + d/' + y + ' = ' + T + '.\nd = ' + T + ' × ' + x + ' × ' + y + ' ÷ (' + x + ' + ' + y + ') = ' + d + ' கி.மீ.',
+      'If the distance is d: d/' + x + ' + d/' + y + ' = ' + T + '.\nd = ' + T + ' × ' + x + ' × ' + y + ' ÷ (' + x + ' + ' + y + ') = ' + d + ' km.');
+  });
+
   function gen(type, variant) {
     var list = G[type];
     if (!list) throw new Error('unknown maths type ' + type);
