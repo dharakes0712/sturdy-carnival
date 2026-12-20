@@ -276,6 +276,67 @@ button:disabled { cursor: default; }
 .scroll-x { overflow-x: auto; }
 .lesson.mag { gap: 18px; }
 
+/* ---- Story player ---- */
+.story { background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 18px 22px 16px; display: flex; flex-direction: column; gap: 14px; outline-offset: 3px; }
+.st-bar { display: flex; gap: 4px; }
+.st-seg { flex: 1; height: 6px; border-radius: 3px; background: #DDE5E0; transition: background .3s; }
+.st-seg.on { background: var(--blue); } .st-seg.q { background: #EBD9A6; } .st-seg.q.on { background: var(--orange); }
+.st-stage { min-height: 380px; display: grid; align-items: center; }
+.st-panel { display: grid; grid-template-columns: 170px 1fr 170px; gap: 18px; align-items: center; animation: st-in .35s ease-out both; }
+.st-char svg { width: 170px; height: auto; display: block; animation: st-bob 3.2s ease-in-out infinite; }
+.st-panel.teacher .qmark { display: none; }
+.st-panel.student .qmark { animation: st-q 1.4s ease-in-out infinite; transform-origin: 122px 24px; }
+.st-name { font-size: 14px; font-weight: 600; color: var(--muted); margin: 0 0 6px 6px; }
+.st-bubble { position: relative; padding: 20px 24px; border-radius: 22px; background: #F4FAF7; border: 2px solid #BFD8CF; animation: st-pop .4s cubic-bezier(.2,1.3,.4,1) .08s both; transform-origin: left center; }
+.st-panel.student .st-bubble { background: #FFFBEF; border-color: #EAD9A8; }
+.st-bubble::before { content: ""; position: absolute; left: -11px; top: 50%; width: 18px; height: 18px; margin-top: -9px; background: inherit; border-left: 2px solid; border-bottom: 2px solid; border-color: inherit; transform: rotate(45deg); }
+.st-text { font-size: 22px; line-height: 1.7; }
+.st-bubble .sub { font-size: 16px; line-height: 1.55; color: var(--muted); margin-top: 8px; }
+.st-key { display: inline-block; margin: 12px 0 0 6px; padding: 8px 18px; border-radius: 999px; background: var(--blue); color: #fff; font-weight: 600; font-size: 18px; animation: st-pop .4s cubic-bezier(.2,1.4,.4,1) .45s both; }
+.st-key .sub { display: inline; margin-left: 8px; font-size: 14px; font-weight: 400; color: #D8EBE4; }
+.st-scene { width: 170px; height: 170px; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #FFFFFF, #E4EFEA 70%); display: grid; place-items: center; animation: st-pop .45s cubic-bezier(.2,1.3,.4,1) .2s both; }
+.st-panel.student .st-scene { background: radial-gradient(circle at 35% 30%, #FFFFFF, #F6EBCB 70%); }
+.st-icon { font-size: 84px; line-height: 1; animation: st-float 3s ease-in-out infinite; }
+.st-ctl { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.st-count { font-size: 14px; color: var(--muted); }
+.st-quiz { max-width: 720px; margin: 0 auto; width: 100%; display: grid; gap: 10px; animation: st-in .35s ease-out both; }
+.st-qhead { font-size: 14px; font-weight: 700; color: var(--orange); }
+.st-q { font-size: 21px; line-height: 1.6; } .st-quiz .sub { font-size: 15px; color: var(--muted); }
+.st-opts { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 6px; }
+.st-opt { display: flex; gap: 12px; align-items: flex-start; text-align: left; padding: 12px 16px; border-radius: 14px; border: 2px solid var(--line); background: #fff; font: inherit; font-size: 17px; cursor: pointer; transition: transform .12s, border-color .12s; }
+.st-opt:hover:not(:disabled) { border-color: var(--blue); transform: translateY(-2px); }
+.st-opt .letter { font-weight: 700; color: var(--blue); }
+.st-opt.right { border-color: #2E7D5B; background: #E6F4EC; animation: st-pop .35s both; }
+.st-opt.wrong { border-color: #B3261E; background: #FBEAE8; animation: st-shake .35s both; }
+.st-note { min-height: 28px; font-size: 16px; line-height: 1.55; } .st-note.good { color: #1F5C43; } .st-note.bad { color: #8C1D18; } .st-note .st-x { display: inline; } .st-note .sub { display: block; }
+.st-end { text-align: center; display: grid; gap: 10px; justify-items: center; animation: st-in .35s ease-out both; }
+.st-tick { width: 96px; height: 96px; border-radius: 50%; background: var(--blue); color: #fff; font-size: 56px; display: grid; place-items: center; animation: st-pop .5s cubic-bezier(.2,1.5,.4,1) both; }
+.st-endtitle { font-size: 24px; font-weight: 700; }
+@keyframes st-in { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+@keyframes st-pop { from { opacity: 0; transform: scale(.82); } to { opacity: 1; transform: none; } }
+@keyframes st-float { 0%, 100% { transform: translateY(0) rotate(-3deg); } 50% { transform: translateY(-9px) rotate(3deg); } }
+@keyframes st-bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-4px); } }
+@keyframes st-q { 0%, 100% { transform: rotate(-10deg); } 50% { transform: rotate(12deg); } }
+@keyframes st-shake { 0%, 100% { transform: translateX(0); } 25% { transform: translateX(-6px); } 75% { transform: translateX(6px); } }
+@media (max-width: 900px) { .st-panel { grid-template-columns: 110px 1fr; } .st-char svg { width: 110px; } .st-scene { grid-column: 1 / -1; justify-self: center; width: 110px; height: 110px; order: -1; } .st-icon { font-size: 56px; } .st-text { font-size: 19px; } .st-opts { grid-template-columns: 1fr; } }
+@media (prefers-reduced-motion: reduce) { .st-panel, .st-bubble, .st-key, .st-scene, .st-icon, .st-char svg, .st-quiz, .st-end, .st-tick, .st-opt, .qmark { animation: none !important; } }
+.types.wide { max-width: none; border: 0; padding: 8px 0 0; background: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 4px 12px; }
+.types.wide .types-head { grid-column: 1 / -1; }
+.st-stage { min-height: 340px; }
+/* ---- Phones: the menu becomes one row that scrolls sideways ---- */
+@media (max-width: 760px) {
+  .side { flex: 1 1 100%; padding: 10px 12px 8px; gap: 6px; }
+  .brand { padding: 2px 4px 4px; font-size: 19px; }
+  .side nav { flex-direction: row; overflow-x: auto; gap: 6px; padding-bottom: 6px; -webkit-overflow-scrolling: touch; }
+  .side nav .nav { flex: 0 0 auto; min-height: 40px; padding: 0 14px; white-space: nowrap; border: 1px solid var(--line); border-radius: 999px; }
+  .side-foot { margin-top: 0; padding: 0 4px; flex-direction: row; flex-wrap: wrap; align-items: center; gap: 4px 12px; font-size: 14px; }
+  .main { flex: 1 1 100%; gap: 18px; }
+  .story { padding: 14px 14px 12px; }
+  .st-stage { min-height: 0; }
+  .page-title { font-size: 26px; }
+}
+@media (max-width: 760px) { .shell { max-width: 100vw; overflow-x: hidden; } .side, .side nav, .main { min-width: 0; max-width: 100%; } .side { box-sizing: border-box; } }
+
 </style>
 </head>
 <body>
@@ -3135,6 +3196,64 @@ window.STUDY = [{"id":"eco6-1","sub":"eco","subject":"Economics","subject_ta":"�
     ];
   }
 
+  // ---------- Story player: one panel at a time, a large speaking character, a quick question every few panels ----------
+  var FACE = {
+    t: '<svg viewBox="0 0 140 170" aria-hidden="true"><ellipse cx="70" cy="163" rx="46" ry="6" fill="#000" opacity=".08"/><path d="M22 168c0-34 20-52 48-52s48 18 48 52z" fill="#2E6B5E"/><path d="M52 118c10 14 30 30 56 34l6 16H86C70 152 56 136 52 118z" fill="#E9C46A"/><rect x="61" y="96" width="18" height="24" rx="8" fill="#C98F5A"/><circle cx="70" cy="66" r="36" fill="#D9A066"/><path d="M34 62c0-26 16-40 36-40s36 14 36 40c-8-14-20-22-36-22s-28 8-36 22z" fill="#2B2420"/><circle cx="104" cy="40" r="13" fill="#2B2420"/><circle cx="70" cy="50" r="2.6" fill="#B3261E"/><g fill="none" stroke="#2B2420" stroke-width="2.4"><circle cx="56" cy="68" r="9"/><circle cx="84" cy="68" r="9"/><path d="M65 68h10"/></g><circle cx="56" cy="68" r="2.6" fill="#2B2420"/><circle cx="84" cy="68" r="2.6" fill="#2B2420"/><path class="mouth" d="M58 84q12 10 24 0" fill="none" stroke="#7A3B2E" stroke-width="3" stroke-linecap="round"/></svg>',
+    s: '<svg viewBox="0 0 140 170" aria-hidden="true"><ellipse cx="70" cy="163" rx="46" ry="6" fill="#000" opacity=".08"/><path d="M24 168c0-32 20-50 46-50s46 18 46 50z" fill="#D98C5F"/><path d="M58 118l12 16 12-16z" fill="#F3E3C3"/><rect x="61" y="96" width="18" height="24" rx="8" fill="#C98F5A"/><rect x="26" y="60" width="13" height="62" rx="6.5" fill="#2B2420"/><rect x="101" y="60" width="13" height="62" rx="6.5" fill="#2B2420"/><circle cx="32" cy="124" r="5" fill="#B07A1F"/><circle cx="108" cy="124" r="5" fill="#B07A1F"/><circle cx="70" cy="66" r="36" fill="#E0AC74"/><path d="M34 64c0-26 16-42 36-42s36 16 36 42c-6-16-18-24-36-24s-30 8-36 24z" fill="#2B2420"/><path d="M48 54q8-6 16 0M76 54q8-6 16 0" fill="none" stroke="#2B2420" stroke-width="2.4" stroke-linecap="round"/><circle cx="56" cy="67" r="3.4" fill="#2B2420"/><circle cx="84" cy="67" r="3.4" fill="#2B2420"/><ellipse class="mouth" cx="70" cy="86" rx="5" ry="6" fill="#7A3B2E"/><text x="116" y="34" font-size="34" font-weight="700" fill="#B07A1F" class="qmark">?</text></svg>'
+  };
+  function storyPlayer(L) {
+    var steps = [], qi = 0, at = 0, done = {};
+    L.story.forEach(function (p, i) { steps.push({ p: p }); if ((i === 4 || i === 9) && L.quiz[qi]) steps.push({ q: L.quiz[qi++] }); });
+    if (L.quiz[qi]) steps.push({ q: L.quiz[qi++] });
+    steps.push({ end: 1 });
+    var stage = el('div', { class: 'st-stage', 'aria-live': 'polite' }), bar = el('div', { class: 'st-bar', 'aria-hidden': 'true' });
+    var back = el('button', { type: 'button', class: 'btn', onclick: function () { move(-1); }, text: 'Back' });
+    var next = el('button', { type: 'button', class: 'btn primary big', onclick: function () { move(1); }, text: 'Next' });
+    var count = el('span', { class: 'st-count' });
+    function move(d) { var k = at + d; if (k < 0 || k >= steps.length) return; if (d > 0 && steps[at].q && !done[at]) return; at = k; draw(); }
+    function panel(p) {
+      var ch = el('div', { class: 'st-char' }); ch.innerHTML = FACE[p.who === 't' ? 't' : 's'];
+      return el('div', { class: 'st-panel ' + (p.who === 't' ? 'teacher' : 'student') }, [
+        ch,
+        el('div', { class: 'st-say' }, [el('div', { class: 'st-name', text: p.who === 't' ? 'Teacher' : 'Student' }), el('div', { class: 'st-bubble' }, one([p.ta, p.en], 'st-text')),
+          p.key ? el('div', { class: 'st-key' }, one(p.key, 'st-key-t')) : null]),
+        el('div', { class: 'st-scene' }, [el('span', { class: 'st-icon', 'aria-hidden': 'true', text: p.icon })])
+      ]);
+    }
+    function question(q, k) {
+      var note = el('div', { class: 'st-note' });
+      var opts = el('div', { class: 'st-opts' }, q.o.map(function (o, j) {
+        return el('button', { type: 'button', class: 'st-opt', onclick: function () {
+          if (done[k]) return; done[k] = 1; var ok = j === q.a;
+          C.record(q, ok); if (!ok) C.addMistake(q); C.save();
+          Array.prototype.forEach.call(opts.children, function (b, i) { b.disabled = true; if (i === q.a) b.classList.add('right'); else if (i === j) b.classList.add('wrong'); });
+          note.className = 'st-note ' + (ok ? 'good' : 'bad'); note.textContent = '';
+          note.appendChild(el('strong', { text: ok ? 'Correct. ' : 'Not quite. ' })); Quiz.textNodes(q.x, q.xe, 'st-x').forEach(function (n) { note.appendChild(n); });
+          next.disabled = false; next.textContent = 'Next'; next.focus({ preventScroll: true });
+        } }, [el('span', { class: 'letter', text: 'ABCD'[j] }), el('span', { class: 'otext' }, Quiz.textNodes(o, q.oe ? q.oe[j] : null, 'o'))]);
+      }));
+      return el('div', { class: 'st-quiz' }, [el('div', { class: 'st-qhead', text: 'Quick check' })].concat(Quiz.textNodes(q.q, q.qe, 'st-q')).concat([opts, note]));
+    }
+    function finish() {
+      return el('div', { class: 'st-end' }, [
+        el('div', { class: 'st-tick', 'aria-hidden': 'true', text: '✓' }), el('div', { class: 'st-endtitle', text: 'Story finished' }),
+        el('div', { class: 'muted', text: 'Now read "Remember for the exam" below, then check yourself.' }),
+        el('button', { type: 'button', class: 'btn', onclick: function () { at = 0; done = {}; draw(); }, text: 'Read it again' })
+      ]);
+    }
+    function draw() {
+      var st = steps[at];
+      stage.innerHTML = ''; stage.appendChild(st.p ? panel(st.p) : st.q ? question(st.q, at) : finish());
+      bar.innerHTML = ''; steps.forEach(function (x, i) { bar.appendChild(el('span', { class: 'st-seg' + (i <= at ? ' on' : '') + (x.q ? ' q' : '') })); });
+      count.textContent = (at + 1) + ' of ' + steps.length;
+      back.disabled = at === 0; next.disabled = at === steps.length - 1 || (!!st.q && !done[at]); next.textContent = st.q && !done[at] ? 'Answer to go on' : 'Next';
+    }
+    var box = el('section', { class: 'story', tabindex: '0', 'aria-label': 'Lesson story', onkeydown: function (e) { if (e.key === 'ArrowRight') move(1); else if (e.key === 'ArrowLeft') move(-1); } },
+      [bar, stage, el('div', { class: 'st-ctl' }, [back, count, next])]);
+    draw();
+    return box;
+  }
+
   // ---------- Study material: one magazine-style lesson per textbook chapter ----------
   function study() {
     var S = C.state(), lang = S.lang || 'both', all = window.STUDY || [];
@@ -3146,12 +3265,6 @@ window.STUDY = [{"id":"eco6-1","sub":"eco","subject":"Economics","subject_ta":"�
       kids.push(el('button', { type: 'button', class: 'type' + (x.id === L.id ? ' on' : ''), 'aria-current': x.id === L.id ? 'true' : null, onclick: function () { go('study', { study: x.id }); } },
         [el('span', { class: 'type-en', text: lang === 'en' ? x.en : x.ta, lang: lang === 'en' ? 'en' : 'ta' })]));
     });
-    var comic = el('div', { class: 'comic' }, L.story.map(function (p) {
-      return el('div', { class: 'panel ' + (p.who === 't' ? 'teacher' : 'student') }, [
-        el('div', { class: 'who' }, [el('span', { class: 'face', 'aria-hidden': 'true', text: p.who === 't' ? '👩‍🏫' : '🙋‍♀️' }), el('span', { class: 'who-name', text: p.who === 't' ? 'Teacher' : 'Student' })]),
-        el('div', { class: 'bubble' }, [el('span', { class: 'p-icon', 'aria-hidden': 'true', text: p.icon })].concat(one([p.ta, p.en], 'p-text')).concat(p.key ? [el('div', { class: 'p-key' }, one(p.key, 'p-key-t'))] : []))
-      ]);
-    }));
     var boxes = el('div', { class: 'mag-boxes' }, L.boxes.map(function (b, i) {
       return el('section', { class: 'mag-box tone' + (i % 3) }, [el('h3', null, one(b.h, 'mb-h'))].concat([el('ul', { class: 'mag-list' }, b.lines.map(function (l) { return el('li', null, one(l, 'mb-l')); }))]));
     }));
@@ -3163,9 +3276,10 @@ window.STUDY = [{"id":"eco6-1","sub":"eco","subject":"Economics","subject_ta":"�
       el('div', { class: 'mag-kicker', text: L.subject + ' · Class ' + L.cls + ' · Lesson ' + L.n }),
       el('div', { class: 'lesson-head' }, [el('h2', { class: 'lesson-title', text: lang === 'en' ? L.en : L.ta, lang: lang === 'en' ? 'en' : 'ta' }), lang === 'both' ? el('div', { class: 'lesson-ta', text: L.en }) : null]),
       el('div', { class: 'mag-hook' }, one(L.hook, 'hook')),
-      comic, boxes, tbl,
+      storyPlayer(L),
       card('', [el('h3', { text: 'Remember for the exam' })].concat(L.remember.map(function (p) { return el('div', { class: 'formula' }, one(p, 'f-ta')); }))),
       el('section', { class: 'card warm' }, [el('h3', { class: 'trick-title', text: 'Memory aid' })].concat(one(L.trick, 'trick'))),
+      fold('All the facts from this chapter', [boxes, tbl]),
       card('', [el('div', { class: 'try' }, [
         el('button', { type: 'button', class: 'btn primary big', onclick: function () {
           Quiz.start({ title: L.en, items: C.shuffle(L.quiz.slice()), onExit: function () { go('study'); }, doneLabel: 'Back to the lesson' });
@@ -3176,7 +3290,8 @@ window.STUDY = [{"id":"eco6-1","sub":"eco","subject":"Economics","subject_ta":"�
     ]);
     return [
       el('div', { class: 'head' }, [el('div', null, [el('h1', { class: 'page-title', text: 'Study material' }), el('div', { class: 'muted', text: 'School-book lessons for Economics and Civics, told as a conversation.' })]), examPill()]),
-      el('div', { class: 'row top' }, [el('nav', { class: 'types', 'aria-label': 'Lessons' }, kids), page])
+      (function () { var d = fold('All ' + all.length + ' lessons: choose another', [el('nav', { class: 'types wide', 'aria-label': 'Lessons' }, kids)]); if (!view.study) d.setAttribute('open', ''); return d; })(),
+      page
     ];
   }
 
