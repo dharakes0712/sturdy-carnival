@@ -33,6 +33,15 @@ The answer is the tick printed in the official paper; for 2016 (General Studies)
 the final key in `tools/official_keys.json`, and questions for which TNPSC gave marks to everyone were left out.
 `tools/make_official.py <folder>` rebuilds these files from the transcribed parts. The wording belongs to TNPSC.
 
+## Extra Tamil practice
+
+`feed/xp-tamil-*.json` hold 2,644 Tamil questions (mostly grammar) taken from a privately circulated study guide,
+"தமிழ் PYQ-10000 Q&A". They are not past-paper questions, whatever the guide's own labels say: none of its
+"Group 4" or "VAO" questions were found in the real papers. Of the guide's 7,800 questions, repeats and broken
+items were removed, and each remaining answer was worked out a second time without looking at the guide's answer;
+only questions where both agreed are here. The wording belongs to the guide's author and is not covered by the
+licence above. No Tamil teacher has read them; report a doubtful one in the app.
+
 ## The app on a phone
 
 `app/index.html` is a copy of the study app. With GitHub Pages switched on for this repository

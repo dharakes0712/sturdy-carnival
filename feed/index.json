@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-16",
+ "updated": "2026-12-22",
  "files": [
   {
    "id": "ca-2026-01",
@@ -199,6 +199,33 @@
    "n": 79,
    "rev": 2,
    "hash": "1a8c468d5bc86303"
+  },
+  {
+   "id": "xp-tamil-1",
+   "path": "xp-tamil-1.json",
+   "kind": "extra-practice",
+   "date": "2026-12-22",
+   "n": 882,
+   "rev": 1,
+   "hash": "ab7a5b6c8c5e08a8"
+  },
+  {
+   "id": "xp-tamil-2",
+   "path": "xp-tamil-2.json",
+   "kind": "extra-practice",
+   "date": "2026-12-22",
+   "n": 882,
+   "rev": 1,
+   "hash": "73d6c8ecb2b42ff5"
+  },
+  {
+   "id": "xp-tamil-3",
+   "path": "xp-tamil-3.json",
+   "kind": "extra-practice",
+   "date": "2026-12-22",
+   "n": 880,
+   "rev": 1,
+   "hash": "51451b0b03d7a8a1"
   }
  ]
 }
